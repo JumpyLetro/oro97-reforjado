@@ -9,7 +9,7 @@ RGBFIX := rgbfix
 RGBGFX := rgbgfx
 RGBLINK := rgblink
 
-roms := pokegold97.gbc pokesilver97.gbc
+roms := pokeoro97R.gbc pokeplata97R.gbc
 
 gold_obj := \
 audio.o \
@@ -39,8 +39,8 @@ silver_obj := $(gold_obj:.o=_silver.o)
 .SECONDARY:
 
 all: gold silver
-gold: pokegold97.gbc
-silver: pokesilver97.gbc
+gold: pokeoro97R.gbc
+silver: pokeplata97R.gbc
 
 clean:
 	rm -f $(roms) $(gold_obj) $(silver_obj) $(roms:.gbc=.map) $(roms:.gbc=.sym)
@@ -75,11 +75,11 @@ $(foreach obj, $(gold_obj), $(eval $(call DEP,$(obj),$(obj:.o=.asm))))
 endif
 
 
-pokegold97.gbc: $(gold_obj) pokecrystal.link
+pokeoro97R.gbc: $(gold_obj) pokecrystal.link
 	$(RGBLINK) -n pokegold97.sym -m pokegold97.map -l pokecrystal.link -o $@ $(gold_obj)
 	$(RGBFIX) -Cjv -i AURF -k 01 -l 0x33 -m 0x10 -p 0 -r 3 -t PM_GOLD $@
 
-pokesilver97.gbc: $(silver_obj) pokecrystal.link
+pokeplata97R.gbc: $(silver_obj) pokecrystal.link
 	$(RGBLINK) -n pokesilver97.sym -m pokesilver97.map -l pokecrystal.link -o $@ $(silver_obj)
 	$(RGBFIX) -Cjv -i AGRF -k 01 -l 0x33 -m 0x10 -p 0 -r 3 -t PM_SILVER $@
 
