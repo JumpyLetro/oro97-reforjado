@@ -2,7 +2,7 @@
 	dw 11, 300 ; height, weight
 
 	db   "Al rozarse con"
-	next "otro ELÉCTECNO,"
+	next "otro ELÉCNICO,"
 	next "controla las co-"
 
 	page "rrientes eléctri-"
