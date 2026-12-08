@@ -82,7 +82,7 @@ VictoryRoadGateCooltrainerFText:
 	done
 	
 VictoryRoadGateNotEvenATrainer:
-	text "No parece que ten-"
+	text "No parece que"
 	line "tengas ni tan solo"
 	cont "un #MON."
 	para "Lo siento, joven,"
