@@ -1,10 +1,10 @@
-	db "DUCK@" ; species name
-	dw 507, 1690 ; height, weight
+	db "PATO@" ; species name
+	dw 17, 766 ; height, weight
 
-	db   "When it swims at"
-	next "full speed using"
-	next "its long, webbed"
+	db   "Nada con elegancia"
+	next "por las tranquilas"
+	next "aguas de ríos y"
 
-	page "limbs, its fore-"
-	next "head somehow be-"
-	next "gins to glow.@"
+	page "lagos, donde se"
+	next "siente como pez en"
+	next "el agua.@"

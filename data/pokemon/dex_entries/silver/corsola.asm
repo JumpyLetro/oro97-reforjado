@@ -1,10 +1,10 @@
 	db "CORAL@" ; species name
 	dw 200, 110 ; height, weight
 
-	db   "In a south sea"
-	next "nation, the people"
-	next "live in communi-"
+	db   "It continuously"
+	next "sheds and grows."
+	next "The tip of its"
 
-	page "ties that are"
-	next "built on groups of"
-	next "these #MON.@"
+	page "head is prized as"
+	next "a treasure for its"
+	next "beauty.@"

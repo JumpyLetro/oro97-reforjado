@@ -1,10 +1,10 @@
-	db "FOX@" ; species name
-	dw 307, 440 ; height, weight
+	db "ZORRO@" ; species name
+	dw 11, 199 ; height, weight
 
-	db   "Its nine beautiful"
-	next "tails are filled"
-	next "with a wondrous"
+	db   "Cuentan que llega"
+	next "a vivir hasta mil"
+	next "años y que cada"
 
-	page "energy that could"
-	next "keep it alive for"
-	next "1,000 years.@"
+	page "una de las colas"
+	next "posee poderes"
+	next "sobrenaturales.@"

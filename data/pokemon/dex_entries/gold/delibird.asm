@@ -1,10 +1,10 @@
-	db "DELIVERY@" ; species name
-	dw 211, 350 ; height, weight
+	db "REPARTO@" ; species name
+	dw 9, 160 ; height, weight
 
-	db   "It carries food"
-	next "all day long."
-	next "There are tales"
+	db   "Siempre lleva"
+	next "la comida consigo,"
+	next "vaya donde vaya."
 
-	page "about lost people"
-	next "who were saved by"
-	next "the food it had.@"
+	page "Si le atacan, se"
+	next "la tirará a su"
+	next "adversario.@"

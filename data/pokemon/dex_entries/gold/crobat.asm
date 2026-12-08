@@ -1,10 +1,10 @@
-	db "BAT@" ; species name
-	dw 511, 1650 ; height, weight
+	db "MURCIÉLAGO@" ; species name
+	dw 18, 750 ; height, weight
 
-	db   "It flies so si-"
-	next "lently through the"
-	next "dark on its four"
+	db   "Como está siempre"
+	next "intentando volar"
+	next "más rápido y"
 
-	page "wings that it may"
-	next "not be noticed"
-	next "even when nearby.@"
+	page "silenciosamente,"
+	next "ha desarrollado"
+	next "otro par de alas.@"

@@ -69,43 +69,48 @@ CaptainScriptSilver:
 	jumptext CaptainCantBelieveSilver
 
 KurtKnewItSilver:
-	text "KURT: I knew I was"
-	line "right when I"
-	para "sensed something"
-	line "about you."
+	text "CÉSAR: Sabía que"
+	line "tenía razón cuando"
+	para "sentí algo"
+	line "especial en ti."
 	done
-	
+
 CaptainCantBelieveSilver:
-	text "I can't believe"
-	line "it!"
-	para "The return of the"
-	line "bird!"
-	para "It's happening!"
+	text "¡No doy crédito!"
+
+	para "¡El regreso del"
+	line "ave!"
+
+	para "¡Está ocurriendo!"
 	done
 	
 SageTellsYouToSeeBirdSilver:
-	text "<PLAY_G>."
-	para "LUGIA roosts"
-	line "inside this cave."
-	para "The bird has"
-	line "returned, as"
-	para "predicted in"
-	line "legend."
-	para "I sense that it"
-	line "wants to meet"
-	cont "you."
-	para "It has determined"
-	line "that actions you"
-	para "have taken have"
-	line "shown that you are"
-	para "worthy of"
-	line "approaching it."
-	para "Make your way to"
-	line "the cave."
+	text "<PLAYER>."
+
+	para "LUGIA descansa"
+	line "en el interior"
+	cont "de esta cueva."
+
+	para "El ave ha"
+	line "regresado, ral y"
+	cont "como predijo la"
+	cont "leyenda."
+
+	para "Percibo que quiere"
+	line "conocerte."
+
+	para "Ha determinado que"
+	line "tus acciones han"
+	cont "demostrado que"
+	cont "eres digno de"
+	cont "acercarte a ella."
+
+	para "Adéntrate en"
+	line "la cueva."
 	done
-	
+
 Text_5FSageDuringLugia:
-	text "The bird awaits."
+	text "El ave te espera."
 	done
 	
 WhirlIslandsB3FEscapeRope:

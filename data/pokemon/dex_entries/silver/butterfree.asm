@@ -1,10 +1,10 @@
-	db "BUTTERFLY@" ; species name
-	dw 307, 710 ; height, weight
+	db "MARIPOSA@" ; species name
+	dw 11, 320 ; height, weight
 
-	db   "Water-repellent"
-	next "powder on its"
-	next "wings enables it"
+	db   "Revolotea de flor"
+	next "en flor,"
+	next "recolectando miel."
 
-	page "to collect honey,"
-	next "even in the heav-"
-	next "iest of rains.@"
+	page "Incluso puede"
+	next "localizar capullos"
+	next "lejanos en flor.@"

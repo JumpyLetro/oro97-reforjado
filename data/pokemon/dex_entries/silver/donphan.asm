@@ -1,10 +1,10 @@
-	db "ARMOR@" ; species name
-	dw 307, 2650 ; height, weight
+	db "CORAZA@" ; species name
+	dw 11, 1200 ; height, weight
 
-	db   "The longer and"
-	next "bigger its tusks,"
-	next "the higher its"
+	db   "Como la piel de"
+	next "este #MON es"
+	next "demasiado dura,"
 
-	page "rank in its herd."
-	next "The tusks take"
-	next "long to grow.@"
+	page "un ataque normal"
+	next "no logrará"
+	next "ni arañarle.@"

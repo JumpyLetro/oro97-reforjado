@@ -6,6 +6,10 @@
 	const WestportPort_FISHING_GURU2
 	const WestportPort_YOUNGSTER
 	const WestportPort_COOLTRAINER_F
+GetLanguage_WestportPort:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 WestportPort_MapScripts:
 	db 2 ; scene scripts
@@ -158,8 +162,8 @@ WestportPortLocationMenu:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 2 ; items
-	db "TEKNOS CITY@"
-	db "CANCEL@"
+	db "CIUDAD PUNTERA@"
+	db "SALIR@"
 
 WestportPortLocationMenu2:
 	db MENU_BACKUP_TILES ; flags
@@ -170,15 +174,27 @@ WestportPortLocationMenu2:
 .MenuData2:
 	db STATICMENU_CURSOR ; flags
 	db 3 ; items
-	db "TEKNOS CITY@"
-	db "SOUTHWEST ISLANDS@"
-	db "CANCEL@"
+	db "CIUDAD PUNTERA@"
+	db "ISLAS SUROESTE@"
+	db "SALIR@"
 
 
 WestportPortFishingGuru1Script:
 	faceplayer
 	opentext
-	writetext WestportPortFishingGuru1Text
+	callasm GetLanguage_WestportPort
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .English
+.English:
+	writetext WestportPortFishingGuru1Text_ENG
+	jump .Continue
+.Spanish:
+	writetext WestportPortFishingGuru1Text_ESP
+	jump .Continue
+.Continue:
 	waitbutton
 	closetext
 	turnobject WestportPort_FISHING_GURU1, UP
@@ -262,110 +278,115 @@ PlayerLeavesShip2:
 	step_end
 
 WestportPortSailorNotGoingToTekuText:
-	text "Please join us"
-	line "another time!"
+	text "¡Esperamos volver"
+	line "a verte!"
 	done
 
 WestportPortSailorGoToTekuText:
-	text "Welcome to the"
-	line "WESTPORT CITY"
-	cont "DOCKS."
-	para "Where would you"
-	line "like to go today?"
+	text "Éste es el"
+	line "MUELLE PONIENTE."
+	para "¿Vas a embarcar"
+	line "hoy?"
 	done
 	
 WestportPortSailorFirstTimeIslesText:
-	text "Welcome to the"
-	line "WESTPORT CITY"
-	cont "DOCKS."
-	para "We now also offer"
-	line "trips to NIHON's"
-	cont "SOUTHWEST ISLANDS."
-	para "Where would you"
-	line "like to go today?"
+	text "Éste es el"
+	line "MUELLE PONIENTE."
+	para "Nuestros servicios"
+	line "ahora incluyen"
+	para "viajes a ISLAS"
+	line "DEL SUROESTE."
+	para "¿Vas a embarcar"
+	line "hoy?"
 	done
 
 WestportPortSailorGoingToTeknosText:
-	text "Okay! Departing to"
-	line "TEKNOS CITY."
+	text "¡Muy bien!"
+	para "Zarpamos a CIUDAD"
+	line "PUNTERA."
 	done
 
 WestportPortSailorBoardingSoonText:
-	text "We're departing"
-	line "soon. Please get"
-	cont "on board."
+	text "El barco va a"
+	line "zarpar. Por favor,"
+	cont "sube a bordo."
 	done
 
 WestportPortSailorGoingToSWIsles:
-	text "Okay! Departing to"
-	line "AMAMI TOWN in the"
-	cont "SOUTHWEST ISLANDS."
+	text "¡Genial! Zarpamos"
+	line "hacia PUEBLO AMAMI"
+	cont "en las ISLAS"
+	cont "DEL SUROESTE."
 	done
 
 SailorSeeTicketText:
-	text "May I see your"
-	line "S.S.TICKET?"
+	text "¿Puedo ver tu"
+	line "TICKET BARCO?"
 	done
 
 
 UnknownText_0x74af6:
-	text "We hope to see you"
-	line "again!"
+	text "¡Esperamos volver"
+	line "a verte!"
 	done
 
 FlashedTheTicketText:
-	text "<PLAYER> flashed"
-	line "the S.S.TICKET."
-
-	para "That's it."
-	line "Thank you!"
+	text "<PLAYER> enseña"
+	line "el TICKET BARCO."
+	para "Muy bien."
+	line "¡Gracias, joven!"
 	done
 
 SailorNoTicketText:
 	text "…"
-	para "Sorry!"
-	line "Trips to the"
-	para "islands require"
-	line "you to have an"
-	cont "S.S.TICKET."
+	para "¡Lo siento!"
+	line "Para ir a las"
+	cont "ISLAS necesitas"
+
+	para "tener un"
+	line "TICKET BARCO."
 	done
 
-WestportPortFishingGuru1Text:
-	text "SHELLDER are easy"
-	line "to catch here."
-
-	para "They're kind of"
-	line "rare elsewhere."
+WestportPortFishingGuru1Text_ENG:
+	text "Aquí es fácil"
+	line "atrapar SHELLDER."
+	para "En otros sitios"
+	line "son raros."
+	done
+WestportPortFishingGuru1Text_ESP:
+	text "Aquí es fácil"
+	line "atrapar CONCHAZÓN."
+	para "En otros sitios"
+	line "son raros."
 	done
 
 WestportPortFishingGuru2Text:
-	text "Do you have any"
-	line "fishing RODS?"
-
-	para "Different RODS"
-	line "catch different"
+	text "¿Tienes alguna"
+	line "CAÑA?"
+	para "Las distintas"
+	line "CAÑAS sirven para"
+	cont "atrapar distintos"
 	cont "#MON."
 	done
 
 WestportPortYoungsterText:
-	text "S.S.AQUA uses jets"
-	line "to skim over the"
-	cont "waves!"
+	text "¡El S.S. AQUA usa"
+	line "propulsores para"
+	cont "surcar las olas!"
 	done
 
 WestportPortCooltrainerFText:
-	text "There are lots of"
-	line "#MON on the"
-	cont "ISLANDS."
-
-	para "I wish I could go…"
+	text "En las ISLAS hay"
+	line "muchos #MON."
+	para "¡Ojalá pudiera ir!"
 	done
 
 WestportPortSailorUnderMaintenanceText:
-	text "We're very sorry,"
-	line "but the DOCKS are"
-	cont "currently closed"
-	cont "for maintenance."
+	text "Lo sentimos mucho,"
+	line "pero por ahora,"
+	para "el MUELLE PONIENTE"
+	line "está cerrado por"
+	cont "mantenimiento."
 	done
 
 
@@ -388,3 +409,4 @@ WestportPort_MapEvents:
 	object_event  3,  9, SPRITE_FISHING_GURU, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, WestportPortFishingGuru2Script, EVENT_WESTPORT_PORT_SPRITES_BEFORE_HALL_OF_FAME
 	object_event  2, 13, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, WestportPortYoungsterScript, EVENT_WESTPORT_PORT_SPRITES_AFTER_HALL_OF_FAME
 	object_event 11, 15, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, WestportPortCooltrainerFScript, EVENT_WESTPORT_PORT_SPRITES_AFTER_HALL_OF_FAME
+

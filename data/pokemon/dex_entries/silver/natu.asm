@@ -1,10 +1,10 @@
-	db "LITTLEBIRD@" ; species name
-	dw 8, 40 ; height, weight
+	db "PAJARITO@" ; species name
+	dw 2, 20 ; height, weight
 
-	db   "It usually forages"
-	next "for food on the"
-	next "ground but may, on"
+	db   "Sabe trepar muy"
+	next "bien por el tronco"
+	next "de los árboles."
 
-	page "rare occasions,"
-	next "hop onto branches"
-	next "to peck at shoots.@"
+	page "Además, aprovecha"
+	next "para zamparse los"
+	next "nuevos brotes.@"

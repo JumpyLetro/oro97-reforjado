@@ -1,10 +1,10 @@
-	db "LIZARD@" ; species name
-	dw 200, 190 ; height, weight
+	db "LAGARTIJA@" ; species name
+	dw 6, 85 ; height, weight
 
-	db   "The flame on its"
-	next "tail shows the"
-	next "strength of its"
+	db   "Si está sano, la"
+	next "llama que tiene"
+	next "en la cola arderá"
 
-	page "life force. If it"
-	next "is weak, the flame"
-	next "also burns weakly.@"
+	page "vigorosamente,"
+	next "aunque se le moje"
+	next "un poco.@"

@@ -133,32 +133,33 @@ TrainerSailorHuey:
 	end
 
 SailorHueySeenText:
-	text "Men of the sea are"
-	line "always spoiling"
-	cont "for a good fight!"
+	text "¡Los hombres de"
+	line "mar siempre"
+	cont "quieren luchar!"
 	done
 
 SailorHueyBeatenText:
-	text "Urf!"
-	line "I lose!"
+	text "¡Urf!"
+	line "¡He perdido!"
 	done
 
 SailorHueyUnusedText:
 ; unused
-	text "What power!"
-	line "How would you like"
+	text "¡Qué poder!"
+	line "¿Te gustaría"
 
-	para "to sail the seas"
-	line "with me?"
+	para "navegar conmigo"
+	line "por estos mares?"
 	done
 
 SailorHueyGiveProteinText:
-	text "Man! You're as"
-	line "tough as ever!"
+	text "¡Ja! ¡Tan"
+	line "especial como"
+	cont "siempre!"
 
-	para "Anyway, here's"
-	line "that medicine from"
-	cont "before."
+	para "De todas formas,"
+	line "aquí está la medi-"
+	cont "cina que buscabas."
 	done
 	
 	
@@ -295,30 +296,32 @@ TrainerBugCatcherArnie:
 	end
 	
 BugCatcherArnieSeenText:
-	text "I'll go anywhere"
-	line "if bug #MON"
-	cont "appear there."
+	text "Iré a cualquier"
+	line "lugar donde haya"
+	cont "#MON bicho."
 	done
 
 BugCatcherArnieBeatenText:
-	text "Huh? I shouldn't"
-	line "have lost that…"
+	text "¿Eh? No debería"
+	line "haber perdido…"
 	done
 
 BugCatcherArnieAfterBattleText:
-	text "My VENONAT won me"
-	line "the Bug-Catching"
+	text "Mi VENONAT ganó"
+	line "el Concurso de"
 
-	para "Contest at the"
-	line "NATIONAL PARK."
+	para "Captura de Bichos"
+	line "del PARQUE"
+	cont "NACIONAL."
 	done
 
 BugCatcherArnieOsunfishText:
-	text "Wow… Look at all"
-	line "those OSUNFISH!"
+	text "Uauu… ¡Mira todos"
+	line "esos OSUNFISH!"
 
-	para "I'm so blown away,"
-	line "I can't move."
+	para "Estoy tan"
+	line "alucinado, que no"
+	cont "me puedo mover."
 	done
 
 
@@ -402,114 +405,116 @@ TrainerSwimmermBerke:
 	end
 
 SwimmermCharlieSeenText:
-	text "The water's warm"
-	line "here. I'm loose"
-	cont "and limber."
+	text "Aquí el agua está"
+	line "templada. Estoy"
+	cont "muy a gusto."
 
-	para "Sure, I'll take"
-	line "you on!"
+	para "¡Claro que lucharé"
+	line "contigo!"
 	done
 
 SwimmermCharlieBeatenText:
-	text "Yikes! I've got"
-	line "prune skin!"
+	text "¡Vaya! ¡Estoy"
+	line "como una pasa!"
 	done
 
 SwimmermCharlieAfterBattleText:
-	text "Isn't it relaxing"
-	line "just floating like"
-	cont "this?"
+	text "¡Qué relajante es"
+	line "flotar así!"
 	done
 
 SwimmermGeorgeSeenText:
-	text "I'm a bit tired."
-	line "If I win, lend me"
-	cont "your #MON."
+	text "Estoy cansado. Si"
+	line "gano, ¿me prestas"
+	cont "tus #MON?"
 	done
 
 SwimmermGeorgeBeatenText:
-	text "Pant, pant…"
+	text "Uf, uf…"
 	done
 
 SwimmermGeorgeAfterBattleText:
-	text "It's so far to"
-	line "CIANWOOD."
+	text "CIUDAD ORQUÍDEA"
+	line "está muy lejos."
 
-	para "But it's no easy"
-	line "return trip to"
-	cont "OLIVINE either."
+	para "Pero tampoco es"
+	line "fácil volver a"
+	cont "CIUDAD OLIVO."
 
-	para "What should I do?"
+	para "¿Qué se puede"
+	line "hacer?"
 	done
 
 SwimmermBerkeSeenText:
-	text "See those islands"
-	line "that are blocked"
-	cont "by whirlpools?"
+	text "¿Ves esas islas"
+	line "aisladas por"
+	cont "torbellinos?"
 
-	para "There just has to"
-	line "be a secret!"
+	para "¡Tiene que haber"
+	line "un secreto!"
 	done
 
 SwimmermBerkeBeatenText:
-	text "What's the secret"
-	line "to your strength?"
+	text "¿Cuál es tu"
+	line "secreto?"
 	done
 
 SwimmermBerkeAfterBattleText:
-	text "It was a dark and"
-	line "stormy night…"
+	text "Era de noche"
+	line "y llovía…"
 
-	para "I saw this giant"
-	line "#MON flying"
-	cont "from the islands."
+	para "Vi un #MON"
+	line "gigante volando"
+	cont "desde las islas."
 
-	para "It was scattering"
-	line "feathers from its"
-	cont "silver wings."
+	para "Dejaba caer las"
+	line "plumas de sus"
+	cont "alas plateadas."
 	done
+
+
 
 
 SwimmerfSusieSeenText:
-	text "You look so ele-"
-	line "gant, riding your"
-	cont "#MON."
+	text "Estás tan elegante"
+	line "sobre tu #MON."
 	done
 
 SwimmerfSusieBeatenText:
-	text "I'm crushed…"
+	text "He perdido…"
 	done
 
 SwimmerfSusieAfterBattleText:
-	text "Wasn't there a hit"
-	line "song about a boy"
-	cont "riding a LAPRAS?"
+	text "¿No había una"
+	line "canción famosa"
+
+	para "sobre un niño que"
+	line "montaba un LAPRAS?"
 	done
 
 
 
 SwimmerfKaraSeenText:
-	text "If you need to"
-	line "rest, just tread"
-	cont "water."
+	text "Si necesitas"
+	line "descansar, flota"
+	cont "y déjate llevar"
 
-	para "You'll get your"
-	line "wind back, so you"
-
-	para "can keep on going"
-	line "strong."
+	para "por el viento, así"
+	line "no malgastarás tus"
+	cont "fuerzas."
 	done
 
 SwimmerfKaraBeatenText:
-	text "Oh! You have more"
-	line "energy than I do."
+	text "¡Oh! Tienes más"
+	line "energía que yo."
 	done
 
 SwimmerfKaraAfterBattleText:
-	text "I heard roars from"
-	line "deep inside the"
-	cont "ISLANDS."
+	text "He oído rugidos"
+	line "procedentes de"
+	cont "las ISLAS."
 	done
+
 
 
 	
@@ -526,20 +531,20 @@ SwimmerfKaraAfterBattleText:
  
 
 FisherHenrySeenText:
-	text "My #MON?"
-	line "Freshly caught!"
+	text "¿Mi #MON?"
+	line "¡Recién pescado!"
 	done
 
 FisherHenryBeatenText:
-	text "SPLASH?"
+	text "¡Splash!"
 	done
 
 FisherHenryAfterText:
-	text "Freshly caught"
-	line "#MON are no"
+	text "Los #MON"
+	line "recién atrapados"
 
-	para "match for properly"
-	line "raised ones."
+	para "no son comparables"
+	line "con los criados."
 	done
 	
 TrainerFisherHenry:
@@ -622,8 +627,8 @@ PsychicHermanBeatenText:
 PsychicHermanAfterBattleText:
 	text "…"
 
-	para "I lost while I had"
-	line "my eyes closed…"
+	para "Perdí cuando tenía"
+	line "los ojos cerrados."
 	done
 
 
@@ -653,27 +658,29 @@ TrainerPokemaniacBen:
 	end
 	
 PokemaniacBenSeenText:
-	text "I love #MON!"
+	text "¡Me encantan los"
+	line "#MON!"
 
-	para "That's why I"
-	line "started--and why"
+	para "¡Ésa es la razón"
+	line "por la que empecé"
 
-	para "I'll keep on col-"
-	line "lecting #MON!"
+	para "a coleccionar"
+	line "#MON!"
 	done
 
 PokemaniacBenBeatenText:
-	text "How could you do"
-	line "this to me?"
+	text "¿Cómo me has"
+	line "podido hacer esto?"
 	done
 
 PokemaniacBenAfterBattleText:
-	text "What else do I"
-	line "like besides"
+	text "¿Que qué me gusta"
+	line "además de los"
 	cont "#MON?"
 
-	para "MARY on the radio."
-	line "I bet she's cute!"
+	para "Oír a ROSA en la"
+	line "radio. ¡Seguro que"
+	cont "es muy guapa!"
 	done
 	
 	object_event 15, 15, SPRITE_SUPER_NERD, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_TRAINER, 1, TrainerPokemaniacBen, -1

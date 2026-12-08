@@ -9,6 +9,12 @@ CastleMountainB1F_MapScripts:
 
 	db 0 ; callbacks
 
+
+GetLanguage_CastleMountainB1F:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 DragoniteSteps:
 	slow_step DOWN
 	slow_step DOWN
@@ -37,14 +43,14 @@ ArianaDungeonScript:
 	applymovement CM_B1F_DRAGONITE, DragoniteSteps
 	pause 10
 	opentext
-	writetext DragoniteCryText
+	call DragoniteCryTextScript
 	cry DRAGONITE
 	pause 15
 	closetext
 	opentext
 	writetext IThinkHesAngryText
 	waitbutton
-	writetext DragoniteCryText
+	call DragoniteCryTextScript
 	cry DRAGONITE
 	pause 15
 	loadwildmon DRAGONITE, 60
@@ -78,71 +84,95 @@ ArianaDungeonScript:
 	end
 	
 OuchFallText:
-	text "Ouch… I should"
-	line "have looked at"
-	cont "the trap door"
-	cont "levers more"
-	cont "carefully…"
-	
-	para "This is all"
-	line "your fault!"
-	
-	para "If you hadn't"
-	line "been there to"
-	cont "blow the whole"
-	cont "RADIO TOWER"
-	cont "operation then"
-	cont "my unit wouldn't"
-	cont "be hiding out in"
-	cont "this dump in the"
-	cont "first place!"
+	text "Ay… Debería"
+	line "haber revisado"
+	cont "mejor las"
+	cont "palancas de las"
+	cont "trampillas…"
+
+	para "¡Todo esto es"
+	line "culpa tuya!"
+
+	para "¡Si no hubieras"
+	line "arruinado toda"
+	cont "la operación de"
+	cont "la TORRE RADIO,"
+	cont "mi unidad no"
+	cont "tendría que estar"
+	cont "escondida en este"
+	cont "maldito cuchitril!"
 	done
 
 DidYouHearThatText:
-	text "…Did you hear"
-	line "something?"
+	text "… ¿Tú has oído"
+	line "algo?"
 	done
 
 
-DragoniteCryText:
-	text "DRAGONITE: KYUUUU!"
+DragoniteCryTextScript:
+	callasm GetLanguage_CastleMountainB1F
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext DragoniteCryText_ENG
+	return
+.Spanish:
+	writetext DragoniteCryText_ESP
+	return
+.Japanese:
+	writetext DragoniteCryText_JPN
+	return
+
+DragoniteCryText_ENG:
+	text "DRAGONITE: ¡KYUUU!"
+	done
+DragoniteCryText_ESP:
+	text "DRACOLOSO: ¡KYUUU!"
+	done
+DragoniteCryText_JPN:
+	text "KAIRYU: ¡KYUUU!"
 	done
 
 	
 IThinkHesAngryText:
-	text "No way! That old"
-	line "town legend was"
-	cont "true! It's the"
-	cont "GREEN DRAGON!"
-	
-	para "A-and it's looking"
-	line "pretty angry!"
+	text "¡No puede ser!"
+	line "¡La vieja leyenda"
+	cont "del pueblo era"
+	cont "cierta! ¡Es el"
+	cont "DRAGÓN VERDE!"
+
+	para "¡Y parece que"
+	line "está muy enfadado!"
 	done
 
 DontForgetTRText:
-	text "Whew…"
-	
-	para "Don't think I'll"
-	line "just let what"
-	cont "you've done here"
-	cont "slide!"
-	
-	para "You saw the truth"
-	line "for yourself at"
-	cont "the NIHON LEAGUE!"
-	
-	para "GIOVANNI is still"
-	line "just as much in"
-	cont "power as ever!"
-	
-	para "TEAM ROCKET's got"
-	line "operatives in"
-	cont "places all over"
-	cont "the world!"
-	
-	para "We'll be back!"
-	line "Count on it you"
-	cont "little twerp!"
+	text "Uf…"
+
+	para "¡No creas que voy"
+	line "a dejar pasar lo"
+	cont "que has hecho aquí"
+	cont "aquí!"
+
+	para "¡Ya viste con"
+	line "tus propios ojos"
+	cont "la verdad en la"
+	cont "LIGA NIHON!"
+
+	para "¡GIOVANNI sigue"
+	line "teniendo tanto po-"
+	cont "der como siempre!"
+
+	para "¡El TEAM ROCKET"
+	line "tiene agentes"
+	cont "repartidos por"
+	cont "todo el mundo!"
+
+	para "¡Volveremos!"
+	line "¡Cuenta con ello,"
+	cont "pequeño incordio!"
 	done
 
 CMB1Itemball1:

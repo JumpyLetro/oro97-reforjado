@@ -1,10 +1,10 @@
-	db "INSECT@" ; species name
-	dw 303, 660 ; height, weight
+	db "INSECTO@" ; species name
+	dw 10, 300 ; height, weight
 
-	db   "Its eyes also"
-	next "function as radar"
-	next "units. It catches"
+	db   "Los bichitos que"
+	next "come sólo salen"
+	next "por la noche, así"
 
-	page "and eats small"
-	next "bugs that hide in"
-	next "darkness.@"
+	page "que, durante el"
+	next "día, duerme en el"
+	next "hueco de un árbol.@"

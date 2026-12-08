@@ -34,19 +34,21 @@ TrainerGruntM37:
 	end
 	
 GruntM37SeenText:
-	text "Mind your own and"
-	line "turn back now!"
+	text "¡Da media vuelta,"
+	line "cabezahueca!"
 	done
 	
 GruntM37BeatenText:
-	text "I've got a"
-	line "lot on my mind."
+	text "Tengo muchas"
+	line "cosas en la"
+	cont "cabeza…"
 	done
 	
 GruntM37AfterBattleText:
-	text "Well it's like"
-	line "they say, mind"
-	cont "over matter."
+	text "En realidad, aquí"
+	line "paso los días con"
+	cont "la mente en"
+	cont "blanco."
 	done
 
 TrainerGruntM38:
@@ -61,25 +63,28 @@ TrainerGruntM38:
 	end
 	
 GruntM38SeenText:
-	text "I'm the left"
-	line "ROCKET! Don't"
-	cont "believe what"
-	cont "the right one"
-	cont "says about me!"
+	text "¡Soy el ROCKET"
+	line "de la izquierda!"
+
+	para "¡No te creas lo"
+	line "que dice de mí"
+	cont "el de la derecha!"
 	done
 	
 GruntM38BeatenText:
-	text "Left in the"
-	line "dust…"
+	text "¡Derecho al"
+	line "precipicio…!"
 	done
 	
 GruntM38AfterBattleText:
-	text "Don't tell me"
-	line "you're the type"
-	cont "to mix up your"
-	cont "left and right."
-	
-	para "Ooh! I hate that!"
+	text "No me digas que"
+	line "eres de los que"
+	cont "confunden la"
+	cont "izquierda y"
+	cont "la derecha."
+
+	para "¡Uf! ¡No lo"
+	line "soporto!"
 	done
 
 TrainerGruntM39:
@@ -94,23 +99,24 @@ TrainerGruntM39:
 	end
 	
 GruntM39SeenText:
-	text "I'm the right"
-	line "ROCKET! I'll"
-	cont "put you on the"
-	cont "right track out"
-	cont "of here!"
+	text "¡Soy el ROCKET"
+	line "de la derecha!"
+	cont "¡Mi colega de la"
+	cont "izquierda nunca"
+	cont "miente!"
 	done
 	
 GruntM39BeatenText:
-	text "Right in the"
-	line "heart!"
+	text "¡No tienes mano"
+	line "izquierda!"
 	done
 	
 GruntM39AfterBattleText:
-	text "I'm definitely"
-	line "stronger than"
-	cont "the left ROCKET"
-	cont "over there!"
+	text "¡Está clarísimo"
+	line "que soy más"
+	cont "fuerte que ese"
+	cont "ROCKET de la"
+	cont "izquierda!"
 	done
 
 TrainerGruntF12:
@@ -123,28 +129,28 @@ TrainerGruntF12:
 	waitbutton
 	closetext
 	end
-	
+
 GruntF12SeenText:
-	text "There's nothing"
-	line "past here! You're"
-	cont "going the wrong"
-	cont "way through!"
+	text "¡Por aquí no hay"
+	line "nada! ¡Te has"
+	cont "equivocado de"
+	cont "camino!"
 	done
 	
 GruntF12BeatenText:
-	text "Keep going and"
-	line "I assure you"
-	cont "won't find"
-	cont "anything!"
-	
-	para "Especially not"
-	line "a huge stash"
-	cont "of treasure or"
-	cont "anything!"
+	text "¡Sigue si quieres,"
+	line "pero te aseguro"
+	cont "que no encontrarás"
+	cont "nada!"
+
+	para "¡Y desde luego"
+	line "no hay un gran"
+	cont "tesoro escondido"
+	cont "ni nada de eso!"
 	done
 	
 GruntF12AfterBattleText:
-	text "Whoops…"
+	text "Ups…"
 	done
 
 
@@ -160,55 +166,58 @@ TrainerGruntF13:
 	end
 	
 GruntF13SeenText:
-	text "There's really"
-	line "nothing ahead!"
-	
-	para "I IMPLORE you"
-	line "turn back now!"
+	text "¡De verdad que"
+	line "no hay nada"
+	cont "más adelante!"
+
+	para "¡Te SUPLICO que"
+	line "des media vuelta!"
 	done
 	
 GruntF13BeatenText:
-	text "Are you turning"
-	line "back yet?"
+	text "¿Aún no has dado"
+	line "media vuelta?"
 	done
 	
 GruntF13AfterBattleText:
-	text "I said turn back!"
+	text "¡Que des ya"
+	line "media vuelta!"
 	done
 
 DeserterScript:
 	jumptextfaceplayer DeserterText
-	
+
 DeserterText:
-	text "You come lookin'"
-	line "for a fight or"
-	cont "somethin'?"
-	
-	para "Well you ain't"
-	line "gettin' one."
-	
-	para "I'm all done"
-	line "with crime,"
-	cont "tired of wearin'"
-	cont "the red R!"
-	
-	para "I got me a bed"
-	line "right here and"
-	cont "a whole island"
-	cont "where nobody"
-	cont "knows my name"
-	cont "or record!"
-	
-	para "So leave me be!"
-	line "I'm livin' a"
-	cont "better life now."
-	
-	para "There's no big"
-	line "treasure in this"
-	cont "tower, they prob-"
-	cont "ably took the big"
-	cont "stash that was"
-	cont "here with em'."
+	text "¿Vienes buscando"
+	line "pelea o qué?"
+
+	para "Pues aquí no la"
+	line "vas a encontrar."
+
+	para "Se acabó el"
+	line "crimen para mí."
+	cont "Estoy harto de"
+	cont "llevar la R roja."
+
+	para "Aquí tengo una"
+	line "cama donde dormir"
+	cont "y una isla entera"
+	cont "donde nadie conoce"
+	cont "mi nombre ni mi"
+	cont "historial."
+
+	para "Así que déjame en"
+	line "paz. Ahora llevo"
+	cont "una vida mejor."
+
+	para "No hay ningún"
+	line "gran tesoro"
+	cont "en esta torre."
+
+	para "Seguramente se"
+	line "llevaron el botín"
+	cont "que había cuando"
+	cont "se fueron."
 	done
 
 CM3FABed:
@@ -231,13 +240,13 @@ CM3FABed:
 	end
 
 CM3FABedText1:
-	text "A comfy bed!"
-	line "Time to sleep…"
+	text "¡Una buena cama!"
+	line "A dormir…"
 	done
 
 CM3FABedText2:
-	text "Ah, refreshed and"
-	line "restored!"
+	text "¡Ah! Vuelvo a"
+	line "estar en forma."
 	done
 
 CastleMountain3FA_MapEvents:

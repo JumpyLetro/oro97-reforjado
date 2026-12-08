@@ -92,37 +92,37 @@ RuinsOfAlphAerodactylChamberSkyfallTopMovement:
 	step_end
 
 RuinsOfAlphAerodactylChamberWallPatternLeftText:
-	text "Patterns appeared"
-	line "on the walls…"
+	text "Aparecieron"
+	line "dibujos en las"
+	cont "paredes…"
 	done
 
-RuinsOfAlphAerodactylChamberUnownText:
-; unused
-	text "It's UNOWN text!"
+RuinsOfAlphAerodactylChamberUnownText: ; unreferenced
+	text "¡Es texto UNOWN!"
 	done
 
 RuinsOfAlphAerodactylChamberWallPatternRightText:
-	text "Patterns appeared"
-	line "on the walls…"
+	text "Aparecieron"
+	line "dibujos en las"
+	cont "paredes…"
 	done
 
 RuinsOfAlphAerodactylChamberWallHoleText:
-	text "There's a big hole"
-	line "in the wall!"
+	text "¡Hay un gran agu-"
+	line "jero en la pared!"
 	done
 
 RuinsOfAlphAerodactylChamberAncientReplicaText:
-	text "It's a replica of"
-	line "an ancient #-"
-	cont "MON."
+	text "Es una réplica de"
+	line "un #MON"
+	cont "antiguo."
 	done
 
 RuinsOfAlphAerodactylChamberDescriptionText:
-	text "This flying #-"
-	line "MON attacked its"
-
-	para "prey with saw-like"
-	line "fangs."
+	text "Este #MON"
+	line "volador ataca a"
+	para "su presa con sus"
+	line "fuertes colmillos."
 	done
 
 RuinsOfAlphAerodactylChamber_MapEvents:

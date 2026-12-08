@@ -1,10 +1,10 @@
-	db "MAGNET@" ; species name
-	dw 100, 130 ; height, weight
+	db "IMÁN@" ; species name
+	dw 3, 60 ; height, weight
 
-	db   "It is attracted by"
-	next "electromagnetic"
-	next "waves. It may"
+	db   "La gran cantidad"
+	next "de electricidad"
+	next "que libera por"
 
-	page "approach trainers"
-	next "if they are using"
-	next "their #GEAR.@"
+	page "todos lados, le"
+	next "convierte en un"
+	next "potente imán.@"

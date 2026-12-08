@@ -98,7 +98,7 @@ BattleScript:
 .AfterYourDefeat:
 	playmusic MUSIC_RIVAL_AFTER
 	opentext
-	writetext EntranceRivalText_YouLost
+	writetext EntranceRivalText_YouWon
 	waitbutton
 	closetext
 .FinishRival:
@@ -143,7 +143,7 @@ DaisyStopsScript1:
 	end
 
 .mapcardname
-	db "MAP CARD@"
+	db "TARJ. MAPA@"
 	
 DaisyStopsScript2:
 	applymovement OAKS_LAB_ENTRANCE_DAISY, DaisyWalksUp2
@@ -170,7 +170,7 @@ DaisyStopsScript2:
 	end
 
 .mapcardname
-	db "MAP CARD@"
+	db "TARJ. MAPA@"
 	
 OaksLabEntranceDaisyScript:
 	jumptextfaceplayer Text_RootingText
@@ -191,135 +191,177 @@ OaksLabEntranceSign:
 	jumptext OaksLabEntranceSignText
 	
 OaksLabEntranceSignText:
-	text "Remember to SAVE"
-	line "your progress!"
+	text "¡Registra tu"
+	line "progreso con"
+	cont "GUARDAR!"
 	done	
 	
 OaksLabEntranceComputerText:
-	text "It's a paper on"
-	line "#MON habitats."
+	text "¡Hay un correo a"
+	line "la vista!"
+	para "…"
+	para "¡PROF. OAK! ¡Todo"
+	line "el mundo está muy"
+	para "preocupado por su"
+	line "paradero!"
+	para "En cuanto al"
+	line "#MON que me"
+	para "pidió que buscara,"
+	line "todavía no he"
+	para "encontrado ni una"
+	line "sola pista… y"
+	cont "mucho menos su"
+	cont "escondite."
+	para "Supongo que era"
+	line "de esperar…"
+	para "Al fin y al cabo,"
+	line "está en lo alto"
+	cont "del cielo."
+	para "Atentamente,"
+	line "Su AYUDANTE"
 	done
 	
 Text_RootingText:
-	text "I'll be rooting"
-	line "for you!"
+	text "¡Estaré"
+	line "animándote!"
 	done
 	
 DaisySpeechText:
-	text "Oh, are you leav-"
-	line "ing on a journey?"
+	text "Oh, ¿te marchas"
+	line "de viaje?"
 	
-	para "BLUE is my little"
-	line "brother."
+	para "AZUL es mi"
+	line "hermano pequeño."
 	
-	para "If Grandpa gave"
-	line "you a task,"
+	para "Si el Abuelo te ha"
+	line "dado una misión,"
 	
-	para "I would like to"
-	line "help you."
+	para "yo también quiero"
+	line "echarte una mano."
 
-	para "He was also"
-	line "supposed to give"
-	cont "you this!"
+	para "¡Además, se supo-"
+	line "nía que también"
+	cont "debía darte esto!"
 	done
 
 DaisySpeechText2:
-	text "The MAP CARD"
-	line "lets you view"
-	cont "a map right in"
-	cont "your #GEAR!"
+	text "¡La TARJ. MAPA"
+	line "te permite ver"
+	cont "el mapa justo en"
+	cont "tu #GEAR!"
 	
-	para "Now…"
-	line "How can I help?"
+	para "Ahora… ¿Cómo"
+	line "puedo ayudar?"
 	
 	para "…"
 	
-	para "Oh I know!"	
+	para "¡Ah, ya sé!"	
 	done
 
 DaisySpeechText3:
-	text "A POTION can heal"
-	line "your #MON if"
-	cont "they are hurt,"
+	text "Una POCIÓN puede"
+	line "curar tus #MON"
+	cont "si están heridos,"
 	
-	para "and #BALLS"
-	line "allow you to catch"
-	cont "wild #MON."
+	para "y las #BALLS te"
+	line "permiten capturar"
+	cont "#MON salvajes."
 	
-	para "If you run out of"
-	line "#BALLS you can"
-	cont "buy more at any"
-	cont "town MART."
+	para "Si te quedas sin"
+	line "#BALLS puedes"
+	cont "comprar más en"
+	cont "cualquier TIENDA."
+
+	para "…"
+
+	para "¡Ah! ¡Y algo más!"
+
+	para "¿Has visto que el"
+	line "Abuelo ha logrado"
 	
-	para "Good luck,"
-	line "<PLAY_G>!"
+	para "traducir al espa-"
+	line "ñol los nombres de"
+	cont "los #MON?"
+
+	para "¡Por algo es el"
+	line "PROF. #MON!"
+
+	para "Si todavía no te"
+	line "has acostumbrado a" 
+	cont "ellos, recuerda:"
+
+	para "Puedes usar los"
+	line "nombres originales"
+	cont "eligiéndolo desde"
+
+	para "el MENÚ OPCIÓN. ¿A"
+	line "que es práctico?"
+
+	para "Pero el Abuelo se"
+	line "esforzó mucho en"
+	cont "traducirlos."
+
+	para "¡Dales una oportu-"
+	line "nidad aunque al"
+	cont "principio se te"
+	cont "haga raro!"
+
+	para "¡En fin! ¡Perdona"
+	line "por hablar tanto!"
 	
-	para "I'll be rooting"
-	line "for you!"
+	para "¡Buena suerte,"
+	line "<PLAYER>!"
+	
+	para "¡Estaré"
+	line "apoyándote!"
 	done
 
 SilverEntranceWinText:
-	text "Wow! I thought my"
-	line "#MON would have"
-	para "been the best!"
-	done
-
-EntranceRivalText_YouLost:
-	text "<PLAY_G>! I'm"
-	line "so ready to show"
-	para "the world how"
-	line "great my #MON"
-	cont "is!"
-	para "I'll see you"
-	line "around soon!"
+	text "¡Uau! ¡Creí que mi"
+	line "#MON sería el"
+	cont "mejor!"
 	done
 
 SilverEntranceLossText:
-	text "Alright! My"
-	line "#MON rules!"
+	text "¡Sí! ¡Cómo mola"
+	line "mi #MON!"
 	done
 
 EntranceRivalText_YouWon:
-	text "<PLAY_G>! I'm"
-	line "so ready to show"
-	para "the world how"
-	line "great my #MON"
-	cont "is!"
-	para "I'll see you"
-	line "around soon!"
+	text "¡<PLAYER>! ¡No"
+	line "puedo esperar a"
+	para "enseñarle al mundo"
+	line "lo genial que es"
+	cont "mi #MON!"
+	para "¡Ya nos veremos!"
 	done
 	
 TimeToBattle:
-	text "<PLAY_G>!"
-	para "You're not getting"
-	line "off that easy!"
-	para "OAK gave us these"
-	line "#MON, so now"
-	para "we gotta battle"
-	line "them!"
-	para "I'm not gonna hold"
-	line "back!"
+	text "¡<PLAYER>!"
+	para "¿A dónde vas tan"
+	line "deprisa?"
+	para "¡OAK nos ha dado"
+	line "estos #MON, así"
+	para "que vamos a"
+	line "combatir!"
+	para "¡No me voy a"
+	line "contener!"
 	done
 
 OaksLabEntranceAideText:
-	text "If you're looking"
-	line "for PROF.OAK, he's"
-	para "usually in his"
-	line "back office."
+	text "Si buscas al"
+	line "PROF. OAK, suele"
+	para "estar en su"
+	line "oficina trasera."
 	done
 	
 OaksLabEntranceSilverText:
-	text "Yo, <PLAY_G>!"
-	
-	para "Looks like PROF."
-	line "OAK isn't here!"
-	
-	para "I wonder when"
-	line "he would have"
-	
-	para "expected us to"
-	line "show up!"
-	
+	text "¡Hola, <PLAYER>!"
+	para "¡Parece que el"
+	line "PROF. OAK no está!"
+	para "¡A saber cuándo"
+	line "pensaba que"
+	cont "llegaríamos!"	
 	done
 	
 DaisyLeftMovement:
@@ -402,8 +444,8 @@ DoorLockedScriptWeekends:
 	end
 
 DoorLockedText:
-	text "The door seems to"
-	line "be locked…"
+	text "La puerta parece"
+	line "estar cerrada…"
 	done
 
 OaksLabEntrance_MapEvents:

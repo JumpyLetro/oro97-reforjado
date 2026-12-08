@@ -1,10 +1,10 @@
-	db "DRAGON@" ; species name
-	dw 311, 550 ; height, weight
+	db "DRAGÓN@" ; species name
+	dw 12, 250 ; height, weight
 
-	db   "Its fin-tips leak"
-	next "poison. Its fins"
-	next "and bones are"
+	db   "En esta especie,"
+	next "es el macho quien"
+	next "cría a la prole."
 
-	page "highly valued as"
-	next "ingredients in"
-	next "herbal medicine.@"
+	page "Si se acerca algún"
+	next "intruso, usará sus"
+	next "venenosos pinchos.@"

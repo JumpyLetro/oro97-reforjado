@@ -1,272 +1,337 @@
 OakPhoneStartText:
-	text "Hello, <PLAY_G>?"
-
-	para "Try not to overdo"
-	line "it."
-
-	para "Be sure to heal"
-	line "your #MON if"
-	cont "they are hurt."
+	text "Hola. ¿<PLAY_G>?"
+	para "Intenta no"
+	line "pasarte."
+	para "Asegúrate de curar"
+	line "a tus #MON"
+	cont "si están heridos."
 	done
 
 OakPhoneSawMrPokemonText:
-	text "Hello, <PLAY_G>?"
-
-	para "Did you meet MR."
-	line "#MON? Great!"
-	cont "Come back safely!"
+	text "Hola. ¿<PLAY_G>?"
+	para "¿Conociste al SR."
+	line "#MON? ¡Genial!"
+	cont "¡Ve con cuidado!"
 	done
 
 OakPhonePokemonStolenText:
-	text "<PLAY_G>? I'm very"
-	line "upset now."
-
-	para "We had a #MON"
-	line "stolen from here."
-
-	para "How could anyone"
-	line "do that?"
+	text "¿<PLAY_G>? Estoy"
+	line "muy enfadado."
+	para "Nos acaban de"
+	line "robar un #MON."
+	para "¿Quién podría"
+	line "hacer algo así?"
 	done
 
 OakPhoneAssistantText:
-	text "Hello, <PLAY_G>?"
-
-	para "Did you see my"
-	line "assistant? He's at"
-
-	para "the #MON CENTER"
-	line "in PAGOTA CITY."
+	text "Hola. ¿<PLAYER>?"
+	para "¿Has visto a mi"
+	line "ayudante? Está en"
+	para "el CENTRO #MON"
+	line "de CIUDAD PAGOTA."
 	done
 
 OakPhoneTakingOnLeagueText:
-	text "Hello, <PLAY_G>?"
-	line "I hear you're"
-	para "taking the NIHON"
-	line "#MON LEAGUE"
-	cont "challenge."
-	para "That's great!"
-	line "I'm sure you've"
-	para "got a fighting"
-	line "chance to do"
-	cont "great things!"
+	text "Hola. ¿<PLAYER>?"
+	line "He oído que"
+	para "afrontarás el reto"
+	line "de la LIGA #MON"
+	cont "de NIHON."
+	para "¡Estupendo!"
+	line "¡Veo que tienes"
+	para "mucha voluntad"
+	line "para lograr lo que"
+	cont "que te propongas!"
 	done
 
 OakPhoneEggHatchedText:
-	text "Hello, <PLAY_G>?"
-	line "I hear you're"
-	para "taking the NIHON"
-	line "#MON LEAGUE"
-	cont "challenge."
-	para "That's great!"
-	line "I'm sure you've"
-	para "got a fighting"
-	line "chance to do"
-	cont "great things!"
+	text "Hola. ¿<PLAYER>?"
+	line "He oído que"
+	para "afrontarás el reto"
+	line "de la LIGA #MON"
+	cont "de NIHON."
+	para "¡Estupendo!"
+	line "¡Veo que tienes"
+	para "mucha voluntad"
+	line "para lograr lo que"
+	cont "que te propongas!"
 	done
 
 OakPhoneRocketsText:
-	text "Hello, <PLAY_G>?"
-
-	para "I worry that TEAM"
-	line "ROCKET is planning"
-	para "something truly"
+	text "Hola. ¿<PLAYER>?"
+	para "Me temo que el"
+	line "TEAM ROCKET trama"
+	para "algo realmente"
 	line "terrible…"
-	para "But you don't need"
-	line "to dwell on that!"
-	para "Keep up the great"
-	line "work with catching"
-	para "#MON and the"
-	line "LEAGUE challenge!"
+	para "¡Pero no le des"
+	line "vueltas a eso!"
+	para "¡Sigue trabajando"
+	line "así de bien"
+	para "capturando #MON"
+	line "y con el reto de"
+	cont "la LIGA!"
 	done
 
 OakPhoneDiscovery2Text:
-	text "Hello, <PLAY_G>?"
-
-	para "It's still a"
-	line "mystery what kinds"
-
-	para "of moves hatched"
-	line "#MON have."
-
-	para "We're investigat-"
-	line "ing that now."
+	text "Hola. ¿<PLAY_G>?"
+	para "Todavía son un"
+	line "misterio los"
+	para "movimientos que"
+	line "tendrá un #MON"
+	cont "al eclosionar."
+	para "Ahora lo estamos"
+	line "investigando."
 	done
 
 OakPhonePokerusText:
-	text "Hello, <PLAY_G>?"
-
-	para "I discovered an"
-	line "odd thing."
-
-	para "Apparently there's"
-	line "something called"
-
-	para "#RUS that in-"
-	line "fects #MON."
-
-	para "Yes, it's like a"
-	line "virus, so it's"
-	cont "called #RUS."
-
-	para "It multiplies fast"
-	line "and infects other"
-
-	para "#MON too. But"
-	line "that's all."
-
-	para "It doesn't seem to"
-	line "do anything, and"
-
-	para "it goes away over"
-	line "time."
-
-	para "I guess it's"
-	line "nothing to worry"
-	cont "about. Bye!"
+	text "Hola. ¿<PLAY_G>?"
+	para "He descubierto una"
+	line "cosa muy rara."
+	para "Aparentemente, hay"
+	line "una cosa llamada"
+	para "#RUS que infec-"
+	line "ta a los #MON."
+	para "Sí, es como un"
+	line "virus, así que se"
+	cont "llama #RUS."
+	para "Se multiplica muy"
+	line "rápido e infecta a"
+	para "los #MON."
+	line "Pero eso es todo."
+	para "No parece que haga"
+	line "nada y se pasa con"
+	cont "el tiempo."
+	para "Creo que no hay"
+	line "por qué preocu-"
+	cont "parse. ¡Adiós!"
 	done
 	
 OakAfterRadioTower:
-	text "Hello, <PLAY_G>?"
-	para "So what was going"
-	line "on with TEAM"
-	cont "ROCKET?"
-	para "I heard they were"
-	line "trying to generate"
-	para "a signal that"
-	line "could control"
-	cont "#MON!"
-	para "That's insane!"
-	para "And apparently"
-	line "they had a lackey"
-	cont "who resembled me?"
-	para "That's even more"
-	line "unbelievable!"
-	para "I'm so incredibly"
-	line "proud of you and"
-	para "<RIVAL> for"
-	line "getting rid of"
-	cont "them!"
-	para "When you work with"
-	line "#MON, there's"
-	para "no limit to what"
-	line "you can do!"
+	text "Hola. ¿<PLAYER>?"
+	para "Entonces, ¿qué"
+	line "está pasando con"
+	cont "el TEAM ROCKET?"
+	para "¡Oí que estaban"
+	line "intentando generar"
+	para "una señal con la"
+	line "que controlar a"
+	cont "los #MON!"
+	para "¡Menuda locura!"
+	para "¿Y encima tenían"
+	line "un lacayo que"
+	para "se hacía pasar"
+	line "por mí?"
+	para "¡Cuesta creerlo!"
+	para "¡Estoy muy"
+	line "orgulloso de ti y"
+	para "de <RIVAL> por"
+	line "haberos encargado"
+	cont "de ellos!"
+	para "¡Cuando unís"
+	line "fuerzas con"
+	para "vuestros #MON,"
+	line "no hay nada que"
+	cont "os detenga!"
 	done
 
-OakPhoneDisasterText:
-	text "Hello, <PLAY_G>?"
-	para "How goes the"
-	line "LEAGUE challenge?"
+OakPhoneDisasterText_ENG:
+	text "Hola. ¿<PLAY_G>?"
+	para "¿Qué tal va el"
+	line "reto de la LIGA?"
 	para "…"
 	
-	para "Ah! You've already"
-	line "acquired three GYM"
-	cont "BADGES!"
+	para "¡Así que ya has"
+	line "conseguido tres"
+	cont "MEDALLAS!"
 	
-	para "Very impressive!"
+	para "¡Es impresionante!"
 	
-	para "Have you heard"
-	line "of BIRDON TOWN?"
+	para "¿Has oído hablar"
+	line "de PUEBLO ERIAL?"
 	
-	para "It's a small town"
-	line "north of WESTPORT"
-	cont "CITY."
+	para "Es un pequeño pue-"
+	line "blo al norte de"
+	cont "CIUDAD PONIENTE."
 	
-	para "BIRDON TOWN is"
-	line "known for its"
-	cont "SLOWPOKE WELL."
+	para "PUEBLO ERIAL es"
+	line "famoso por su"
+	cont "POZO SLOWPOKE."
 	
-	para "It would be a good"
-	line "place to study the"
-	cont "odd relationship"
-	cont "between SLOWPOKE"
-	cont "and TURBAN."
+	para "Seguro que es un"
+	line "buen lugar para"
 	
-	para "<RIVAL>, BLUE,"
-	line "and myself are"
-	cont "heading there now."
+	para "estudiar la rela-"
+	line "ción entre los"
 	
-	para "Please join us"
-	line "when you get the"
-	cont "chance!"
+	para "SLOWPOKE y los"
+	line "TURBAN."
+	
+	para "<RIVAL>, AZUL,"
+	line "y yo estamos yendo"
+	cont "para allá ahora."
+	
+	para "¡Pásate a vernos"
+	line "por ahí si tienes"
+	cont "ocasión!"
+	done
+
+OakPhoneDisasterText_ESP:
+	text "Hola. ¿<PLAY_G>?"
+	para "¿Qué tal va el"
+	line "reto de la LIGA?"
+	para "…"
+	
+	para "¡Así que ya has"
+	line "conseguido tres"
+	cont "MEDALLAS!"
+	
+	para "¡Es impresionante!"
+	
+	para "¿Has oído hablar"
+	line "de PUEBLO ERIAL?"
+	
+	para "Es un pequeño pue-"
+	line "blo al norte de"
+	cont "CIUDAD PONIENTE."
+	
+	para "PUEBLO ERIAL es"
+	line "famoso por su"
+	cont "POZO FLEMOSTRUO."
+	
+	para "Seguro que es un"
+	line "buen lugar para"
+	
+	para "estudiar la rela-"
+	line "ción entre los"
+	
+	para "FLEMOSTRUOS y"
+	line "los TURBÁN."
+	
+	para "<RIVAL>, AZUL,"
+	line "y yo estamos yendo"
+	cont "para allá ahora."
+	
+	para "¡Pásate a vernos"
+	line "por ahí si tienes"
+	cont "ocasión!"
+	done
+
+OakPhoneDisasterText_JPN:
+	text "Hola. ¿<PLAY_G>?"
+	para "¿Qué tal va el"
+	line "reto de la LIGA?"
+	para "…"
+	
+	para "¡Así que ya has"
+	line "conseguido tres"
+	cont "MEDALLAS!"
+	
+	para "¡Es impresionante!"
+	
+	para "¿Has oído hablar"
+	line "de PUEBLO ERIAL?"
+	
+	para "Es un pequeño pue-"
+	line "blo al norte de"
+	cont "CIUDAD PONIENTE."
+	
+	para "PUEBLO ERIAL es"
+	line "famoso por su"
+	cont "POZO YADON."
+	
+	para "Seguro que es un"
+	line "buen lugar para"
+	
+	para "estudiar la rela-"
+	line "ción entre los"
+	
+	para "YADON y los"
+	line "TURBAN."
+	
+	para "<RIVAL>, AZUL,"
+	line "y yo estamos yendo"
+	cont "para allá ahora."
+	
+	para "¡Pásate a vernos"
+	line "por ahí si tienes"
+	cont "ocasión!"
 	done
 
 OakPhoneEggAssistantText:
-	text "Hello, <PLAY_G>?"
-	para "I hope you and"
-	line "<RIVAL> are"
-	cont "doing well."
-	para "I've sent one of"
-	line "my AIDEs out to"
-	para "the PAGOTA CITY"
-	line "#MON CENTER."
-	para "If you've got a"
-	line "moment, could you"
-	para "meet with him"
-	line "there?"
-	para "Thanks!"
+	text "Hola. ¿<PLAYER>?"
+	para "Espero que os esté"
+	line "yendo bien a ti y"
+	cont "a <RIVAL>."
+	para "He enviado a uno"
+	line "de mis AYUDANTES"
+	para "al CENTRO #MON"
+	line "de CIUDAD PAGOTA."
+	para "Si tienes un"
+	line "momento, ¿podrías"
+	cont "hablar con él?"
+	para "¡Gracias!"
 	done
 
 OakPhoneRocketText:
-	text "<PLAY_G>, how are"
-	line "things going?"
+	text "¿<PLAYER>, qué tal"
+	line "van las cosas?"
 
-	para "I called because"
-	line "something odd is"
-	cont "happening with the"
-	cont "radio broadcasts."
+	para "Te llamo porque"
+	line "pasa algo raro"
 
-	para "They were talking"
-	line "about TEAM ROCKET."
+	para "con las emisiones"
+	line "de radio."
 
-	para "<PLAY_G>, do you"
-	line "know anything"
-	cont "about it?"
+	para "Están hablando del"
+	line "TEAM ROCKET."
+
+	para "<PLAYER>, ¿sabes"
+	line "algo acerca de"
+	cont "ello?"
 
 	para "…"
 	
-	para "Hm? You just dealt"
-	line "with TEAM ROCKET"
-	cont "in STAND CITY?"
+	para "¿Mm? ¿Acabas de"
+	line "lidiar con el"
 
-	para "What could they be"
-	line "up to?"
+	para "TEAM ROCKET en"
+	line "CIUDAD ENHIESTA?"
 
-	para "If these odd radio"
-	line "broadcasts are"
-	cont "anything to go by,"
+	para "¿Qué pueden estar"
+	line "tramando?"
+
+	para "A juzgar por esas"
+	line "extrañas emisiones"
+	cont "de radio, creo que"
 	
-	para "I'd check the"
-	line "JOPM RADIO TOWER"
-	cont "in WESTPORT CITY."
+	para "se emiten desde"
+	line "la TORRE RADIO de"
+	cont "CIUDAD PONIENTE."
 	
-	para "I will try and"
-	line "do what I can from"
-	cont "my end."
+	para "Intentaré hacer lo"
+	line "que pueda por mi"
+	cont "lado."
 	
-	para "Keep me updated!"
+	para "¡Mantenme"
+	line "al tanto!"
 	done
 
 OakPhoneGiftText:
-	text "Hello, <PLAY_G>?"
-
-	para "I have something"
-	line "here for you."
-
-	para "Could you swing by"
-	line "my LAB?"
-
-	para "See you later!"
+	text "Hola. ¿<PLAY_G>?"
+	para "Tengo aquí algo"
+	line "para ti."
+	para "¿Puedes venir a mi"
+	line "LABORATORIO?"
+	para "¡Hasta luego!"
 	done
 
 OakPhoneUnusedText:
-	text "Hello, <PLAY_G>?"
-	line "How's it going?"
-
-	para "I got ahold of"
-	line "something neat."
-
-	para "Swing by my LAB"
-	line "and pick it up!"
-
-	para "See you later!"
+	text "Hola. ¿<PLAY_G>?"
+	line "¿Qué tal estás?"
+	para "He conseguido"
+	line "algo estupendo."
+	para "¡Pásate por mi"
+	line "LABORATORIO para"
+	cont "recogerlo!"
+	para "¡Hasta luego!"
 	done

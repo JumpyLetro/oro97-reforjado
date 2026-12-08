@@ -1,10 +1,10 @@
-	db "DARK@" ; species name
-	dw 407, 770 ; height, weight
+	db "SINIESTRO@" ; species name
+	dw 14, 350 ; height, weight
 
-	db   "Upon hearing its"
-	next "eerie howls, other"
-	next "#MON get the"
+	db   "Las acres llamas"
+	next "que lanza por la"
+	next "boca provienen de"
 
-	page "shivers and head"
-	next "straight back to"
-	next "their nests.@"
+	page "las toxinas que"
+	next "arden dentro de su"
+	next "cuerpo.@"

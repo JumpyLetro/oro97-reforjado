@@ -1,10 +1,10 @@
-	db "TINY MOUSE@" ; species name
-	dw 100, 40 ; height, weight
+	db "RATONCITO@" ; species name
+	dw 3, 20 ; height, weight
 
-	db   "Despite its small"
-	next "size, it can zap"
-	next "even adult humans."
+	db   "No se le da muy"
+	next "bien el almacena-"
+	next "miento de electri-"
 
-	page "However, if it"
-	next "does so, it also"
-	next "surprises itself.@"
+	page "cidad. A la mínima"
+	next "descargará energía"
+	next "sin darse cuenta.@"

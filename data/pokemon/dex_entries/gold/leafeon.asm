@@ -1,10 +1,10 @@
-	db "LEAF@" ; species name
-	dw 211, 580 ; height, weight
-
-	db   "The root tips at"
-	next "the ends of its"
-	next "legs extend down"
+	db "HOJA@" ; species name
+	dw 9, 263 ; height, weight
 	
-	page "into the ground to"
-	next "absorb nutrients."
-	next "Loves to sunbathe.@"
+	db   "Al igual que las"
+	next "plantas, hace la"
+	next "fotosíntesis con"
+	
+	page "las hojas que"
+	next "crecen en su"
+	next "cuerpo.@"

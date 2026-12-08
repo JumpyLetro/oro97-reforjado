@@ -1,10 +1,10 @@
-	db "BALLOON@" ; species name
-	dw 303, 260 ; height, weight
+	db "GLOBO@" ; species name
+	dw 10, 120 ; height, weight
 
-	db   "It has a very fine"
-	next "fur. Take care not"
-	next "to make it angry,"
+	db   "Es como un peluche"
+	next "suave, tan lanudo"
+	next "al tacto que,"
 
-	page "or it may inflate"
-	next "steadily and hit"
-	next "with a BODY SLAM.@"
+	page "cuando lo tocas,"
+	next "no puedes dejar de"
+	next "acariciarle.@"

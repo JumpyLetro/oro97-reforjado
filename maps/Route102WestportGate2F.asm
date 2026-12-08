@@ -24,22 +24,24 @@ Route102WestportGate2FFisherScript:
 	end
 
 Route102WestportGate2FFisherText:
-	text "The WESTPORT dock"
-	line "has resumed taking"
-	para "ferries out to"
-	line "TEKNOS CITY."
-	para "You should check"
-	line "it out if you get"
-	cont "a chance."
+	text "El MUELLE PONIENTE"
+	line "vuelve a tener"
+	para "barcos que llevan"
+	line "hasta CIUDAD"
+	cont "PUNTERA."
+	para "Deberías ir si"
+	line "tienes la"
+	cont "oportunidad."
 	done
 	
 DocksClosedText:
-	text "WESTPORT has a"
-	line "dock where ferries"
-	para "can depart for"
-	line "TEKNOS CITY, but"
-	para "it's closed right"
-	line "now."
+	text "CIUDAD PONIENTE"
+	line "tiene un MUELLE en"
+	para "el que hay barcos"
+	line "que van hasta"
+	para "CIUDAD PUNTERA,"
+	line "pero ahora mismo"
+	cont "está cerrado."
 	done
 	
 	
@@ -47,23 +49,22 @@ Route102WestportGate2FSign:
 	jumptext Route102WestportGate2FSignText
 	
 Route102WestportGate2FSignText:
-	text "<PLAY_G> peeked"
-	line "through the"
-	cont "telescope!"
-	para "I see a small"
-	line "desert town north"
-	cont "of here!"
+	text "¡<PLAYER> miró por"
+	line "los prismáticos!"
+	para "¡Veo un pequeño"
+	line "pueblo desierto al"
+	cont "norte de aquí!"
 	done
 
 Route102WestportGate2FSign2:
 	jumptext Route102WestportGate2FSign2Text
 	
 Route102WestportGate2FSign2Text:
-	text "<PLAY_G> peeked"
-	line "through the"
-	cont "telescope!"
-	para "It's the WESTPORT"
-	line "RADIO TOWER!"
+	text "¡<PLAYER> miró por"
+	line "los prismáticos!"
+	para "¿Esa es la TORRE"
+	line "RADIO de CIUDAD"
+	cont "PONIENTE?"
 	done
 	
 Route102WestportGate2F_MapEvents:

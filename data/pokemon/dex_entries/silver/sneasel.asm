@@ -1,10 +1,10 @@
-	db "SHARP CLAW@" ; species name
-	dw 211, 620 ; height, weight
+	db "GARRA-FILO@" ; species name
+	dw 9, 280 ; height, weight
 
-	db   "Vicious in nature,"
-	next "it drives PIDGEY"
-	next "from their nests"
+	db   "Este #MON es"
+	next "muy astuto."
+	next "Se vale de la"
 
-	page "and feasts on the"
-	next "eggs that are left"
-	next "behind.@"
+	page "oscuridad de la"
+	next "noche para atacar"
+	next "a su presa.@"

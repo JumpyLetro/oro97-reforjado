@@ -1,10 +1,10 @@
-	db "LONG NOSE@" ; species name
-	dw 108, 740 ; height, weight
+	db "NARIZOTAS@" ; species name
+	dw 5, 335 ; height, weight
 
-	db   "It swings its long"
-	next "snout around play-"
-	next "fully, but because"
+	db   "A primera hora de"
+	next "la mañana, se"
+	next "acerca al agua y"
 
-	page "it is so strong,"
-	next "that can be dan-"
-	next "gerous.@"
+	page "se vale de la"
+	next "trompa para"
+	next "ducharse.@"

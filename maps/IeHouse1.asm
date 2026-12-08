@@ -14,37 +14,38 @@ Ie1NPC2Script:
 	jumptextfaceplayer Ie1NPC2Text
 	
 Ie1NPC1Text:
-	text "When I was young"
-	line "the CASTLE"
-	cont "MOUNTAIN was"
-	cont "the pride of our"
-	cont "whole town."
-	
-	para "Now it's fallen"
-	line "into ruin."
-	cont "Truly it is a"
-	cont "shame…"
+	text "Cuando era joven,"
+	line "la MONTAÑA"
+	cont "CASTILLO era el"
+	cont "orgullo de todo"
+	cont "nuestro pueblo."
+
+	para "Ahora está en"
+	line "ruinas."
+	cont "Es una auténtica"
+	cont "lástima…"
 	done
 	
 Ie1NPC2Text:
-	text "The CASTLE was"
-	line "an important"
-	cont "historical land-"
-	cont "mark and was"
-	cont "treated as such."
-	
-	para "That changed when"
-	line "something fierce"
-	cont "moved into the"
-	cont "cavern beneath"
-	cont "the castle."
-	
-	para "Allegedly a GREEN"
-	line "DRAGON appeared"
-	cont "as a result of"
-	cont "the curse of a"
-	cont "sad woman who"
-	cont "perished there."
+	text "El CASTILLO era"
+	line "un importante"
+	cont "monumento"
+	cont "histórico y se"
+	cont "cuidaba como tal."
+
+	para "Todo cambió"
+	line "cuando una fiera"
+	cont "criatura se"
+	cont "instaló en la"
+	cont "cueva bajo el"
+	cont "castillo."
+
+	para "Dicen que un"
+	line "DRAGÓN VERDE"
+	cont "apareció por la"
+	cont "maldición de una"
+	cont "mujer desdichada"
+	cont "que murió allí."
 	done
 
 

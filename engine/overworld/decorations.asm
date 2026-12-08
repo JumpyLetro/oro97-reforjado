@@ -62,14 +62,14 @@ _PlayerDecorationMenu:
 	dw DecoBigDollMenu, .big_doll
 	dw DecoExitMenu, .exit
 
-.bed      db "BED@"
-.carpet   db "CARPET@"
-.plant    db "PLANT@"
-.poster   db "POSTER@"
-.game     db "GAME CONSOLE@"
-.ornament db "ORNAMENT@"
-.big_doll db "BIG DOLL@"
-.exit     db "EXIT@"
+.bed      db "EDREDÓN@"
+.carpet   db "ALFOMBRA@"
+.plant    db "PLANTA@"
+.poster   db "PÓSTER@"
+.game     db "CONSOLA@"
+.ornament db "ADORNO@"
+.big_doll db "MUÑECO GRANDE@"
+.exit     db "SALIR@"
 
 .FindCategoriesWithOwnedDecos:
 	xor a
@@ -883,9 +883,9 @@ MenuHeader_0x26eab:
 MenuData_0x26eb3:
 	db STATICMENU_CURSOR ; flags
 	db 3 ; items
-	db "RIGHT SIDE@"
-	db "LEFT SIDE@"
-	db "CANCEL@"
+	db "DERECHA@"
+	db "IZQUIERDA@"
+	db "SALIR@"
 
 DecoText_PutAwayTheDeco:
 	; Put away the @ .
@@ -1028,21 +1028,68 @@ DecorationDesc_PikachuPoster:
 	text_far UnknownText_0x1bc570
 	text_end
 
-DecorationDesc_ClefairyPoster:
-	jumptext .ClefairyPosterText
+GetLanguage_decorations:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
-.ClefairyPosterText:
-	; It's a poster of a cute CLEFAIRY.
-	text_far UnknownText_0x1bc591
-	text_end
+DecorationDesc_ClefairyPoster:
+    callasm GetLanguage_decorations
+    ifequal GBPRINTER_LIGHTEST, .English
+    ifequal GBPRINTER_LIGHTER, .Spanish
+    ifequal GBPRINTER_NORMAL, .English
+    ifequal GBPRINTER_DARKER, .Spanish
+    ifequal GBPRINTER_DARKEST, .Japanese
+
+.English:
+    jumptext .ClefairyPosterText_ENG
+
+.Spanish:
+    jumptext .ClefairyPosterText_ESP
+
+.Japanese:
+    jumptext .ClefairyPosterText_JPN
+
+.ClefairyPosterText_ENG:
+    text_far UnknownText_0x1bc591_ENG
+    text_end
+
+.ClefairyPosterText_ESP:
+    text_far UnknownText_0x1bc591_ESP
+    text_end
+
+.ClefairyPosterText_JPN:
+    text_far UnknownText_0x1bc591_JPN
+    text_end
 
 DecorationDesc_JigglypuffPoster:
-	jumptext .JigglypuffPosterText
+    callasm GetLanguage_decorations
+    ifequal GBPRINTER_LIGHTEST, .English
+    ifequal GBPRINTER_LIGHTER, .Spanish
+    ifequal GBPRINTER_NORMAL, .English
+    ifequal GBPRINTER_DARKER, .Spanish
+    ifequal GBPRINTER_DARKEST, .Japanese
 
-.JigglypuffPosterText:
-	; It's a poster of a cute JIGGLYPUFF.
-	text_far UnknownText_0x1bc5b3
-	text_end
+.English:
+    jumptext .JigglypuffPosterText_ENG
+
+.Spanish:
+    jumptext .JigglypuffPosterText_ESP
+
+.Japanese:
+    jumptext .JigglypuffPosterText_JPN
+
+.JigglypuffPosterText_ENG:
+    text_far UnknownText_0x1bc5b3_ENG
+    text_end
+
+.JigglypuffPosterText_ESP:
+    text_far UnknownText_0x1bc5b3_ESP
+    text_end
+
+.JigglypuffPosterText_JPN:
+    text_far UnknownText_0x1bc5b3_JPN
+    text_end
 
 DecorationDesc_NullPoster:
 	end

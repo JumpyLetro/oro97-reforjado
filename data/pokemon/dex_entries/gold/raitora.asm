@@ -1,10 +1,10 @@
-	db "PROWLER@" ; species name
-	dw 501, 1520 ; height, weight
-
-	db   "Its golden color"
-	next "and splendidly"
-	next "rotund shape made"
-
-	page "it a symbol of"
-	next "royal superiority"
-	next "in ancient NIHON.@"
+	db "MERODEADOR@" ; species name
+	dw 16, 689 ; height, weight
+	
+	db   "La piel de este"
+	next "#MON parece"
+	next "brillar incluso en"
+	
+	page "áreas oscuras. Sus"
+	next "mejillas son lo"
+	next "que más brilla.@"

@@ -1,10 +1,10 @@
-	db "DELIVERY@" ; species name
-	dw 211, 350 ; height, weight
+	db "REPARTO@" ; species name
+	dw 9, 160 ; height, weight
 
-	db   "It nests at the"
-	next "edge of sharp"
-	next "cliffs. It spends"
+	db   "Siempre lleva"
+	next "la comida consigo,"
+	next "vaya donde vaya."
 
-	page "all day carrying"
-	next "food to its await-"
-	next "ing chicks.@"
+	page "Si le atacan, se"
+	next "la tirará a su"
+	next "adversario.@"

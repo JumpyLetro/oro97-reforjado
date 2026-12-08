@@ -1,10 +1,10 @@
-	db "SCISSORS@" ; species name
-	dw 511, 2600 ; height, weight
+	db "TIJERAS@" ; species name
+	dw 18, 1180 ; height, weight
 
-	db   "Its wings are not"
-	next "used for flying."
-	next "They are flapped"
+	db   "Las pinzas que po-"
+	next "see tienen acero."
+	next "Con ellas, no hay"
 
-	page "at high speed to"
-	next "adjust its body"
-	next "temperature.@"
+	page "nada que se le re-"
+	next "sista. Rompen todo"
+	next "lo que pillan.@"

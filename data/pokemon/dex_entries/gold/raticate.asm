@@ -1,10 +1,10 @@
-	db "RAT@" ; species name
-	dw 204, 410 ; height, weight
+	db "RATÓN@" ; species name
+	dw 7, 185 ; height, weight
 
-	db   "Gnaws on anything"
-	next "with its tough"
-	next "fangs. It can even"
+	db   "Con las membranas"
+	next "de las patas"
+	next "traseras, puede"
 
-	page "topple concrete"
-	next "buildings by gnaw-"
-	next "ing on them.@"
+	page "atravesar ríos."
+	next "Busca su alimento"
+	next "en zonas extensas.@"

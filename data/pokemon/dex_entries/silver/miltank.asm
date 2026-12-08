@@ -1,10 +1,10 @@
-	db "MILK COW@" ; species name
-	dw 311, 1660 ; height, weight
+	db "LECHERA@" ; species name
+	dw 12, 755 ; height, weight
 
-	db   "If it has just had"
-	next "a baby, the milk"
-	next "it produces con-"
+	db   "Para poder ordeñar"
+	next "a MILTANK, se re-"
+	next "quiere destreza a"
 
-	page "tains much more"
-	next "nutrition than"
-	next "usual.@"
+	page "la hora de mover"
+	next "sus ubres arriba y"
+	next "abajo con ritmo.@"

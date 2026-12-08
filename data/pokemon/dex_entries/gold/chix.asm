@@ -1,10 +1,10 @@
-	db "HATCHLING@" ; species name
-	dw 203, 450 ; height, weight
-
-	db   "The two better fed"
-	next "heads become DODUO"
-	next "while the other is"
-
-	page "withdrawn. It ends"
-	next "up as the angriest"
-	next "head of DODRIO.@"
+	db "POLLUELO@" ; species name
+	dw 7, 204 ; height, weight
+	
+	db   "Cada una de sus"
+	next "tres cabezas tiene"
+	next "su propio cerebro,"
+	
+	page "pero uno de ellos"
+	next "está inactivo"
+	next "mientras crece.@"

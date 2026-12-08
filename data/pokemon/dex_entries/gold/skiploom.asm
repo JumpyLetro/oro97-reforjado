@@ -1,10 +1,10 @@
-	db "COTTONWEED@" ; species name
-	dw 200, 20 ; height, weight
+	db "ALGADÓN@" ; species name
+	dw 6, 10 ; height, weight
 
-	db   "The bloom on top"
-	next "of its head opens"
-	next "and closes as the"
+	db   "En cuanto caen las"
+	next "primeras gotas,"
+	next "cierra la flor y"
 
-	page "temperature fluc-"
-	next "tuates up and"
-	next "down.@"
+	page "se pone a cubierto"
+	next "bajo un árbol para"
+	next "no mojarse.@"

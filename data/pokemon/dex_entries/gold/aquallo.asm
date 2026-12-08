@@ -1,10 +1,10 @@
-	db "SMOOTH SEAL@" ; species name
-	dw 304, 910 ; height, weight
-
-	db   "Its insulating fat"
-	next "layers draw heat"
-	next "away from the"
-
-	page "icy crystal on its"
-	next "neck. The crystal"
-	next "makes ice attacks.@"
+	db "FOCA SUAVE@" ; species name
+	dw 10, 413 ; height, weight
+	
+	db   "Su piel es un buen"
+	next "aislante. Puede"
+	next "soportar el frío"
+	
+	page "con facilidad."
+	next "También es rápido"
+	next "en tierra firme.@"

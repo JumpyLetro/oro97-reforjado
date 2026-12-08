@@ -21,20 +21,21 @@ KikaiMartWomanScript:
 	jumptextfaceplayer KikaiMartWomanText
 	
 KikaiMartBlackbeltText:
-	text "I need to stock up"
-	line "on supplies for"
-	cont "my long training"
-	cont "session in the"
-	cont "CALDERA!"
+	text "¡Tengo que aprovi-"
+	line "sionarme para mi"
+	para "larga sesión de"
+	line "entrenamiento en"
+	cont "la CALDERA!"
 	done
 
 KikaiMartWomanText:
-	text "I come across so"
-	line "many injured"
-	cont "fighters that I"
-	cont "started carrying"
-	cont "HYPER POTIONS"
-	cont "everywhere I go."
+	text "Las HÍPERPOCIONES"
+	line "se venden mucho"
+	cont "aquí."
+	para "Las necesitarás si"
+	line "quieres quedarte"
+	cont "un tiempo en la"
+	cont "CALDERA."
 	done
 
 KikaiMart_MapEvents:

@@ -1,73 +1,67 @@
 JoseAskNumber1Text:
-	text "If my @"
+	text "Si mi @"
 	text_ram wStringBuffer4
 	text_start
-	line "sees anything"
-
-	para "pretty, it goes"
-	line "and gets it."
-
-	para "Do you like pretty"
-	line "things?"
-
-	para "I could share if"
-	line "it gets some more."
-
-	para "What's your phone"
-	line "number? I'll call."
-
-	para "Don't expect a"
-	line "whole lot, OK?"
+	line "ve algo bonito,"
+	cont "va y lo coge."
+	para "¿Te gustan las"
+	line "cosas bonitas?"
+	para "Puedo intercambiar"
+	line "objetos si"
+	cont "trae alguna más."
+	para "¿Cuál es tu número"
+	line "de teléfono?"
+	cont "Te llamaré."
+	para "Tampoco esperes"
+	line "nada especial…"
 	done
 
 JoseAskNumber2Text:
-	text "Do you like pretty"
-	line "things?"
-
-	para "I could share if"
-	line "FARFETCH'D goes"
-	cont "and gets more."
-
-	para "What's your phone"
-	line "number? I'll call."
+	text "¿Te gustan las"
+	line "cosas bonitas?"
+	para "Puedo intercambiar"
+	line "si FARFETCH'D"
+	cont "trae alguna más."
+	para "¿Cuál es tu número"
+	line "de teléfono?"
+	cont "Te llamaré."
 	done
 
 JoseNumberAcceptedText:
-	text "I'll call you as"
-	line "soon as I get"
-	cont "something pretty."
+	text "Te llamaré tan"
+	line "pronto como"
+	para "consiga algo"
+	line "bonito."
 	done
 
 JoseNumberDeclinedText:
-	text "You sure? Well,"
-	line "tell me if you"
-	cont "change your mind."
+	text "¿Sí? Bueno, dímelo"
+	line "si cambias de"
+	cont "opinión."
 	done
 
 JosePhoneFullText:
-	text "Huh? Your phone"
-	line "list is full."
+	text "¿Eh? La agenda de"
+	line "tu teléfono está"
+	cont "llena."
 	done
 
 JoseRematchText:
-	text "Tweet! Tweeeet!"
-
-	para "Kept me waiting!"
-	line "Go, FARFETCH'D!"
+	text "¡Farf! ¡Farf!"
+	para "¡Te esperaba…!"
+	line "¡Ve, FARFETCH'D!"
 	done
 
 JoseGiftText:
-	text "Kept me waiting!"
-	line "Look, this is it!"
-
-	para "See? Isn't it some"
-	line "kind of pretty?"
+	text "¡Hacerme esperar…!"
+	line "Mira…"
+	para "¿Qué? ¿A que es"
+	line "muy bonito?"
 	done
 
 JosePackFullText:
-	text "Huh? You don't"
-	line "have anywhere to"
-
-	para "put this. Better"
-	line "come back for it."
+	text "¿Eh? No tienes"
+	line "dónde ponerlo."
+	para "Vuelve más tarde"
+	line "a por ello."
 	done

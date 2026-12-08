@@ -3,6 +3,11 @@
 	const ROUTE35GOLDENRODGATE_POKEFAN_F
 	const ROUTE35GOLDENRODGATE_FISHER
 
+GetLanguage_Route103WestportGate:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 Route103WestportGate_MapScripts:
 	db 0 ; scene scripts
 
@@ -18,14 +23,14 @@ RandyScript:
 	
 GiftSpearowMail:
 	db FLOWER_MAIL
-	db   "DARK CAVE leads"
-	next "to another road@"
+	db   "CUEVA OSCURA da"
+	next "a otro camino  @"
 
 GiftSpearowName:
-	db "KENYA@"
+	db "ESPI@"
 
 GiftSpearowOTName:
-	db "RANDY@"
+	db "LUCAS@"
 
 	db 0 ; filler
 
@@ -34,7 +39,22 @@ Route103WestportGatePokefanFScript:
 	opentext
 	checkevent EVENT_BEAT_WHITNEY
 	iftrue .FoughtBipetal
-	writetext Route103WestportGatePokefanFText
+	callasm GetLanguage_Route103WestportGate
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext Route103WestportGatePokefanFText_ENG
+	jump .Continue
+.Spanish:
+	writetext Route103WestportGatePokefanFText_ESP
+	jump .Continue
+.Japanese:
+	writetext Route103WestportGatePokefanFText_JPN
+	jump .Continue
+.Continue:
 	waitbutton
 	closetext
 	end
@@ -49,97 +69,93 @@ Route103WestportGateFisherScript:
 	jumptextfaceplayer Route103WestportGateFisherText
 
 UnknownText_0x69ddd:
-	text "WESTPORT CITY kind"
-	line "of bores me."
-	para "Everyone loves the"
-	line "city, but I'd"
-	para "rather live where"
-	line "it's quiet."
+	text "CIUDAD PONIENTE"
+	line "me aburre."
+	para "A todo el mundo le"
+	line "encanta la ciudad,"
+	para "pero me gustaría"
+	line "vivir en un sitio"
+	cont "tranquilo."
 	done
 
 UnknownText_0x69e48:
-	text "You will? Perfect!"
-	line "Thanks, kid!"
-
-	para "My pal's a chubby"
-	line "guy who snoozes"
-	cont "all the time."
-
-	para "You'll recognize"
-	line "him right away!"
+	text "¿Lo harás? Genial."
+	line "¡Gracias, joven!"
+	para "Mi amigo es un"
+	line "chico gordinflón"
+	para "que siempre está"
+	line "durmiendo."
+	para "¡Le reconocerás"
+	line "enseguida!"
 	done
 
 UnknownText_0x69eb8:
-	text "<PLAYER> received a"
-	line "#MON with MAIL."
-	done
-
-UnknownText_0x69ed6:
-	text "You can read it,"
-	line "but don't lose it!"
-	cont "ROUTE 31!"
-
-	para "Oh, yeah. There"
-	line "was a weird tree"
-	cont "blocking the road."
-
-	para "I wonder if it's"
-	line "been cleared?"
+	text "<PLAYER> recibió"
+	line "#MON con CARTA."
 	done
 
 UnknownText_0x69f56:
-	text "You can't carry"
-	line "another #MON…"
+	text "No puedes llevar"
+	line "otro #MON…"
 	done
 
 UnknownText_0x69f74:
-	text "Oh… Never mind,"
-	line "then…"
+	text "¡Oh…! Entonces,"
+	line "no importa…"
 	done
 
 UnknownText_0x69f8b:
-	text "Thanks, kid! You"
-	line "made the delivery"
-	cont "for me!"
-
-	para "Here's something"
-	line "for your trouble!"
+	text "¡Gracias, joven!"
+	line "¡Muchas gracias"
+	para "por habérselo"
+	line "llevado!"
+	para "¡Toma esto por"
+	line "las molestias!"
 	done
 
 UnknownText_0x69fd9:
-	text "My pal was snooz-"
-	line "ing, right? Heh,"
-	cont "what'd I say?"
+	text "¿A que mi amigo"
+	line "estaba durmiendo?"
+	cont "Te lo dije."
 	done
 
-Route103WestportGatePokefanFText:
-	text "I heard some"
-	line "SLOWPOKE blocked"
-	cont "the road ahead,"
-	cont "keep an eye out!"
+Route103WestportGatePokefanFText_ENG:
+	text "He oído que unos"
+	line "SLOWPOKE han blo-"
+	cont "queado el camino,"
+	cont "¡ve con cuidado!"
+	done
+Route103WestportGatePokefanFText_ESP:
+	text "He oído que unos"
+	line "FLEMOSTRUOS blo-"
+	cont "quean el camino,"
+	cont "¡ve con cuidado!"
+	done
+Route103WestportGatePokefanFText_JPN:
+	text "He oído que unos"
+	line "YADON han blo-"
+	cont "queado el camino,"
+	cont "¡ve con cuidado!"
 	done
 
 Route103WestportGatePokefanFText_FoughtBipetal:
-	text "The path ahead has"
-	line "been cleared."
-	para "That's good, since"
-	line "travelers have"
-	para "been wanting to"
-	line "visit BIRDON TOWN."
+	text "El camino ya está"
+	line "despejado."
+	para "Menos mal, porque"
+	line "los viajeros"
+	para "querían visitar"
+	line "PUEBLO ERIAL."
 	done
 
 Route103WestportGateFisherText:
-	text "I wonder how many"
-	line "kinds of #MON"
-
-	para "there are in the"
-	line "world."
-
-	para "One year ago,"
-	line "PROF.OAK said that"
-
-	para "there were 150"
-	line "different kinds."
+	text "Me pregunto"
+	line "cuántos tipos de"
+	para "#MON hay en"
+	line "el mundo."
+	para "Hace un año, el"
+	line "PROF. OAK dijo que"
+	para "había 150 tipos"
+	line "distintos."
 	done
 
 Route103WestportGate_MapEvents:
@@ -159,3 +175,4 @@ Route103WestportGate_MapEvents:
 	object_event  0,  4, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, Route103WestportGatePokefanFScript, -1
 	object_event  6,  4, SPRITE_POKEFAN_M, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, RandyScript, -1
 	object_event  3,  2, SPRITE_YOUNGSTER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, Route103WestportGateFisherScript, -1
+

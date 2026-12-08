@@ -1,10 +1,10 @@
-	db "NEW SPECIE@" ; species name
-	dw 104, 90 ; height, weight
+	db "NUEVA ESP.@" ; species name
+	dw 4, 40 ; height, weight
 
-	db   "Its DNA is said to"
-	next "contain the genet-"
-	next "ic codes of all"
+	db   "Como es capaz de"
+	next "aprender todos los"
+	next "movimientos,"
 
-	page "#MON, so it can"
-	next "use all kinds of"
-	next "techniques.@"
+	page "se piensa que es"
+	next "el ancestro de"
+	next "todos los #MON.@"

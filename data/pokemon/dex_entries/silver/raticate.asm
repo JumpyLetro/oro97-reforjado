@@ -1,10 +1,10 @@
-	db "RAT@" ; species name
-	dw 204, 410 ; height, weight
+	db "RATÓN@" ; species name
+	dw 7, 185 ; height, weight
 
-	db   "Its whiskers help"
-	next "it to maintain"
-	next "balance. Its fangs"
+	db   "Con las membranas"
+	next "de las patas"
+	next "traseras, puede"
 
-	page "never stop grow-"
-	next "ing, so it gnaws"
-	next "to pare them down.@"
+	page "atravesar ríos."
+	next "Busca su alimento"
+	next "en zonas extensas.@"

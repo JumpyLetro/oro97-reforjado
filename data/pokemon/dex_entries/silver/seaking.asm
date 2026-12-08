@@ -1,10 +1,10 @@
-	db "GOLDFISH@" ; species name
-	dw 403, 860 ; height, weight
+	db "PEZ COLOR@" ; species name
+	dw 13, 390 ; height, weight
 
-	db   "Using its horn, it"
-	next "bores holes in"
-	next "riverbed boulders,"
+	db   "Con la llegada del"
+	next "otoño, los machos"
+	next "patrullan la zona"
 
-	page "making nests to"
-	next "prevent its eggs"
-	next "from washing away.@"
+	page "donde están sus"
+	next "nidos para evitar"
+	next "cualquier peligro.@"

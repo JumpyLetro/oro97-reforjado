@@ -1,10 +1,10 @@
-	db "SHELLFISH@" ; species name
-	dw 503, 1890 ; height, weight
+	db "ARMAZÓN@" ; species name
+	dw 16, 855 ; height, weight
 
-	db   "The rocket cannons"
-	next "on its shell fire"
-	next "jets of water"
+	db   "Planta firmemente"
+	next "las patas en el"
+	next "suelo antes de"
 
-	page "capable of punch-"
-	next "ing holes through"
-	next "thick steel.@"
+	page "disparar chorros"
+	next "de agua desde la"
+	next "espalda.@"

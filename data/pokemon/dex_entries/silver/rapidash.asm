@@ -1,10 +1,10 @@
-	db "FIRE HORSE@" ; species name
-	dw 507, 2090 ; height, weight
+	db "CABALLO F.@" ; species name
+	dw 17, 950 ; height, weight
 
-	db   "With incredible"
-	next "acceleration, it"
-	next "reaches its top"
+	db   "Le encanta ir al"
+	next "galope. Cuanta más"
+	next "velocidad alcanza,"
 
-	page "speed of 150 mph"
-	next "after running just"
-	next "ten steps.@"
+	page "mayor es la estela"
+	next "de fuego que dejan"
+	next "sus crines.@"

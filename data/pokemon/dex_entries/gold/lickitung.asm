@@ -1,10 +1,10 @@
-	db "LICKING@" ; species name
-	dw 311, 1440 ; height, weight
+	db "LAMETAZO@" ; species name
+	dw 12, 655 ; height, weight
 
-	db   "Its tongue has"
-	next "well-developed"
-	next "nerves that run"
+	db   "Este #MON está"
+	next "provisto de una"
+	next "lengua de más de"
 
-	page "to the very tip,"
-	next "so it can be deft-"
-	next "ly manipulated.@"
+	page "2 m que le viene"
+	next "muy bien para"
+	next "asearse a diario.@"

@@ -87,39 +87,35 @@ Postrematchscriptpryce:
 	end
 
 PryceRematchText:
-	text "So, you have"
-	line "returned from the"
-	cont "LEAGUE."
-	
-	para "Just because you"
-	line "have climbed the"
-	cont "peak don't assume"
-	cont "you're no longer"
-	cont "subject to the"
-	cont "mountain's frozen"
-	cont "winds!"
-	
-	para "Let me show you"
-	line "the full arsenal"
-	cont "of what I've"
-	cont "learned in my"
-	cont "time!"
+	text "Así que ya has"
+	line "vuelto de la LIGA."
+	para "No debes asumir"
+	line "que estás por"
+	para "encima de los"
+	line "gélidos vientos de"
+	para "las montañas por"
+	line "haber escalado"
+	cont "hasta la cima."
+	para "¡Permíteme mos-"
+	line "trarte el arsenal"
+	cont "de todo cuanto he"
+	cont "aprendido!"
 	done
 
 PryceRematchWinText:
-	text "Perhaps there is"
-	line "something to be"
-	cont "said of youth…"
+	text "Quizás hay algo"
+	line "que es propio de"
+	cont "la juventud…"
 	done
 
 PryceAfterRematchText:
-	text "I am impressed"
-	line "by your prowess."
-	
-	para "With your strong"
-	line "will, I know you"
-	cont "will overcome all"
-	cont "life's obstacles!"
+	text "Me impresiona"
+	line "tu valor."
+	para "Con tu gran"
+	line "voluntad, sé que"
+	para "puedes superar"
+	line "todos los"
+	cont "obstáculos."
 	done
 
 BlueForestGymActivateRockets:
@@ -221,244 +217,234 @@ BlueForestGymStatue:
 	jumpstd gymstatue2
 
 BlueForestGymGuyNotAroundText:
-	text "Hey, kid!"
-	
-	para "PRYCE is an ice-"
-	line "cold battler!"
-	
-	para "Unfortunatly, he's"
-	line "away, training at"
-	cont "DEEPWATER PASSAGE."
-	
-	para "It's a cave not"
-	line "too far from here."
-	
-	para "Maybe you could go"
-	line "ask him for a"
-	cont "battle…"
+	text "¡Eh, joven!"
+	para "¡FREDO es un"
+	line "combatiente frío"
+	cont "como el hielo!"
+	para "Pero tiene un"
+	line "corazón de oro."
+	para "Le importan los"
+	line "#MON tanto como"
+	cont "su familia."
+	para "Pasa los días"
+	line "entrenando"
+	para "severamente en el"
+	line "PASAJE ABISAL."
+	para "A lo que me"
+	line "refiero es que no"
+	cont "suele estar por"
+	cont "aquí."
+	para "Pasará un rato"
+	line "hasta que vuelva."
+	para "Si quieres comba-"
+	line "tir, a lo mejor"
+	cont "te conviene ir a"
+	cont "buscarlo."
 	done
 
 PryceText_Intro:
-	text "So nice to see"
-	line "you again."
-	
-	para "#MON have many"
-	line "experiences in"
-	cont "their lives, just"
-	cont "like we do. "
-
-	para "I, too, have seen"
-	line "and suffered much"
-	cont "in my life."
-	
-	para "That is why family"
-	line "is important."
-	
-	para "Make sure you make"
-	line "time for things"
-	cont "that you cherish."
-	
-	para "A good battle,"
-	line "however, is also"
-	cont "an important"
-	cont "experience."
-	
-	para "Come child, we"
-	line "shall do so…"
+	text "Me alegra volver a"
+	line "verte."
+	para "Los #MON"
+	line "tienen muchas"
+	para "experiencias a lo"
+	line "largo de sus"
+	para "vidas, al igual"
+	line "que nosotros."
+	para "Yo también he"
+	line "visto y sufrido"
+	cont "mucho durante mi"
+	cont "vida."
+	para "Por eso he"
+	line "decidido, en mi"
+	para "vejez, centrarme"
+	line "en lo que es"
+	cont "importante."
+	para "#MON."
+	line "Familia."
+	para "Son las cosas"
+	line "que más aprecio."
+	para "Asegúrate de"
+	line "dedicar tiempo a"
+	cont "aquello que"
+	cont "aprecias."
+	para "Sin embargo, un"
+	line "buen combate"
+	para "sigue siendo una"
+	line "experiencia impor-"
+	cont "tante."
+	para "Permíteme"
+	line "enseñarte de lo"
+	cont "que hablo."
 	done
 
 
 PryceText_Impressed:
-	text "Ah, I am impressed"
-	line "by your prowess."
-
-	para "With your strong"
-	line "will, I know you"
-
-	para "will overcome all"
-	line "life's obstacles."
-
-	para "You are worthy of"
-	line "this BADGE!"
+	text "¡Ah! Me impresiona"
+	line "tu valor."
+	para "Con tu gran"
+	line "voluntad, sé que"
+	para "superarás todos"
+	line "los obstáculos."
+	para "¡Te mereces esta"
+	line "MEDALLA!"
 	done
 
 Text_ReceivedGlacierBadge:
-	text "<PLAYER> received"
-	line "GLACIERBADGE."
+	text "<PLAYER> recibió la"
+	line "MEDALLA GLACIAR."
 	done
 
 PryceText_GlacierBadgeSpeech:
-	text "That BADGE will"
-	line "raise the SPECIAL"
-	cont "stats of #MON."
-
-	para "It also lets your"
-	line "#MON use WHIRL-"
-	cont "POOL to get across"
-	cont "real whirlpools."
-
-	para "And this… This is"
-	line "a gift from me!"
+	text "Esta MEDALLA sube"
+	line "las habilidades"
+	para "ESPECIALES de los"
+	line "#MON."
+	para "Y tus #MON"
+	line "usarán TORBELLINO"
+	para "para pasar los"
+	line "torbellinos."
+	para "¡Además, te voy a"
+	line "hacer un regalo!"
 	done
 
 PryceText_IcyWindSpeech:
-	text "That TM contains"
-	line "ICY WIND."
-
-	para "It inflicts damage"
-	line "and lowers speed."
-
-	para "It demonstrates"
-	line "the harshness of"
-	cont "winter."
+	text "Esta MT contiene"
+	line "VIENTO HIELO."
+	para "Causa daño y baja"
+	line "la velocidad."
+	para "Demuestra la dure-"
+	line "za del invierno."
 	done
 
 PryceText_CherishYourPokemon:
-	text "When the ice and"
-	line "snow melt, spring"
-	cont "arrives."
-
-	para "You and your #-"
-	line "MON will be to-"
-
-	para "gether for many"
-	line "years to come."
-
-	para "Cherish your time"
-	line "together!"
+	text "La primavera llega"
+	line "cuando se derrite"
+	para "el hielo y la"
+	line "nieve."
+	para "Tú y tus #MON"
+	line "pasaréis juntos"
+	cont "muchos años."
+	para "¡Pasadlo bien!"
 	done
 
 BoarderBradSeenText:
-	text "This GYM has a"
-	line "slippery floor."
-
-	para "It's fun, isn't"
-	line "it?"
-
-	para "But hey--we're"
-	line "not playing games"
-	cont "here!"
+	text "Este GIMNASIO"
+	line "tiene un suelo"
+	para "resbaladizo. ¿A"
+	line "que es divertido?"
+	para "¡Pero oye, aquí no"
+	line "estamos jugando!"
 	done
 
 BoarderBradBeatenText:
-	text "Do you see how"
-	line "serious we are?"
+	text "¿Ves lo serios"
+	line "que somos?"
 	done
 
 BoarderBradAfterBattleText:
-	text "This GYM is great."
-	line "I love boarding"
-	cont "with my #MON!"
+	text "Este GIMNASIO es"
+	line "genial. ¡Me"
+	para "encanta patinar"
+	line "con mis #MON!"
 	done
 
 BoarderDouglasSeenText:
-	text "I know PRYCE's"
-	line "secret."
+	text "Conozco el secreto"
+	line "de FREDO."
 	done
 
 BoarderDouglasBeatenText:
-	text "OK. I'll tell you"
-	line "PRYCE's secret."
+	text "Te contaré el"
+	line "secreto de FREDO."
 	done
 
 BoarderDouglasAfterBattleText:
-	text "The secret behind"
-	line "PRYCE's power…"
-
-	para "He trains in"
-	line "the harsh"
-	
-	para "conditions of the"
-	line "DEEPWATER PASSAGE."
+	text "El secreto del"
+	line "poder de FREDO…"
+	para "Entrena en condi-"
+	line "ciones extremas en"
+	cont "el PASAJE ABISAL."
 	done
 
 SkierRoxanneSeenText:
-	text "To get to PRYCE,"
-	line "our GYM LEADER,"
-
-	para "you need to think"
-	line "before you skate."
+	text "Para vencer a"
+	line "FREDO, el LÍDER"
+	para "del GIMNASIO,"
+	line "piensa antes de"
+	cont "patinar."
 	done
 
 SkierRoxanneBeatenText:
-	text "I wouldn't lose to"
-	line "you in skiing!"
+	text "¡No perderé ante"
+	line "ti esquiando!"
 	done
 
 SkierRoxanneAfterBattleText:
-	text "If you don't skate"
-	line "with precision,"
-
-	para "you won't get far"
-	line "in this GYM."
+	text "Si no patinas con"
+	line "precisión, no"
+	para "lograrás nada en"
+	line "este GIMNASIO."
 	done
 
 
 BlueForestGymGuyText:
-	text "PRYCE is a veteran"
-	line "who has trained"
-
-	para "#MON for some"
-	line "50 years."
-
-	para "He's said to be"
-	line "good at freezing"
-
-	para "opponents with"
-	line "ice-type moves."
-
-	para "That means you"
-	line "should melt him"
-
-	para "with your burning"
-	line "ambition!"
+	text "FREDO es veterano."
+	line "Lleva entrenando"
+	para "#MON desde hace"
+	line "50 años."
+	para "Dicen que es bueno"
+	line "congelando a sus"
+	para "rivales con los"
+	line "ataques de hielo."
+	para "¡Eso quiere decir"
+	line "que deberías"
+	para "derretirle con tu"
+	line "ardiente ambición!"
 	done
 
 BlueForestGymGuyWinText:
-	text "PRYCE is some-"
-	line "thing, but you're"
-	cont "something else!"
-
-	para "That was a hot"
-	line "battle that"
-
-	para "bridged the gen-"
-	line "eration gap!"
+	text "¡FREDO es bueno,"
+	line "pero tú eres aún"
+	cont "mejor!"
+	para "¡Ha sido un gran"
+	line "combate que acortó"
+	para "distancias entre"
+	line "generaciones!"
 	done
 	
 SkierClarissaSeenText:
-	text "Check out my"
-	line "parallel turn!"
+	text "¡Mira qué bien lo"
+	line "hago!"
 	done
 
 SkierClarissaBeatenText:
-	text "No! You made me"
-	line "wipe out!"
+	text "¡No! ¡He perdido!"
 	done
 
 SkierClarissaAfterBattleText:
-	text "I shouldn't have"
-	line "been bragging"
-	cont "about my skiing…"
+	text "No debería haber"
+	line "presumido sobre mi"
+	cont "forma de esquiar."
 	done
 	
 BoarderRonaldSeenText:
-	text "I'll freeze your"
-	line "#MON, so you"
-	cont "can't do a thing!"
+	text "¡Congelaré tus"
+	line "#MON y no"
+	cont "podrás hacer nada!"
 	done
 
 BoarderRonaldBeatenText:
-	text "Darn. I couldn't"
-	line "do a thing."
+	text "Maldición, no"
+	line "pude hacer nada."
 	done
 
 BoarderRonaldAfterBattleText:
-	text "I think there's a"
-	line "move a #MON"
+	text "Creo que no hay"
+	line "ningún movimiento"
 
-	para "can use while it's"
-	line "frozen."
+	para "que pueda usar un"
+	line "#MON congelado."
 	done
 
 BlueForestGym_MapEvents:

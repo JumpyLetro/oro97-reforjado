@@ -1,10 +1,10 @@
-	db "PARENT@" ; species name
-	dw 703, 1760 ; height, weight
+	db "MATERNAL@" ; species name
+	dw 22, 800 ; height, weight
 
-	db   "If it is safe, the"
-	next "young gets out of"
-	next "the belly pouch to"
+	db   "Tiene la costumbre"
+	next "de dormir de pie"
+	next "para no aplastar"
 
-	page "play. The adult"
-	next "keeps a close eye"
-	next "on the youngster.@"
+	page "a la cría que"
+	next "lleva acurrucada"
+	next "en la bolsa.@"

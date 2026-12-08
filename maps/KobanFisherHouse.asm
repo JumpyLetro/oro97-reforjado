@@ -10,16 +10,16 @@ KobanFisherHouseGuruScript:
 	jumptextfaceplayer KobanFisherHouseGuruText
 	
 KobanFisherHouseGuruText:
-	text "It's said that"
-	line "DRAGON #MON"
-	para "still inhabit the"
-	line "cave just north"
-	cont "of here."
-	para "I've never found"
-	line "any by fishing."
-	para "Maybe you have to"
-	line "have a special"
-	cont "ROD…"
+	text "Se dice que los"
+	line "#MON dragón aún"
+	para "viven en la"
+	line "MANDÍBULA DRAGÓN."
+	para "Nunca he"
+	line "encontrado ninguno"
+	cont "pescando."
+	para "Quizás haya que"
+	line "tener una CAÑA"
+	cont "especial…"
 	done
 
 KobanFisherHouse_MapEvents:

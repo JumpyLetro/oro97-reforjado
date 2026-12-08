@@ -10,22 +10,19 @@ KikaiHouse2GrampsScript:
 	jumptextfaceplayer KikaiHouse2GrampsText
 	
 KikaiHouse2GrampsText:
-	text "A man named BRUNO"
-	line "trains at the"
-	cont "CALDERA's top."
-	
-	para "He is far and"
-	line "beyond more"
-	cont "powerful than the"
-	cont "other fighters"
-	cont "who come to"
-	cont "train here."
-	
-	para "In fact, he is"
-	line "a reserve member"
-	cont "of the NIHON"
-	cont "LEAGUE's ELITE"
-	cont "FOUR!"
+	text "Un hombre llamado"
+	line "BRUNO entrena en"
+	cont "la cima de la"
+	cont "CALDERA."
+	para "Es mucho más fuer-"
+	line "te que cualquier"
+	para "otro luchador que"
+	line "haya venido a"
+	cont "entrenar aquí."
+	para "De hecho, ¡es un"
+	line "miembro de reserva"
+	para "del ALTO MANDO de"
+	line "la LIGA de NIHON!"
 	done
 
 KikaiHouse2_MapEvents:

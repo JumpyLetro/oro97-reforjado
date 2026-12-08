@@ -1,10 +1,10 @@
-	db "BIRD@" ; species name
-	dw 307, 660 ; height, weight
+	db "PÁJARO@" ; species name
+	dw 11, 300 ; height, weight
 
-	db   "It has outstanding"
-	next "vision. However"
-	next "high it flies, it"
+	db   "Vuela en círculos,"
+	next "muy despacio,"
+	next "mientras busca con"
 
-	page "is able to distin-"
-	next "guish the move-"
-	next "ments of its prey.@"
+	page "atención a la que"
+	next "será su próxima"
+	next "presa.@"

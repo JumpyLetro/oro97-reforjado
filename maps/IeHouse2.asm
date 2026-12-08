@@ -10,20 +10,21 @@ Ie2NPCScript:
 	jumptextfaceplayer Ie2NPCText
 	
 Ie2NPCText:
-	text "There's an old"
-	line "folktake in this"
-	cont "village about a"
-	cont "sad woman who"
-	cont "climbed the peak"
-	cont "at CASTLE MOUNT-"
-	cont "AIN and fell to"
-	cont "her death."
+	text "Hay una vieja"
+	line "leyenda popular"
+	cont "en este pueblo"
+	cont "sobre una mujer"
+	cont "desdichada."
 	
-	para "Some say her"
-	line "spirit is still"
-	cont "haunting around"
-	cont "the CASTLE to"
-	cont "this day."
+	para "Subió a la cima"
+	line "de la MONTAÑA"
+	cont "CASTILLO y cayó"
+	cont "hasta morir."
+	
+	para "Hay quien dice que"
+	line "su espíritu aún"
+	cont "está aterrorizando"
+	cont "el CASTILLO."
 	done
 
 IeHouse2_MapEvents:

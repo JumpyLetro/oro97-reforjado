@@ -1,10 +1,10 @@
-	db "POISON BEE@" ; species name
-	dw 303, 650 ; height, weight
+	db "ABEJA VEN.@" ; species name
+	dw 10, 295 ; height, weight
 
-	db   "It can take down"
-	next "any opponent with"
-	next "its powerful poi-"
+	db   "Usa aguijones"
+	next "venenosos para"
+	next "derrotar a su"
 
-	page "son stingers. It"
-	next "sometimes attacks"
-	next "in swarms.@"
+	page "presa. Entonces,"
+	next "lleva a la víctima"
+	next "hasta su nido.@"

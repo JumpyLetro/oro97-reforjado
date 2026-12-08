@@ -58,71 +58,71 @@ RyukyuCityHotelSign:
 	jumptext RyukyuCityHotelSignText
 	
 RyukyuCitySignText:
-	text "RYUKYU CITY -"
-	para "The SOUTHWEST"
-	line "ISLANDS' shining"
-	cont "gem."
+	text "CIUDAD RYUKYU"
+	para "La piedra angular"
+	line "de las ISLAS"
+	cont "DEL SUROESTE"
 	done
 
 SaffronTeacherText:
-	text "Now now, children."
-	para "Don't just run off"
-	line "into the ocean!"
+	text "Calma, niños."
+	para "¡No vayáis"
+	line "corriendo hacia"
+	cont "el mar!"
 	done
 	
 SaffronPokefanMText:
-	text "The weather is"
-	line "perfect here, if a"
-	cont "bit humid."
+	text "El clima aquí es"
+	line "perfecto, aunque"
+	cont "un poco húmedo."
 	done
 	
 SaffronBugCatcherText:
-	text "I wanna go"
-	line "swimming!"
+	text "¡Quiero ir a"
+	line "nadar!"
 	done
 	
 SaffronTwinText:
-	text "Let's get some"
-	line "ice cream!"
+	text "¡Vamos a por"
+	line "unos helados!"
 	done
 	
 SaffronCooltrainerMText:
-	text "I think I'll go"
-	line "out on a boat"
-	cont "today."
+	text "Creo que hoy"
+	line "saldré en barco."
 	done
 	
 SaffronLassText:
-	text "Many of the people"
-	line "you see in this"
-	para "city don't live"
-	line "here."
+	text "Mucha de la gente"
+	line "que ves en esta"
+	para "ciudad no vive"
+	line "aquí."
 	done
 	
 SaffronSwimmerGuyText:
-	text "I come here on"
-	line "vacation whenever"
-	cont "I get the chance!"
+	text "¡Vengo aquí de"
+	line "vacaciones siempre"
+	cont "que puedo!"
 	done
 	
 SaffronSwimmerGirlText:
-	text "There's nowhere"
-	line "better to relax"
-	cont "than right here!"
+	text "¡No hay mejor"
+	line "lugar para rela-"
+	cont "jarse que este!"
 	done
 
 RyukyuPokefanM2Text:
-	text "I just enjoy"
-	line "watching the waves"
-	cont "on the sea."
+	text "Me gusta ver las"
+	line "olas del mar."
 	done
 
 RyukyuCityHotelSignText:
-	text "RYUKYU HOTEL AND"
-	line "RESTAURANT"
-	para "The ultimate"
-	line "SOUTHWEST ISLANDS"
-	cont "travel experience!"
+	text "HOTEL GOURMET"
+	line "RYUKYU"
+	para "¡La experiencia"
+	line "turística defini-"
+	cont "tiva de las ISLAS"
+	cont "DEL SUROESTE!"
 	done
 
 

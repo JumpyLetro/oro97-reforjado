@@ -1,10 +1,10 @@
-	db "POISON BEE@" ; species name
-	dw 303, 650 ; height, weight
+	db "ABEJA VEN.@" ; species name
+	dw 10, 295 ; height, weight
 
-	db   "It has three"
-	next "poison barbs."
-	next "The barb on its"
+	db   "Usa aguijones"
+	next "venenosos para"
+	next "derrotar a su"
 
-	page "tail secretes the"
-	next "most powerful"
-	next "poison.@"
+	page "presa. Entonces,"
+	next "lleva a la víctima"
+	next "hasta su nido.@"

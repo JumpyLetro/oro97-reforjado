@@ -1,10 +1,10 @@
-	db "FLOWER@" ; species name
-	dw 311, 410 ; height, weight
+	db "FLOR@" ; species name
+	dw 12, 186 ; height, weight
 
-	db   "It has the world's"
-	next "largest petals."
-	next "With every step,"
+	db   "Al sacudir los"
+	next "enormes pétalos"
+	next "que tiene, libera"
 
-	page "the petals shake"
-	next "out heavy clouds"
-	next "of toxic pollen.@"
+	page "nubes de polen"
+	next "tóxico de color"
+	next "amarillo.@"

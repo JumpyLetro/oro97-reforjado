@@ -1,10 +1,10 @@
-	db "MAGNET@" ; species name
-	dw 100, 130 ; height, weight
+	db "IMÁN@" ; species name
+	dw 3, 60 ; height, weight
 
-	db   "The units at the"
-	next "sides of its body"
-	next "generate anti-"
+	db   "La gran cantidad"
+	next "de electricidad"
+	next "que libera por"
 
-	page "gravity energy to"
-	next "keep it aloft in"
-	next "the air.@"
+	page "todos lados, le"
+	next "convierte en un"
+	next "potente imán.@"

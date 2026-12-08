@@ -1,10 +1,10 @@
-	db "SUPERPOWER@" ; species name
-	dw 207, 430 ; height, weight
+	db "SUPERPODER@" ; species name
+	dw 8, 195 ; height, weight
 
-	db   "Always brimming"
-	next "with power, it"
-	next "passes time by"
+	db   "Se entrena en las"
+	next "montañas levantan-"
+	next "do rocas. Incluso"
 
-	page "lifting boulders."
-	next "Doing so makes it"
-	next "even stronger.@"
+	page "puede elevar a un"
+	next "GRAVELER sin mucho"
+	next "esfuerzo.@"

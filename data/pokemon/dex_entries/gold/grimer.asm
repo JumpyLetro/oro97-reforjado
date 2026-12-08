@@ -1,10 +1,10 @@
-	db "SLUDGE@" ; species name
-	dw 211, 660 ; height, weight
+	db "LODO@" ; species name
+	dw 9, 300 ; height, weight
 
-	db   "As it moves, it"
-	next "loses bits of its"
-	next "body from which"
+	db   "Cuando se une"
+	next "a otro compañero"
+	next "de su especie,"
 
-	page "new GRIMBY emerge."
-	next "This worsens the"
-	next "stench around it.@"
+	page "se generan nuevos"
+	next "tipos de sustancia"
+	next "venenosa.@"

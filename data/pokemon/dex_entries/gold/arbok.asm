@@ -1,10 +1,10 @@
 	db "COBRA@" ; species name
-	dw 1106, 1430 ; height, weight
+	dw 35, 650 ; height, weight
 
-	db   "Transfixing prey"
-	next "with the face-like"
-	next "pattern on its"
+	db   "Para intimidar a"
+	next "sus enemigos,"
+	next "hincha el pecho y"
 
-	page "belly, it binds"
-	next "and poisons the"
-	next "frightened victim.@"
+	page "echa aire por la"
+	next "boca emitiendo"
+	next "sonidos.@"

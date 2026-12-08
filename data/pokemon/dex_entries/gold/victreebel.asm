@@ -1,10 +1,10 @@
-	db "FLYCATCHER@" ; species name
-	dw 507, 340 ; height, weight
+	db "MATAMOSCAS@" ; species name
+	dw 17, 155 ; height, weight
 
-	db   "ACID that has dis-"
-	next "solved many prey"
-	next "becomes sweeter,"
+	db   "Cuando este"
+	next "#MON ingiere"
+	next "algo, incluso el"
 
-	page "making it even"
-	next "more effective at"
-	next "attracting prey.@"
+	page "objeto más duro"
+	next "se disolverá al"
+	next "instante.@"

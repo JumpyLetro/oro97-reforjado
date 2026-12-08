@@ -32,15 +32,15 @@ LeftoverFoodScript:
 	end
 
 SuspiciousFoodText:
-	text "This food is"
-	line "suspiciously fresh"
-	cont "for being in an"
-	cont "abandoned castle."
+	text "Esta comida parece"
+	line "demasiado fresca"
+	cont "para ser de un"
+	cont "castillo desierto."
 	done
 
 TakeSomeAnywayText:
-	text "Can't hurt to"
-	line "take some right?"
+	text "Tampoco hará daño"
+	line "probarla, ¿no?"
 	done
 
 CastleMountain1FDiningHall_MapEvents:

@@ -1,10 +1,10 @@
-	db "MYSTERIOUS@" ; species name
-	dw 307, 1760 ; height, weight
+	db "MISTERIOSO@" ; species name
+	dw 11, 800 ; height, weight
 
-	db   "Regardless of the"
-	next "environment it"
-	next "lives in, its body"
+	db   "Parece ser que"
+	next "utiliza el núcleo"
+	next "multicolor que"
 
-	page "grows to form a"
-	next "symmetrical geo-"
-	next "metric shape.@"
+	page "tiene para enviar"
+	next "ondas eléctricas"
+	next "al espacio.@"

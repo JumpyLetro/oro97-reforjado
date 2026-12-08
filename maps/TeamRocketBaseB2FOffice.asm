@@ -113,6 +113,8 @@ ConfrontationScript:
 	waitbutton
 	closetext
 	turnobject TEAMROCKETBASEB1F_OKERA, DOWN
+	checkflag ENGINE_PLAYER_IS_FEMALE
+	iftrue .Female
 	opentext
 	writetext OkeraConfront2
 	waitbutton
@@ -124,7 +126,19 @@ ConfrontationScript:
 	disappear TEAMROCKETBASEB1F_IMPOSTER
 	setscene SCENE_EXECUTIVE
 	end
-	
+.Female:
+	opentext
+	writetext OkeraConfront2F
+	waitbutton
+	closetext
+	applymovement TEAMROCKETBASEB1F_OKERA, OkeratoImposter
+	appear TEAMROCKETBASEB1F_OKERA2
+	disappear TEAMROCKETBASEB1F_OKERA
+	appear TEAMROCKETBASEB1F_IMPOSTER2
+	disappear TEAMROCKETBASEB1F_IMPOSTER
+	setscene SCENE_EXECUTIVE
+	end
+
 ExecutiveScript:
 	pause 10
 	opentext
@@ -245,245 +259,269 @@ ExecutiveLeavesOffice:
 	step_end
 	
 ComputerIsOn:
-	text "Looks like theres"
-	line "something still"
-	cont "on the computer"
-	cont "screen…"
+	text "Parece que aún"
+	line "hay algo en"
+	cont "la pantalla del"
+	cont "ordenador…"
 	done
 	
 RocketBossRoomGrunt1Text:
-	text "This is the final"
-	line "preparation"
-	para "meeting before our"
-	line "machine becomes"
-	cont "fully functional."
-	para "I'm sure there"
-	line "isn't anything"
-	para "that can get in"
-	line "the way of our"
-	cont "plan now!"
+	text "Estos son los úl-"
+	line "timos preparativos"
+	para "antes de que"
+	line "nuestra máquina"
+	cont "esté totalmente"
+	cont "lista."
+	para "¡Estoy seguro de"
+	line "que ya no hay nada"
+	para "que pueda interpo-"
+	line "nerse en nuestro"
+	cont "plan!"
 	done
 	
 RocketBossRoomGrunt2Text:
-	text "IMPOSTER OAK did a"
-	line "great job"
-	para "convincing the"
-	line "people of STAND"
-	para "CITY to not worry"
-	line "about our"
-	cont "operations here."
+	text "El OAK IMPOSTOR"
+	line "hizo un gran tra-"
+	para "bajo convenciendo"
+	line "a la gente de"
+	para "CIUDAD ENHIESTA de"
+	line "que no se preocu-"
+	cont "pasen por lo que"
+	cont "hiciésemos aquí."
 	done
 	
 RocketBossRoomGrunt3Text:
-	text "The EXECUTIVE is"
-	line "the only person"
-	para "who knows the"
-	line "password to shut"
-	para "down the mind"
-	line "control antenna."
-	para "He can also be"
-	line "very forgetful…"
+	text "El EJECUTIVO es la"
+	line "única persona que"
+	para "conoce la contra-"
+	line "seña para apagar"
+	para "la antena de"
+	line "control mental."
+	para "Aunque es muy"
+	line "olvidadizo…"
 	done
 	
 RocketBossRoomGrunt4Text:
-	text "The world won't"
-	line "know what hit them"
-	para "when our machine"
-	line "is at full power"
-	para "and we summon all"
-	line "of their #MON"
-	cont "to do our work!"
+	text "¡El mundo no sabe"
+	line "lo que le espera"
+	para "cuando nuestra"
+	line "máquina esté"
+	para "cargada al máximo"
+	line "y hagamos que"
+	para "todos los #MON"
+	line "trabajen para"
+	cont "nosotros!"
 	done
 	
 RocketBossRoomGrunt5Text:
-	text "According to my"
-	line "calculations, the"
-	para "mind control"
-	line "signal should be"
-	para "at full strength"
-	line "within the next"
-	cont "week!"
+	text "¡Según mis"
+	line "cálculos, la señal"
+	para "de control mental"
+	line "debería estar a"
+	para "pleno rendimiento"
+	line "la semana que"
+	cont "viene!"
 	done
 	
 BadSecurityPractices:
-	text "What's this?"
-	
-	para "It's the password"
-	line "to the console!"
-	
+	text "¿Qué es esto?"
+
+	para "¡Es la contraseña"
+	line "de la consola!"
+
 	para "…"
-	
-	para "<PLAY_G>"
-	line "remembered the"
-	cont "password!"
+
+	para "¡<PLAYER>"
+	line "recordó la"
+	cont "contraseña!"
 	done
 	
 ExecutiveSceneAfterBattleText:
-	text "Argh!"
-	para "You may have"
-	line "defeated me in"
-	cont "battle, but that"
-	cont "means little now."
-	
-	para "Our machine is"
-	line "inching ever"
-	cont "closer to full"
-	cont "power!"
-	
-	para "Soon, even your"
-	line "#MON will be"
-	cont "under our control!"
-
-	para "Now if you'll"
-	line "excuse me,"
-	
-	para "I've got some very"
-	line "urgent business to"
-	cont "attend to!"
+	text "¡Argh!"
+	para "Me habrás ganado"
+	line "en un combate,"
+	cont "pero poco importa."
+	para "¡A nuestra máquina"
+	line "le falta cada vez"
+	para "menos para que se"
+	line "cargue al máximo!"
+	para "Tus #MON me"
+	line "habrán derrotado"
+	para "ahora, ¡pero no"
+	line "importará cuando"
+	cont "estén bajo mi"
+	cont "control!"
+	para "Ahora, si me"
+	line "disculpas, ¡tengo"
+	para "asuntos importan-"
+	line "tes que atender!"
 	done
 	
 ExecutiveWinText:
-	text "I can't believe"
-	line "this!"
+	text "¡No me lo puedo"
+	line "creer!"
 	done
 	
 ExecutiveLossText:
-	text "HA!"
+	text "¡JA!"
 	done
 	
 Imposter2WinText:
-	text "W-what!?"
-	line "H-how!?"
+	text "¿¡Qué!?"
+	line "¿¡Cómo!?"
 	done
 	
 Imposter2LossText:
-	text "HA!"
+	text "¡JA!"
 	done
 	
 TheExecutiveGreeting:
-	text "Do you understand"
-	line "what you've gotten"
-	cont "yourself into?"
-	
+	text "¿Entiendes en el"
+	line "lío que te has"
+	cont "metido?"
+	para "Está claro que no,"
+	line "porque de lo"
+	para "contrario, no"
+	line "estarías aquí."
 	para "…"
-	
-	para "You remember me,"
-	line "right?"
-	
-	para "I was the CAPTAIN"
-	line "of our cargo ship."
-	
-	para "But primarily, I'm"
-	line "the lead EXECUTIVE"
-	cont "of TEAM ROCKET."
-	
-	para "Second only to our"
-	line "leader, GIOVANNI."
-	
-	para "So you've figured"
-	line "out what we are"
-	cont "up to?"
-	
-	para "We've built a"
-	line "radio device that"
-	cont "can be used to"
-	cont "control the minds"
-	cont "of #MON!"
-	
-	para "In other words,"
-	line "to control them"
-	cont "for TEAM ROCKET!"
-
-	para "We'll make better"
-	line "use of them than"
-	cont "anyone else!"
-	
-	para "I refuse to let"
-	line "you get in the way"
-	cont "of TEAM ROCKET any"
-	cont "longer!"
+	para "Me recuerdas,"
+	line "¿verdad?"
+	para "Fui el CAPITÁN del"
+	line "barco de"
+	cont "cargamento."
+	para "Pero por encima de"
+	line "todo, soy el prin-"
+	cont "cipal EJECUTIVO"
+	cont "del TEAM ROCKET."
+	para "Solo estoy por"
+	line "detrás de nuestro"
+	cont "líder, GIOVANNI."
+	para "¿Me equivoco si"
+	line "asumo que has"
+	para "averiguado lo que"
+	line "estamos haciendo"
+	cont "aquí?"
+	para "¡Todo el dinero y"
+	line "los recursos que"
+	para "hemos reunido los"
+	line "hemos usado para"
+	para "este, nuestro"
+	line "objetivo final!"
+	para "¡Hemos fabricado"
+	line "un dispositivo que"
+	para "emite una potente"
+	line "onda que puede"
+	para "usarse para"
+	line "controlar la mente"
+	cont "de los #MON!"
+	para "¡Muy pronto, todos"
+	line "los #MON obede-"
+	cont "cerán las órdenes"
+	cont "del TEAM ROCKET!"
+	para "¡Les daremos mejor"
+	line "uso del que nadie"
+	cont "podría darles!"
+	para "¡Me niego a dejar"
+	line "que te sigas"
+	para "interponiendo en"
+	line "nuestro camino!"
 	done
 	
 	
 ImposterConfront:
-	text "You little skunk!"
+	text "¡Eres un incordio!"
 
-	para "I knew you were"
-	line "strong,…"
-	
-	para "But to defeat all"
-	line "of our guards?"
-	
-	para "Unacceptable!"
-	
-	para "I will end your"
-	line "little crusade"
-	cont "here!"
-	
-	para "This time I wont"
-	line "hold back!"
+	para "Sabía que eras"
+	line "fuerte…"
+
+	para "¿Pero derrotar a"
+	line "todos nuestros"
+	cont "guardias?"
+
+	para "¡Inaceptable!"
+
+	para "¡Aquí termina"
+	line "tu pequeña"
+	cont "cruzada!"
+
+	para "¡Esta vez no"
+	line "me contendré!"
 	done
 	
 ImposterConfront2:
-	text "No!"
+	text "¡No!"
 
-	para "I will not accept"
-	line "this!"
-	
-	para "You may still not"
-	line "have the password,"
-	
-	para "But I'm done taking"
-	line "any chances."
-	
-	para "The EXECUTIVE wont"
-	line "be disturbed."
-	
-	para "I will remove you"
-	line "by any means…"
+	para "¡No puedo aceptar"
+	line "esto!"
+
+	para "Puede que aún no"
+	line "tengas la"
+	cont "contraseña,"
+
+	para "pero no pienso"
+	line "correr más"
+	cont "riesgos."
+
+	para "No permitiré que"
+	line "molestes al"
+	cont "EJECUTIVO."
+
+	para "Acabaré contigo"
+	line "por cualquier"
+	cont "medio…"
 	done
 	
 OkeraWatchIt:	
-	text "OKERA: Hey!"
-	line "Watch it!"
+	text "VELASCO: ¡Ey!"
+	line "¡Ándate con ojo!"
 	done
 	
 OkeraConfront:
-	text "You!"
+	text "¡Tú!"
 
-	para "I been lookin'"
-	line "for you gramps!"
-	
-	para "Make'n a signal"
-	line "in my town,"
-	
-	para "Disruptin' my"
-	line "peaceful, quiet"
-	cont "life…"
-	
-	para "You've got a lotta"
-	line "nerve!"
+	para "¡Llevo buscándote"
+	line "un buen rato,"
+	cont "viejales!"
+
+	para "Montando una"
+	line "antena en mi"
+	cont "pueblo,"
+
+	para "alterando mi"
+	line "tranquila vida…"
+
+	para "¡Tienes muchas"
+	line "agallas!"
 	done
 	
 OkeraConfront2:
-	text "Hey kid!"
+	text "¡Oye, niño!"
 	
-	para "I'll take care of"
-	line "gramps here."
+	para "Yo me encargo del"
+	line "vejestorio este."
 	
-	para "You go on ahead."
+	para "Tú ve a lo tuyo."
+	done
+
+OkeraConfront2F:
+	text "¡Oye, niña!"
+	
+	para "Yo me encargo del"
+	line "vejestorio este."
+	
+	para "Tú ve a lo tuyo."
 	done
 	
 ImposterFighting:
-	text "…ugh."
-	
-	para "Our plans will"
-	line "proceed…"
+	text "…Ugh."
+
+	para "Nuestro plan"
+	line "seguirá adelante…"
 	done
-	
+
 OkeraFighting:
-	text "You think you're"
-	line "tough, gramps?"
+	text "¿Te crees muy"
+	line "duro, vejete?"
 	done
 
 TeamRocketBaseB2FOffice_MapEvents:

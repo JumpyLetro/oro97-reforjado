@@ -1,10 +1,10 @@
-	db "WATER FISH@" ; species name
-	dw 407, 1650 ; height, weight
+	db "PEZ AGUA@" ; species name
+	dw 14, 750 ; height, weight
 
-	db   "This carefree"
-	next "#MON has an"
-	next "easy-going nature."
+	db   "Es resbaladizo."
+	next "Suele chocarse"
+	next "contra el suelo al"
 
-	page "While swimming, it"
-	next "always bumps into"
-	next "boat hulls.@"
+	page "tirarse al río de"
+	next "cabeza, pero no le"
+	next "importa demasiado.@"

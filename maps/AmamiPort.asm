@@ -234,113 +234,116 @@ AmamiPlayerLeavesShip4:
 
 	
 ThanksForTheFuelLine:
-	text "Thanks, kid!"
-	para "The S.S.AQUA is"
-	line "back to being"
-	cont "fully operational!"
-	para "We can't thank you"
-	line "enough!"
-	para "Talk to the"
-	line "CAPTAIN next time"
-	cont "you're onboard."
-	para "I'm sure he'll"
-	line "have some way to"
-	cont "show his thanks!"
+	text "¡Gracias, joven!"
+	para "¡El S.S. AQUA"
+	line "vuelve a funcionar"
+	cont "perfectamente!"
+	para "¡No te lo podemos"
+	line "agradecer lo"
+	cont "suficiente!"
+	para "Habla con el"
+	line "CAPITÁN la próxima"
+	cont "vez que estés a"
+	cont "bordo."
+	para "¡Seguro que podrá"
+	line "darte las gracias"
+	cont "de algún modo!"
 	done
 	
 YouHaveTheFuelLine:
-	text "Ah, the FUEL LINE!"
-	para "Wow!"
-	para "Let me go bring"
-	line "this to the ship"
-	cont "crew!"
+	text "¡Ah, el TUBO"
+	line "COMBUSTIBLE!"
+	para "¡Uau!"
+	para "¡Déjame llevárselo"
+	line "a la tripulación!"
 	done
 	
 NeedANewPartText:
-	text "Wait, Kid!"
-	para "That rough sea we"
-	line "just had, damaged"
-	cont "the ship's FUEL"
-	cont "LINE!"
+	text "¡Espera, joven!"
+	para "Ese fuerte"
+	line "temporal dañó el"
+	cont "el TUBO de"
+	cont "COMBUSTIBLE."
 	
-	para "There's a guy in"
-	line "KUME CITY who'll"
-	cont "have a new one for"
-	cont "us."
+	para "Hay un hombre"
+	line "en CIUDAD KUME"
+	cont "que tiene uno"
+	cont "de repuesto."
 	
-	para "Until then, we"
-	line "can't get back to"
-	cont "WESTPORT."
+	para "Hasta entonces,"
+	line "no podremos volver"
+	cont "a CIUDAD PONIENTE."
 	
-	para "Can you head to"
-	line "KUME CITY and"
-	cont "pick up the new"
-	cont "FUEL LINE?"
+	para "¿Podrías ir a"
+	line "CIUDAD KUME y"
+	cont "traer el nuevo"
+	cont "TUBO COMBUSTIBLE?"
 	
-	para "Otherwise, we will"
-	line "be stranded here!"
+	para "¡Si no, quedaremos"
+	line "aquí varados!"
 	done
 		
 GoGetThePart:
-	text "Alright, kid. We"
-	line "need a new FUEL"
-	cont "LINE."
-	para "There's a guy in"
-	line "KUME CITY who'll"
-	cont "have what we need."
-	para "Bring it back here"
-	line "when you have it!"
+	text "Vale, escucha."
+	line "Necesitamos un"
+	cont "nuevo TUBO"
+	cont "COMBUSTIBLE."
+
+	para "Hay un tipo en"
+	line "CIUDAD KUME que"
+	cont "tiene lo que"
+	cont "necesitamos."
+	para "¡Tráelo aquí"
+	line "cuando lo tengas!"
 	done
 
 AmamiPortSailorBoardingSoonText:
-	text "We're departing"
-	line "soon. Please get"
-	cont "on board."
+	text "El barco va a"
+	line "zarpar. Por favor,"
+	cont "sube a bordo."
 	done
 
 AmamiPortSailorGoToWestportText:
-	text "Welcome to FAST"
-	line "SHIP S.S.AQUA."
+	text "Éste es el"
+	line "FERRY S.S. AQUA."
 
-	para "Will you be board-"
-	line "ing for WESTPORT"
-	cont "today?"
+	para "¿Vas a embarcar"
+	line "hoy hacia CIUDAD"
+	cont "PONIENTE?"
 	done
 
 UnknownText_0x74f8b:
-	text "May I see your"
-	line "S.S.TICKET?"
+	text "¿Puedo ver tu"
+	line "TICKET BARCO?"
 	done
 
 UnknownText_0x74fa7:
-	text "We hope to see you"
-	line "again!"
+	text "¡Esperamos volver"
+	line "a verte!"
 	done
 
 AmamiPortSSTicketText:
-	text "<PLAYER> flashed"
-	line "the S.S.TICKET."
-
-	para "That's it."
-	line "Thank you!"
+	text "<PLAYER> enseña"
+	line "el TICKET BARCO."
+	para "Muy bien."
+	line "¡Gracias, joven!"
 	done
 	
 AmamiSailorNoTicketText:
 	text "…"
-	para "Sorry!"
-	line "Trips to"
-	para "WESTPORT require"
-	line "you to have an"
-	cont "S.S.TICKET."
+	para "¡Lo siento!"
+	line "Para viajar a"
+	para "CIUDAD PONIENTE"
+	line "necesitas tener"
+	cont "un TICKET BARCO."
 	done
 
 UnknownText_0x750a6:
-	text "You came from"
-	line "the mainland?"
-
-	para "I hear many rare"
-	line "#MON live over"
-	cont "there."
+	text "¿Vienes del"
+	line "continente?"
+	para "He oído que allí"
+	line "viven muchos"
+	cont "#MON raros."
 	done
 
 AmamiPort_MapEvents:

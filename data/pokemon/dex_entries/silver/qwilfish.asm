@@ -1,10 +1,10 @@
-	db "BALLOON@" ; species name
-	dw 108, 90 ; height, weight
+	db "GLOBO@" ; species name
+	dw 5, 39 ; height, weight
 
-	db   "The small spikes"
-	next "covering its body"
-	next "developed from"
+	db   "Cuando su rival es"
+	next "mayor que él, bebe"
+	next "unos buenos tragos"
 
-	page "scales. They in-"
-	next "ject a toxin that"
-	next "causes fainting.@"
+	page "de agua hasta con-"
+	next "seguir igualarle"
+	next "en tamaño.@"

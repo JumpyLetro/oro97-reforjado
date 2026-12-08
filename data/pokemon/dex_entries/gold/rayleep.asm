@@ -1,10 +1,10 @@
-	db "KITE@" ; species name
-	dw 611, 4850 ; height, weight
+	db "MILANO@" ; species name
+	dw 21, 2200 ; height, weight
 
-	db   "As it majestically"
-	next "swims, it doesn't"
-	next "care if REMORAID"
+	db   "Va nadando por ahí"
+	next "tranquilamente,"
+	next "comiendo lo que le"
 
-	page "attach to it for"
-	next "scavenging its"
-	next "leftovers.@"
+	page "cae en la boca."
+	next "Tiene un cuerpo"
+	next "muy resistente.@"

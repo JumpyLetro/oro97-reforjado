@@ -10,6 +10,10 @@
 	const ROUTE112_WORKER2
 	const ROUTE112_FRUIT_TREE
 	const ROUTE112_POKE_BALL3
+GetLanguage_Route112:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 Route112_MapScripts:
 	db 3 ; scene scripts
@@ -57,7 +61,19 @@ TrainerFisherWilton1:
 .Script:
 	endifjustbattled
 	opentext
-	writetext FisherWiltonHugePoliwagText
+	callasm GetLanguage_Route112
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext FisherWiltonHugePoliwagText_ENG
+	jump .Done
+.Spanish:
+	writetext FisherWiltonHugePoliwagText_ESP
+	jump .Done
+.Japanese:
+	writetext FisherWiltonHugePoliwagText_JPN
+.Done:
 	waitbutton
 	closetext
 	end
@@ -153,170 +169,214 @@ Route112Worker2Script:
 	jumptextfaceplayer Route112Worker2Text
 
 Route112OfficerText:
-	text "A recent storm has"
-	line "damaged this GATE."
+	text "Una tormenta des-"
+	line "trozó este acceso"
+	cont "hace poco."
 
-	para "We are working on"
-	line "getting it fixed."
+	para "Estamos trabajando"
+	line "para repararlo."
 	
-	para "I kindly ask that"
-	line "please come back"
-	cont "later."
+	para "Por favor, vuelve"
+	line "más tarde."
 	done
 	
 Route112Worker1Text:
-	text "Whew!"
-	para "That storm was too"
-	line "much for this gate"
-	cont "to handle!"
+	text "¡Uf!"
+
+	para "¡Esa tormenta fue"
+	line "demasiado para"
+	cont "este acceso!"
 	done
 	
 Route112Worker2Text:
-	text "Be careful, kid!"
-	
-	para "There might be"
-	line "broken glass"
-	cont "around here."
-	
-	para "You should stay"
-	line "back until we're"
-	cont "done with repairs."
+	text "¡Cuidado, joven!"
+	para "Podría haber"
+	line "cristales rotos"
+	cont "por aquí."
+	para "No deberías seguir"
+	line "hasta que hayamos"
+	cont "reparado todo."
 	done
 
 YoungsterGordonSeenText:
-	text "I found some good"
-	line "#MON in the"
-	cont "grass!"
-
-	para "I think they'll do"
-	line "it for me!"
+	text "¡He encontrado"
+	line "#MON muy buenos"
+	cont "en la hierba!"
+	para "¡Creo que me"
+	line "servirán!"
 	done
 
 YoungsterGordonBeatenText:
-	text "Darn. I thought I"
-	line "could win."
+	text "¡Maldición! Creía"
+	line "que podía ganar."
 	done
 
 YoungsterGordonAfterText:
-	text "The grass is full"
-	line "of clingy things."
+	text "En la hierba hay"
+	line "cosas pegajosas."
 	done
 
 CamperRolandSeenText:
-	text "I'm spending my"
-	line "day camping at"
-	para "the base of this"
-	line "snowy hill."
+	text "Estoy pasando el"
+	line "día acampando en"
+	para "la base de esta"
+	line "colina nevada."
 	done
 
 CamperRolandBeatenText:
-	text "Hmmm. This is"
-	line "disappointing."
+	text "¡Mmmm!"
+	line "¡Qué decepción!"
 	done
 
 CamperRolandAfterText:
-	text "The farther up"
-	line "this route you go,"
-	para "the more snow"
-	line "there is."
+	text "Cuanto más subas"
+	line "por esta ruta,"
+
+	para "más nieve"
+	line "encontrarás."
 	done
 
 PicnickerLiz1SeenText:
-	text "Uh-huh. Yeah, and"
-	line "you know…"
-
-	para "Pardon? Battle?"
-	line "I'm on the phone."
-
-	para "Oh, all right. But"
-	line "make it fast."
+	text "Sí. Y sabes que…"
+	para "¿Luchar? ¡Estoy"
+	line "al teléfono!"
+	para "Vale. Pero que sea"
+	line "rápido."
 	done
 
 PicnickerLiz1BeatenText:
-	text "Oh! I've got to"
-	line "relieve my anger!"
+	text "¡Oh! ¡Tengo que"
+	line "aliviar mi enfado!"
 	done
 
 PicnickerLiz1AfterText:
-	text "I was having a"
-	line "nice chat too."
+	text "Yo también estaba"
+	line "charlando."
 	done
 
 FisherWilton1SeenText:
-	text "Aack! You made me"
-	line "lose a POLIWAG!"
+	text_asm
+	ld a, [wGBPrinter]
+	cp GBPRINTER_NORMAL
+	jr z, .Spanish
+	cp GBPRINTER_DARKER
+	jr z, .Spanish
+	cp GBPRINTER_DARKEST
+	jr z, .Japanese
+.English:
+	ld hl, FisherWilton1SeenText_ENG
+	ret
+.Spanish:
+	ld hl, FisherWilton1SeenText_ESP
+	ret
+.Japanese:
+	ld hl, FisherWilton1SeenText_JPN
+	ret
 
-	para "What are you going"
-	line "to do about it?"
+FisherWilton1SeenText_ENG:
+	text "¡Ay! ¡Por tu culpa"
+	line "perdí un POLIWAG!"
+
+	para "¿Y ahora qué"
+	line "piensas hacer?"
+	done
+
+FisherWilton1SeenText_ESP:
+	text "¡Ay! ¡Por tu culpa"
+	line "se ha escapado el"
+	cont "ROTACUAJO!"
+
+	para "¿Y ahora qué"
+	line "piensas hacer?"
+	done
+
+FisherWilton1SeenText_JPN:
+	text "¡Ay! ¡Por tu culpa"
+	line "perdí un NYOROMO!"
+
+	para "¿Y ahora qué"
+	line "piensas hacer?"
 	done
 
 FisherWilton1BeatenText:
-	text "Just forget about"
-	line "it."
+	text "Olvídalo."
 	done
 
-FisherWiltonHugePoliwagText:
-	text "That POLIWAG that"
-	line "got away…"
-	cont "It was huge."
+FisherWiltonHugePoliwagText_ENG:
+	text "Ese POLIWAG que"
+	line "se escapó…"
 
-	para "I swear it must've"
-	line "been 16 feet long!"
+	para "Era enorme."
+
+	para "¡Juro que mediría"
+	line "casi 5 metros!"
+	done
+
+FisherWiltonHugePoliwagText_ESP:
+	text "Ese ROTACUAJO que"
+	line "se escapó…"
+
+	para "Era enorme."
+
+	para "¡Juro que mediría"
+	line "casi 5 metros!"
+	done
+
+FisherWiltonHugePoliwagText_JPN:
+	text "Ese NYOROMO que"
+	line "se escapó…"
+
+	para "Era enorme."
+
+	para "¡Juro que mediría"
+	line "casi 5 metros!"
 	done
 
 MeetFriedaText:
-	text "FRIEDA: Yahoo!"
-	line "It's Friday!"
-
-	para "I'm FRIEDA of"
-	line "Friday!"
-
-	para "Nice to meet you!"
+	text "VICKI: ¡Yuju!"
+	line "¡Es viernes!"
+	para "Soy VICKI, por"
+	line "viernes."
+	para "¡Mucho gusto!"
 	done
 
 FriedaGivesGiftText:
-	text "Here's a POISON"
-	line "BARB for you!"
+	text "¡Toma una FLECHA"
+	line "VENENOSA!"
 	done
 
 FriedaGaveGiftText:
-	text "FRIEDA: Give it to"
-	line "a #MON that has"
-	cont "poison-type moves."
-
-	para "Oh!"
-
-	para "It's wicked!"
-
-	para "You'll be shocked"
-	line "how good it makes"
-	cont "poison moves!"
+	text "VICKI: Dásela a un"
+	line "#MON de tipo"
+	cont "veneno."
+	para "¡Oh!"
+	para "¡Es terrible!"
+	para "¡Te sorprenderá"
+	line "ver cómo mejora"
+	para "los movimientos"
+	line "de tipo veneno!"
 	done
 
 FriedaFridayText:
-	text "FRIEDA: Hiya! What"
-	line "day do you like?"
-
-	para "I love Friday. No"
-	line "doubt about it!"
-
-	para "Don't you think"
-	line "it's great too?"
+	text "VICKI: ¡Hola! ¿Qué"
+	line "día prefieres?"
+	para "A mí me gusta el"
+	line "viernes. Sin duda."
+	para "¿No crees que es"
+	line "genial?"
 	done
 
 FriedaNotFridayText:
-	text "FRIEDA: Isn't it"
-	line "Friday today?"
-
-	para "It's so boring"
-	line "when it's not!"
+	text "VICKI: ¿Hoy no es"
+	line "viernes?"
+	para "¡Me aburro cuando"
+	line "no lo es!"
 	done
 
 Route112SignText:
-	text "ROUTE 112"
-
-	para "BLUE FOREST -"
-	line "STAND CITY"
+	text "RUTA 112"
+	para "BOSQUE AZUL -"
+	line "CIUDAD ENHIESTA"
 	done
 
 

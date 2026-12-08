@@ -10,11 +10,11 @@ KumeSnoozeSpeechHouseTeacherScript:
 	jumptextfaceplayer KumeSnoozeSpeechHouseTeacherText
 	
 KumeSnoozeSpeechHouseTeacherText:
-	text "Life is so"
-	line "peaceful here on"
-	cont "the ISLANDS."
-	para "I think I'll take"
-	line "a snooze…"
+	text "La vida es tan"
+	line "tranquila aquí en"
+	cont "las ISLAS."
+	para "Creo que me echaré"
+	line "una siesta…"
 	done
 	
 	

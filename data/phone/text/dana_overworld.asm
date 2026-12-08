@@ -1,72 +1,63 @@
 DanaAskNumber1Text:
-	text "You're really good"
-	line "at #MON!"
-
-	para "Boys give me items"
-	line "after battles, but"
-
-	para "sometimes they"
-	line "give me too much."
-
-	para "Next time, I can"
-	line "share some if you"
-
-	para "want. Let me get"
-	line "your phone number."
+	text "¡Tienes habilidad"
+	line "con los #MON!"
+	para "Los chicos me dan"
+	line "objetos tras las "
+	para "batallas, pero a"
+	line "veces me dan"
+	cont "demasiados."
+	para "La próxima vez,"
+	line "puedo darte alguno"
+	para "si quieres. Dame"
+	line "tu número de"
+	cont "teléfono."
 	done
 
 DanaAskNumber2Text:
-	text "I'll share my"
-	line "gifts with you."
-
-	para "Let me get your"
-	line "phone number."
+	text "Compartiré mis"
+	line "regalos contigo."
+	para "Dame tu número de"
+	line "teléfono."
 	done
 
 DanaNumberAcceptedText:
-	text "Next time a boy"
-	line "gives me something"
-
-	para "after a battle,"
-	line "I'll share some!"
-
-	para "Does that make me"
-	line "bad?"
+	text "¡La próxima vez"
+	line "que alguien me dé"
+	para "algo tras una"
+	line "batalla, lo"
+	cont "compartiré!"
+	para "¿Está feo por mi"
+	line "parte?"
 	done
 
 DanaNumberDeclinedText:
-	text "Aww, you don't"
-	line "want anything?"
-
-	para "But it's all for"
-	line "free…"
+	text "¿Eh? ¿No quieres"
+	line "nada?"
+	para "Pero si todo es"
+	line "gratis…"
 	done
 
 DanaPhoneFullText:
-	text "But your phone's"
-	line "out of memory!"
+	text "¡Tu teléfono ya"
+	line "no tiene memoria!"
 	done
 
 DanaRematchText:
-	text "You're really"
-	line "late!"
-
-	para "I'm eager to get"
-	line "going!"
+	text "¡Llegas muy tarde!"
+	para "¡Estaba deseando"
+	line "empezar!"
 	done
 
 DanaGiftText:
-	text "Hi! Are you here"
-	line "for your gift?"
-
-	para "This should really"
-	line "make your day!"
+	text "¡Hola! ¿Has venido"
+	line "a por tu regalo?"
+	para "¡Esto te alegrará"
+	line "el día!"
 	done
 
 DanaPackFullText:
-	text "Where are you"
-	line "going to put this?"
-
-	para "I'll keep it, so"
-	line "come get it later!"
+	text "¿Dónde pensabas"
+	line "poner esto?"
+	para "Lo guardaré, así"
+	line "que vuelve luego…"
 	done

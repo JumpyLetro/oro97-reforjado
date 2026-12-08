@@ -1,10 +1,10 @@
-	db "RAT@" ; species name
-	dw 100, 80 ; height, weight
+	db "RATÓN@" ; species name
+	dw 3, 35 ; height, weight
 
-	db   "Living wherever"
-	next "there is food"
-	next "available, it"
+	db   "La impresionante"
+	next "vitalidad de este"
+	next "#MON le permite"
 
-	page "ceaselessly scav-"
-	next "enges for edibles"
-	next "the entire day.@"
+	page "vivir y reprodu-"
+	next "cirse deprisa en"
+	next "cualquier parte.@"

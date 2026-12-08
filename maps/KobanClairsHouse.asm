@@ -1,6 +1,11 @@
 	const_def 2 ; object constants
 	const KOBANCLAIRHOUSE_1_CLAIR
 
+GetLanguage_KobanClairsHouse:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 KobanClairsHouse_MapScripts:
 	db 0 ; scene scripts
 
@@ -17,7 +22,22 @@ KobanClairsHouseClairScript:
 	waitbutton
 	checkcode VAR_PARTYCOUNT
 	ifequal PARTY_LENGTH, .PartyFullClair
-	writetext ClairPlayerReceivedDratiniText
+	callasm GetLanguage_KobanClairsHouse
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext ClairPlayerReceivedDratiniText_ENG
+	jump .Continue
+.Spanish:
+	writetext ClairPlayerReceivedDratiniText_ESP
+	jump .Continue
+.Japanese:
+	writetext ClairPlayerReceivedDratiniText_JPN
+	jump .Continue
+.Continue:
 	playsound SFX_CAUGHT_MON
 	waitsfx
 	givepoke DRATINI, 15
@@ -77,113 +97,120 @@ postrematchscriptClair:
 	end
 
 ClairRematchText:
-	text "So you've met my"
-	line "cousin, LANCE."
+	text "Así que conociste"
+	line "a mi primo, LANCE."
 
-	para "And that means"
-	line "you've beaten"
-	cont "the #MON"
-	cont "LEAGUE!"
+	para "¡Eso significa"
+	line "que has vencido a"
+	cont "la LIGA"
+	cont "#MON!"
 
-	para "Both LANCE and I"
-	line "come from a long"
-	cont "line of powerful"
-	cont "DRAGON trainers."
+	para "LANCE y yo, ambos"
+	line "venimos de una"
+	cont "estirpe de grandes"
+	cont "entrenadores"
+	cont "de tipo dragón."
 
-	para "Oblige me the"
-	line "honor of showing"
-	cont "you my own skill!"
+	para "¡Concédeme el"
+	line "honor de mostrarte"
+	cont "de lo que soy"
+	cont "capaz!"
 	done
 
 ClairRematchWinText:
-	text "I lost?"
+	text "¿He perdido?"
 
-	para "Well, I cannot"
-	line "say it surprises"
-	cont "me much!"
+	para "En fin, ¡no"
+	line "puedo decir que"
+	cont "me sorprenda!"
 
-	para "You wear your"
-	line "CHAMPION's title"
-	cont "with honor!"
+	para "¡Llevas tu título"
+	line "de CAMPEÓN con"
+	cont "honor!"
 	done
 
 ClairAfterRematchText:
-	text "If it weren't"
-	line "for my duties"
-	cont "here at KOBAN"
-	cont "ISLAND, I could"
-	cont "be a GYM LEADER."
+	text "De no ser por mis"
+	line "obligaciones aquí"
+	cont "en ISLA KOBAN,"
+	cont "podría ser una"
+	cont "LÍDER de GIMNASIO."
 
-	para "Perhaps I'll"
-	line "consider it if"
-	cont "the LEAGUE ever"
-	cont "chooses to build"
-	cont "one here."
+	para "Tal vez lo"
+	line "considere si la"
+	cont "LIGA alguna vez"
+	cont "decide construir"
+	cont "uno aquí."
 
-	para "Next time you"
-	line "see LANCE, give"
-	cont "him a reckoning"
-	cont "for my sake!"
+	para "¡La próxima vez"
+	line "que veas a LANCE,"
+	cont "dale su merecido"
+	cont "de mi parte!"
 	done
 
-ClairPlayerReceivedDratiniText:
-	text "<PLAYER> received"
-	line "DRATINI!"
+ClairPlayerReceivedDratiniText_ENG:
+	text "¡<PLAYER> recibió"
+	line "a DRATINI!"
+	done
+ClairPlayerReceivedDratiniText_ESP:
+	text "¡<PLAYER> recibió"
+	line "a DRAQUÍN!"
+	done
+ClairPlayerReceivedDratiniText_JPN:
+	text "¡<PLAYER> recibió"
+	line "a MINIRYU!"
 	done
 
 ClairSymbolicDragonText:
-	text "DRAGON #MON are"
-	line "difficult to"
-	para "raise, but their"
-	line "majesty and"
-	para "strength make it"
-	line "worth it."
-	para "I trust you can"
-	line "raise that DRATINI"
-	cont "properly."
+	text "Los #MON dragón"
+	line "son difíciles de"
+	para "criar, pero su"
+	line "majestuosidad y su"
+	cont "fuerza los hace"
+	cont "dignos."
+	para "Confío en que"
+	line "criarás este"
+	cont "#MON como se"
+	cont "merece."
 	done
 
 DragonShrinePartyFullTextClair:
-	text "You have no room"
-	line "in your party for"
-	cont "this!"
+	text "¡No tienes sitio"
+	line "en tu equipo!"
 	done
 
 ClairTakeThisDratiniText:
-	text "Ah, the DRAGON"
-	line "ORB!"
-	para "I see you have"
-	line "learned of the"
-	para "power of DRAGON"
-	line "#MON!"
-	para "I would like to"
-	line "reward you with"
-	para "a special #MON"
-	line "that deserves to"
-	para "be raised by a"
-	line "worthy TRAINER!"
+	text "¡Ah, la"
+	line "DRAGOESFERA!"
+	para "¡Veo que has"
+	line "comprendido el"
+	para "poder de los"
+	line "#MON dragón!"
+	para "¡Me gustaría"
+	line "recompensarte con"
+	para "un #MON espe-"
+	line "cial que merece"
+	para "ser criado por un"
+	line "entrenador digno!"
 	done
 
 GoGetTheOrbText:
-	text "Retreive the"
-	line "DRAGON ORB from"
-	para "a TRAINER in the"
-	line "cave, and bring it"
-	cont "to me."
+	text "Recupera la"
+	line "DRAGOESFERA de un"
+	para "entrenador en la"
+	line "cueva, y tráemela."
 	done
 
 DragonsAreGreatText:
-	text "Being a DRAGON"
-	line "TRAINER requires"
-	para "more dedication"
-	line "than most types."
-	para "It is very much a"
-	line "way of life."
+	text "Ser un entrenador"
+	line "del tipo dragón"
+	para "requiere más"
+	line "dedicación que"
+	cont "otros tipos."
+	para "Es un estilo de"
+	line "vida."
 	done
 
-KobanClairsHouseClairText:
-	text "yo sup"
-	done
 
 KobanClairsHouse_MapEvents:
 	db 0, 0 ; filler

@@ -1,10 +1,10 @@
-	db "SHADOW@" ; species name
-	dw 411, 890 ; height, weight
+	db "SOMBRA@" ; species name
+	dw 15, 405 ; height, weight
 
-	db   "To steal the life"
-	next "of its target, it"
-	next "slips into the"
+	db   "De noche, se ocul-"
+	next "ta en las sombras"
+	next "y absorbe el calor"
 
-	page "prey's shadow and"
-	next "silently waits for"
-	next "an opportunity.@"
+	page "de la gente. El"
+	next "frío que transmite"
+	next "es estremecedor.@"

@@ -1,10 +1,10 @@
-	db "POISONMOTH@" ; species name
-	dw 411, 280 ; height, weight
+	db "POLILLA V.@" ; species name
+	dw 15, 125 ; height, weight
 
-	db   "When it attacks,"
-	next "it flaps its large"
-	next "wings violently to"
+	db   "Lanza unas escamas"
+	next "que paralizan a"
+	next "cualquiera."
 
-	page "scatter its poi-"
-	next "sonous powder all"
-	next "around.@"
+	page "Quien las toque,"
+	next "no podrá ni"
+	next "ponerse de pie.@"

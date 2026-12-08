@@ -1,10 +1,10 @@
-	db "POISON PIN@" ; species name
-	dw 207, 440 ; height, weight
+	db "PIN VENENO@" ; species name
+	dw 8, 200 ; height, weight
 
-	db   "When feeding its"
-	next "young, it first"
-	next "chews and tender-"
+	db   "Es dócil por natu-"
+	next "raleza. Pero,"
+	next "si le atacan,"
 
-	page "izes the food,"
-	next "then spits it out"
-	next "for the offspring.@"
+	page "se le erizan las"
+	next "púas que le rodean"
+	next "el cuerpo.@"

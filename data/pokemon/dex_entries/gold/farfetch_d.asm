@@ -1,10 +1,10 @@
-	db "WILD DUCK@" ; species name
-	dw 207, 330 ; height, weight
+	db "PATO SALV.@" ; species name
+	dw 8, 150 ; height, weight
 
-	db   "If anyone tries to"
-	next "disturb where the"
-	next "essential plant"
+	db   "Muchas son las"
+	next "personas que se"
+	next "han ocupado de"
 
-	page "sticks grow, it"
-	next "uses its own stick"
-	next "to thwart them.@"
+	page "criar a estos"
+	next "#MON para evi-"
+	next "tar su extinción.@"

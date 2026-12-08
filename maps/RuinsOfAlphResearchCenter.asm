@@ -2,6 +2,10 @@
 	const RUINSOFALPHRESEARCHCENTER_SCIENTIST1
 	const RUINSOFALPHRESEARCHCENTER_SCIENTIST2
 	const RUINSOFALPHRESEARCHCENTER_SCIENTIST3
+GetLanguage_RuinsOfAlphResearchCenter:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 RuinsOfAlphResearchCenter_MapScripts:
 	db 2 ; scene scripts
@@ -47,7 +51,23 @@ RuinsOfAlphResearchCenter_MapScripts:
 	pause 30
 	turnobject RUINSOFALPHRESEARCHCENTER_SCIENTIST3, DOWN
 	opentext
-	writetext RuinsOfAlphResearchCenterModifiedDexText
+	writetext RuinsOfAlphResearchCenterModifiedDexText_Part1
+	waitbutton
+	callasm GetLanguage_RuinsOfAlphResearchCenter
+	ifequal GBPRINTER_NORMAL, .Spanish1_53
+	ifequal GBPRINTER_DARKER, .Spanish1_53
+	ifequal GBPRINTER_DARKEST, .English1_53
+.English1_53:
+	writetext RuinsOfAlphResearchCenterModifiedDexText_Part2_ENG
+	jump .Continue1_53
+.Spanish1_53:
+	writetext RuinsOfAlphResearchCenterModifiedDexText_Part2_ESP
+.Continue1_53:
+	waitbutton
+	writetext RuinsOfAlphResearchCenterModifiedDexText_Part3
+	jump .Continue2
+
+.Continue2:
 	waitbutton
 	closetext
 	applymovement RUINSOFALPHRESEARCHCENTER_SCIENTIST3, MovementData_0x59274
@@ -56,7 +76,21 @@ RuinsOfAlphResearchCenter_MapScripts:
 	playsound SFX_ITEM
 	waitsfx
 	setflag ENGINE_UNOWN_DEX
-	writetext RuinsOfAlphResearchCenterScientist3Text
+	callasm GetLanguage_RuinsOfAlphResearchCenter
+	ifequal GBPRINTER_NORMAL, .Spanish0_52
+	ifequal GBPRINTER_DARKER, .Spanish0_52
+	ifequal GBPRINTER_DARKEST, .English0_52
+.English0_52:
+	writetext RuinsOfAlphResearchCenterScientist3Text_Part1_ENG
+	jump .Continue0_52
+.Spanish0_52:
+	writetext RuinsOfAlphResearchCenterScientist3Text_Part1_ESP
+.Continue0_52:
+	waitbutton
+	writetext RuinsOfAlphResearchCenterScientist3Text_Part2
+	jump .Continue
+
+.Continue:
 	waitbutton
 	closetext
 	applymovement RUINSOFALPHRESEARCHCENTER_SCIENTIST3, MovementData_0x59276
@@ -68,13 +102,54 @@ RuinsOfAlphResearchCenterScientist3Script:
 	opentext
 	checkcode VAR_UNOWNCOUNT
 	ifequal NUM_UNOWN, .PrinterAvailable
-	writetext RuinsOfAlphResearchCenterScientist3Text
+	callasm GetLanguage_RuinsOfAlphResearchCenter
+	ifequal GBPRINTER_NORMAL, .Spanish0_51
+	ifequal GBPRINTER_DARKER, .Spanish0_51
+	ifequal GBPRINTER_DARKEST, .English0_51
+.English0_51:
+	writetext RuinsOfAlphResearchCenterScientist3Text_Part1_ENG
+	jump .Continue0_51
+.Spanish0_51:
+	writetext RuinsOfAlphResearchCenterScientist3Text_Part1_ESP
+.Continue0_51:
+	waitbutton
+	writetext RuinsOfAlphResearchCenterScientist3Text_Part2
+	jump .Continue2
+
+.Continue2:
 	waitbutton
 	closetext
 	end
 
 .PrinterAvailable:
-	writetext RuinsOfAlphResearchCenterScientist3_PrinterAvailable
+	callasm GetLanguage_RuinsOfAlphResearchCenter
+	ifequal GBPRINTER_NORMAL, .Spanish0_50
+	ifequal GBPRINTER_DARKER, .Spanish0_50
+	ifequal GBPRINTER_DARKEST, .English0_50
+.English0_50:
+	writetext RuinsOfAlphResearchCenterScientist3_PrinterAvailable_Part1_ENG
+	jump .Continue0_50
+.Spanish0_50:
+	writetext RuinsOfAlphResearchCenterScientist3_PrinterAvailable_Part1_ESP
+.Continue0_50:
+	waitbutton
+	writetext RuinsOfAlphResearchCenterScientist3_PrinterAvailable_Part2
+	waitbutton
+	callasm GetLanguage_RuinsOfAlphResearchCenter
+	ifequal GBPRINTER_NORMAL, .Spanish2_50
+	ifequal GBPRINTER_DARKER, .Spanish2_50
+	ifequal GBPRINTER_DARKEST, .English2_50
+.English2_50:
+	writetext RuinsOfAlphResearchCenterScientist3_PrinterAvailable_Part3_ENG
+	jump .Continue2_50
+.Spanish2_50:
+	writetext RuinsOfAlphResearchCenterScientist3_PrinterAvailable_Part3_ESP
+.Continue2_50:
+	waitbutton
+	writetext RuinsOfAlphResearchCenterScientist3_PrinterAvailable_Part4
+	jump .Continue
+
+.Continue:
 	waitbutton
 	closetext
 	end
@@ -116,7 +191,21 @@ RuinsOfAlphResearchCenterScientist1Script:
 
 
 .GetDoll
-	writetext RuinsOfAlphResearchCenterScientist2Text_GetDoll
+	callasm GetLanguage_RuinsOfAlphResearchCenter
+	ifequal GBPRINTER_NORMAL, .Spanish0_49
+	ifequal GBPRINTER_DARKER, .Spanish0_49
+	ifequal GBPRINTER_DARKEST, .English0_49
+.English0_49:
+	writetext RuinsOfAlphResearchCenterScientist2Text_GetDoll_Part1_ENG
+	jump .Continue0_49
+.Spanish0_49:
+	writetext RuinsOfAlphResearchCenterScientist2Text_GetDoll_Part1_ESP
+.Continue0_49:
+	waitbutton
+	writetext RuinsOfAlphResearchCenterScientist2Text_GetDoll_Part2
+	jump .Continue2
+
+.Continue2:
 	waitbutton
 	waitsfx
 	writetext GotUnownDollText
@@ -125,7 +214,21 @@ RuinsOfAlphResearchCenterScientist1Script:
 ;	waitbutton
 	setevent EVENT_GOT_UNOWN_DOLL_FROM_SCIENTIST
 	setevent EVENT_DECO_UNOWN_DOLL
-	writetext RuinsOfAlphResearchCenterScientist2Text_GetDoll2
+	callasm GetLanguage_RuinsOfAlphResearchCenter
+	ifequal GBPRINTER_NORMAL, .Spanish0_48
+	ifequal GBPRINTER_DARKER, .Spanish0_48
+	ifequal GBPRINTER_DARKEST, .English0_48
+.English0_48:
+	writetext RuinsOfAlphResearchCenterScientist2Text_GetDoll2_Part1_ENG
+	jump .Continue0_48
+.Spanish0_48:
+	writetext RuinsOfAlphResearchCenterScientist2Text_GetDoll2_Part1_ESP
+.Continue0_48:
+	waitbutton
+	writetext RuinsOfAlphResearchCenterScientist2Text_GetDoll2_Part2
+	jump .Continue
+
+.Continue:
 	waitbutton
 	closetext
 	end
@@ -168,7 +271,21 @@ RuinsOfAlphResearchCenterComputer:
 	end
 
 .GotAllUnown:
-	writetext RuinsOfAlphResearchCenterComputerText_GotAllUnown
+	callasm GetLanguage_RuinsOfAlphResearchCenter
+	ifequal GBPRINTER_NORMAL, .Spanish0_47
+	ifequal GBPRINTER_DARKER, .Spanish0_47
+	ifequal GBPRINTER_DARKEST, .English0_47
+.English0_47:
+	writetext RuinsOfAlphResearchCenterComputerText_GotAllUnown_Part1_ENG
+	jump .Continue0_47
+.Spanish0_47:
+	writetext RuinsOfAlphResearchCenterComputerText_GotAllUnown_Part1_ESP
+.Continue0_47:
+	waitbutton
+	writetext RuinsOfAlphResearchCenterComputerText_GotAllUnown_Part2
+	jump .Continue
+
+.Continue:
 	waitbutton
 	closetext
 	end
@@ -186,7 +303,19 @@ RuinsOfAlphResearchCenterPrinter:
 	end
 
 .PrinterAvailable:
-	writetext RuinsOfAlphResearchCenterUnownPrinterText
+	callasm GetLanguage_RuinsOfAlphResearchCenter
+	ifequal GBPRINTER_NORMAL, .Spanish0_46
+	ifequal GBPRINTER_DARKER, .Spanish0_46
+	ifequal GBPRINTER_DARKEST, .English0_46
+.English0_46:
+	writetext RuinsOfAlphResearchCenterUnownPrinterText_ENG
+	jump .Continue0_46
+.Spanish0_46:
+	writetext RuinsOfAlphResearchCenterUnownPrinterText_ESP
+.Continue0_46:
+	jump .Continue
+
+.Continue:
 	waitbutton
 	special UnownPrinter
 	closetext
@@ -223,240 +352,289 @@ MovementData_0x59276:
 	step_end
 	
 RuinsOfAlphResearchCenterComputer2Text:
-	text "It's a computer"
-	line "displaying images"
-	cont "of strange glyphs."
+	text "Es un ordenador"
+	line "que muestra imáge-"
+	cont "nes de extraños"
+	cont "jeroglíficos."
 	done
 	
 RuinsOfAlphResearchCenterModifiedDexBeforeText:
-	text "Ah!"
-	line "There you are!"
-	para "Here, let me see"
-	line "your #DEX for"
-	cont "a second."
+	text "¡Ah! ¡Aquí estás!"
+	para "Muy bien, déjame"
+	line "ver tu #DEX"
+	cont "un momento."
 	done
 
-RuinsOfAlphResearchCenterModifiedDexText:
-	text "Done!"
-
-	para "I modified your"
+RuinsOfAlphResearchCenterModifiedDexText_Part1:
+	text "¡Ya está!"
+	para "He modificado tu"
 	line "#DEX."
-
-	para "I added an"
-	line "optional #DEX"
-
-	para "to store UNOWN"
-	line "data."
-
-	para "It records them in"
-	line "the sequence that"
-	cont "they were caught."
+	para "Añadí una #DEX"
+	line "opcional para"
 	done
+
+RuinsOfAlphResearchCenterModifiedDexText_Part2_ENG:
+	text "guardar los datos"
+	line "de UNOWN."
+	done
+
+RuinsOfAlphResearchCenterModifiedDexText_Part2_ESP:
+	text "guardar los datos"
+	line "de INOTO."
+	done
+
+RuinsOfAlphResearchCenterModifiedDexText_Part3:
+	text "Los registra en el"
+	line "orden en que son"
+	cont "atrapados."
+	done
+
 
 RuinsOfAlphResearchCenterDexUpgradedText:
-	text "<PLAYER>'s #DEX"
-	line "was upgraded."
+	text "Mejorada #DEX"
+	line "de <PLAYER>."
 	done
 
-RuinsOfAlphResearchCenterScientist3Text:
-	text "The UNOWN you"
-	line "catch will all be"
-	cont "recorded."
-
-	para "Check to see how"
-	line "many kinds exist."
+RuinsOfAlphResearchCenterScientist3Text_Part1_ENG:
+	text "Todos los UNOWN"
+	line "que atrapes serán"
+	cont "registrados aquí."
 	done
 
-RuinsOfAlphResearchCenterScientist3_PrinterAvailable:
-	text "You caught all the"
-	line "UNOWN variations?"
-
-	para "That's a great"
-	line "achievement!"
-
-	para "I've set up the"
-	line "printer here for"
-	cont "handling UNOWN."
-
-	para "Feel free to use"
-	line "it anytime."
+RuinsOfAlphResearchCenterScientist3Text_Part1_ESP:
+	text "Todos los INOTO"
+	line "que atrapes serán"
+	cont "registrados aquí."
 	done
+
+RuinsOfAlphResearchCenterScientist3Text_Part2:
+	text "A ver cuántos"
+	line "tipos existen."
+	done
+
+
+RuinsOfAlphResearchCenterScientist3_PrinterAvailable_Part1_ENG:
+	text "¿Atrapaste a todos"
+	line "los UNOWN?"
+	done
+
+RuinsOfAlphResearchCenterScientist3_PrinterAvailable_Part1_ESP:
+	text "¿Atrapaste a todos"
+	line "los INOTO?"
+	done
+
+RuinsOfAlphResearchCenterScientist3_PrinterAvailable_Part2:
+	text "¡Es un gran logro!"
+	done
+
+RuinsOfAlphResearchCenterScientist3_PrinterAvailable_Part3_ENG:
+	text "He ajustado la"
+	line "impresora para"
+	cont "UNOWN."
+	done
+
+RuinsOfAlphResearchCenterScientist3_PrinterAvailable_Part3_ESP:
+	text "He ajustado la"
+	line "impresora para"
+	cont "INOTO."
+	done
+
+RuinsOfAlphResearchCenterScientist3_PrinterAvailable_Part4:
+	text "Puedes usarla"
+	line "cuando quieras."
+	done
+
 
 RuinsOfAlphResearchCenterScientist1Text:
-	text "The RUINS are"
-	line "about 1500 years"
-	cont "old."
-
-	para "But it's not known"
-	line "why they were"
-	cont "built--or by whom."
+	text "Las RUINAS datan"
+	line "de hace unos"
+	cont "1500 años."
+	para "Pero ignoramos"
+	line "por qué o por"
+	para "quién fueron"
+	line "construidas."
 	done
 
 RuinsOfAlphResearchCenterScientist1Text_GotUnownDex:
-	text "I wonder how many"
-	line "kinds of #MON"
-	cont "are in the RUINS?"
+	text "¿Cuántos tipos de"
+	line "#MON habrá en"
+	cont "las RUINAS?"
 	done
 
 RuinsOfAlphResearchCenterScientist1Text_UnownAppeared:
-	text "#MON appeared"
-	line "in the RUINS?"
-
-	para "That's incredible"
-	line "news!"
-
-	para "We'll need to"
-	line "investigate this."
+	text "¿Hay #MON"
+	line "en las RUINAS?"
+	para "¡Qué noticia"
+	line "tan increíble!"
+	para "Tendremos que"
+	line "investigarlo."
 	done
 
 RuinsOfAlphResearchCenterScientist1Text_GotAllUnown:
-	text "Our investigation,"
-	line "with your help, is"
-
-	para "giving us insight"
-	line "into the RUINS."
-
-	para "The RUINS appear"
-	line "to have been built"
-
-	para "as a habitat for"
-	line "#MON."
+	text "Nuestra investiga-"
+	line "ción, con tu"
+	para "ayuda, nos está"
+	line "reportando infor-"
+	cont "mación acerca de"
+	cont "las RUINAS."
+	para "Las RUINAS parecen"
+	line "haber sido cons-"
+	cont "truidas como un"
+	cont "hábitat para"
+	cont "#MON."
 	done
 
 RuinsOfAlphResearchCenterScientist2Text:
-	text "There are odd pat-"
-	line "terns drawn on the"
-
-	para "walls of the"
-	line "RUINS."
-
-	para "They must be the"
-	line "keys for unravel-"
-	cont "ing the mystery"
-	cont "of the RUINS."
+	text "En las paredes de"
+	line "las RUINAS hay"
+	para "unos dibujos muy"
+	line "raros."
+	para "Son la clave para"
+	line "resolver el"
+	cont "misterio de las"
+	cont "RUINAS."
 	done
 
 RuinsOfAlphResearchCenterScientist2Text_UnownAppeared:
-	text "The strange #-"
-	line "MON you saw in the"
-	cont "RUINS?"
-
-	para "They appear to be"
-	line "very much like the"
-
-	para "drawings on the"
-	line "walls there."
-
-	para "Hmm…"
-
-	para "That must mean"
-	line "there are many"
-	cont "kinds of them…"
+	text "¿Los #MON"
+	line "raros que viste"
+	cont "en las RUINAS?"
+	para "Son muy parecidos"
+	line "a los dibujos de"
+	para "esas paredes de"
+	line "ahí."
+	para "¡Mmm…!"
+	para "Debe de significar"
+	line "que hay muchos"
+	cont "tipos diferentes…"
 	done
 
 RuinsOfAlphResearchCenterUnusedText1:
-; unused
-	text "We think something"
-	line "caused the cryptic"
-
-	para "patterns to appear"
-	line "in the RUINS."
-
-	para "We've focused our"
-	line "studies on that."
+	text "Pensamos que algo"
+	line "hizo aparecer en"
+	para "las RUINAS esos"
+	line "enigmáticos"
+	cont "dibujos."
+	para "Basamos nuestros"
+	line "estudios en ello."
 	done
 
 RuinsOfAlphResearchCenterUnusedText2:
-; unused
-	text "According to my"
-	line "research…"
-
-	para "Those mysterious"
-	line "patterns appeared"
-
-	para "when the #COM"
-	line "CENTER was built."
-
-	para "It must mean that"
-	line "radio waves have"
-
-	para "some sort of a"
-	line "link…"
+	text "De acuerdo con mi"
+	line "investigación…"
+	para "Esos misteriosos"
+	line "dibujos aparecie-"
+	cont "ron cuando se"
+	cont "construyó el"
+	cont "CENTRO #COM."
+	para "Debe de ser que"
+	line "las ondas de radio"
+	para "tienen algún tipo"
+	line "de relación…"
 	done
 
 RuinsOfAlphResearchCenterScientist2Text_GotAllUnown:
-	text "Why did those"
-	line "ancient patterns"
-
-	para "appear on the wall"
-	line "now?"
-
-	para "The mystery"
-	line "deepens…"
+	text "¿Por qué estos"
+	line "antiguos dibujos"
+	para "aparecen ahora en"
+	line "el muro?"
+	para "Esto es cada vez"
+	line "más misterioso…"
 	done
 
 RuinsOfAlphResearchCenterComputerText:
-	text "RUINS OF ALPH"
-
-	para "Exploration"
-	line "Year 10"
+	text "RUINAS ALFA"
+	para "10 Años"
+	line "de Exploración"
 	done
 
-RuinsOfAlphResearchCenterComputerText_GotAllUnown:
-	text "Mystery #MON"
-	line "Name: UNOWN"
-
-	para "A total of 26"
-	line "kinds found."
+RuinsOfAlphResearchCenterComputerText_GotAllUnown_Part1_ENG:
+	text "Nombre de #MON"
+	line "misterioso: UNOWN"
 	done
+
+RuinsOfAlphResearchCenterComputerText_GotAllUnown_Part1_ESP:
+	text "Nombre de #MON"
+	line "misterioso: INOTO"
+	done
+
+RuinsOfAlphResearchCenterComputerText_GotAllUnown_Part2:
+	text "Encontrados un"
+	line "total de 26 tipos."
+	done
+
 
 RuinsOfAlphResearchCenterPrinterText_DoesntWork:
-	text "This doesn't seem"
-	line "to work yet."
+	text "Parece que esto"
+	line "aún no funciona."
 	done
 
-RuinsOfAlphResearchCenterUnownPrinterText:
-	text "UNOWN may be"
-	line "printed out."
+RuinsOfAlphResearchCenterUnownPrinterText_ENG:
+	text "Se puede imprimir"
+	line "UNOWN."
 	done
+
+RuinsOfAlphResearchCenterUnownPrinterText_ESP:
+	text "Se puede imprimir"
+	line "INOTO."
+	done
+
 
 RuinsOfAlphResearchCenterProfSilktreePhotoText:
-; unused
-	text "It's a photo of"
-	line "the RESEARCH"
-
-	para "CENTER'S founder,"
-	line "PROF.SILKTREE."
+	text "Es una foto del"
+	line "fundador del"
+	para "CENTRO de INVES-"
+	line "TIGACIÓN, el"
+	cont "PROF. SILKTREE."
 	done
 
 RuinsOfAlphResearchCenterAcademicBooksText:
-	text "There are many"
-	line "academic books."
-
-	para "Ancient Ruins…"
-	line "Mysteries of the"
-	cont "Ancients…"
+	text "Hay muchos libros"
+	line "académicos."
+	para "Ruinas Antiguas…"
+	line "Los Misterios de"
+	cont "los Antiguos…"
 	done
 
 GotUnownDollText:
-	text "<PLAYER> got"
-	line "UNOWN DOLL!"
+	text "¡<PLAYER> recibió"
+	line "PLUMA IRIS!"
 	done
 	
-RuinsOfAlphResearchCenterScientist2Text_GetDoll:
-	text "Wow! You got every"
-	line "kind of UNOWN!"
-	para "Here's a small"
-	line "gift to celebrate"
-	cont "the occasion!"
+RuinsOfAlphResearchCenterScientist2Text_GetDoll_Part1_ENG:
+	text "¡Uau! ¡Tienes"
+	line "todos los tipos de"
+	cont "UNOWN!"
 	done
+
+RuinsOfAlphResearchCenterScientist2Text_GetDoll_Part1_ESP:
+	text "¡Uau! ¡Tienes"
+	line "todos los tipos de"
+	cont "INOTO!"
+	done
+
+RuinsOfAlphResearchCenterScientist2Text_GetDoll_Part2:
+	text "¡Aquí tienes un"
+	line "pequeño regalo"
+	cont "para celebrarlo!"
+	done
+
 	
-RuinsOfAlphResearchCenterScientist2Text_GetDoll2:
-	text "It's a decorative"
-	line "UNOWN DOLL."
-	para "Set it up in your"
-	line "bedroom!"
+RuinsOfAlphResearchCenterScientist2Text_GetDoll2_Part1_ENG:
+	text "Es un MUÑECO UNOWN"
+	line "de decoración."
 	done
+
+RuinsOfAlphResearchCenterScientist2Text_GetDoll2_Part1_ESP:
+	text "Es un MUÑECO INOTO"
+	line "de decoración."
+	done
+
+RuinsOfAlphResearchCenterScientist2Text_GetDoll2_Part2:
+	text "¡Colócalo en tu"
+	line "dormitorio!"
+	done
+
 
 
 RuinsOfAlphResearchCenter_MapEvents:
@@ -480,3 +658,4 @@ RuinsOfAlphResearchCenter_MapEvents:
 	object_event  7,  5, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphResearchCenterScientist1Script, -1
 	object_event  4,  2, SPRITE_SCIENTIST, SPRITEMOVEDATA_WANDER, 2, 1, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphResearchCenterScientist2Script, -1
 	object_event  2,  4, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphResearchCenterScientist3Script, EVENT_RUINS_OF_ALPH_RESEARCH_CENTER_SCIENTIST
+

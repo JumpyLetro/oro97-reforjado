@@ -1,10 +1,10 @@
-	db "TADPOLE@" ; species name
-	dw 200, 270 ; height, weight
+	db "RENACUAJO@" ; species name
+	dw 6, 124 ; height, weight
 
-	db   "The direction of"
-	next "its belly spiral"
-	next "differs by area."
+	db   "La espiral que"
+	next "tiene en la panza"
+	next "es el dibujo de"
 
-	page "The equator is"
-	next "thought to have an"
-	next "effect on this.@"
+	page "sus tripas. Es más"
+	next "nítido cuando"
+	next "acaba de comer.@"

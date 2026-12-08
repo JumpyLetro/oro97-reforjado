@@ -1,10 +1,10 @@
-	db "CONICAL@" ; species name
-	dw 401, 1380 ; height, weight
-
-	db   "After breaking off"
-	next "of its host, the"
-	next "toxins it began"
-
-	page "to release run"
-	next "through it. Giving"
-	next "its potent venom.@"
+	db "CÓNICO@" ; species name
+	dw 13, 626 ; height, weight
+	
+	db   "Aunque no tenga"
+	next "extremidades, este"
+	next "#MON es capaz"
+	
+	page "de deambular con"
+	next "su cuerpo pesado"
+	next "a base de fuerza.@"

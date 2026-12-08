@@ -1,10 +1,10 @@
-	db "BARRIER@" ; species name
-	dw 205, 430 ; height, weight
-
-	db   "Its nimble ballet"
-	next "moves compell foes"
-	next "to spin themselves"
-
-	page "out too. Spinning"
-	next "them right into a"
-	next "confused state.@"
+	db "BARRERA@" ; species name
+	dw 7, 195 ; height, weight
+	
+	db   "Tiene la habilidad"
+	next "de detener a sus"
+	next "oponentes en seco"
+	
+	page "usando su mente"
+	next "para entorpecer su"
+	next "orientación.@"

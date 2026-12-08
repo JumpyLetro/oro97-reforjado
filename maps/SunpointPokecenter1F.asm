@@ -3,6 +3,10 @@
 	const CIANWOODPOKECENTER1F_LASS
 	const CIANWOODPOKECENTER1F_GYM_GUY
 	const CIANWOODPOKECENTER1F_SUPER_NERD
+GetLanguage_SunpointPokecenter1F:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 SunpointPokecenter1F_MapScripts:
 	db 0 ; scene scripts
@@ -13,7 +17,27 @@ SunpointPokecenter1FNurseScript:
 	jumpstd pokecenternurse
 
 SunpointPokecenter1FLassScript:
-	jumptextfaceplayer SunpointPokecenter1FLassText
+	faceplayer
+	opentext
+	callasm GetLanguage_SunpointPokecenter1F
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext SunpointPokecenter1FLassText_ENG
+	jump .Continue
+.Spanish:
+	writetext SunpointPokecenter1FLassText_ESP
+	jump .Continue
+.Japanese:
+	writetext SunpointPokecenter1FLassText_ENG
+	jump .Continue
+.Continue:
+	waitbutton
+	closetext
+	end
 
 CianwoodGymGuyScript:
 	faceplayer
@@ -35,46 +59,53 @@ CianwoodGymGuyScript:
 SunpointPokecenter1FSuperNerdScript:
 	jumptextfaceplayer SunpointPokecenter1FSuperNerdText
 
-SunpointPokecenter1FLassText:
-	text "Don't you get the"
-	line "urge to show off"
-
-	para "your #MON to"
-	line "friends?"
-	para "I always brag"
-	line "about my beautiful"
+SunpointPokecenter1FLassText_ENG:
+	text "¿A veces no te dan"
+	line "ganas de enseñar"
+	cont "tus #MON a tus"
+	cont "amigos?"
+	para "Yo siempre presumo"
+	line "de mi precioso"
 	cont "BELLRUN."
+	done
+SunpointPokecenter1FLassText_ESP:
+	text "¿A veces no te dan"
+	line "ganas de enseñar"
+	cont "tus #MON a tus"
+	cont "amigos?"
+	para "Yo siempre presumo"
+	line "de mi precioso"
+	cont "GATAÑEDOR."
 	done
 
 CianwoodGymGuyText:
-	text "Did you go up to"
-	line "the DOCKS?"
-	para "Something fishy is"
-	line "going on up there."
+	text "¿Has ido al"
+	line "MUELLE?"
+	para "Se está cociendo"
+	line "algo sospechoso"
+	cont "allí."
 	done
 
 CianwoodGymGuyWinText:
-	text "Those were TEAM"
-	line "ROCKET members at"
-	cont "the docks?"
-	para "I can't believe"
-	line "they showed their"
-	cont "faces again!"
+	text "¿Esos que estaban"
+	line "en el MUELLE no"
+	para "eran miembros del"
+	line "TEAM ROCKET?"
+	para "¡No puedo creer"
+	line "que hayan vuelto"
+	cont "a dar la cara!"
 	done
 
 
 SunpointPokecenter1FSuperNerdText:
-	text "I love showing off"
-	line "the #MON that"
-
-	para "I've raised."
-	line "Don't you?"
-
-	para "I'm going to get"
-	line "into a bunch of"
-
-	para "battles, and show"
-	line "off my #MON!"
+	text "Me encanta enseñar"
+	line "los #MON que"
+	cont "he criado."
+	para "¿A ti no?"
+	para "¡Voy a participar"
+	line "en muchos combates"
+	para "para poder mostrar"
+	line "a mis #MON!"
 	done
 
 SunpointPokecenter1F_MapEvents:

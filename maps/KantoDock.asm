@@ -47,92 +47,95 @@ TrainerKDOCK3:
 	end
 
 SailorKentSeenText:
-	text "It'll be a while"
-	line "before the next"
-	cont "ship sails, so"
-	cont "let's kill some"
-	cont "time together!"
+	text "Falta bastante"
+	line "para que zarpe el"
+	cont "próximo barco,"
+	cont "¡así que matemos"
+	cont "el tiempo juntos!"
 	done
 
 SailorKentBeatenText:
-	text "I left my POTION"
-	line "on the ship!"
+	text "¡Me dejé mi POCIÓN"
+	line "en el barco!"
 	done
 
 SailorKentAfterBattleText:
-	text "It's no biggie,"
-	line "I've got plenty"
-	cont "of time to run to"
-	cont "the #MON"
-	cont "CENTER."
+	text "No pasa nada,"
+	line "tengo tiempo"
+	cont "de sobra para"
+	cont "ir al CENTRO"
+	cont "#MON."
 	done
 
 SailorErnestSeenText:
-	text "I'm the toughest"
-	line "mudder on these"
-	cont "docks!"
+	text "¡Soy el"
+	line "marinero más"
+	cont "duro de estos"
+	cont "muelles!"
 	done
 
 SailorErnestBeatenText:
-	text "Yarr! Outmuscled!"
+	text "¡Arr! ¡Me has"
+	line "vencido!"
 	done
 
 SailorErnestAfterBattleText:
-	text "You ought to get"
-	line "a job down here!"
-	
-	para "It takes toughness"
-	line "to work at the"
-	cont "docks!"
+	text "¡Deberías buscar"
+	line "trabajo por aquí!"
+
+	para "¡Hay que ser duro"
+	line "para trabajar en"
+	cont "los muelles!"
 	done
 
 SailorSvenSeenText:
-	text "I just sailed in"
-	line "from FROSTPOINT"
-	cont "TOWN, it's far"
-	cont "too hot here!"
+	text "Acabo de llegar"
+	line "desde PUEBLO"
+	cont "ESCARCHA."
+	cont "¡Hace demasiado"
+	cont "calor aquí!"
 	done
 
 SailorSvenBeatenText:
-	text "Oh I'm sweatin'!"
+	text "¡Estoy empapado!"
 	done
 
 SailorSvenAfterBattleText:
-	text "I think I need to"
-	line "find some shade,"
-	cont "some water too…"
+	text "Creo que debo"
+	line "buscar sombra"
+	cont "y también un"
+	cont "poco de agua…"
 	done
 
 KantoDockTruckMan:
 	jumptextfaceplayer KantoDockTruckManText
 	
 KantoDockTruckManText:
-	text "Kids are always"
-	line "snooping around"
-	cont "near my work"
-	cont "vehicle."
-	
-	para "They must be"
-	line "impressed with"
-	cont "the impeccable"
-	cont "condition I keep"
-	cont "it in."
-	
-	para "Look, not a spot"
-	line "of rust!"
+	text "Los niños siempre"
+	line "andan husmeando"
+	cont "cerca de mi"
+	cont "camioneta."
+
+	para "Seguro que les"
+	line "impresiona lo"
+	cont "impecable que la"
+	cont "mantengo."
+
+	para "¡Mira, ni una"
+	line "sola mota de"
+	cont "óxido!"
 	done
 
 TruckBGEvent:
 	jumptext TruckText
 	
 TruckText:
-	text "A late 80's model"
-	line "pickup, polished"
-	cont "fender to bumper."
-	
-	para "Very nice…"
-	done
+	text "Una camioneta de"
+	line "finales de los 80,"
+	cont "bien reluciente."
 
+	para "Qué maravilla…"
+	done
 
 KantoDock_MapEvents:
 	db 0, 0 ; filler

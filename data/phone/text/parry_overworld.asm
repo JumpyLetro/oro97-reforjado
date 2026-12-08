@@ -1,73 +1,64 @@
 ParryAskNumber1Text:
-	text "Sheesh, the way"
-	line "you attacked! That"
-
-	para "was something! We"
-	line "should meet again!"
-
-	para "How about giving"
-	line "me your number?"
+	text "¡Fiuu! ¡Esa manera"
+	line "de atacar es"
+	para "única! ¡Debemos"
+	line "vernos de nuevo!"
+	para "¿Qué tal si me"
+	line "das tu número de"
+	cont "teléfono?"
 	done
 
 ParryAskNumber2Text:
-	text "So you want to"
-	line "register my phone"
-
-	para "number for a re-"
-	line "match, huh?"
+	text "Así que quieres"
+	line "tener mi teléfono"
+	para "para una revancha,"
+	line "¿verdad?"
 	done
 
 ParryNumberAcceptedText:
-	text "I'll call you"
-	line "whenever I feel"
-	cont "like battling!"
+	text "¡Te llamaré cuando"
+	line "me apetezca echar"
+	cont "un combate!"
 	done
 
 ParryNumberDeclinedText:
-	text "No? That's fine."
-
-	para "A definite no is"
-	line "easy to take!"
-
-	para "I'll be right here"
-	line "when you're ready"
-	cont "for a rematch."
+	text "¿No? Pues vale."
+	para "¡No parece un no"
+	line "definitivo!"
+	para "Estaré aquí para"
+	line "cuando quieras la"
+	cont "revancha."
 	done
 
 ParryPhoneFullText:
-	text "Oh? There's no"
-	line "room to register"
-	cont "my phone number."
+	text "¡Oh! No hay sitio"
+	line "para registrar mi"
+	para "número de"
+	line "teléfono."
 	done
 
 ParryRematchText:
-	text "Hey, here comes"
-	line "the kid! Let's go!"
-
-	para "Ready for my usual"
-	line "no-brainer, all-"
-	cont "out offense?"
+	text "¡Eh, aquí llega!"
+	line "¡Adelante!"
+	para "Aquí llega mi ata-"
+	line "que sin cuartel…"
 	done
 
 ParryPackFullText:
-	text "Your PACK looks"
-	line "stuffed full!"
-
-	para "You can't have"
-	line "this now."
+	text "¡Tu MOCHILA parece"
+	line "estar llena!"
+	para "Ahora no te puedo"
+	line "dar esto."
 	done
 
 ParryRematchGiftText:
-	text "Well, you're"
-	line "special all right."
-
-	para "If only I'd begun"
-	line "#MON when I was"
-	cont "a tad younger…"
-
-	para "I want you to work"
-	line "and succeed for"
-
-	para "the both of us."
-	line "So take this, OK?"
+	text "Bien… Eres"
+	line "muy especial."
+	para "Si hubiera empeza-"
+	line "do con los #MON"
+	cont "cuando era joven…"
+	para "Quiero que te"
+	line "esfuerces por los"
+	para "dos, así que coge"
+	line "esto… ¿Vale?"
 	done

@@ -1,10 +1,10 @@
-	db "SHELLFISH@" ; species name
-	dw 108, 250 ; height, weight
+	db "ARMAZÓN@" ; species name
+	dw 5, 115 ; height, weight
 
-	db   "On rare occasions,"
-	next "some have been"
-	next "found as fossils"
+	db   "Hace 300 millones"
+	next "de años permanecía"
+	next "escondido en el"
 
-	page "which they became"
-	next "while hiding on"
-	next "the ocean floor.@"
+	page "fondo del mar."
+	next "Tenía unos ojos"
+	next "resplandecientes.@"

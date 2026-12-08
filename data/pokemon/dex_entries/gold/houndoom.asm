@@ -1,10 +1,10 @@
-	db "DARK@" ; species name
-	dw 407, 770 ; height, weight
+	db "SINIESTRO@" ; species name
+	dw 14, 350 ; height, weight
 
-	db   "If you are burned"
-	next "by the flames it"
-	next "shoots from its"
+	db   "Las acres llamas"
+	next "que lanza por la"
+	next "boca provienen de"
 
-	page "mouth, the pain"
-	next "will never go"
-	next "away.@"
+	page "las toxinas que"
+	next "arden dentro de su"
+	next "cuerpo.@"

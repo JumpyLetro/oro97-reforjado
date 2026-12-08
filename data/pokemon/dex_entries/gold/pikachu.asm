@@ -1,10 +1,10 @@
-	db "MOUSE@" ; species name
-	dw 104, 130 ; height, weight
+	db "RATÓN@" ; species name
+	dw 4, 60 ; height, weight
 
-	db   "This intelligent"
-	next "#MON roasts"
-	next "hard BERRIES with"
+	db   "Cuando se enfada,"
+	next "este #MON des-"
+	next "carga la energía"
 
-	page "electricity to"
-	next "make them tender"
-	next "enough to eat.@"
+	page "que almacena en el"
+	next "interior de los"
+	next "mofletes.@"

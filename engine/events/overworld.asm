@@ -1391,8 +1391,8 @@ RockSmashScript:
 	end
 	
 BadgeWorkaroundText:
-	text "Sorry! A new BADGE"
-	line "is required."
+	text "¡Perdón! Necesitas"
+	line "una nueva MEDALLA."
 	done
 	
 RockSmashScript2:

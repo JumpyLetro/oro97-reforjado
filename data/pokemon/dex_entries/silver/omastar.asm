@@ -1,10 +1,10 @@
-	db "SPIRAL@" ; species name
-	dw 303, 770 ; height, weight
+	db "ESPIRAL@" ; species name
+	dw 10, 350 ; height, weight
 
-	db   "Once wrapped"
-	next "around its prey,"
-	next "it never lets go."
+	db   "El tamaño de la"
+	next "concha le impedía"
+	next "llegar a ciertos"
 
-	page "It eats the prey"
-	next "by tearing at it"
-	next "with sharp fangs.@"
+	page "alimentos. Quizá"
+	next "fue el motivo de"
+	next "su extinción.@"

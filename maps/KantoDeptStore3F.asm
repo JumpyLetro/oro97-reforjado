@@ -5,6 +5,11 @@
 	const CELADONDEPTSTORE3F_GAMEBOY_KID2
 	const CELADONDEPTSTORE3F_SUPER_NERD
 
+GetLanguage_KantoDeptStore3F:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 KantoDeptStore3F_MapScripts:
 	db 0 ; scene scripts
 
@@ -32,7 +37,22 @@ KantoDeptStore3FGameboyKid1Script:
 KantoDeptStore3FGameboyKid2Script:
 	faceplayer
 	opentext
-	writetext KantoDeptStore3FGameboyKid2Text
+	callasm GetLanguage_KantoDeptStore3F
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext KantoDeptStore3FGameboyKid2Text_ENG
+	jump .Continue
+.Spanish:
+	writetext KantoDeptStore3FGameboyKid2Text_ESP
+	jump .Continue
+.Japanese:
+	writetext KantoDeptStore3FGameboyKid2Text_JPN
+	jump .Continue
+.Continue:
 	waitbutton
 	closetext
 	turnobject CELADONDEPTSTORE3F_GAMEBOY_KID2, DOWN
@@ -48,48 +68,68 @@ KantoDeptStore3FDirectory:
 	jumptext KantoDeptStore3FDirectoryText
 
 KantoDeptStore3FYoungsterText:
-	text "I can't decide"
-	line "which #MON I"
-
-	para "should use this TM"
-	line "on…"
+	text "No sé en qué"
+	line "#MON debería"
+	cont "utilizar esta MT…"
 	done
 
 KantoDeptStore3FGameboyKid1Text:
-	text "Uh-oh! I traded my"
-	line "#MON without"
-
-	para "removing the UP-"
-	line "GRADE from it."
+	text "¡Oh, oh! Cambié"
+	line "mi #MON sin"
+	cont "quitarle la"
+	cont "MEJORA."
 	done
 
-KantoDeptStore3FGameboyKid2Text:
-	text "Yeah! I'm finally"
-	line "getting a PORYGON!"
-
-	para "I'm no good at the"
-	line "slots, so I could"
-
-	para "never get enough"
-	line "coins…"
-
-	para "…Huh?"
-
-	para "The traded PORYGON"
-	line "turned into a dif-"
-	cont "ferent #MON!"
+KantoDeptStore3FGameboyKid2Text_ENG:
+	text "¡Sí! ¡Ya tengo"
+	line "un PORYGON!"
+	para "Se me dan muy mal"
+	line "las tragaperras."
+	para "¡Jamás ganaría"
+	line "bastantes fichas!"
+	para "¿Ehh…?"
+	para "¡El PORYGON que he"
+	line "cambiado se ha"
+	cont "convertido en otro"
+	cont "#MON!"
+	done
+KantoDeptStore3FGameboyKid2Text_ESP:
+	text "¡Sí! ¡Ya tengo"
+	line "un PORÍGONO!"
+	para "Se me dan muy mal"
+	line "las tragaperras."
+	para "¡Jamás ganaría"
+	line "bastantes fichas!"
+	para "¿Ehh…?"
+	para "¡El PORÍGONO que"
+	line "he cambiado se ha"
+	cont "convertido en otro"
+	cont "#MON!"
+	done
+KantoDeptStore3FGameboyKid2Text_JPN:
+	text "¡Sí! ¡Ya tengo"
+	line "un PORYGON!"
+	para "Se me dan muy mal"
+	line "las tragaperras."
+	para "¡Jamás ganaría"
+	line "bastantes fichas!"
+	para "¿Ehh…?"
+	para "¡El PORYGON que he"
+	line "cambiado se ha"
+	cont "convertido en otro"
+	cont "#MON!"
 	done
 
 KantoDeptStore3FSuperNerdText:
-	text "The TM SHOP sells"
-	line "some rare moves."
+	text "En la TIENDA DE MT"
+	line "hay movimientos"
+	cont "raros."
 	done
 
 KantoDeptStore3FDirectoryText:
-	text "3F: TM SHOP"
-
-	para "Make Your #MON"
-	line "Stronger!"
+	text "P2: TIENDA DE MT"
+	para "¡Fortalece a tus"
+	line "#MON!"
 	done
 
 KantoDeptStore3F_MapEvents:
@@ -112,3 +152,4 @@ KantoDeptStore3F_MapEvents:
 	object_event  9,  1, SPRITE_GAMEBOY_KID, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, KantoDeptStore3FGameboyKid1Script, -1
 	object_event 10,  1, SPRITE_GAMEBOY_KID, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, KantoDeptStore3FGameboyKid2Script, -1
 	object_event 13,  4, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, KantoDeptStore3FSuperNerdScript, -1
+

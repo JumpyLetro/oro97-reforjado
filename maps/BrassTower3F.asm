@@ -17,29 +17,67 @@ BrassTower3F_MapScripts:
 .DummyScene1:
 	end
 
+
+GetLanguage_BrassTower3F:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 BrassTower3FSign:
-	jumptext BrassTower3FSignText
+	callasm GetLanguage_BrassTower3F
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .English
+	ifequal GBPRINTER_DARKER, .English
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	jumptext BrassTower3FSignText_ENG
+.Japanese:
+	jumptext BrassTower3FSignText_JPN
 	
-BrassTower3FSignText:
-	text "This is a statue"
-	line "of a TENTACRUEL."
-	para "Despite its large"
-	line "and intimidating"
-	para "appearance,"
-	line "TENTACRUEL teaches"
-	para "us that all"
-	line "#MON have pure"
-	cont "hearts."
-	para "This statue is"
-	line "dedicated to a"
-	para "TENTACRUEL that"
-	line "used its tentacles"
-	para "to lift a drowning"
-	line "child out of the"
-	para "river next to this"
-	line "tower."
+BrassTower3FSignText_ENG:
+	text "Es una estatua de"
+	line "TENTACRUEL."
+	para "A pesar de su"
+	line "apariencia enorme"
+	para "e intimidante,"
+	line "TENTACRUEL nos"
+	para "enseña que todos"
+	line "los #MON"
+	cont "tienen un corazón"
+	cont "puro."
+	para "Esta estatua"
+	line "venera a un"
+	para "TENTACRUEL que usó"
+	line "sus tentáculos"
+	para "para salvar a un"
+	line "niño que se estaba"
+	para "ahogando en el río"
+	line "junto a esta"
+	cont "torre."
 	done
 
+BrassTower3FSignText_JPN:
+	text "Es una estatua de"
+	line "DOKUKURAGE."
+	para "A pesar de su"
+	line "apariencia enorme"
+	para "e intimidante,"
+	line "DOKUKURAGE nos"
+	para "enseña que todos"
+	line "los #MON"
+	cont "tienen un corazón"
+	cont "puro."
+	para "Esta estatua"
+	line "venera a un"
+	para "DOKUKURAGE que usó"
+	line "sus tentáculos"
+	para "para salvar a un"
+	line "niño que se estaba"
+	para "ahogando en el río"
+	line "junto a esta"
+	cont "torre."
+	done
 
 TrainerSageJeffrey:
 	trainer SAGE, JEFFREY, EVENT_BEAT_SAGE_JEFFREY, SageJeffreySeenText, SageJeffreyBeatenText, 0, .Script
@@ -54,22 +92,23 @@ TrainerSageJeffrey:
 
 
 SageJeffreySeenText:
-	text "What does climbing"
-	line "this tower mean to"
-	cont "you?"
+	text "¿Qué significa"
+	line "para ti subir esta"
+	cont "torre?"
 	done
 
 SageJeffreyBeatenText:
-	text "Well, then."
+	text "Ya veo."
 	done
 
 SageJeffreyAfterBattleText:
-	text "You should find"
-	line "meaning in this"
-	cont "journey."
-	para "Both here in the"
-	line "tower and whatever"
-	cont "may come after."
+	text "Debes encontrarle"
+	line "sentido a tu"
+	cont "viaje."
+	para "Tanto en esta"
+	line "torre como en lo"
+	cont "que te depare"
+	cont "después."
 	done
 	
 TrainerSagePing:
@@ -85,27 +124,28 @@ TrainerSagePing:
 
 
 SagePingSeenText:
-	text "Above the 5th"
-	line "floor is access to"
-	cont "the roof."
-	para "But even we are"
-	line "not granted to set"
-	para "foot in that"
-	line "sacred place."
+	text "El tejado se"
+	line "encuentra tras el"
+	cont "quinto piso."
+	para "Pero ni siquiera"
+	line "nosotros somos"
+	para "dignos de estar en"
+	line "ese lugar sagrado."
 	done
 
 SagePingBeatenText:
-	text "You appear to"
-	line "treat your #MON"
-	cont "well."
+	text "Pareces tratar"
+	line "muy bien a tus"
+	cont "#MON."
 	done
 
 SagePingAfterBattleText:
-	text "We hope the roof"
-	line "will one day again"
-	para "be home to the"
-	line "rainbow-winged"
-	cont "bird of legend."
+	text "Esperamos que un"
+	line "día el tejado"
+	para "vuelva a ser"
+	line "el hogar del"
+	para "ave arcoíris"
+	line "de la leyenda."
 	done
 	
 TrainerSageNeal:
@@ -121,22 +161,23 @@ TrainerSageNeal:
 
 
 SageNealSeenText:
-	text "You have done well"
-	line "to make it this"
-	cont "far."
+	text "Lo has hecho bien"
+	line "si has llegado"
+	cont "hasta aquí."
 	done
 
 SageNealBeatenText:
-	text "Please, continue."
+	text "Por favor,"
+	line "continúa."
 	done
 
 SageNealAfterBattleText:
-	text "If FALKNER asked"
-	line "you to make this"
-	para "journey, he must"
-	line "sense an important"
-	para "destiny in your"
-	line "future."
+	text "Si PEGASO te"
+	line "sugirió emprender"
+	para "este viaje, debe"
+	line "intuir un destino"
+	cont "importante en tu"
+	cont "futuro."
 	done
 
 BrassTower3F_MapEvents:

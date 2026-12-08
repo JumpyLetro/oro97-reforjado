@@ -1,10 +1,10 @@
-	db "HAPPINESS@" ; species name
-	dw 411, 1030 ; height, weight
+	db "FELICIDAD@" ; species name
+	dw 15, 468 ; height, weight
 
-	db   "Anyone who takes"
-	next "even one bite of"
-	next "BLISSEY's egg be-"
+	db   "Morder uno de los"
+	next "deliciosos huevos"
+	next "de BLISSEY, logra"
 
-	page "comes unfailingly"
-	next "caring and pleas-"
-	next "ant to everyone.@"
+	page "que todos se"
+	next "vuelvan más"
+	next "agradables.@"

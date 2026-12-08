@@ -50,84 +50,78 @@ ThiefNewBTScript:
 	
 ThiefManIntroText:
 	text "Psst…"
-	line "Hey kid…"
-	
-	para "Ya wanna know"
-	line "how to win at"
-	cont "the BATTLE TOWER?"
-	
-	para "You need items"
-	line "to put on your"
-	cont "#MON!"
-	
-	para "But held items are"
-	line "hard to come by,"
-	cont "right?"
-	
-	para "Here, I got a lil'"
-	line "somethin' to make"
-	cont "em' easier to get!"
+	line "Oye, chaval…"
+
+	para "¿Quieres saber"
+	line "cómo ganar en"
+	cont "la TORRE BATALLA?"
+
+	para "¡Necesitas objetos"
+	line "para equipar a"
+	cont "tus #MON!"
 	done
 
 ThiefManSecondText:
-	text "With THIEF, you"
-	line "can snatch the"
-	cont "held items right"
-	cont "off trainers!"
-	
-	para "I bet if you go"
-	line "and try this on"
-	cont "the GYM LEADERS"
-	cont "offering rematch"
-	cont "battles, you'll"
-	cont "find all kinds"
-	cont "of things…"
+	text "Con LADRÓN puedes"
+	line "quitarles los ob-"
+	cont "jetos equipados a"
+	cont "los entrenadores."
+
+	para "Seguro que si"
+	line "lo pruebas con"
+	cont "los LÍDERES DE"
+	cont "GIMNASIO que"
+	cont "ofrecen revancha,"
+	cont "encontrarás toda"
+	cont "clase de cosas…"
 	done
 
 
 BattleTowerOutsideYoungsterText:
-	text "Wow, the BATTLE"
-	line "TOWER is huge!"
+	text "¡Guau, la TORRE"
+	line "BATALLA es enorme!"
 
-	para "There must be many"
-	line "kinds of #MON"
-	cont "in there!"
+	para "¡Debe de haber"
+	line "muchas clases de "
+	cont "#MON dentro!"
 	done
 
 BattleTowerOutsideBuenaText:
-	text "You can use only"
-	line "three #MON."
+	text "Sólo puedes usar"
+	line "tres #MON."
 
-	para "It's so hard to"
-	line "decide which three"
+	para "Es tan difícil"
+	line "decidir qué tres"
 
-	para "should go into"
-	line "battle…"
+	para "deberían ir a la"
+	line "batalla…"
 	done
 
 BattleTowerOutsideSailorText:
-	text "Hehehe, I snuck"
-	line "out from work."
+	text "Je, je… Me escapé"
+	line "del trabajo."
 
-	para "I can't bail out"
-	line "until I've won!"
+	para "¡No puedo achicar"
+	line "agua hasta que"
+	cont "haya ganado!"
 
-	para "I have to win it"
-	line "all. That I must!"
+	para "Tengo que ganarlo"
+	line "todo. ¡Debo"
+	cont "ganarlo!"
 	done
 
 BattleTowerOutsideSignText:
-	text "BATTLE TOWER"
+	text "TORRE BATALLA"
 
-	para "Take the Ultimate"
-	line "Trainer Challenge!"
+	para "¡Acepta el desafío"
+	line "definitivo!"
 	done
 
 TatsugoPathSignText:
-	text "TATSUGO PATH"
+	text "SENDA TATSUGO"
 	
-	para "AMAMI TOWN -"
-	line "KIKAI VILLAGE"
+	para "PUEBLO AMAMI -"
+	line "VILLA KIKAI"
 	done
 
 BattleTowerOutside_MapEvents:

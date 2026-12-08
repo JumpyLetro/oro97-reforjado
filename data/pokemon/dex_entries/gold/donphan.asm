@@ -1,10 +1,10 @@
-	db "ARMOR@" ; species name
-	dw 307, 2650 ; height, weight
+	db "CORAZA@" ; species name
+	dw 11, 1200 ; height, weight
 
-	db   "It has sharp, hard"
-	next "tusks and a rugged"
-	next "hide. Its TACKLE"
+	db   "Como la piel de"
+	next "este #MON es"
+	next "demasiado dura,"
 
-	page "is strong enough"
-	next "to knock down a"
-	next "house.@"
+	page "un ataque normal"
+	next "no logrará"
+	next "ni arañarle.@"

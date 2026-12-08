@@ -36,28 +36,29 @@ WestportDeptStore3FElevatorButton:
 	jumpstd elevatorbutton
 
 WestportDeptStore3FSuperNerdText:
-	text "I, I, I'm really"
-	line "impatient!"
+	text "¡Yo, yo, yo soy"
+	line "muy impaciente!"
 
-	para "I use X SPEED in"
-	line "battle to speed up"
-	cont "my #MON."
+	para "Uso VELOCIDAD X"
+	line "en combate para"
+
+	para "acelerar a mis"
+	line "#MON."
 	done
 
 WestportDeptStore3FRockerText:
-	text "X SPECIAL is very"
-	line "useful if you have"
-	para "a #MON with"
-	line "offensive SPECIAL"
-	cont "moves."
+	text "AT. ESP. X es muy"
+	line "útil si tienes un"
+	para "#MON con movi-"
+	line "mientos ofensivos"
+	cont "ESPECIALES."
 	done
 
 WestportDeptStore3FDirectoryText:
-	text "For Victory"
-	line "Seekers"
-
-	para "3F BATTLE"
-	line "   COLLECTION"
+	text "Para los amantes"
+	line "de la victoria"
+	para "P2 ARTÍCULOS"
+	line "   DE COMBATE"
 	done
 
 WestportDeptStore3F_MapEvents:

@@ -1,10 +1,10 @@
 	db "AURORA@" ; species name
-	dw 607, 4120 ; height, weight
+	dw 20, 1870 ; height, weight
 
-	db   "This #MON races"
-	next "across the land."
-	next "It is said that"
+	db   "Este #MON"
+	next "divino recorre el"
+	next "mundo, siempre en"
 
-	page "north winds will"
-	next "somehow blow when-"
-	next "ever it appears.@"
+	page "busca de un"
+	next "embalse de agua"
+	next "pura.@"

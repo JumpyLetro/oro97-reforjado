@@ -8,7 +8,7 @@ InitClock:
 	ld a, $1
 	ldh [hInMenu], a
 
-	ld a, $0
+	ld a, FALSE
 	ld [wSpriteUpdatesEnabled], a
 	ld a, $10
 	ld [wMusicFade], a
@@ -53,15 +53,15 @@ InitClock:
 .loop
 	ld hl, Text_WhatTimeIsIt
 	call PrintText
-	hlcoord 3, 7
+	hlcoord 1, 7
 	ld b, 2
-	ld c, 15
+	ld c, 17
 	call TextBox
-	hlcoord 11, 7
+	hlcoord 10, 7
 	ld [hl], $1
-	hlcoord 11, 10
+	hlcoord 10, 10
 	ld [hl], $2
-	hlcoord 4, 9
+	hlcoord 2, 9
 	call DisplayHourOClock
 	ld c, 10
 	call DelayFrames
@@ -169,11 +169,11 @@ SetHour:
 	ld [hl], a
 
 .okay
-	hlcoord 4, 9
+	hlcoord 2, 9
 	ld a, " "
-	ld bc, 15
+	ld bc, 17
 	call ByteFill
-	hlcoord 4, 9
+	hlcoord 2, 9
 	call DisplayHourOClock
 	call WaitBGMap
 	and a
@@ -189,14 +189,24 @@ DisplayHourOClock:
 	ld c, a
 	ld e, l
 	ld d, h
-	call PrintHour
+	push bc
+	call PrintAdjustedHour
+	ld h, d
+	ld l, e
 	inc hl
 	ld de, String_oclock
 	call PlaceString
+	ld d, b
+	ld e, c
+	inc de
+	pop bc
+	call PrintTimeOfDay
+	ld b, d
+	ld c, e
 	pop hl
 	ret
 
-UnreferencedFunction907f1:
+DisplayHoursMinutesWithMinString: ; unreferenced
 	ld h, d
 	ld l, e
 	push hl
@@ -290,34 +300,35 @@ PrintTwoDigitNumberRightAlign:
 	ret
 
 Text_WokeUpOak:
-	; Zzz… Hm? Wha…? You woke me up! Will you check the clock for me?
 	text_far UnknownText_0x1bc29c
 	text_end
 
 Text_WhatTimeIsIt:
-	; What time is it?
 	text_far UnknownText_0x1bc2eb
 	text_end
 
 String_oclock:
-	db "o'clock@"
+	db "en punto@"
 
 Text_WhatHrs:
 	; What?@ @
 	text_far UnknownText_0x1bc2fd
 	text_asm
 	hlcoord 1, 16
+	ld [hl], "¿"
+	inc hl
 	call DisplayHourOClock
-	ld hl, .QuestionMark
+	;ld a, "?"
+	;ld [bc], a
+	;inc bc
+	ld hl, .OakTimeHoursQuestionMarkText
 	ret
 
-.QuestionMark:
-	; ?
+.OakTimeHoursQuestionMarkText:
 	text_far UnknownText_0x1bc305
 	text_end
 
 Text_HowManyMinutes:
-	; How many minutes?
 	text_far UnknownText_0x1bc308
 	text_end
 
@@ -328,29 +339,44 @@ Text_WhoaMins:
 	; Whoa!@ @
 	text_far UnknownText_0x1bc31b
 	text_asm
-	hlcoord 7, 14
+	hlcoord 8, 14
+	ld [hl], "¿"
+	inc hl
 	call DisplayMinutesWithMinString
+	;ld a, "?" ; FYI: Hotfix to solve question mark duplication glitch while translating the decompilated code
+	;ld [bc], a
+	;inc bc
 	ld hl, .QuestionMark
 	ret
 
 .QuestionMark:
-	; ?
 	text_far UnknownText_0x1bc323
 	text_end
 
 OakText_ResponseToSetTime:
 	text_asm
 	decoord 1, 14
+	ld a, "¡"
+	ld [de], a
+	inc de
 	ld a, [wInitHourBuffer]
 	ld c, a
-	call PrintHour
+	push bc
+	call PrintAdjustedHour
+	ld h, d
+	ld l, e
 	ld [hl], ":"
 	inc hl
 	ld de, wInitMinuteBuffer
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
 	call PrintNum
-	ld b, h
-	ld c, l
+	ld d, h
+	ld e, l
+	inc de
+	pop bc
+	call PrintTimeOfDay
+	ld b, d
+	ld c, e
 	ld a, [wInitHourBuffer]
 	cp MORN_HOUR
 	jr c, .nite
@@ -358,28 +384,25 @@ OakText_ResponseToSetTime:
 	jr c, .morn
 	cp NITE_HOUR
 	jr c, .day
-.nite:
-	ld hl, .sodark
+.nite
+	ld hl, .OakTimeSoDarkText
 	ret
-.morn:
-	ld hl, .overslept
+.morn
+	ld hl, .OakTimeOversleptText
 	ret
-.day:
-	ld hl, .yikes
+.day
+	ld hl, .OakTimeYikesText
 	ret
 
-.overslept
-	; ! I overslept!
+.OakTimeOversleptText:
 	text_far UnknownText_0x1bc326
 	text_end
 
-.yikes
-	; ! Yikes! I over- slept!
+.OakTimeYikesText:
 	text_far UnknownText_0x1bc336
 	text_end
 
-.sodark
-	; ! No wonder it's so dark!
+.OakTimeSoDarkText:
 	text_far UnknownText_0x1bc34f
 	text_end
 
@@ -410,7 +433,7 @@ SetDayOfWeek:
 	lb bc, 4, 18
 	call TextBox
 	call LoadStandardMenuHeader
-	ld hl, .WhatDayIsItText
+	ld hl, .OakTimeWhatDayIsItText
 	call PrintText
 	hlcoord 9, 3
 	ld b, 2
@@ -514,7 +537,7 @@ SetDayOfWeek:
 	ret
 
 .WeekdayStrings:
-; entries correspond to wCurDay constants (see constants/wram_constants.asm)
+; entries correspond to wCurDay constants (see constants/ram_constants.asm)
 	dw .Sunday
 	dw .Monday
 	dw .Tuesday
@@ -524,16 +547,15 @@ SetDayOfWeek:
 	dw .Saturday
 	dw .Sunday
 
-.Sunday:    db " SUNDAY@"
-.Monday:    db " MONDAY@"
-.Tuesday:   db " TUESDAY@"
-.Wednesday: db "WEDNESDAY@"
-.Thursday:  db "THURSDAY@"
-.Friday:    db " FRIDAY@"
-.Saturday:  db "SATURDAY@"
+.Sunday:    db "DOMINGO@"
+.Monday:    db "LUNES@"
+.Tuesday:   db "MARTES@"
+.Wednesday: db "MIÉRCOLES@"
+.Thursday:  db "JUEVES@"
+.Friday:    db "VIERNES@"
+.Saturday:  db "SÁBADO@"
 
-.WhatDayIsItText:
-	; What day is it?
+.OakTimeWhatDayIsItText:
 	text_far UnknownText_0x1bc369
 	text_end
 
@@ -541,11 +563,10 @@ SetDayOfWeek:
 	text_asm
 	hlcoord 1, 14
 	call .PlaceWeekdayString
-	ld hl, .IsIt
+	ld hl, .OakTimeIsItText
 	ret
 
-.IsIt:
-	; , is it?
+.OakTimeIsItText:
 	text_far UnknownText_0x1bc37a
 	text_end
 
@@ -573,7 +594,6 @@ InitialSetDSTFlag:
 	ret
 
 .DSTIsThatOK:
-	; DST, is that OK?
 	text_far Text_DSTIsThatOK
 	text_end
 
@@ -597,15 +617,14 @@ InitialClearDSTFlag:
 	ld c, a
 	decoord 1, 14
 	farcall PrintHoursMins
-	ld hl, .IsThatOK
+	ld hl, .TimeAskOkayText
 	ret
 
-.IsThatOK:
-	; , is that OK?
+.TimeAskOkayText:
 	text_far UnknownText_0x1c5ff1
 	text_end
 
-DebugDisplayTime:
+MrChrono: ; unreferenced
 	hlcoord 1, 14
 	lb bc, 3, SCREEN_WIDTH - 2
 	call ClearBox
@@ -665,7 +684,8 @@ DebugDisplayTime:
 	ret
 
 .NowOnDebug:
-	text "<PARAMITE>Now on DEBUG…"
+	text_start
+	para "Now on DEBUG…"
 	prompt
 
 .PrintTime:
@@ -683,20 +703,21 @@ DebugDisplayTime:
 	call PrintNum
 	ret
 
-PrintHour:
-	ld l, e
-	ld h, d
+PrintHour::
+	call PrintTimeOfDay
+	inc de
+	call PrintAdjustedHour
+	ret
+
+PrintTimeOfDay:
 	push bc
+	ld h, d
+	ld l, e
 	call GetTimeOfDayString
 	call PlaceString
-	ld l, c
-	ld h, b
-	inc hl
+	ld d, b
+	ld e, c
 	pop bc
-	call AdjustHourForAMorPM
-	ld [wDeciramBuffer], a
-	ld de, wDeciramBuffer
-	call PrintTwoDigitNumberRightAlign
 	ret
 
 GetTimeOfDayString:
@@ -717,9 +738,22 @@ GetTimeOfDayString:
 	ld de, .day_string
 	ret
 
-.nite_string: db "NITE@"
-.morn_string: db "MORN@"
-.day_string:  db "DAY@"
+.nite_string: db "NOCH@"
+.morn_string: db "MAÑ@"
+.day_string:  db "DÍA@"
+
+PrintAdjustedHour:
+	push bc
+	call AdjustHourForAMorPM
+	ld [wDeciramBuffer], a
+	ld h, d
+	ld l, e
+	ld de, wDeciramBuffer
+	call PrintTwoDigitNumberRightAlign
+	ld d, h
+	ld e, l
+	pop bc
+	ret
 
 AdjustHourForAMorPM:
 ; Convert the hour stored in c (0-23) to a 1-12 value

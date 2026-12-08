@@ -83,73 +83,75 @@ Route2HiddenRevive:
 
 
 FirebreatherOtisSeenText:
-	text "Ah! The weather's"
-	line "as fine as ever."
+	text "¡Ah! Hace un"
+	line "tiempo estupendo."
 	done
 
 FirebreatherOtisBeatenText:
-	text "It's sunny, but"
-	line "I'm all wet…"
+	text "Hace sol, pero"
+	line "estoy mojado…"
 	done
 
 FirebreatherOtisAfterBattleText:
-	text "When it rains,"
-	line "it's hard to get"
-	cont "ignition…"
+	text "Cuando llueve,"
+	line "es difícil"
+	cont "encenderlo…"
 	done
 
 YoungsterWarrenSeenText:
-	text "Hmmm… This tree is"
-	line "kinda interesting…"
+	text "Mmm… Este árbol es"
+	line "de lo más"
+	cont "interesante…"
 	done
 
 YoungsterWarrenBeatenText:
-	text "I knew I'd lose…"
+	text "Sabía que"
+	line "perdería…"
 	done
 
 YoungsterWarrenAfterBattleText:
-	text "You looked strong."
-
-	para "I was afraid to"
-	line "take you on…"
+	text "Parecías fuerte."
+	para "Me daba miedo"
+	line "desafiarte…"
 	done
 
 YoungsterJimmySeenText:
-	text "I can run like the"
-	line "wind!"
+	text "¡Puedo correr como"
+	line "el viento!"
 	done
 
 YoungsterJimmyBeatenText:
-	text "Blown away!"
+	text "¡He perdido!"
 	done
 
 YoungsterJimmyAfterBattleText:
-	text "I wear shorts the"
-	line "whole year round."
-
-	para "That's my fashion"
-	line "policy."
+	text "Siempre llevo"
+	line "pantalones cortos."
+	para "Ésa es mi forma"
+	line "de vestir."
 	done
 
 EngineerHarrisSeenText:
-	text "Hey!"
+	text "¡Ey!"
 	
-	para "You seen my"
-	line "wrench anywhere?"
+	para "¿Has visto mi"
+	line "llave inglesa por"
+	cont "algún lado?"
 	done
 	
 EngineerHarrisBeatenText:
-	text "I just can't find"
-	line "it…"
+	text "Es que no consigo"
+	line "encontrarla…"
 	
-	para "Wait…"
+	para "Espera…"
 	
-	para "It's in my hand!"
+	para "¡La llevo en"
+	line "la mano!"
 	done
 
 EngineerHarrisAfterBattleText:
-	text "Well, that was"
-	line "embarrassing…"
+	text "En fin, qué"
+	line "bochorno…"
 	done
 
 

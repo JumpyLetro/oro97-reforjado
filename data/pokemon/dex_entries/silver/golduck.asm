@@ -1,10 +1,10 @@
-	db "DUCK@" ; species name
-	dw 507, 1690 ; height, weight
+	db "PATO@" ; species name
+	dw 17, 766 ; height, weight
 
-	db   "It appears by"
-	next "waterways at dusk."
-	next "It may use tele-"
+	db   "Nada con elegancia"
+	next "por las tranquilas"
+	next "aguas de ríos y"
 
-	page "kinetic powers if"
-	next "its forehead glows"
-	next "mysteriously.@"
+	page "lagos, donde se"
+	next "siente como pez en"
+	next "el agua.@"

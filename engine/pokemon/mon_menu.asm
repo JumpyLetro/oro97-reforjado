@@ -387,8 +387,8 @@ GiveTakeItemMenuData:
 .Items:
 	db STATICMENU_CURSOR ; flags
 	db 2 ; # items
-	db "GIVE@"
-	db "TAKE@"
+	db "DAR@"
+	db "ENVIAR@"
 
 TookAndMadeHoldText:
 	text_far UnknownText_0x1c1b2c
@@ -556,9 +556,9 @@ MonMailAction:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 3 ; items
-	db "READ@"
-	db "TAKE@"
-	db "QUIT@"
+	db "LEER@"
+	db "QUITAR@"
+	db "SALIR@"
 
 .mailwilllosemessagetext
 ; The MAIL will lose its message. OK?
@@ -1096,7 +1096,7 @@ MoveScreenAttributes:
 	db D_UP | D_DOWN | D_LEFT | D_RIGHT | A_BUTTON | B_BUTTON
 
 String_MoveWhere:
-	db "Where?@"
+	db "¿Mover adónde?@"
 
 SetUpMoveScreenBG:
 	call ClearBGPalettes
@@ -1233,9 +1233,9 @@ PlaceMoveData:
 String_MoveType_Top:
 	db "┌─────┐@"
 String_MoveType_Bottom:
-	db "│TYPE/└@"
+	db "│TIPO/└@"
 String_MoveAtk:
-	db "ATK/@"
+	db "ATAQ/@"
 String_MoveNoPower:
 	db "---@"
 

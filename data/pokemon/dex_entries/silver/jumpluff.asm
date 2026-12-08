@@ -1,10 +1,10 @@
-	db "COTTONWEED@" ; species name
-	dw 207, 70 ; height, weight
+	db "ALGADÓN@" ; species name
+	dw 8, 30 ; height, weight
 
-	db   "Drifts on seasonal"
-	next "winds and spreads"
-	next "its cotton-like"
+	db   "Aunque sople el"
+	next "viento más fuerte,"
+	next "es capaz de con-"
 
-	page "spores all over"
-	next "the world to make"
-	next "more offspring.@"
+	page "trolar los pompo-"
+	next "nes y moverse por"
+	next "donde quiera.@"

@@ -1,10 +1,10 @@
-	db "DIVING@" ; species name
-	dw 1701, 4760 ; height, weight
+	db "BUCEO@" ; species name
+	dw 52, 2160 ; height, weight
 
-	db   "It is said that it"
-	next "quietly spends its"
-	next "time deep at the"
+	db   "Tiene la increíble"
+	next "habilidad de"
+	next "calmar tormentas."
 
-	page "bottom of the sea"
-	next "because its powers"
-	next "are too strong.@"
+	page "Se dice que LUGIA"
+	next "aparece cuando"
+	next "éstas empiezan.@"

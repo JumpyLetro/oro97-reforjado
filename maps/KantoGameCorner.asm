@@ -75,7 +75,7 @@ KantoGameCornerFisherScript:
 	end
 
 .coinname
-	db "COIN@"
+	db "FICHAS@"
 
 .NoCoinCase:
 	writetext KantoGameCornerFisherNoCoinCaseText
@@ -107,7 +107,7 @@ KantoGameCornerPoster1Script:
 	jumptext KantoGameCornerPoster1Text
 
 KantoGameCornerPoster2Script:
-	jumptext KantoGameCornerPoster2Text
+	jumptext KantoGameCornerPoster1Text
 
 KantoGameCornerLuckySlotMachineScript:
 	random 6
@@ -204,156 +204,128 @@ GameCornerN64RockerDownMovement:
 	step_end
 
 SendN64RockerOffText:
-	text "I like games, but"
-	line "I'm kind of tired"
-	para "of games of"
-	line "chance."
-	para "I'd like to play"
-	line "a good video game"
-	cont "or something."
-	para "Huh?"
-	para "There's a place"
-	line "near WESTPORT CITY"
-	para "that I should"
-	line "check out?"
-	para "Alright, I'll give"
-	line "it a go, thanks!"
+	text "Me gustan los"
+	line "juegos, pero estoy"
+	para "cansado de los"
+	line "juegos de azar."
+	para "Me gustaría jugar"
+	line "a un buen video-"
+	cont "juego o algo así."
+	para "¿Qué?"
+	para "¿Que hay un lugar"
+	line "cerca de CIUDAD"
+	para "PONIENTE al que"
+	line "debería ir?"
+	para "Vale, iré a ver."
+	line "¡Gracias!"
 	done
 
 KantoGameCornerReceptionistText:
-	text "Welcome!"
-
-	para "You may exchange"
-	line "your coins for"
-
-	para "fabulous prizes"
-	line "next door."
+	text "¡Hola!"
+	para "Al lado puedes"
+	line "cambiar tus fichas"
+	cont "por fabulosos"
+	cont "premios."
 	done
 
 KantoGameCornerPokefanMText:
-	text "The slot machines"
-	line "are all state of"
-	cont "the art."
+	text "Todas las"
+	line "tragaperras son de"
+	cont "última generación."
 	done
 
 KantoGameCornerTeacherText:
-	text "It's this machine"
-	line "I want."
-
-	para "It cleaned me out"
-	line "yesterday, so it"
-
-	para "should pay out"
-	line "today."
+	text "Quiero jugar en"
+	line "esta máquina."
+	para "Ayer me desplumó,"
+	line "así que hoy sol-"
+	cont "tará las fichas."
 	done
 
 KantoGameCornerFishingGuruText:
-	text "I think this slot"
-	line "machine will pay"
-	cont "out…"
-
-	para "The odds vary"
-	line "among machines."
+	text "Creo que esta"
+	line "máquina está"
+	cont "repleta de fichas…"
+	para "Las posibilidades"
+	line "de ganar varían"
+	cont "según la máquina."
 	done
 
 KantoGameCornerFisherText1:
-	text "Gahahaha!"
-
-	para "The coins just"
-	line "keep popping out!"
-
-	para "Hm? What, kid? You"
-	line "want to play?"
-
-	para "I'll share my luck"
-	line "with you!"
+	text "¡Muajajaja!"
+	para "¡Las fichas no"
+	line "paran de salir!"
+	para "¿Mm? ¿Qué?"
+	line "¿Quieres jugar?"
+	para "¡Compartiré mi"
+	line "suerte contigo!"
 	done
 
 KantoGameCornerFisherText2:
-	text "Gahahaha!"
-
-	para "It makes me feel"
-	line "good to do nice"
-
-	para "things for other"
-	line "people!"
+	text "¡Bien!"
+	para "¡Me gusta hacer"
+	line "favores a la"
+	cont "gente!"
 	done
 
 KantoGameCornerFisherNoCoinCaseText:
-	text "Hey, you don't"
-	line "have a COIN CASE."
-
-	para "How am I supposed"
-	line "to give you any"
-	cont "coins, kid?"
+	text "Oye, pero si no"
+	line "tienes MONEDERO."
+	para "¿Cómo piensas que"
+	line "te puedo dar las"
+	cont "fichas, joven?"
 	done
 
 KantoGameCornerFisherFullCoinCaseText:
-	text "Hey, your COIN"
-	line "CASE is full, kid."
-
-	para "You must be riding"
-	line "a winning streak"
-	cont "too."
+	text "Oye, tu MONEDERO"
+	line "está lleno, joven."
+	para "Debes de haber"
+	line "estado en racha."
 	done
 
 CeladonGymGuyText:
-	text "Are you playing"
-	line "the slots too?"
-
-	para "I'm trying to get"
-	line "enough coins for a"
-	cont "prize #MON."
-
-	para "But I don't have"
-	line "enough coins yet…"
+	text "¿Tú también juegas"
+	line "a las tragaperras?"
+	para "Quiero conseguir"
+	line "bastantes fichas"
+	para "para cambiarlas"
+	line "por un #MON."
+	para "Pero aún no tengo"
+	line "suficientes…"
 	done
 
 KantoGameCornerPokefanMText2:
-	text "Hmmm… The odds are"
-	line "surely better for"
-
-	para "PIKACHU's line,"
-	line "but… What to do?"
+	text "¡Mmm…! Seguro que"
+	line "la línea de"
+	para "PIKACHU es gana-"
+	line "dora. ¿Qué hago?"
 	done
 	
 KantoGameCornerGrampsText:
-	text "My daddy takes me"
-	line "here sometimes."
-	para "I'm not old enough"
-	line "to play, though."
+	text "Mi papi me trae"
+	line "aquí a veces."
+	para "Pero no tengo edad"
+	line "para jugar."
 	done
 
 KantoGameCornerPoster1Text:
-	text "Hey!"
-
-	para "Underneath this"
-	line "poster…"
-
-	para "There's nothing!"
+	text "¡Eh!"
+	para "Debajo de este"
+	line "póster…"
+	para "¡No hay nada!"
 	done
 
-KantoGameCornerPoster2Text:
-	text "Hey!"
-
-	para "Underneath this"
-	line "poster…"
-
-	para "There's nothing!"
-	done
 
 KantoGameCornerLighterText:
-	text "There's a lighter"
-	line "here."
+	text "Aquí hay un"
+	line "encendedor."
 	done
 
 KantoGameCornerSodaCanText:
-	text "A can of soda…"
-
-	para "Someone must be"
-	line "coming back…"
-
-	para "Huh? It's empty!"
+	text "¡Un refresco!"
+	para "Alguien se lo"
+	line "habrá dejado…"
+	para "¿Uh? ¡Está vacío!"
 	done
 
 KantoGameCorner_MapEvents:

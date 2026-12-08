@@ -25,18 +25,18 @@ TrainerMediumEthel:
 	end
 
 MediumEthelSeenText:
-	text "GAAH! COME TO ME!"
+	text "¡UAAAH! ¡VEN A MÍ!"
 	done
 
 MediumEthelBeatenText:
-	text "Hmm?! Wha?!"
+	text "¿¡Mmm!? ¿¡Qué!?"
 	done
 
 MediumEthelAfterBattleText:
-	text "Oh dearie me, it"
-	line "seems I was taken"
-	cont "control of by an"
-	cont "evil spirit!"
+	text "Ay, cielos…"
+	line "¡Parece que un"
+	cont "espíritu maligno"
+	cont "me había poseído!"
 	done
 
 
@@ -52,19 +52,20 @@ TrainerMediumMuriel:
 	end
 
 MediumMurielSeenText:
-	text "OH! OOOOOOOH!"
+	text "¡OH! ¡OOOOOOOH!"
 	done
 
 MediumMurielBeatenText:
-	text "Kyah! Freedom!"
+	text "¡Aaah! ¡Libre!"
 	done
 
 MediumMurielAfterBattleText:
-	text "Run while you can!"
-	
-	para "This place is"
-	line "beleaguered with"
-	cont "cursed souls!"
+	text "¡Huye mientras"
+	line "puedas!"
+
+	para "¡Este lugar está"
+	line "asediado por"
+	cont "almas malditas!"
 	done
 
 
@@ -80,21 +81,21 @@ TrainerMediumEsther:
 	end
 
 MediumEstherSeenText:
-	text "ABRA!"
+	text "¡ABRA!"
 	done
 
 MediumEstherBeatenText:
-	text "KADABRA!"
+	text "¡CADABRA!"
 	done
 
 MediumEstherAfterBattleText:
-	text "ALAKA…"
+	text "A… A…"
 	
-	para "ACHOO!"
+	para "¡ACHÚS!"
 	
-	para "It's too dusty"
-	line "in here to chant"
-	cont "incantations!"
+	para "¡Hay mucho polvo"
+	line "para recitar"
+	cont "encantamientos!"
 	done
 
 

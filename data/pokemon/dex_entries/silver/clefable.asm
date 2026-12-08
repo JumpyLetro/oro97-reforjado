@@ -1,10 +1,10 @@
-	db "FAIRY@" ; species name
-	dw 403, 880 ; height, weight
+	db "HADA@" ; species name
+	dw 13, 400 ; height, weight
 
-	db   "Its very sensitive"
-	next "ears lets it dis-"
-	next "tinguish distant"
+	db   "Se dice que este"
+	next "#MON hada vive"
+	next "en la montaña en"
 
-	page "sounds. As a re-"
-	next "sult, it prefers"
-	next "quiet places.@"
+	page "zonas tranquilas"
+	next "y lejanas. Odia"
+	next "que le vean.@"

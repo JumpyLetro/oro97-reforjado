@@ -1,10 +1,10 @@
-	db "PUPPY@" ; species name
-	dw 204, 420 ; height, weight
+	db "PERRITO@" ; species name
+	dw 7, 190 ; height, weight
 
-	db   "It has a brave and"
-	next "trustworthy na-"
-	next "ture. It fear-"
+	db   "Tiene marcado un"
+	next "vasto territorio."
+	next "Si detecta un olor"
 
-	page "lessly stands up"
-	next "to bigger and"
-	next "stronger foes.@"
+	page "extraño, RUGE con"
+	next "fuerza para ahu-"
+	next "yentar al enemigo.@"

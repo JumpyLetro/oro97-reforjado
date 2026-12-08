@@ -21,19 +21,19 @@ RyukyuMartCooltrainerFScript:
 	jumptextfaceplayer RyukyuMartCooltrainerFText
 
 RyukyuMartCooltrainerMText:
-	text "There's a guy in"
-	line "this town who"
-	para "wants to be a"
-	line "GYM LEADER."
-	para "Have you given"
-	line "him a challenge"
-	cont "yet?"
+	text "Hay alguien en"
+	line "esta ciudad que"
+	para "quiere ser LÍDER"
+	line "de GIMNASIO."
+	para "¿Ya has combatido"
+	line "contra él?"
 	done
 
 RyukyuMartCooltrainerFText:
-	text "This city has the"
-	line "warmest climate on"
-	cont "the ISLANDS."
+	text "Esta ciudad tiene"
+	line "el clima más"
+	cont "cálido en las"
+	cont "ISLAS."
 	done
 
 RyukyuMart_MapEvents:

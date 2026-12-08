@@ -1,10 +1,10 @@
-	db "FIVE STAR@" ; species name
-	dw 407, 780 ; height, weight
+	db "5ESTRELLAS@" ; species name
+	dw 14, 356 ; height, weight
 
-	db   "When the stars"
-	next "flicker in the"
-	next "night sky, it"
+	db   "Por la mañana,"
+	next "cuando hace calor,"
+	next "se enrosca en una"
 
-	page "flutters about,"
-	next "scattering a"
-	next "glowing powder.@"
+	page "hoja bien grande y"
+	next "va cayendo en un"
+	next "dulce sueño.@"

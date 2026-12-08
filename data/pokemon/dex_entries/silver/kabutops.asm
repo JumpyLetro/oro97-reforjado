@@ -1,10 +1,10 @@
-	db "SHELLFISH@" ; species name
-	dw 403, 890 ; height, weight
+	db "ARMAZÓN@" ; species name
+	dw 13, 405 ; height, weight
 
-	db   "With sharp claws,"
-	next "this ferocious,"
-	next "ancient #MON"
+	db   "Era capaz de nadar"
+	next "rápidamente por el"
+	next "agua al replegar"
 
-	page "rips apart prey"
-	next "and sucks their"
-	next "body fluids.@"
+	page "sus afiladas"
+	next "extremidades"
+	next "superiores.@"

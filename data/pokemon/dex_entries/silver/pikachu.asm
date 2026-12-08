@@ -1,10 +1,10 @@
-	db "MOUSE@" ; species name
-	dw 104, 130 ; height, weight
+	db "RATÓN@" ; species name
+	dw 4, 60 ; height, weight
 
-	db   "It raises its tail"
-	next "to check its sur-"
-	next "roundings. The"
+	db   "Cuando se enfada,"
+	next "este #MON des-"
+	next "carga la energía"
 
-	page "tail is sometimes"
-	next "struck by light-"
-	next "ning in this pose.@"
+	page "que almacena en el"
+	next "interior de los"
+	next "mofletes.@"

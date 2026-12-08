@@ -1,10 +1,10 @@
-	db "DRAGON@" ; species name
-	dw 104, 180 ; height, weight
+	db "DRAGÓN@" ; species name
+	dw 4, 80 ; height, weight
 
-	db   "Its big, developed"
-	next "fins move rapidly,"
-	next "allowing it to"
+	db   "Cuando están en un"
+	next "lugar seguro, se"
+	next "ponen a juguetear"
 
-	page "swim backward"
-	next "while still facing"
-	next "forward.@"
+	page "y a enroscarse"
+	next "entre ellos por"
+	next "las colas.@"

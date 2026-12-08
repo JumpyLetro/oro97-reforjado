@@ -6,6 +6,11 @@
 	const MRFUJISHOUSE_PIDGEY
 	const MRFUJI_HIMSELF
 
+GetLanguage_KantoFujiHouse:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 KantoFujiHouse_MapScripts:
 	db 0 ; scene scripts
 
@@ -20,7 +25,22 @@ MrFujisHouseLassScript:
 
 MrFujisPsyduck:
 	opentext
-	writetext MrFujisPsyduckText
+	callasm GetLanguage_KantoFujiHouse
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext MrFujisPsyduckText_ENG
+	jump .Continue
+.Spanish:
+	writetext MrFujisPsyduckText_ESP
+	jump .Continue
+.Japanese:
+	writetext MrFujisPsyduckText_JPN
+	jump .Continue
+.Continue:
 	cry PSYDUCK
 	waitbutton
 	closetext
@@ -36,7 +56,22 @@ MrFujisNidorino:
 
 MrFujisPidgey:
 	opentext
-	writetext MrFujisPidgeyText
+	callasm GetLanguage_KantoFujiHouse
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext MrFujisPidgeyText_ENG
+	jump .Continue
+.Spanish:
+	writetext MrFujisPidgeyText_ESP
+	jump .Continue
+.Japanese:
+	writetext MrFujisPidgeyText_JPN
+	jump .Continue
+.Continue:
 	cry PIDGEY
 	waitbutton
 	closetext
@@ -44,38 +79,49 @@ MrFujisPidgey:
 
 
 MrFujisHouseSuperNerdText:
-	text "This is really"
-	line "MR.FUJI's house."
+	text "Esta es la casa"
+	line "del SR. FUJI."
 
-	para "He's really kind!"
+	para "¡Es muy amable!"
 
-	para "He looks after"
-	line "abandoned and"
-	cont "orphaned #MON!"
+	para "Cuida de los"
+	line "MON abandona-"
+	cont "dos y huérfanos."
 	done
 
 MrFujisHouseLassText:
-	text "Some cold-hearted"
-	line "people stop caring"
-	cont "for their #MON."
-
-	para "Grandpa takes in"
-	line "the poor homeless"
-
-	para "#MON and takes"
-	line "care of them."
+	text "Algunas personas"
+	line "son tan crueles"
+	para "que abandonan a"
+	line "sus #MON."
+	para "El abuelo recoge a"
+	line "los #MON que"
+	para "no tienen hogar y"
+	line "los cuida."
 	done
 
-MrFujisPsyduckText:
-	text "PSYDUCK: Gu-guwa?"
+MrFujisPsyduckText_ENG:
+	text "PSYDUCK: ¿Psyay?"
+	done
+MrFujisPsyduckText_ESP:
+	text "ACUACUAC: ¿Cuacuá?"
+	done
+MrFujisPsyduckText_JPN:
+	text "KODUCK: ¿Koda?"
 	done
 
 MrFujisNidorinoText:
-	text "NIDORINO: Gyun!"
+	text "NIDORINO: ¡Nido!"
 	done
 
-MrFujisPidgeyText:
-	text "PIDGEY: Pijji!"
+MrFujisPidgeyText_ENG:
+	text "PIDGEY: ¡Pijji!"
+	done
+MrFujisPidgeyText_ESP:
+	text "PICHOMINO: ¡Pii!"
+	done
+MrFujisPidgeyText_JPN:
+	text "POPPO: ¡Poo!"
 	done
 
 MrFuji:
@@ -88,7 +134,22 @@ MrFuji:
 MrFujiAfter:
 	faceplayer
 	opentext
-	writetext MrFujiAfterText
+	callasm GetLanguage_KantoFujiHouse
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext MrFujiAfterText_ENG
+	jump .Continue
+.Spanish:
+	writetext MrFujiAfterText_ESP
+	jump .Continue
+.Japanese:
+	writetext MrFujiAfterText_JPN
+	jump .Continue
+.Continue:
 	waitbutton
 	verbosegiveitem CLEANSE_TAG
 	iffalse .NoRoom
@@ -103,83 +164,150 @@ MrFujiFinal:
 	jumptextfaceplayer FujiFinalText
 	
 MrFujiEventText:
-	text "MR.FUJI: Welcome."
-
-	para "Hmm… You appear to"
-	line "be raising your"
-
-	para "#MON in a kind"
-	line "and loving manner."
+	text "SR. FUJI: Te doy"
+	line "la bienvenida."
 	
-	para "The strongest of"
-	line "#MON trainers"
-	cont "are those that are"
-	cont "kind of heart and"
-	cont "warm of soul."
+	para "Mmm… Se nota que"
+	line "crias a tus"
+	cont "#MON con cariño"
+	cont "y amor."
 	
-	para "I have a favor"
-	line "to ask of you…"
+	para "Los entrenadores"
+	line "#MON más fuer-"
+	cont "tes son los de"
+	cont "buen corazón y"
+	cont "alma noble."
 	
-	para "There's something"
-	line "going on inside"
-	cont "#MON TOWER."
+	para "Quiero pedirte"
+	line "un favor…"
 	
-	para "I can trust you"
-	line "to investigate."
+	para "Ocurre algo"
+	line "inquietante en la"
+	cont "TORRE #MON."
 	
-	para "Come see me when"
-	line "it's resolved."
+	para "Confío en que"
+	line "lo investigues."
+	
+	para "Ven a verme cuando"
+	line "todo se resuelva."
 	done
 	
-MrFujiAfterText:
-	text "Ah! So the source"
-	line "of the haunting"
-	cont "was an ornery"
-	cont "GENGAR?"
+MrFujiAfterText_ENG:
+	text "¡Ah! ¿Así que la"
+	line "causa de las apa-"
+	cont "riciones era un"
+	cont "GENGAR irascible?"
 	
-	para "It may not seem"
-	line "so, but that is"
-	cont "a relief to hear."
+	para "Puede que no lo"
+	line "parezca, pero es"
+	cont "un alivio saberlo."
 	
-	para "Last time #MON"
-	line "TOWER saw such a"
-	cont "disturbance was"
-	cont "when it was"
-	cont "attacked by TEAM"
-	cont "ROCKET."
+	para "La última vez que"
+	line "la TORRE #MON"
+	cont "sufrió algo así"
+	cont "fue cuando el"
+	cont "TEAM ROCKET la"
+	cont "atacó."
 	
-	para "The damage they"
-	line "caused was"
-	cont "irreparable…"
+	para "Los daños que"
+	line "causaron fueron"
+	cont "irreparables…"
 	
-	para "So, I'm glad to"
-	line "hear it was just"
-	cont "the misgivings"
-	cont "of a GHOST"
-	cont "#MON and not"
-	cont "anything more."
+	para "Me alegra saber"
+	line "que solo eran las"
+	cont "inquietudes de un"
+	cont "#MON FANTASMA"
+	cont "y no algo peor."
+	cont "nada peor."
 	
-	para "As promised, a"
-	line "token of my"
-	cont "thanks."
+	para "Como prometí,"
+	line "acepta este "
+	cont "detalle."
+	done
+
+
+MrFujiAfterText_ESP:
+	text "¡Ah! ¿Así que la"
+	line "causa de las apa-"
+	cont "riciones era un"
+	cont "ECTOFASMA furioso?"
+	
+	para "Puede que no lo"
+	line "parezca, pero es"
+	cont "un alivio saberlo."
+	
+	para "La última vez que"
+	line "la TORRE #MON"
+	cont "sufrió algo así"
+	cont "fue cuando el"
+	cont "TEAM ROCKET la"
+	cont "atacó."
+	
+	para "Los daños que"
+	line "causaron fueron"
+	cont "irreparables…"
+	
+	para "Me alegra saber"
+	line "que solo eran las"
+	cont "inquietudes de un"
+	cont "#MON FANTASMA"
+	cont "y no algo peor."
+	cont "nada peor."
+	
+	para "Como prometí,"
+	line "acepta este "
+	cont "detalle."
+	done
+
+
+MrFujiAfterText_JPN:
+	text "¡Ah! ¿Así que la"
+	line "causa de las apa-"
+	cont "riciones era un"
+	cont "GANGAR irascible?"
+	
+	para "Puede que no lo"
+	line "parezca, pero es"
+	cont "un alivio saberlo."
+	
+	para "La última vez que"
+	line "la TORRE #MON"
+	cont "sufrió algo así"
+	cont "fue cuando el"
+	cont "TEAM ROCKET la"
+	cont "atacó."
+	
+	para "Los daños que"
+	line "causaron fueron"
+	cont "irreparables…"
+	
+	para "Me alegra saber"
+	line "que solo eran las"
+	cont "inquietudes de un"
+	cont "#MON FANTASMA"
+	cont "y no algo peor."
+	cont "nada peor."
+	
+	para "Como prometí,"
+	line "acepta este "
+	cont "detalle."
 	done
 
 FujiCleanseTagText:
-	text "This is a CLEANSE"
-	line "TAG, it will"
-	cont "keep away wild"
-	cont "#MON when"
-	cont "held by one of"
-	cont "yours."
+	text "Es un AMULETO,"
+	line "mantendrá alejados"
+	cont "a los #MON sal-"
+	cont "vajes si lo lleva"
+	cont "uno de los tuyos."
 	done
 
 FujiFinalText:
-	text "MR.FUJI: Please"
-	line "continue treating"
-	cont "your #MON"
-	cont "with kindness."
+	text "SR. FUJI: Te ruego"
+	line "que sigas tratando"
+	cont "a tus #MON"
+	cont "con amabilidad."
 	
-	para "Always…"
+	para "Siempre…"
 	done
 
 KantoFujiHouse_MapEvents:
@@ -200,4 +328,3 @@ KantoFujiHouse_MapEvents:
 	object_event  5,  5, SPRITE_GROWLITHE, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, MrFujisNidorino, -1
 	object_event  1,  3, SPRITE_MOLTRES, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, MrFujisPidgey, -1
 	object_event  4,  2, SPRITE_GRAMPS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, MrFuji, -1
-	

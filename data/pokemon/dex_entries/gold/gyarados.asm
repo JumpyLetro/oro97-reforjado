@@ -1,10 +1,10 @@
-	db "ATROCIOUS@" ; species name
-	dw 2104, 5180 ; height, weight
+	db "ATROCIDAD@" ; species name
+	dw 65, 2350 ; height, weight
 
-	db   "They say that"
-	next "during past wars,"
-	next "GYARADOS would"
+	db   "Huele las batallas"
+	next "a leguas. Allá"
+	next "donde haya una,"
 
-	page "appear and leave"
-	next "blazing ruins in"
-	next "its wake.@"
+	page "irá arrasándolo"
+	next "todo con su fuego"
+	next "devastador.@"

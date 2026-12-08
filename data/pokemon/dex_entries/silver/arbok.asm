@@ -1,10 +1,10 @@
 	db "COBRA@" ; species name
-	dw 1106, 1430 ; height, weight
+	dw 35, 650 ; height, weight
 
-	db   "With a very venge-"
-	next "ful nature, it"
-	next "won't give up the"
+	db   "Para intimidar a"
+	next "sus enemigos,"
+	next "hincha el pecho y"
 
-	page "chase, no matter"
-	next "how far, once it"
-	next "targets its prey.@"
+	page "echa aire por la"
+	next "boca emitiendo"
+	next "sonidos.@"

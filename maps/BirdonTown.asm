@@ -13,15 +13,30 @@ BirdonTown_MapScripts:
 	setflag ENGINE_FLYPOINT_BIRDON
 	return
 
+GetLanguage_BirdonTown:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 BirdonTownGrampsScript:
 	jumptextfaceplayer BirdonTownGrampsTextBefore
 
 BirdonTownTeacherScript:
-	jumptextfaceplayer BirdonTownTeacherText
+	callasm GetLanguage_BirdonTown
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	jumptextfaceplayer BirdonTownTeacherText_ENG
+.Spanish:
+	jumptextfaceplayer BirdonTownTeacherText_ESP
+.Japanese:
+	jumptextfaceplayer BirdonTownTeacherText_JPN
 
 BirdonTownYoungsterScript:
 	jumptextfaceplayer BirdonTownYoungsterText
-
 
 BirdonTownSign:
 	jumptext BirdonTownSignText
@@ -31,7 +46,18 @@ BirdonGymSign:
 	jumptext BirdonGymSignText
 
 SlowpokeWellSign:
-	jumptext SlowpokeWellSignText
+	callasm GetLanguage_BirdonTown
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	jumptext SlowpokeWellSignText_ENG
+.Spanish:
+	jumptext SlowpokeWellSignText_ESP
+.Japanese:
+	jumptext SlowpokeWellSignText_JPN
 
 
 BirdonTownIlextForestSign:
@@ -51,90 +77,113 @@ BirdonTownHiddenFullHeal:
 
 
 BirdonTownGrampsTextBefore:
-	text "MORTY, the GYM"
-	line "LEADER here, is a"
-	cont "mysterious man."
-	para "Not much is known"
-	line "about him."
-	para "However, it is"
-	line "known that he"
-	para "studies NIHON's"
-	line "myths and legends."
-	para "He is also, of"
-	line "course, an"
-	cont "excellent trainer."
+	text "Nuestro LÍDER de"
+	line "GIMNASIO, ORFEO,"
+	para "es un hombre"
+	line "envuelto en"
+	cont "misterio."
+	para "No se sabe mucho"
+	line "sobre él."
+	para "Aunque estamos al"
+	line "tanto de que"
+	para "estudia los mitos"
+	line "y leyendas de"
+	cont "NIHON."
+	para "Y, por supuesto,"
+	line "es un excelente"
+	cont "entrenador."
 	done
 
-BirdonTownTeacherText:
-	text "We get very little"
-	line "rain here."
-	para "The SLOWPOKE WELL"
-	line "is an important"
-	para "part of our"
-	line "ecosystem."
+
+BirdonTownTeacherText_ENG:
+	text "Apenas llueve"
+	line "aquí."
+	para "El POZO SLOWPOKE"
+	line "es una parte esen-"
+	cont "cial de nuestro"
+	cont "ecosistema."
+	done
+
+BirdonTownTeacherText_ESP:
+	text "Apenas llueve"
+	line "aquí."
+	para "El POZO FLEMOSTRUO"
+	line "es una parte esen-"
+	cont "cial de nuestro"
+	cont "ecosistema."
+	done
+
+BirdonTownTeacherText_JPN:
+	text "Apenas llueve"
+	line "aquí."
+	para "El POZO YADON"
+	line "es una parte esen-"
+	cont "cial de nuestro"
+	cont "ecosistema."
 	done
 
 BirdonTownYoungsterText:
-	text "EAST of here, a"
-	line "far ways down the"
-	para "road, is the JADE"
-	line "FOREST."
-
-	para "Past that is"
-	line "ALLOY CITY."
-	
-	para "The journey there"
-	line "is long."
-	
-	para "Rest here if you"
-	line "plan on making"
-	cont "your way there."
-	done
-
-BirdonTownSlowpokeText1:
-	text "SLOWPOKE: …"
-
-	para "<……> <……> <……>"
-	done
-
-BirdonTownSlowpokeText2:
-	text "<……> <……>Yawn?"
+	text "Lejos de aquí,"
+	line "hacia el este, se"
+	cont "llega al BOSQUE"
+	cont "JADE."
+	para "Y al cruzarlo, se"
+	line "llega a CIUDAD"
+	cont "ALEAR."
+	para "Es un viaje largo."
+	para "Descansa aquí si"
+	line "piensas ir hacia"
+	cont "allí."
 	done
 
 
 BirdonTownSignText:
-	text "BIRDON TOWN"
-	para "Desolate in plant"
-	line "growth, but not"
-	cont "in friendship."
+	text "PUEBLO ERIAL"
+	para "De suelo árido,"
+	line "pero amistad"
+	cont "fértil"
 	done
 
 
 BirdonGymSignText:
-	text "BIRDON TOWN"
-	line "#MON GYM"
-	cont "LEADER: BUGSY"
+	text "LÍDER DEL GIMNASIO"
+	line "#MON DE PUEBLO"
+	cont "ERIAL: ORFEO"
 
-	para "The Walking"
-	line "Bug #MON"
-	cont "Encyclopedia"
+	para "El místico adivino"
+	line "del futuro"
 	done
 
-SlowpokeWellSignText:
-	text "SLOWPOKE WELL"
+SlowpokeWellSignText_ENG:
+	text "POZO SLOWPOKE"
 
-	para "An oasis for"
-	line "SLOWPOKE in an"
-	para "otherwise arid"
-	line "environment."
+	para "El oasis de los"
+	line "SLOWPOKE en"
+	para "medio de un"
+	line "páramo."
 	done
 
+SlowpokeWellSignText_ESP:
+	text "POZO FLEMOSTRUO"
+
+	para "El oasis de los"
+	line "FLEMOSTRUOS en"
+	para "medio de un"
+	line "páramo."
+	done
+
+SlowpokeWellSignText_JPN:
+	text "POZO YADON"
+
+	para "El oasis de los"
+	line "YADON en"
+	para "medio de un"
+	line "páramo."
+	done
 
 BirdonTownIlexForestSignText:
-	text "ILEX FOREST"
-
-	para "Enter through the"
-	line "gate."
+	text "Acceso hacia el"
+	line "BOSQUE JADE"
 	done
 
 BirdonTown_MapEvents:

@@ -18,12 +18,32 @@ BirdonEldersHouse_MapScripts:
 .gone
 	disappear BIRDON_ELDER
 	return
+
+GetLanguage_BirdonElders:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 	
 
 BirdonElderScript:
 	faceplayer
 	opentext
-	writetext ElderStandardText
+	callasm GetLanguage_BirdonElders
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext ElderStandardText_ENG
+	jump .Done
+.Spanish:
+	writetext ElderStandardText_ESP
+	jump .Done
+.Japanese:
+	writetext ElderStandardText_JPN
+.Done:
 	waitbutton
 	closetext
 	end
@@ -31,10 +51,22 @@ BirdonElderScript:
 BirdonEldersHouseBookshelf:
 	jumpstd picturebookshelf
 	
-ElderStandardText:
-	text "The SLOWPOKE of"
-	line "the WELL deserve"
-	cont "to be protected."
+ElderStandardText_ENG:
+	text "Los SLOWPOKE del"
+	line "POZO merecen ser"
+	cont "protegidos."
+	done
+
+ElderStandardText_ESP:
+	text "Los FLEMOSTRUOS"
+	line "del POZO merecen"
+	cont "ser protegidos."
+	done
+
+ElderStandardText_JPN:
+	text "Los YADON del"
+	line "POZO merecen ser"
+	cont "protegidos."
 	done
 
 

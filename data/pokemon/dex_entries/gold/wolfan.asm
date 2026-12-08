@@ -1,10 +1,10 @@
-	db "HUNTER@" ; species name
-	dw 203, 750 ; height, weight
-
-	db   "It doesn't have"
-	next "its own fur, its"
-	next "cloak is made of"
-
-	page "the stitched hide"
-	next "of other #MON"
-	next "that it hunts.@"
+	db "MON. HIELO@" ; species name
+	dw 7, 340 ; height, weight
+	
+	db   "El pelaje que"
+	next "cubre su cuerpo"
+	next "es una capa"
+	
+	page "exterior que no"
+	next "deja ver su"
+	next "verdadera forma.@"

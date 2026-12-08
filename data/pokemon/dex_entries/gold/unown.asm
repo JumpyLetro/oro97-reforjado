@@ -1,10 +1,10 @@
-	db "SYMBOL@" ; species name
-	dw 108, 110 ; height, weight
+	db "SÍMBOLO@" ; species name
+	dw 5, 50 ; height, weight
 
-	db   "Their shapes look"
-	next "like hieroglyphs"
-	next "on ancient tab-"
+	db   "Se dice que, como"
+	next "hay muchos tipos"
+	next "de UNOWN, deben de"
 
-	page "lets. It is said"
-	next "that the two are"
-	next "somehow related.@"
+	page "tener numerosas"
+	next "y variadas"
+	next "habilidades.@"

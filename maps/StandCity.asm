@@ -15,6 +15,10 @@
 	const FUCHSIACITY_IMPOSTER
 	const FUCHSIACITY_HQBLOCKROCKET
 	const FUCHSIACITY_NATIONALBLOCKROCKET
+GetLanguage_StandCity:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 StandCity_MapScripts:
 	db 2 ; scene scripts
@@ -282,20 +286,89 @@ SafariZoneOfficeSign:
 WardensHomeSign:
 	jumptext WardensHomeSignText
 
-SafariZoneClosedSign:
-	jumptext SafariZoneClosedSignText
-
 SafariZoneClefairySign:
-	jumptext SafariZoneClefairySignText
+	opentext
+	callasm GetLanguage_StandCity
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext SafariZoneClefairySignText_ENG
+	jump .Continued
+.Spanish:
+	writetext SafariZoneClefairySignText_ESP
+	jump .Continued
+.Japanese:
+	writetext SafariZoneClefairySignText_JPN
+.Continued:
+	waitbutton
+	writetext SafariZoneClefairySignText_End
+	waitbutton
+	closetext
+	end
 	
 SafariZoneAmpharosSign:
-	jumptext SafariZoneAmpharosSignText
+	opentext
+	callasm GetLanguage_StandCity
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext SafariZoneAmpharosSignText_ENG
+	jump .Continued
+.Spanish:
+	writetext SafariZoneAmpharosSignText_ESP
+	jump .Continued
+.Japanese:
+	writetext SafariZoneAmpharosSignText_JPN
+.Continued:
+	waitbutton
+	writetext SafariZoneAmpharosSignText_End
+	waitbutton
+	closetext
+	end
 	
 SafariZoneSkarmorySign:
-	jumptext SafariZoneSkarmorySignText
+	opentext
+	callasm GetLanguage_StandCity
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext SafariZoneSkarmorySignText_ENG
+	jump .Continued
+.Spanish:
+	writetext SafariZoneSkarmorySignText_ESP
+	jump .Continued
+.Japanese:
+	writetext SafariZoneSkarmorySignText_JPN
+.Continued:
+	waitbutton
+	writetext SafariZoneSkarmorySignText_End
+	waitbutton
+	closetext
+	end
 	
 SafariZoneGolduckSign:
-	jumptext SafariZoneGolduckSignText
+	opentext
+	callasm GetLanguage_StandCity
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext SafariZoneGolduckSignText_ENG
+	jump .Continued
+.Spanish:
+	writetext SafariZoneGolduckSignText_ESP
+	jump .Continued
+.Japanese:
+	writetext SafariZoneGolduckSignText_ENG
+.Continued:
+	waitbutton
+	writetext SafariZoneGolduckSignText_End
+	waitbutton
+	closetext
+	end
 
 NoLitteringSign:
 	jumptext NoLitteringSignText
@@ -395,360 +468,451 @@ OkenaWalksAway:
 	step_end
 	
 StandCityNationalBlockRocketAfterBaseText:
-	text "I always feel left"
-	line "out…"
-	para "No one tells me"
-	line "what's going on"
-	cont "over here…"
+	text "Siempre me siento"
+	line "fuera de lugar…"
+	para "Nadie me dice lo"
+	line "que está pasando"
+	cont "aquí…"
 	done
 	
 BlockRocket4AfterBaseText:
-	text "Everyone else is"
-	line "gone?"
-	para "You didn't have"
-	line "anything to do"
-	para "with this, did"
-	line "you?"
+	text "¿Se ha ido todo el"
+	line "mundo?"
+	para "Tú no habrás"
+	line "tenido nada que"
+	cont "ver, ¿no?"
 	done
 
 BlockRocket3AfterBaseText:
-	text "Rumor is that the"
-	line "gang is over in"
-	cont "WESTPORT CITY."
-	para "What does that"
-	line "mean, though?"
-	para "What happened to"
-	line "our base?"
+	text "Dicen que han"
+	line "acabado con nues-"
+	cont "tra banda en"
+	cont "CIUDAD PONIENTE."
+	para "¿Pero eso qué"
+	line "significa?"
+	para "¿Qué ha pasado con"
+	line "nuestra base?"
 	done
 	
 BlockRocket2AfterBaseText:
-	text "Is that right?"
-	para "I'm hearing the"
-	line "base is empty."
-	para "Why are we still"
-	line "here, then?"
+	text "¿Es verdad?"
+	para "He oído que la"
+	line "base está vacía."
+	para "¿Entonces por qué"
+	line "seguimos aquí?"
 	done
 	
 BlockRocket1AfterBaseText:
-	text "Is the base empty?"
-	para "Where did everyone"
-	line "go?"
+	text "¿La base está"
+	line "vacía?"
+	para "¿Dónde han ido"
+	line "todos?"
 	done
 	
 StandCityHQBlockRocketText:
-	text "All of us hate"
-	line "guarding the"
-	para "entrance to this"
-	line "building."
-	para "My shift is almost"
-	line "over, though."
-	para "I hope my"
-	line "replacement"
-	para "actually shows up"
-	line "this time…"
+	text "A ninguno nos"
+	line "gusta proteger la"
+	cont "entrada de este"
+	cont "edificio."
+	para "Yo casi he acabado"
+	line "ya mi turno."
+	para "Espero que mi"
+	line "relevo se presente"
+	cont "esta vez…"
 	done
 	
 StandCityNationalBlockRocketText:
-	text "No one needs to"
-	line "enter the NATIONAL"
-	cont "PARK right now!"
-	para "Not while #MON"
-	line "are getting sick."
-	para "I care about their"
-	line "health, see?"
+	text "¡Nadie tiene por"
+	line "qué entrar al"
+	cont "PARQUE NACIONAL"
+	cont "ahora!"
+	para "No mientras los"
+	line "#MON estén"
+	cont "enfermos."
+	para "¿Ves? Me importa"
+	line "su salud."
 	done
 	
 BlockRocket1BeforeText:
-	text "Oh boy!"
-	para "I can't believe"
-	line "how well this plan"
-	cont "is going!"
+	text "¡Qué bien!"
+	para "¡No me creo lo"
+	line "bien que nos ha"
+	cont "salido este plan!"
 	done
 	
 BlockRocket1AfterText:
-	text "Hey, kid!"
-	para "Wasn't that a"
-	line "great speech by"
-	para "the real, actual"
-	line "PROF.OAK?"
+	text "¡Eh, tú!"
+	para "¿No te parece que"
+	line "el verdadero y"
+	para "único PROF. OAK ha"
+	line "dado un gran"
+	cont "discurso?"
 	done
 	
 BlockRocket3BeforeText:
-	text "There's nothing"
-	line "south of here!"
-	para "You should just"
-	line "stay in town!"
+	text "¡No hay nada al"
+	line "sur de aquí!"
+	para "¡Deberías quedarte"
+	line "en el pueblo!"
 	done
 	
 BlockRocket3AfterText:
-	text "The people love"
-	line "PROF.OAK!"
+	text "¡Esta gente adora"
+	line "al PROF. OAK!"
 	done
 	
 	
 ImposterText1:
-	text "Citizens of STAND"
-	line "CITY!"
+	text "¡Habitantes de"
+	line "CIUDAD ENHIESTA!"
 	done
 	
 ImposterText2:
-	text "It is I, the"
-	line "world-renowned"
-	cont "PROF.OAK!"
-	
-	para "I have some"
-	line "exciting news!"
-	
-	para "I have partnered"
-	line "with TEAM ROCKET"
-	cont "to bring to you a"
-	cont "wonderful piece of"
-	cont "technology!"
+	text "¡Soy yo, el mun-"
+	line "dialmente conocido"
+	cont "PROF. OAK!"
+	para "¡Os traigo grandes"
+	line "noticias sobre un"
+	para "descubrimiento en"
+	line "la investigación"
+	cont "#MON!"
+	para "¡Me he unido al"
+	line "TEAM ROCKET para"
+	cont "traeros esta nueva"
+	cont "tecnología!"
 	done
 	
 ImposterText3:
-	text "Do not be alarmed!"
-	
-	para "We are developing"
-	line "a radio signal"
-	cont "that is capable of"
-	cont "reading the minds"
-	cont "of #MON!"
-	
-	para "And this signal is"
-	line "being developed"
-	cont "right here in"
-	cont "STAND CITY!"
-	
-	para "Rumors of this"
-	line "signal making"
-	cont"#MON unwell are"
-	cont "pure nonsense."
+	text "¡Que no cunda el"
+	line "pánico!"
 
-	para "They will be fine!"
+
+	para "¡Estamos"
+	line "desarrollando una"
+	para "señal de radio que"
+	line "es capaz de leer"
+	para "los pensamientos"
+	line "de los #MON!"
 	
-	para "And you can trust"
-	line "me, because as you"
-	cont "can see…"
+	para "¡Y está siendo"
+	line "desarrollada aquí,"
+	cont "en CIUDAD"
+	cont "ENHIESTA!"
 	
-	para "I am PROF.OAK!"
+	para "Los rumores de que"
+	line "esta señal hace"
+	para "enfermar a los"
+	line "#MON no son"
+	cont "más que tonterías!"
+
+	para "¡Estarán bien!"
 	
-	para "That is all!"
+	para "Podéis creerme,"
+	line "porque tal y como"
+	cont "veis, soy el PROF."
+	cont "OAK."
+
+	para "¡Eso es todo!"
 	done
-	
+
 OkenaText:
 	text "Tch…"
 	
-	para "What a bother…"
+	para "Vaya peñazo…"
 	
-	para "First that storm"
-	line "and now some old"
-	cont "guy wants to make"
-	cont "a signal in my"
-	cont "town?"
+	para "Primero la tormen-"
+	line "ta, ¿y ahora un"
+	cont "vejestorio quiere"
+
+	para "construir una se-"
+	line "ñal en mi ciudad?"
 	done
 	
 OkenaText2:
-	text "Well I ain't"
-	line "having it!"
-	cont "I need my peace"
-	cont "and quiet!"
+	text "¡Pues no lo pienso"
+	line "permitir!"
+
+	para "¡Quiero mi paz y"
+	line "tranquilidad!"
 	done
 
 StandCityRockerText:
-	text "The #MON that"
-	line "usually are in the"
-	para "ZOO over there"
-	line "aren't feeling"
-	cont "well."
-	para "STAND CITY park"
-	line "officials are"
-	para "keeping them at"
-	line "their park #MON"
-	cont "CENTER."
+	text "Los #MON que"
+	line "suelen estar en el"
+	cont "ZOO no se sienten"
+	cont "bien."
+	para "Los guardias del"
+	line "parque de CIUDAD"
+	para "ENHIESTA los están"
+	line "manteniendo en su"
+	cont "CENTRO #MON."
 	done
 	
 StandCityRockerAllGoodText:
-	text "That wasn't the"
-	line "real PROF.OAK?"
-	para "That's crazy!"
-	para "I'm so glad the"
-	line "#MON are doing"
-	cont "better now."
+	text "¿No era el verda-"
+	line "dero PROF. OAK?"
+	para "¡Qué locura!"
+	para "Me alegra que los"
+	line "#MON se estén"
+	cont "sintiendo mejor."
 	done
 	
 StandCityRockerImposterText:
-	text "TEAM ROCKET is"
-	line "behind the #MON"
-	cont "not feeling well?"
-	para "But PROF.OAK tells"
-	line "me that they'll be"
-	para "okay and it's a"
-	line "part of important"
-	cont "research…"
-	para "And I trust him."
+	text "¿El TEAM ROCKET"
+	line "tiene la culpa de"
+	para "que los #MON se"
+	line "sientan mal?"
+	para "Pero el PROF. OAK"
+	line "me dijo que"
+	para "estarían bien y"
+	line "que era parte de"
+	para "una importante"
+	line "investigación…"
+	para "Y yo confío en él."
 	done
 
 StandCityPokefanMText:
-	text "I'm disappointed"
-	line "the #MON aren't"
-	cont "outside."
-	para "But it's more"
-	line "important that"
-	cont "they get well."
+	text "Me decepciona que"
+	line "los #MON no"
+	cont "estén fuera."
+	para "Pero es más"
+	line "importante que se"
+	cont "pongan bien."
 	done
 	
 StandCityPokefanImposterText:
-	text "PROF.OAK is"
-	line "responsible for"
-	para "the #MON not"
-	line "feeling well?"
-	para "He must have a"
-	line "good reason…"
+	text "¿El PROF. OAK"
+	line "tiene la culpa de"
+	para "que los #MON se"
+	line "sientan mal?"
+	para "Debe tener un buen"
+	line "motivo…"
 	done
 	
 StandCityPokefanAllGoodText:
-	text "I'm so glad all of"
-	line "the #MON are"
-	cont "well again!"
+	text "¡Me alegra que los"
+	line "#MON ya se"
+	cont "sientan bien!"
 	done
 
 StandCityTwinText:
-	text "The STAND CITY ZOO"
-	line "is closed…"
-	
-	para "It's sad,"
-	line "considering it's"
-	para "STAND CITY's main"
-	line "attraction."
-	
-	para "I hope the #MON"
-	line "are okay."
+	text "El ZOO de CIUDAD"
+	line "ENHIESTA está"
+	cont "cerrado…"
+	para "Es una lástima,"
+	line "porque es la"
+	para "atracción princi-"
+	line "pal de la ciudad."
+	para "Espero que los"
+	line "#MON estén"
+	cont "bien."
 	done
 	
 StandCityTwinImposterText:
-	text "TEAM ROCKET is"
-	line "back?"
-	para "And with PROF.OAK?"
-	para "This can't be"
-	line "right…"
+	text "¿Ha vuelto el TEAM"
+	line "ROCKET?"
+	para "¿Y con el PROF."
+	line "OAK?"
+	para "Algo no me cuadra…"
 	done
 	
 StandCityTwinAllGoodText:
-	text "Yay! The ZOO is"
-	line "open again!"
+	text "¡Bien! ¡Han vuelto"
+	line "a abrir el ZOO!"
 	done
 
 StandCityTeacherText:
-	text "What are all of"
-	line "these TEAM ROCKET"
-	para "members doing"
-	line "here?"
-	para "This can't be"
-	line "good!"
+	text "¿Qué hacen todos"
+	line "esos miembros del"
+	cont "TEAM ROCKET aquí?"
+	para "¡Me da mala"
+	line "espina!"
 	done
 	
 StandCityTeacherImposterText:
-	text "Something didn't"
-	line "seem right about"
-	cont "PROF.OAK…"
+	text "El PROF. OAK"
+	line "estaba raro…"
 	done
 
 StandCityTeacherAllGoodText:
-	text "I'm so glad things"
-	line "are normal again."
+	text "Me alegra que todo"
+	line "haya vuelto a la"
+	cont "normalidad."
 	done
 
 StandCitySignText:
-	text "STAND CITY"
-
-	para "A utopia for"
-	line "people and #MON"
-	cont "alike"
+	text "CIUDAD ENHIESTA"
+	para "Una utopía para"
+	line "humanos y #MON"
+	cont "por igual"
 	done
 
 FuchsiaGymSignText:
-	text "STAND CITY"
-	line "#MON GYM"
-	cont "LEADER: OKERA"
+	text "LÍDER DEL GIMNASIO"
+	line "#MON DE CIUDAD"
+	cont "ENHIESTA: VELASCO"
 
-	para "The Kid who"
-	line "thrives in the"
-	cont "dark"
+	para "El chico que"
+	line "brilla en la"
+	cont "oscuridad"
 	done
 
 SafariZoneOfficeSignText:
-	text "There's a notice"
-	line "here…"
+	text "Aquí hay una nota…"
 
-	para "SAFARI ZONE OFFICE"
-	line "is closed until"
-	cont "further notice."
+	para "El PUESTO GUARDA"
+	line "DE LA ZONA SAFARI"
+
+	para "está cerrado hasta"
+	line "nuevo aviso"
 	done
 
 WardensHomeSignText:
-	text "STAND CITY ZOO"
-	line "Medical Center"
+	text "CENTRO MÉDICO"
+	line "DEL ZOO DE"
+	cont "CIUDAD ENHIESTA"
 	done
 
-SafariZoneClosedSignText:
+SafariZoneClosedSign:
+	opentext
+	callasm GetLanguage_StandCity
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext SafariZoneClosedSignText_ENG
+	jump .Continued
+.Spanish:
+	writetext SafariZoneClosedSignText_ESP
+	jump .Continued
+.Japanese:
+	writetext SafariZoneClosedSignText_JPN
+.Continued:
+	waitbutton
+	writetext SafariZoneClosedSignText_End
+	waitbutton
+	closetext
+	end
+
+SafariZoneClosedSignText_ENG:
 	text "#MON:"
 	line "KANGASKHAN"
-	para "To avoid"
-	line "crushing the"
-	para "baby it carries in"
-	line "its pouch, it"
-	para "always sleeps"
-	line "standing up."
 	done
 
-SafariZoneClefairySignText:
+SafariZoneClosedSignText_ESP:
+	text "#MON:"
+	line "KANGURO"
+	done
+
+SafariZoneClosedSignText_JPN:
+	text "#MON:"
+	line "GARURA"
+	done
+
+SafariZoneClosedSignText_End:
+	text "Tiene la costumbre"
+	line "de dormir de pie"
+	para "para no aplastar a"
+	line "la cría que lleva"
+	cont "acurrucada en la"
+	cont "bolsa."
+	done
+
+SafariZoneClefairySignText_ENG:
 	text "#MON:"
 	line "CLEFAIRY"
-	para "Though rarely"
-	line "seen, it becomes"
-	para "easier to spot,"
-	line "for some reason,"
-	para "on the night of a "
-	line "full moon."
+	done
+
+SafariZoneClefairySignText_ESP:
+	text "#MON:"
+	line "CLAVADA"
+	done
+
+SafariZoneClefairySignText_JPN:
+	text "#MON:"
+	line "PIPPI"
+	done
+
+SafariZoneClefairySignText_End:
+	text "Aunque no es muy"
+	line "común, se le puede"
+	para "ver por la noche."
+	line "Curiosamente,"
+	para "ocurre en noches"
+	line "de luna llena."
 	done
 	
-SafariZoneAmpharosSignText:
+SafariZoneAmpharosSignText_ENG:
 	text "#MON:"
 	line "AMPHAROS"
-	para "When it gets dark,"
-	line "the light from its"
-	para "bright, shiny tail"
-	line "can be seen from"
-	para "far away on the"
-	line "ocean's surface."
+	done
+
+SafariZoneAmpharosSignText_ESP:
+	text "#MON:"
+	line "AMFARIO"
+	done
+
+SafariZoneAmpharosSignText_JPN:
+	text "#MON:"
+	line "DENRYU"
+	done
+
+SafariZoneAmpharosSignText_End:
+	text "Al anochecer, la"
+	line "luz intensa que se"
+	para "desprende del ex-"
+	line "tremo de la cola"
+	para "puede apreciarse"
+	line "desde muy lejos."
 	done
 	
-SafariZoneSkarmorySignText:
+SafariZoneSkarmorySignText_ENG:
 	text "#MON:"
 	line "SKARMORY"
-	para "The feathers that"
-	line "it sheds are very"
-	para "sharp. It is said"
-	line "that people once"
-	para "used the feathers"
-	line "as swords."
+	done
+
+SafariZoneSkarmorySignText_ESP:
+	text "#MON:"
+	line "AERMADURA"
+	done
+
+SafariZoneSkarmorySignText_JPN:
+	text "#MON:"
+	line "AIRMED"
+	done
+
+SafariZoneSkarmorySignText_End:
+	text "Tiene unas plumas"
+	line "en las alas muy"
+	para "afiladas. Dicen"
+	line "que, antiguamente,"
+	para "se utilizaban a"
+	line "modo de espadas."
 	done
 	
-SafariZoneGolduckSignText:
+SafariZoneGolduckSignText_ENG:
 	text "#MON:"
 	line "GOLDUCK"
-	para "It swims grace-"
-	line "fully along on the"
-	para "quiet, slow-moving"
-	line "rivers and lakes"
-	para "of which it is so"
-	line "fond."
+	done
+
+SafariZoneGolduckSignText_ESP:
+	text "#MON:"
+	line "AUROCUAC"
+	done
+
+SafariZoneGolduckSignText_End:
+	text "Nada con elegancia"
+	line "por las tranquilas"
+	para "aguas de ríos y"
+	line "lagos, donde se"
+	cont "siente como pez en"
+	cont "el agua."
 	done
 
 NoLitteringSignText:
-	text "STAND CITY ZOO"
-	line "Main Office"
+	text "OFICINA PRINCIPAL"
+	line "DEL ZOO DE"
+	cont "CIUDAD ENHIESTA"
 	done
 
 StandCity_MapEvents:

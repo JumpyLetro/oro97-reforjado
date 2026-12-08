@@ -1,10 +1,10 @@
 	db "GAS@" ; species name
-	dw 503, 2 ; height, weight
+	dw 16, 1 ; height, weight
 
-	db   "Its tongue is made"
-	next "of gas. If licked,"
-	next "its victim starts"
+	db   "Se refugia en la"
+	next "oscuridad y perma-"
+	next "nece al acecho,"
 
-	page "shaking constantly"
-	next "until death even-"
-	next "tually comes.@"
+	page "hasta que coge por"
+	next "sorpresa a su"
+	next "próxima víctima.@"

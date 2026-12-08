@@ -1,10 +1,10 @@
-	db "PIG MONKEY@" ; species name
-	dw 303, 710 ; height, weight
+	db "MONO CERDO@" ; species name
+	dw 10, 320 ; height, weight
 
-	db   "It becomes wildly"
-	next "furious if it even"
-	next "senses someone"
+	db   "Ataca a todo aquel"
+	next "que le enfade."
+	next "No parará hasta"
 
-	page "looking at it. It"
-	next "chases anyone that"
-	next "meets its glare.@"
+	page "dar caza a quien"
+	next "le moleste, esté"
+	next "donde esté.@"

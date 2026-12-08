@@ -1,10 +1,10 @@
-	db "TADPOLE@" ; species name
-	dw 403, 1190 ; height, weight
+	db "RENACUAJO@" ; species name
+	dw 13, 540 ; height, weight
 
-	db   "Although an ener-"
-	next "getic, skilled"
-	next "swimmer that uses"
+	db   "Puede utilizar sus"
+	next "fornidos brazos y"
+	next "piernas para ir"
 
-	page "all of its mus-"
-	next "cles, it lives on"
-	next "dry land.@"
+	page "por la superficie"
+	next "del agua durante"
+	next "medio segundo.@"

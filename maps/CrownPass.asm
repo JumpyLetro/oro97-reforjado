@@ -96,26 +96,23 @@ CrownPassSilverLeavesMovement:
 	step_end
 
 CrownPassSilverBeforeText:
-	text "Hi, <PLAY_G>!"
-
-	para "You're about to"
-	line "climb MT.FUJI,"
-	cont "right?"
-
-	para "It's been a long"
-	line "journey."
-
-	para "We've both been"
-	line "through a lot."
-
-	para "Are your #MON"
-	line "ready?"
-
-	para "Let's face off,"
-	line "right here!"
-
-	para "A battle between"
-	line "friends!"
+	text "¡Hola, <PLAYER>!"
+	para "…"
+	para "Vas a escalar el"
+	line "MT. FUJI, ¿no?"
+	para "Ha sido un largo"
+	line "viaje."
+	para "Hemos pasado por"
+	line "muchas cosas."
+	para "¿Están tus #MON"
+	line "listos?"
+	para "¿Lo están los"
+	line "míos?"
+	para "¡Vamos a compro-"
+	line "barlo, aquí y"
+	cont "ahora!"
+	para "¡Un combate entre"
+	line "amigos!"
 	done
 
 CrownPassSilverWinText:
@@ -127,40 +124,90 @@ CrownPassSilverLossText:
 	done
 
 CrownPassSilverAfterText:
-	text "You know what I've"
-	line "realized?"
+	text "¿Sabes de qué me"
+	line "he dado cuenta?"
 
-	para "I was so excited"
-	line "to challenge the"
-	cont "LEAGUE."
+	para "Me emocionaba"
+	line "desafiar a la"
+	cont "LIGA."
 
-	para "I wanted to have"
-	line "the strongest"
-	cont "#MON."
+	para "Quería tener los"
+	line "#MON más"
+	cont "fuertes."
+	
+	para "Quería ser el"
+	line "entrenador más"
+	cont "poderoso."
+	
+	para "Solo quería"
+	line "derrotar a otros"
+	
+	para "entrenadores para"
+	line "demostrar lo bueno"
+	cont "que soy."
+	
+	para "Pero lidiar con el"
+	line "TEAM ROCKET me"
+	cont "hizo pensar."
+	
+	para "Ellos solo ven a"
+	line "los #MON como"
+	cont "herramientas que"
+	cont "usar."
+	
+	para "Y aunque sus"
+	line "ambiciones eran"
+	
+	para "malvadas y las"
+	line "mías solo egoís-"
+	
+	para "tas, me he dado"
+	line "cuenta de que veía"
+	
+	para "a los #MON de"
+	line "una manera pareci-"
+	cont "da a la de ellos."
+	
+	para "He visto a mi"
+	line "equipo solo como"
+	
+	para "una manera de"
+	line "tener fuerza."
+	
+	para "Y entrenar #MON"
+	line "no debería ser"
+	cont "algo así."
+	
+	para "Tengo que tratar-"
+	line "los con cariño."
+	
+	para "Y creo que no"
+	line "estoy preparado"
+	
+	para "para desafiar a la"
+	line "LIGA hasta que lo"
+	
+	para "haya hecho y me"
+	line "asegure de que"
+	
+	para "están listos para"
+	line "el desafío."
+	
+	para "Así que primero"
+	line "voy a entrenar"
+	cont "algo más."
+	
+	para "¡Me aseguraré de"
+	line "que mis #MON y"
 
-	para "I wanted to be the"
-	line "toughest trainer"
-	cont "there is."
+	para "yo estemos listos"
+	line "para la LIGA, com-"
+	cont "batiendo juntos!"
 
-	para "But dealing with"
-	line "TEAM ROCKET has"
-	cont "made me think."
+	para "<PLAYER>,"
+	line "buena suerte."
 
-	para "I've realized I"
-	line "need to treat my"
-	cont "team with love."
-
-	para "So, I don't think"
-	line "I'm quite ready to"
-	cont "face the LEAGUE"
-	cont "until I've worked"
-	cont "on that."
-
-	para "<PLAY_G>,"
-	line "good luck."
-
-	para "I'll see you"
-	line "around soon."
+	para "Ya nos veremos."
 	done
 
 CrownPass_MapEvents:

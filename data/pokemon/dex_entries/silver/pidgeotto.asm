@@ -1,10 +1,10 @@
-	db "BIRD@" ; species name
-	dw 307, 660 ; height, weight
+	db "PÁJARO@" ; species name
+	dw 11, 300 ; height, weight
 
-	db   "It immobilizes its"
-	next "prey using well-"
-	next "developed claws,"
+	db   "Vuela en círculos,"
+	next "muy despacio,"
+	next "mientras busca con"
 
-	page "then carries the"
-	next "prey more than 60"
-	next "miles to its nest.@"
+	page "atención a la que"
+	next "será su próxima"
+	next "presa.@"

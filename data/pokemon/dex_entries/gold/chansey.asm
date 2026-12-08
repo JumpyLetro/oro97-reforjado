@@ -1,10 +1,10 @@
-	db "EGG@" ; species name
-	dw 307, 760 ; height, weight
+	db "HUEVO@" ; species name
+	dw 11, 346 ; height, weight
 
-	db   "It walks carefully"
-	next "to prevent its"
-	next "egg from breaking."
+	db   "Es un #MON muy"
+	next "codiciado por los"
+	next "nutritivos huevos"
 
-	page "However, it is"
-	next "extremely fast at"
-	next "running away.@"
+	page "que lleva. Pero,"
+	next "es realmente difí-"
+	next "cil dar con él.@"

@@ -86,69 +86,71 @@ GiovannisRoom_EnterMovement:
 	step_end
 
 GiovanniScript_GiovanniBeforeText:
-	text "Fwahaha!"
+	text "¡Jua, jua, juá!"
 
-	para "Your eyes do not"
-	line "deceive you!"
+	para "¡Tus ojos no te"
+	line "engañan!"
 
-	para "It is I, GIOVANNI!"
+	para "¡Soy yo, GIOVANNI!"
 
-	para "While you may know"
-	line "my true identity,"
-	
-	para "I am also a valid"
-	line "member of the"
-	cont "ELITE FOUR!"
-	
-	para "My ambition to"
-	line "restore my "
-	cont "organization has"
-	cont "not changed,"
-	
-	para "but until then I"
-	line "will do what I"
-	cont "must to accomplish"
-	cont "it!"
-	
-	para "Now then,"
-	line "<PLAY_G>,"
-	
-	para "I hope you have"
-	line "prepared yourself,"
-	
-	para "because your"
-	line "journey ends here!"
+	para "Puede que conozcas"
+	line "mi verdadera"
+	cont "identidad,"
+
+	para "¡pero también soy"
+	line "un miembro de"
+	cont "pleno derecho del"
+	cont "ALTO MANDO!"
+
+	para "Mi ambición de"
+	line "restaurar mi"
+	cont "organización no"
+	cont "ha cambiado."
+
+	para "¡Pero, hasta que"
+	line "ese día llegue,"
+	cont "haré lo que sea"
+	cont "necesario!"
+
+	para "Y ahora,"
+	line "<PLAYER>,"
+
+	para "espero que te"
+	line "hayas preparado,"
+
+	para "¡porque tu viaje"
+	line "termina aquí!"
 	done
 
 GiovanniScript_GiovanniBeatenText:
-	text "Argh!"
+	text "¡Arg!"
 
-	para "It seems you are"
-	line "much stronger"
-	cont "than last time!"
+	para "¡Parece que eres"
+	line "mucho más fuerte"
+	cont "que la última vez!"
 	done
 
 GiovanniScript_GiovanniDefeatText:
-	text "I loathe you."
+	text "Te detesto."
 
-	para "But you have my"
-	line "respect."
-	
-	para "Perhaps if times"
-	line "were different,"
-	
-	para "we could have been"
-	line "allies…"
-	
-	para "Regardless…"
-	
-	para "You have defeated"
-	line "me."
+	para "Pero tienes mi"
+	line "respeto."
 
-	para "Proceed ahead."
-	
-	para "The CHAMPION is"
-	line "waiting…"
+	para "Quizá, si nos hu-"
+	line "biésemos conocido"
+	cont "en otro tiempo,"
+
+	para "podríamos haber"
+	line "sido aliados…"
+
+	para "Sea como sea…"
+
+	para "Me has derrotado."
+
+	para "Continúa."
+
+	para "El CAMPEÓN te"
+	line "está esperando…"
 	done
 
 GiovannisRoom_MapEvents:

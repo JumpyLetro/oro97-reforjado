@@ -1,10 +1,10 @@
-	db "DRAGON@" ; species name
-	dw 1301, 360 ; height, weight
+	db "DRAGÓN@" ; species name
+	dw 40, 165 ; height, weight
 
-	db   "They say that if"
-	next "it emits an aura"
-	next "from its whole"
+	db   "Se refieren a él"
+	next "como el #MON"
+	next "divino. Cuando le"
 
-	page "body, the weather"
-	next "will begin to"
-	next "change instantly.@"
+	page "brilla el cuerpo,"
+	next "el tiempo cambia"
+	next "inmediatamente.@"

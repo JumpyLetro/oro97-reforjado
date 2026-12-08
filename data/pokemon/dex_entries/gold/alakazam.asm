@@ -1,10 +1,10 @@
 	db "PSI@" ; species name
-	dw 411, 1060 ; height, weight
+	dw 15, 480 ; height, weight
 
-	db   "Closing both its"
-	next "eyes heightens all"
-	next "its other senses."
+	db   "Tiene un C.I."
+	next "fuera de lo común."
+	next "Lo analiza todo al"
 
-	page "This enables it to"
-	next "use its abilities"
-	next "to their extremes.@"
+	page "detalle para coger"
+	next "ventaja en los"
+	next "combates.@"

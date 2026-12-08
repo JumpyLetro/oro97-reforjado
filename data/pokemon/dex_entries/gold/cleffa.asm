@@ -1,10 +1,10 @@
-	db "STARSHAPE@" ; species name
-	dw 100, 70 ; height, weight
+	db "ESTRELLA@" ; species name
+	dw 3, 30 ; height, weight
 
-	db   "Because of its"
-	next "unusual, star-like"
-	next "silhouette, people"
+	db   "Allá donde haya"
+	next "impactado un"
+	next "meteorito, será"
 
-	page "believe that it"
-	next "came here on"
-	next "a meteor.@"
+	page "más que probable"
+	next "encontrar a este"
+	next "#MON.@"

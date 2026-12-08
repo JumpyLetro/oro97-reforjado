@@ -45,59 +45,61 @@ TrainerSwimmerfKatie:
 
 
 SwimmerfJillSeenText:
-	text "The water is so"
-	line "nice and warm"
-	cont "around here!"
+	text "¡El agua de por"
+	line "aquí es muy agra-"
+	cont "dable y cálida!"
 	done
 
 SwimmerfJillBeatenText:
-	text "Kyah!"
+	text "¡Ay!"
 	done
 
 SwimmerfJillAfterBattleText:
-	text "Going to the"
-	line "#MON CENTER"
-	cont "means I have to"
-	cont "get out of the"
-	cont "water, oh well."
+	text "Ir al CENTRO"
+	line "#MON significa"
+	para "tener que salir"
+	line "del agua. En fin…"
 	done
 
 SwimmerfMarySeenText:
-	text "I'll swim circles"
-	line "around you!"
+	text "¡Nadaré en"
+	line "círculos alrededor"
+	cont "de ti!"
 	done
 
 SwimmerfMaryBeatenText:
-	text "I'm dizzy!"
+	text "¡Qué mareo!"
 	done
 
 SwimmerfMaryAfterBattleText:
-	text "I think I'm"
-	line "getting some heat"
-	cont "stroke out here."
+	text "Creo que me va a"
+	line "dar un golpe de"
+	cont "calor."
 	done
 
 SwimmerfKatieSeenText:
-	text "Ka-splash!"
+	text "¡Ven que te"
+	line "salpique!"
 	done
 
 SwimmerfKatieBeatenText:
-	text "Washed out!"
+	text "¡He acabado"
+	line "salpicada yo!"
 	done
 
 SwimmerfKatieAfterBattleText:
-	text "Want to see how"
-	line "long I can hold"
-	cont "my breath?"
+	text "¿Quieres ver"
+	line "cuánto aguanto la"
+	cont "respiración?"
 	done
 
 MotobuPathSign:
 	jumptext MotobuPathSignText
 	
 MotobuPathSignText:
-	text "MOTOBU PATH -"
-	line "NAGO VILLAGE to"
-	cont "IE TOWN."
+	text "SENDA MOTOBU"
+	para "VILLA NAGO -"
+	line "PUEBLO IE"
 	done
 
 

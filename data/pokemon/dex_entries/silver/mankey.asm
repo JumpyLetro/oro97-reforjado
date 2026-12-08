@@ -1,10 +1,10 @@
-	db "PIG MONKEY@" ; species name
-	dw 108, 620 ; height, weight
+	db "MONO CERDO@" ; species name
+	dw 5, 280 ; height, weight
 
-	db   "It's unsafe to ap-"
-	next "proach if it gets"
-	next "violently enraged"
+	db   "Vive en grupos en"
+	next "las copas de los"
+	next "árboles."
 
-	page "for no reason and"
-	next "can't distinguish"
-	next "friends from foes.@"
+	page "Al alejarse de la"
+	next "manada se siente"
+	next "solo y se enfada.@"

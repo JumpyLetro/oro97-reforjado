@@ -18,21 +18,6 @@ Tower1Receptionist:
 Tower1ReceptionistAfter:
 	jumptextfaceplayer Tower1ReceptionistAfterText
 	
-Tower1ReceptionistScaredText:
-	text "There's currently"
-	line "a disturbance in"
-	cont "the TOWER, please"
-	cont "avoid the upper"
-	cont "floors."
-	done
-	
-Tower1ReceptionistAfterText:
-	text "#MON TOWER was"
-	line "erected in the"
-	cont "memory of #MON"
-	cont "that had died."
-	done
-
 Tower1Teacher:
 	checkevent EVENT_BEAT_TOWER_GENGAR
 	iftrue Tower1TeacherAfter
@@ -41,24 +26,6 @@ Tower1Teacher:
 Tower1TeacherAfter:
 	jumptextfaceplayer Tower1TeacherAfterText
 	
-Tower1TeacherScaredText:
-	text "I came to pray"
-	line "for my departed"
-	cont "#MON, but the"
-	cont "upper floors"
-	cont "are under attack."
-	
-	para "Please do"
-	line "something!"
-	done
-	
-Tower1TeacherAfterText:
-	text "Now I can pray"
-	line "in peace, thank"
-	cont "you."
-	done
-
-
 Tower1Pokefan:
 	checkevent EVENT_BEAT_TOWER_GENGAR
 	iftrue Tower1PokefanAfter
@@ -66,21 +33,6 @@ Tower1Pokefan:
 	
 Tower1PokefanAfter:
 	jumptextfaceplayer Tower1PokefanAfterText
-	
-Tower1PokefanScaredText:
-	text "W-what's going"
-	line "on here? Is it"
-	cont "really safe to"
-	cont "come in?"
-	done
-	
-Tower1PokefanAfterText:
-	text "Whew! What a"
-	line "relief, now"
-	cont "I can pay my"
-	cont "proper respects."
-	done
-
 
 Tower1Lass:
 	checkevent EVENT_BEAT_TOWER_GENGAR
@@ -89,22 +41,6 @@ Tower1Lass:
 	
 Tower1LassAfter:
 	jumptextfaceplayer Tower1LassAfterText
-	
-Tower1LassScaredText:
-	text "Aiyee! I want"
-	line "to leave but"
-	cont "I'm so frozen"
-	cont "stiff that I"
-	cont "can't!"
-	done
-	
-Tower1LassAfterText:
-	text "Thank you so"
-	line "much for getting"
-	cont "rid of that"
-	cont "poltergeist!"
-	done
-
 
 Tower1Medium:
 	checkevent EVENT_BEAT_TOWER_GENGAR
@@ -113,17 +49,77 @@ Tower1Medium:
 	
 Tower1MediumAfter:
 	jumptextfaceplayer Tower1MediumAfterText
+
+Tower1ReceptionistScaredText:
+	text "Ahora mismo hay"
+	line "un incidente en"
+	cont "la TORRE. Por"
+	cont "favor, evita las"
+	cont "plantas de arriba."
+	done
+	
+Tower1ReceptionistAfterText:
+	text "La TORRE #MON"
+	line "se construyó en"
+	cont "memoria de los"
+	cont "#MON que"
+	cont "fallecieron."
+	done
+
+Tower1TeacherScaredText:
+	text "Vine a rezar por"
+	line "mi difunto"
+	cont "#MON, pero las"
+	cont "plantas superiores"
+	cont "están bajo ataque."
+
+	para "¡Haz algo,"
+	line "por favor!"
+	done
+	
+Tower1TeacherAfterText:
+	text "Ahora podré"
+	line "rezar en paz."
+	cont "Gracias."
+	done
+
+Tower1PokefanScaredText:
+	text "¿Qué está"
+	line "pasando aquí?"
+	
+	para "¿De verdad es"
+	line "seguro entrar?"
+	done
+	
+Tower1PokefanAfterText:
+	text "¡Uf! Menudo"
+	line "alivio. Ahora"
+	cont "podré presentar"
+	cont "mis respetos."
+	done
+Tower1LassScaredText:
+	text "¡Aaah! ¡Quiero"
+	line "irme, pero estoy"
+	cont "tan paralizada"
+	cont "que no puedo!"
+	done
+	
+Tower1LassAfterText:
+	text "¡Muchas gracias"
+	line "por deshacerte de"
+	cont "ese poltergeist!"
+	done
 	
 Tower1MediumScaredText:
-	text "I am a MEDIUM!"
-	line "There are spirits"
-	cont "up to mischief"
-	cont "once again!"
+	text "¡Soy una MÉDIUM!"
+	line "¡Los espíritus han"
+	cont "vuelto a hacer de"
+	cont "las suyas!"
 	done
 	
 Tower1MediumAfterText:
-	text "The spirits have"
-	line "calmed down!"
+	text "¡Los espíritus se"
+	line "han calmado!"
 	done
 
 PokemonTower1F_MapEvents:

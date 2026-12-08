@@ -7,6 +7,7 @@ LoadOverworldFont::
 	ld hl, vTiles2 tile " "
 	lb bc, BANK(.OverworldFontSpaceGFX), 1
 	call Get2bpp
+	farcall LoadMapNameSignGFX
 	ret
 
 .OverworldFontGFX:

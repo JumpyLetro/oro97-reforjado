@@ -1,101 +1,89 @@
 BillPhoneMornGreetingText:
-	text "Good morning!"
-
-	para "This is the #-"
-	line "MON STORAGE SYSTEM"
-
-	para "ADMINISTRATION"
-	line "SERVICE."
+	text "¡Buenos días!"
+	para "Éste es el SERVI-"
+	line "CIO de ADMÓN. del"
+	para "SISTEMA de ALMACE-"
+	line "NAMIENTO de los"
+	cont "#MON."
 	done
 
 BillPhoneDayGreetingText:
-	text "Good day!"
-
-	para "This is the #-"
-	line "MON STORAGE SYSTEM"
-
-	para "ADMINISTRATION"
-	line "SERVICE."
+	text "¿Qué tal?"
+	para "Éste es el SERVI-"
+	line "CIO de ADMÓN. del"
+	para "SISTEMA de ALMACE-"
+	line "NAMIENTO de los"
+	cont "#MON."
 	done
 
 BillPhoneNiteGreetingText:
-	text "Good evening!"
-
-	para "This is the #-"
-	line "MON STORAGE SYSTEM"
-
-	para "ADMINISTRATION"
-	line "SERVICE."
+	text "¡Buenas noches!"
+	para "Éste es el SERVI-"
+	line "CIO de ADMÓN. del"
+	para "SISTEMA de ALMACE-"
+	line "NAMIENTO de los"
+	cont "#MON."
 	done
 
 BillPhoneGenericText:
-	text "Who's calling?"
+	text "¿Quién llama?"
 
-	para "<PLAY_G>, is it?"
-	line "Hang on a sec…"
+	para "<PLAY_G>, ¿no?"
+	line "Un segundo…"
 
-	para $56
-	line $56
+	para "<……>"
+	line "<……>"
 	done
 
 BillPhoneNotFullText:
-	text "Thanks for"
-	line "waiting!"
-
-	para "<PLAY_G>, your BOX"
-	line "has room for @"
+	text "¡Gracias por"
+	line "esperar!"
+	para "<PLAYER>, en tu"
+	line "CAJA hay sitio"
+	para "para @"
 	text_ram wStringBuffer3
-	text_start
-	cont "more #MON."
-
-	para "Get out there and"
-	line "fill it up!"
+	text " #MON"
+	line "más."
+	para "¡Sal ahí fuera y"
+	line "llénala!"
 	done
 
 BillPhoneNearlyFullText:
-	text "Thanks for"
-	line "waiting!"
-
-	para "<PLAY_G>, your BOX"
-	line "has room for only"
-	cont "@"
+	text "¡Gracias por"
+	line "esperar!"
+	para "<PLAYER>, en la"
+	line "CAJA sólo te queda"
+	para "sitio para @"
 	text_ram wStringBuffer3
-	text " more #MON."
-
-	para "Maybe you should"
-	line "switch your BOX."
+	text_start
+	line "#MON  más."
+	para "Quizá deberías"
+	line "cambiar de CAJA."
 	done
 
 BillPhoneFullText:
-	text "Thanks for"
-	line "waiting!"
-
-	para "<PLAY_G>, your BOX"
-	line "is full!"
-
-	para "You'll have to"
-	line "switch BOXES if"
-
-	para "you want to catch"
-	line "more #MON."
+	text "¡Gracias por"
+	line "esperar!"
+	para "¡<PLAYER>, tu CAJA"
+	line "está llena!"
+	para "Tendrás que"
+	line "cambiar de CAJA"
+	para "si quieres coger"
+	line "más #MON."
 	done
 
 BillPhoneNewlyFullText:
-	text "Hi, <PLAY_G>?"
-	line "It's me, BILL!"
-
-	para "Thanks for using"
-	line "my STORAGE SYSTEM."
-
-	para "That last #MON"
-	line "you sent filled"
-	cont "your BOX up."
-
-	para "You'll have to"
-	line "switch BOXES if"
-
-	para "you want to catch"
-	line "more #MON."
-
-	para "Bye now!"
+	text "Hola. ¿<PLAYER>?"
+	line "¡Soy yo, BILL!"
+	para "Gracias por usar"
+	line "mi SISTEMA de"
+	cont "ALMACENAMIENTO."
+	para "El último #MON"
+	line "que enviaste ha"
+	cont "llenado la CAJA."
+	para "Tendrás que"
+	line "cambiar de CAJA"
+	para "si quieres coger"
+	line "más #MON."
+	para "¡Hasta luego!"
 	done

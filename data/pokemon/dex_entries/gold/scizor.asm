@@ -1,10 +1,10 @@
-	db "SCISSORS@" ; species name
-	dw 511, 2600 ; height, weight
+	db "TIJERAS@" ; species name
+	dw 18, 1180 ; height, weight
 
-	db   "It swings its eye-"
-	next "patterned pincers"
-	next "up to scare its"
+	db   "Las pinzas que po-"
+	next "see tienen acero."
+	next "Con ellas, no hay"
 
-	page "foes. This makes"
-	next "it look like it"
-	next "has three heads.@"
+	page "nada que se le re-"
+	next "sista. Rompen todo"
+	next "lo que pillan.@"

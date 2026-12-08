@@ -28,52 +28,45 @@ WestportDeptStore1FElevatorButton:
 	jumpstd elevatorbutton
 
 WestportDeptStore1FReceptionistText:
-	text "Welcome to the"
-	line "WESTPORT CITY"
-	cont "DEPT. STORE."
+	text "Éste es el CENTRO"
+	line "COMERCIAL de"
+	cont "CIUDAD PONIENTE."
 	done
 
 WestportDeptStore1FGentlemanText:
-	text "The DEPT.STORE"
-	line "has a decent se-"
-	cont "lection."
-
-	para "But some items"
-	line "are only available"
-
-	para "in the vendor"
-	line "shops in the"
-	cont "basement."
+	text "El CENTRO"
+	line "COMERCIAL tiene"
+	cont "buenos artículos."
+	para "Pero algunos"
+	line "objetos sólo están"
+	para "disponibles en las"
+	line "tiendas de los"
+	para "vendedores del"
+	line "sótano."
 	done
 
 WestportDeptStore1FPokefanFText:
-	text "I'm raring to shop"
-	line "again today!"
+	text "¡Me encanta ir de"
+	line "compras!"
 	done
 
 WestportDeptStore1FBugCatcherText:
-	text "Mom's good at"
-	line "bargain hunting."
-
-	para "She always buys"
-	line "stuff at lower"
-	cont "prices."
+	text "Mamá es experta en"
+	line "conseguir gangas."
+	para "Siempre compra"
+	line "cosas a precios"
+	cont "más bajos."
 	done
 
 WestportDeptStore1FDirectoryText:
-	text "1F SERVICE COUNTER"
-
-	para "2F TRAINER'S"
-	line "   MARKET"
-
-	para "3F BATTLE"
-	line "   COLLECTION"
-
-	para "4F MEDICINE BOX"
-
-	para "5F TM CORNER"
-
-	para "6F TRANQUIL SQUARE"
+	text "PB INFORMACIÓN"
+	para "P1 TIENDA DE"
+	line "   ENTRENADORES"
+	para "P2 ARTÍCULOS"
+	line "   DE COMBATE"
+	para "P3 BOTIQUÍN"
+	para "P4 TIENDA DE MT"
+	para "P5 PLAZA TRANQUILA"
 	done
 
 WestportDeptStore1F_MapEvents:

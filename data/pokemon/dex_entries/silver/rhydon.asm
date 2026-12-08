@@ -1,10 +1,10 @@
-	db "DRILL@" ; species name
-	dw 603, 2650 ; height, weight
+	db "TALADRO@" ; species name
+	dw 19, 1200 ; height, weight
 
-	db   "Its brain devel-"
-	next "oped when it began"
-	next "walking on hind"
+	db   "Con poco que haga"
+	next "girar el cuerno"
+	next "anillado de la"
 
-	page "legs. Its thick"
-	next "hide protects it"
-	next "even in magma.@"
+	page "cabeza, será capaz"
+	next "de horadar el"
+	next "diamante más duro.@"

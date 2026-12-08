@@ -14,26 +14,27 @@ KikaiHouse1GrannyScript:
 	jumptextfaceplayer KikaiHouse1GrannyText
 	
 KikaiHouse1BBText:
-	text "I travelled all"
-	line "the way from the"
-	cont "FIGHTING DOJO in"
-	cont "ALLOY CITY to"
-	cont "train inside the"
-	cont "KIKAI CALDERA!"
+	text "¡He hecho todo el"
+	line "camino desde el"
+	para "DOJO KARATE en"
+	line "CIUDAD ALEAR para"
+	para "entrenar en la"
+	line "CALDERA!"
 	done
 
 KikaiHouse1GrannyText:
-	text "Travelling martial"
-	line "artists seek"
-	cont "lodging here in"
-	cont "my humble home."
-	
-	para "I may not look it"
-	line "but many years ago"
-	cont "I too was one of"
-	cont "the fighters who"
-	cont "came to train at"
-	cont "the CALDERA."
+	text "Los artistas"
+	line "marciales que"
+	para "viajan buscan"
+	line "hospedarse aquí,"
+	cont "en mi humilde"
+	cont "hogar."
+	para "Puede que no lo"
+	line "parezca, pero hace"
+	para "muchos años yo"
+	line "también venía a"
+	cont "entrenar a la"
+	cont "CALDERA."
 	done
 	
 

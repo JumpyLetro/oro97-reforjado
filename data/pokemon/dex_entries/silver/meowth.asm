@@ -1,10 +1,10 @@
-	db "SCRATCHCAT@" ; species name
-	dw 104, 90 ; height, weight
+	db "GATO ARAÑA@" ; species name
+	dw 4, 42 ; height, weight
 
-	db   "It loves anything"
-	next "that shines. It"
-	next "especially adores"
+	db   "Le fascina todo lo"
+	next "que brilla. Si ve"
+	next "algo que destelle,"
 
-	page "coins that it"
-	next "picks up and se-"
-	next "cretly hoards.@"
+	page "la moneda de oro"
+	next "que tiene en la"
+	next "cabeza brillará.@"

@@ -1,10 +1,10 @@
-	db "TURTLE@" ; species name
-	dw 303, 500 ; height, weight
+	db "TORTUGA@" ; species name
+	dw 10, 225 ; height, weight
 
-	db   "It cleverly con-"
-	next "trols its furry"
-	next "ears and tail to"
+	db   "Tiene una cola"
+	next "larga y peluda"
+	next "que simboliza"
 
-	page "maintain its"
-	next "balance while"
-	next "swimming.@"
+	page "la longevidad y"
+	next "le hace popular"
+	next "entre los mayores.@"

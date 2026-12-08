@@ -12,43 +12,40 @@ Route107AlloyGate2FCooltrainerfScript:
 	jumptextfaceplayer Route107AlloyGate2FCooltrainerfText
 
 Route107AlloyGate2FCooltrainerfText:
-	text "I like to watch"
-	line "the waves of the"
-	para "ocean from this"
-	line "gate."
+	text "Me gusta ver las"
+	line "olas del océano"
+	cont "desde este acceso."
 	done
 	
 Route107AlloyGate2FBugCatcherScript:
 	jumptextfaceplayer Route107AlloyGate2FBugCatcherText
 
 Route107AlloyGate2FBugCatcherText:
-	text "I wish I had"
-	line "a #MON that"
-	para "could carry me"
-	line "across water!"
+	text "¡Ojalá tuviera un"
+	line "#MON que me"
+	cont "llevase por el"
+	cont "agua!"
 	done
 	
 Route107AlloyGate2FSign:
 	jumptext Route107AlloyGate2FSignText
 	
 Route107AlloyGate2FSignText:
-	text "<PLAY_G> peeked"
-	line "through the"
-	cont "telescope!"
-	para "A small island"
-	line "town sits in"
-	cont "the distance!"
+	text "¡<PLAYER> miró por"
+	line "los prismáticos!"
+	para "¡Hay una pequeña"
+	line "isla con un pueblo"
+	cont "al horizonte!"
 	done
 
 Route107AlloyGate2FSign2:
 	jumptext Route107AlloyGate2FSign2Text
 	
 Route107AlloyGate2FSign2Text:
-	text "<PLAY_G> peeked"
-	line "through the"
-	cont "telescope!"
-	para "The waters look"
-	line "rough!"
+	text "¡<PLAYER> miró por"
+	line "los prismáticos!"
+	para "¡El agua parece"
+	line "turbulenta!"
 	done
 	
 Route107AlloyGate2F_MapEvents:

@@ -1,10 +1,10 @@
-	db "FISH@" ; species name
-	dw 211, 220 ; height, weight
+	db "PEZ@" ; species name
+	dw 9, 100 ; height, weight
 
-	db   "An underpowered,"
-	next "pathetic #MON."
-	next "It may jump high"
+	db   "Es un #MON"
+	next "débil y normal."
+	next "Si la corriente"
 
-	page "on rare occasions,"
-	next "but never more"
-	next "than seven feet.@"
+	page "del río es fuerte,"
+	next "se lo llevará por"
+	next "delante.@"

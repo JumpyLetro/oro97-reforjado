@@ -87,52 +87,54 @@ LoreleisRoom_EnterMovement:
 	step_end
 
 LoreleiScript_LoreleiBeforeText:
-	text "Welcome to the"
-	line "NIHON LEAGUE,"
-	cont "<PLAYER>."
+	text "Te doy la bienve-"
+	line "nida a la LIGA"
+	cont "#MON de NIHON."
 
-	para "Allow me to intro-"
-	line "duce myself. I am"
+	para "Permíteme que me"
+	line "presente. Me llamo"
 	cont "LORELEI."
 
-	para "My freezing cold"
-	line "#MON have left"
+	para "Mis #MON fríos"
+	line "como la nieve han"
 
-	para "many challengers"
-	line "frozen with fear."
+	para "sembrado el terror"
+	line "en muchos"
+	cont "aspirantes."
 
-	para "Ice-types are cold"
-	line "and ruthless but"
-	cont "also beautiful."
+	para "El tipo hielo es"
+	line "frío y despiadado"
+	cont "pero también"
+	cont "hermoso."
 
-	para "Your #MON"
-	line "will be at my"
-	cont "mercy when they"
-	cont "are frozen solid!"
+	para "¡Tus #MON"
+	line "estarán a mi"
+	cont "merced cuando se"
+	cont "queden congelados!"
 
-	para "Hehe…"
+	para "Je, je…"
 	
-	para "Let us begin!"
+	para "¡Comencemos!"
 	done
 
 LoreleiScript_LoreleiBeatenText:
-	text "I… I can't…"
-	line "believe it…"
+	text "No… Esto es…"
+	line "increíble…"
 	done
 
 LoreleiScript_LoreleiDefeatText:
-	text "Well done trainer."
+	text "Bien hecho,"
+	line "<PLAYER>."
 
-	para "But it will only"
-	line "get harder from"
-	cont "here."
+	para "Pero a partir de"
+	line "aquí todo será"
+	cont "más difícil."
 
-	para "Go."
+	para "Sigue."
 	
-	para "You have only"
-	line "experienced a"
-	cont "taste of the"
-	cont "ELITE FOUR."	
+	para "Solo has probado"
+	line "una muestra del"
+	cont "ALTO MANDO."
 	done
 
 LoreleisRoom_MapEvents:

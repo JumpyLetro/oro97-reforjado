@@ -1,55 +1,50 @@
 JackAskNumber1Text:
-	text "Your knowledge is"
-	line "impressive!"
-
-	para "I like that!"
-
-	para "Want to trade"
-	line "battle tips?"
-
-	para "I'll phone if I"
-	line "get good info."
-
-	para "Would you tell me"
-	line "your number?"
+	text "¡Tus conocimientos"
+	line "impresionan!"
+	para "¡Me gusta!"
+	para "¿Quieres intercam-"
+	line "biar consejos de"
+	cont "batalla?"
+	para "Te telefonearé si"
+	line "obtengo buena"
+	cont "información."
+	para "¿Me das tu número"
+	line "de teléfono?"
 	done
 
 JackAskNumber2Text:
-	text "Want to trade"
-	line "battle tips?"
-
-	para "I'll phone if I"
-	line "get good info."
-
-	para "Would you tell me"
-	line "your number?"
+	text "¿Quieres intercam-"
+	line "biar consejos de"
+	cont "batalla?"
+	para "Te telefonearé si"
+	line "obtengo buena"
+	cont "información."
+	para "¿Me das tu número"
+	line "de teléfono?"
 	done
 
 JackNumberAcceptedText:
-	text "I'll call you if I"
-	line "hear anything!"
+	text "¡Te llamaré si"
+	line "escucho algo!"
 	done
 
 JackNumberDeclinedText:
-	text "Oh, OK. Too bad…"
-
-	para "Well, if you ever"
-	line "want my number,"
-	cont "come see me, OK?"
+	text "Oh, vaya. Qué mal…"
+	para "Bueno, si quieres"
+	line "mi número, ven a"
+	cont "verme, ¿vale?"
 	done
 
 JackPhoneFullText:
-	text "Oh?"
-	line "Your phone's full."
-
-	para "It can't register"
-	line "my number."
+	text "¿Eh? Tu agenda"
+	line "está llena."
+	para "No puedes guardar"
+	line "mi número."
 	done
 
 JackRematchText:
-	text "Hi, I was waiting"
-	line "for you to show!"
-
-	para "Let's get started"
-	line "right away!"
+	text "Hola. ¡Esperaba"
+	line "que vinieras!"
+	para "¡Empecemos ya"
+	line "mismo!"
 	done

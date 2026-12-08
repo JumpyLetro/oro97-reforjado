@@ -45,72 +45,62 @@ TrainerPokemaniacCalvin:
 	end
 
 EndonCave1FNuggetGuyText:
-	text "Hello!"
-	para "I may not look it,"
-	line "but I'm fabulously"
-	cont "wealthy."
-	
-	para "But alas! Wealth"
-	line "does bore me."
-	
-	para "So I spend my time"
-	line "wandering in"
-	para "search of anything"
-	line "that can amuse me."
-	
-	para "Right now, I've"
-	line "decided to explore"
-	cont "caves!"
-	
-	para "Caves are"
-	line "fascinating!"
-	
-	para "It's so easy to"
-	line "get lost in them!"
-	
-	para "Around every turn"
-	line "is a new surprise!"
-	
-	para "Oh, and thank you"
-	line "for listening!"
-	
-	para "Here, take this!"
+	text "¡Hola!"
+	para "Puede que no lo"
+	line "parezca, pero soy"
+	cont "fabulosamente"
+	cont "rico."
+	para "¡Pero, ay! Me"
+	line "aburre la riqueza."
+	para "Así que me dedico"
+	line "a viajar en busca"
+	cont "de algo que pueda"
+	cont "entretenerme."
+	para "¡Por ahora, he"
+	line "decidido explorar"
+	cont "cuevas!"
+	para "¡Son fascinantes!"
+	para "¡Es muy fácil"
+	line "perderse en ellas!"
+	para "¡En cada giro te"
+	line "espera una nueva"
+	cont "sorpresa!"
+	para "¡Oh, gracias por"
+	line "escucharme!"
+	para "¡Ten, toma esto!"
 	done
 
 EndonCave1FNuggetGuyText_GotNugget:
-	text "That's a NUGGET."
-
-	para "It's worth a lot"
-	line "of money."
-	
-	para "It's actually not"
-	line "taken from my"
-	cont "saved wealth!"
-	
-	para "I found it in this"
-	line "cave!"
-	
-	para "Ahahahahah!"
+	text "Es una PEPITA."
+	para "Vale mucho dinero."
+	para "¡No es parte de la"
+	line "riqueza que tengo"
+	cont "ahorrada!"
+	para "¡La encontré en"
+	line "esta cueva!"
+	para "¡Ja, ja, ja, ja!"
 	done
 	
 PokemaniacCalvinSeenText:
-	text "I spend all my"
-	line "time in this cave,"
-	cont "raising my team."
-	para "I wish to battle"
-	line "with you."
+	text "Me paso los días"
+	line "entrenando a mis"
+	cont "#MON en esta"
+	cont "cueva."
+	
+	para "Quiero combatir"
+	line "contigo."
 	done
 	
 PokemaniacCalvinBeatenText:
-	text "…sigh… I must"
-	line "train some more…"
+	text "Ufffff…"
+	line "Debo entrenar más."
 	done
 
 PokemaniacCalvinAfterBattleText:
-	text "Have you ever been"
-	line "to SANSKRIT TOWN?"
-	para "It's a mysterious"
-	line "place."
+	text "¿Has estado en"
+	line "PUEBLO SÁNSCRITO?"
+	para "Es un sitio"
+	line "misterioso."
 	done
 
 EndonCave1F_MapEvents:

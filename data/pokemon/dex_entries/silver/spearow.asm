@@ -1,10 +1,10 @@
-	db "TINY BIRD@" ; species name
-	dw 100, 40 ; height, weight
+	db "PAJARITO@" ; species name
+	dw 3, 20 ; height, weight
 
-	db   "Very protective of"
-	next "its territory, it"
-	next "flaps its short"
+	db   "Para proteger"
+	next "su territorio,"
+	next "revolotea sin"
 
-	page "wings busily to"
-	next "dart around at"
-	next "high speed.@"
+	page "cesar, piando con"
+	next "chillidos bastante"
+	next "fuertes.@"

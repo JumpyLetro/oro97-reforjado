@@ -1,10 +1,10 @@
-	db "SEED@" ; species name
-	dw 607, 2210 ; height, weight
+	db "SEMILLA@" ; species name
+	dw 20, 1000 ; height, weight
 
-	db   "By spreading the"
-	next "broad petals of"
-	next "its flower and"
+	db   "Cuando se calienta"
+	next "al absorber la luz"
+	next "del sol, sus"
 
-	page "catching the sun's"
-	next "rays, it fills its"
-	next "body with power.@"
+	page "pétalos emiten"
+	next "una placentera"
+	next "fragancia.@"

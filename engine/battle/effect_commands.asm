@@ -1297,7 +1297,11 @@ BattleCommand_Stab:
 	call GetBattleVar
 	ld b, a
 	ld a, [wGBPrinter]
+	cp GBPRINTER_LIGHTEST
+	jr z, .DemoTypes
 	cp GBPRINTER_DARKER
+	jr z, .DemoTypes
+	cp GBPRINTER_DARKEST
 	jr z, .DemoTypes
 	ld hl, TypeMatchups
 	jr .TypesLoop
@@ -1428,7 +1432,11 @@ CheckTypeMatchup:
 	ld a, 10 ; 1.0
 	ld [wTypeMatchup], a
 	ld a, [wGBPrinter]
+	cp GBPRINTER_LIGHTEST
+	jr z, .DemoTypes
 	cp GBPRINTER_DARKER
+	jr z, .DemoTypes
+	cp GBPRINTER_DARKEST
 	jr z, .DemoTypes
 	ld hl, TypeMatchups
 	jr .TypesLoop

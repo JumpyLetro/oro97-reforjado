@@ -11,23 +11,26 @@ Route102WestportGateOfficerScript:
 	jumptextfaceplayer Route102WestportGateOfficerText
 
 Route102WestportGateOfficerText:
-	text "WESTPORT CITY is a"
-	line "quickly growing"
-	para "metropolis that"
-	line "has many resources"
-	cont "for trainers."
+	text "CIUDAD PONIENTE es"
+	line "una metrópolis con"
+	para "toda clase de"
+	line "recursos para los"
+	para "entrenadores que"
+	line "no deja de crecer."
 	done
 	
 Route102WestportGateYoungsterScript:
 	jumptextfaceplayer Route102WestportGateYoungsterText
 
 Route102WestportGateYoungsterText:
-	text "Whew!"
-	para "The WESTPORT CITY"
-	line "DEPT. STORE has an"
-	para "underground level"
-	line "that's full of"
-	cont "tough trainers!"
+	text "¡Uf!"
+	para "¡El CENTRO"
+	line "COMERCIAL de"
+	para "CIUDAD PONIENTE"
+	line "tiene un sótano"
+	para "que está lleno de"
+	line "entrenadores"
+	cont "fuertes!"
 	done
 
 

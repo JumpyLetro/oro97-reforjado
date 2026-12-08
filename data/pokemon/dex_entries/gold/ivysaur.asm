@@ -1,10 +1,10 @@
-	db "SEED@" ; species name
-	dw 303, 290 ; height, weight
+	db "SEMILLA@" ; species name
+	dw 10, 130 ; height, weight
 
-	db   "Exposure to sun-"
-	next "light adds to its"
-	next "strength. Sunlight"
+	db   "El bulbo de la"
+	next "espalda crece al"
+	next "absorber"
 
-	page "also makes the bud"
-	next "on its back grow"
-	next "larger.@"
+	page "nutrientes. Cuando"
+	next "florece, emite un"
+	next "aroma delicioso.@"

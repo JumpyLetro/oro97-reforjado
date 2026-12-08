@@ -21,33 +21,39 @@ Unreferenced_Functionfb43f:
 _LoadStandardFont::
 	ld de, Font
 	ld hl, vTiles1
-	lb bc, BANK(Font), 32 ; "A" to "]"
-	call Get1bpp_2
-	ld de, Font + 32 * LEN_1BPP_TILE
-	ld hl, vTiles1 tile $20
-	lb bc, BANK(Font), 26 ; "a" to "z" (skip "┌" to "┘")
-	call Get1bpp_2
-	ld de, Font + 64 * LEN_1BPP_TILE
-	ld hl, vTiles1 tile $40
-	lb bc, BANK(Font), 32 ; $c0 to "←"
-	call Get1bpp_2
-	ld de, Font + 96 * LEN_1BPP_TILE
-	ld hl, vTiles1 tile $60
-	lb bc, BANK(Font), 32 ; "'" to "9"
-	call Get1bpp_2
-	ret
+	lb bc, BANK(Font), 128 ; "A" to "9"
+	jp Get1bpp
 
-_LoadFontsExtra1::
+_LoadFontsExtra::
+	ld de, FontsExtra_SolidBlackAndUpArrowGFX
+	ld hl, vTiles2 tile "■" ; $60
+	lb bc, BANK(FontsExtra_SolidBlackAndUpArrowGFX), 2
+	call Get1bpp
+	ld de, PokegearPhoneIconGFX
+	ld hl, vTiles2 tile "☎" ; $62
+	lb bc, BANK(PokegearPhoneIconGFX), 1
+	call Get2bpp
+	ld de, FontExtra + 3 tiles ; "<BOLD_D>"
+	ld hl, vTiles2 tile "<BOLD_D>"
+	lb bc, BANK(FontExtra), 22 ; "<BOLD_D>" to "ぉ"
+	call Get2bpp
 	jr LoadFrame
 
-_LoadFontsExtra2::
-	ret
+
+
+;_LoadFontsExtra1::
+;	ret
+
+;_LoadFontsExtra2::
+;	ret
+
+
 
 _LoadFontsBattleExtra::
 	ld de, FontBattleExtra
 	ld hl, vTiles2 tile $60
 	lb bc, BANK(FontBattleExtra), 25
-	call Get2bpp_2
+	call Get2bpp
 	jr LoadFrame
 
 LoadFrame:
@@ -58,7 +64,7 @@ LoadFrame:
 	call AddNTimes
 	ld d, h
 	ld e, l
-	ld hl, vTiles0 tile "┌" ; $ba
+	ld hl, vTiles2 tile "┌" ; $79
 	lb bc, BANK(Frames), 6 ; "┌" to "┘"
 	call Get1bpp_2
 	ld hl, vTiles2 tile " " ; $7f

@@ -80,11 +80,11 @@ DisplayCaughtContestMonStats:
 	ret
 
 .Health:
-	db "HEALTH@"
+	db " SALUD@"
 .Stock:
-	db " STOCK <PKMN> @"
+	db " GUARDA <PKMN> @"
 .This:
-	db " THIS <PKMN>  @"
+	db " ESTE <PKMN> @"
 
 SwitchMonText:
 	; Switch #MON?

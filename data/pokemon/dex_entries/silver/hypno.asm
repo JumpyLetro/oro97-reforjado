@@ -1,10 +1,10 @@
-	db "HYPNOSIS@" ; species name
-	dw 503, 1670 ; height, weight
+	db "HIPNOSIS@" ; species name
+	dw 16, 756 ; height, weight
 
-	db   "Always holding a"
-	next "pendulum that it"
-	next "rocks at a steady"
+	db   "Cuanto más haga"
+	next "oscilar el péndulo"
+	next "que sostiene, más"
 
-	page "rhythm, it causes"
-	next "drowsiness in any-"
-	next "one nearby.@"
+	page "duraderos serán"
+	next "los efectos de su"
+	next "HIPNOSIS.@"

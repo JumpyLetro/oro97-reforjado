@@ -1,447 +1,458 @@
 _OakText6::
-	text "Now, what did you"
-	line "say your name was?"
+	text "¿Cómo has dicho"
+	line "que te llamas?"
 	prompt
 
 _OakText7::
-	text "<PLAYER>, are you"
-	line "ready?"
+	text "<PLAYER>,"
+	line "prepárate."
 
-	para "Your very own"
-	line "#MON story is"
-	cont "about to unfold."
+	para "Tu propia historia"
+	line "#MON está a"
+	cont "punto de empezar."
 
-	para "You'll face fun"
-	line "times and tough"
-	cont "challenges."
+	para "Te divertirás y"
+	line "te enfrentarás a"
+	cont "duros desafíos."
 
-	para "A world of dreams"
-	line "and adventures"
+	para "¡Te espera un"
+	line "mundo de sueños y"
 
-	para "with #MON"
-	line "awaits! Let's go!"
+	para "aventuras con"
+	line "#MON! ¡Vamos!"
 
-	para "I'll be seeing you"
-	line "later!"
+	para "¡Nos vemos!"
 	done
 
 UnknownText_0x1c40e6::
-	text "The clock's time"
-	line "may be wrong."
-
-	para "Please reset the"
-	line "time."
+	text "La hora del reloj"
+	line "podría estar mal."
+	para "Por favor, vuelve"
+	line "a ponerlo en hora."
 	prompt
 
 UnknownText_0x1c411c::
-	text "Set with the"
-	line "Control Pad."
-
-	para "Confirm: A Button"
-	line "Cancel:  B Button"
+	text "Cambia la hora con"
+	line "el Panel Control."
+	para "Confirmar: Botón A"
+	line "Cancelar:  Botón B"
 	done
 
 UnknownText_0x1c415b::
-	text "Is this OK?"
+	text "¿Estás de acuerdo?"
 	done
 
 UnknownText_0x1c4168::
-	text "The clock has been"
-	line "reset."
+	text "Reloj puesto en"
+	line "hora otra vez."
 	done
 
 UnknownText_0x1c4183::
-	text "Too much time has"
-	line "elapsed. Please"
-	cont "try again."
+	text "Ha pasado mucho"
+	line "tiempo. Por favor,"
+	cont "vuelve a probar."
 	prompt
 
 UnknownText_0x1c41b1::
-	text "If you trade that"
-	line "#MON, you won't"
-	cont "be able to battle."
+	text "Si cambias ese"
+	line "#MON, no"
+	cont "podrás luchar."
 	prompt
 
 UnknownText_0x1c41e6::
-	text "Your friend's"
-	line "@"
+	text "¡El @"
 	text_ram wStringBuffer1
-	text " appears"
-	cont "to be abnormal!"
+	line "de tu amigo/a no"
+	cont "parece estar bien!"
 	prompt
 
 UnknownText_0x1c4212::
-	text "Trade @"
+	text "¿Cambiar"
+	line "@"
 	text_ram wd004
 	text_start
-	line "for @"
+	cont "por @"
 	text_ram wStringBuffer1
 	text "?"
 	done
 
 UnknownText_0x1c422a::
-	text "To enter a mobile"
-	line "battle, you must"
+	text "Para entrar en una"
+	line "batalla móvil,"
 
-	para "pick a team of"
-	line "three #MON."
+	para "debes tener un"
+	line "equipo de tres"
+	cont "#MON."
 
-	para "Is that OK?"
+	para "¿De acuerdo?"
 	done
 
 UnknownText_0x1c4275::
-	text "Need more info on"
-	line "mobile battles?"
+	text "¿Necesitas más"
+	line "información acerca"
+
+	para "de las batallas"
+	line "móviles?"
 	done
 
 UnknownText_0x1c4298::
-	text "For a mobile"
-	line "battle, choose"
-	cont "three #MON."
+	text "Para una batalla"
+	line "móvil, elige tres"
+	cont "#MON."
 
-	para "The maximum daily"
-	line "play time is ten"
+	para "Sólo se pueden"
+	line "jugar diez minutos"
 
-	para "minutes for each"
-	line "linked player."
+	para "por día por cada"
+	line "jugador conectado."
 
-	para "If a battle isn't"
-	line "finished within"
+	para "Si una batalla no"
+	line "se termina dentro"
 
-	para "the time limit,"
-	line "the player with"
+	para "del límite de"
+	line "tiempo, el jugador"
 
-	para "the fewest fainted"
-	line "#MON wins."
+	para "con menos #MON"
+	line "debilitados, gana."
 
-	para "If tied, the team"
-	line "that lost the"
+	para "Si hay empate, el"
+	line "equipo que haya"
 
-	para "least amount of HP"
-	line "wins."
+	para "perdido menos PS,"
+	line "gana."
 	done
 
 UnknownText_0x1c439c::
-	text "Today's remaining"
-	line "time is @"
+	text "El tiempo restante"
+	line "de hoy es de"
+	cont "@"
 	text_decimal wStringBuffer2, 1, 2
 	text " min."
 
-	para "Would you like to"
-	line "battle?"
+	para "¿Quieres luchar?"
 	done
 
 UnknownText_0x1c43dc::
-	text "There are only @"
+	text "Sólo quedan @"
 	text_decimal wStringBuffer2, 1, 2
 	text_start
-	line "min. left today."
+	line "min. hoy."
 
-	para "Want a quick"
-	line "battle?"
+	para "¿Quieres una lucha"
+	line "rápida?"
 	done
 
 UnknownText_0x1c4419::
-	text "There is only"
-	line "1 min. left today!"
+	text "¡Sólo queda 1 min."
+	line "hoy!"
 
-	para "Want to rush"
-	line "through a battle?"
+	para "¿Quieres entrar en"
+	line "una batalla?"
 	done
 
 UnknownText_0x1c445a::
-	text "There is less than"
-	line "1 min. left today!"
+	text "¡Apenas dispones"
+	line "de un minuto!"
 
-	para "Please try again"
-	line "tomorrow."
+	para "Por favor, intén-"
+	line "talo mañana."
 	done
 
 UnknownText_0x1c449c::
-	text "Try again using"
-	line "the same settings?"
+	text "¿Lo intentas otra"
+	line "vez con los mismos"
+	cont "parámetros?"
 	done
 
 UnknownText_0x1c44c0::
-	text "There is less than"
-	line "1 min. left today!"
+	text "¡Apenas dispones"
+	line "de un minuto!"
 	done
 
 UnknownText_0x1c44e7::
-	text "No time left for"
-	line "linking today."
+	text "Hoy no queda tiem-"
+	line "po de conexión."
 	done
 
 UnknownText_0x1c4508::
-	text "Pick three #MON"
-	line "for battle."
+	text "Elige tres #MON"
+	line "para luchar."
 	done
 
 UnknownText_0x1c4525::
-	text "Today's remaining"
-	line "time is @"
+	text "Hoy quedan todavía"
+	line "@"
 	text_decimal wStringBuffer2, 1, 2
 	text " min."
 	done
 
 UnknownText_0x1c454b::
-	text "Would you like to"
-	line "save the game?"
+	text "¿Quieres guardar"
+	line "el juego?"
 	done
 
 UnknownText_0x1c4590::
-	text "<PLAYER> saved"
-	line "the game."
+	text "<PLAYER> guardó"
+	line "el juego."
 	done
 
 UnknownText_0x1c45a3::
-	text "There is already a"
-	line "save file. Is it"
-	cont "OK to overwrite?"
+	text "Ya existe un"
+	line "archivo guardado."
+	cont "¿Sobrescribirlo?"
 	done
 
 UnknownText_0x1c45d9::
-	text "There is another"
-	line "save file. Is it"
-	cont "OK to overwrite?"
+	text "Hay otro archivo"
+	line "guardado."
+	cont "¿Sobrescribirlo?"
 	done
 
 UnknownText_0x1c460d::
-	text "The save file is"
-	line "corrupted!"
+	text "¡El archivo"
+	line "guardado está"
+	cont "corrupto!"
 	prompt
 
 UnknownText_0x1c462a::
-	text "When you change a"
-	line "#MON BOX, data"
-	cont "will be saved. OK?"
+	text "Cuando cambies una"
+	line "CAJA de #MON,"
+	para "los datos se"
+	line "guardarán. ¿Vale?"
 	done
 
 UnknownText_0x1c465f::
-	text "Each time you move"
-	line "a #MON, data"
-	cont "will be saved. OK?"
+	text "Cuando muevas un"
+	line "#MON, los datos"
+	para "se guardarán."
+	line "¿Estás de acuerdo?"
 	done
 
 UnknownText_0x1c4693::
-	text "The window save"
-	line "area was exceeded."
+	text "Se excedió el área"
+	line "de guardar de la"
+	cont "ventana."
 	done
 
 UnknownText_0x1c46b7::
-	text "No windows avail-"
-	line "able for popping."
+	text "No hay ventanas"
+	line "emergentes."
 	done
 
 UnknownText_0x1c46dc::
-	text "Corrupted event!"
+	text "¡Evento corrupto!"
 	prompt
 
 _ObjectEventText::
-	text "Object event"
+	text "Evento de objeto."
 	done
 
 UnknownText_0x1c46fc::
-	text "BG event"
+	text "Evento BG"
 	done
 
 UnknownText_0x1c4706::
-	text "Coordinates event"
+	text "Coordenadas evento"
 	done
 
 UnknownText_0x1c4719::
-	text "<PLAYER> received"
+	text "<PLAYER> recibió"
 	line "@"
 	text_ram wStringBuffer4
 	text "."
 	done
 
 UnknownText_0x1c472c::
-	text "<PLAYER> put the"
+	text "<PLAYER> puso"
 	line "@"
 	text_ram wStringBuffer1
-	text " in"
-	cont "the @"
+	text " en"
+	cont "@"
 	text_ram wStringBuffer3
 	text "."
 	prompt
 
 UnknownText_0x1c474b::
-	text "The @"
+	text "La @"
 	text_ram wStringBuffer3
 	text_start
-	line "is full…"
+	line "está llena…"
 	prompt
 
 UnknownText_0x1c475f::
-	text "I see all."
-	line "I know all…"
+	text "He visto todo."
+	line "Lo sé todo…"
 
-	para "Certainly, I know"
-	line "of your #MON!"
+	para "¡Ciertamente,"
+	line "conozco tus"
+	cont "#MON!"
 	done
 
 UnknownText_0x1c4797::
-	text "Whaaaat? I can't"
-	line "tell a thing!"
+	text "¿Cómoooo? ¡No"
+	line "puedo decir nada!"
 
-	para "How could I not"
-	line "know of this?"
+	para "¿Cómo es posible"
+	line "que no sepa esto?"
 	done
 
 UnknownText_0x1c47d4::
-	text "Hm… I see you met"
-	line "@"
+	text "Mmm… Veo que"
+	line "conociste a"
+
+	para "@"
 	text_ram wSeerNickname
-	text " here:"
-	cont "@"
+	text " aquí:"
+	line "¡@"
 	text_ram wSeerCaughtLocation
 	text "!"
 	prompt
 
 UnknownText_0x1c47fa::
-	text "The time was"
+	text "¡Fue de"
 	line "@"
 	text_ram wSeerTimeOfDay
 	text "!"
 
-	para "Its level was @"
+	para "¡Su nivel era @"
 	text_ram wSeerCaughtLevelString
 	text "!"
 
-	para "Am I good or what?"
+	para "¿Soy buena o no?"
 	prompt
 
 UnknownText_0x1c4837::
-	text "Hm… @"
+	text "Mmm… ¿@"
 	text_ram wSeerNickname
 	text_start
-	line "came from @"
+	line "te lo intercambió"
+	cont "@"
 	text_ram wSeerOTName
-	text_start
-	cont "in a trade?"
+	text "?"
 
-	para "@"
-	text_ram wSeerCaughtLocation
-	text_start
-	line "was where @"
+	para "¡@"
 	text_ram wSeerOTName
-	text_start
-	cont "met @"
+	text " conoció"
+	line "a @"
 	text_ram wSeerNickname
+	text " en"
+	cont "@"
+	text_ram wSeerCaughtLocation
 	text "!"
 	prompt
 
 UnknownText_0x1c487f::
-	text "What!? Incredible!"
+	text "¿Qué? ¡Increíble!"
 
-	para "I don't understand"
-	line "how, but it is"
+	para "¡No entiendo el"
+	line "porqué, pero eres"
 
-	para "incredible!"
-	line "You are special."
+	para "increíble!"
+	line "Eres especial."
 
-	para "I can't tell where"
-	line "you met it, but it"
-	cont "was at level @"
+	para "No puedo decirte"
+	line "dónde lo conocis-"
+	cont "te, pero tenía"
+	cont "el nivel @"
 	text_ram wSeerCaughtLevelString
 	text "."
 
-	para "Am I good or what?"
+	para "¿Soy buena o no?"
 	prompt
 
 UnknownText_0x1c491d::
-	text "Hey!"
+	text "¡Eh!"
 
-	para "That's an EGG!"
+	para "¡Eso es un HUEVO!"
 
-	para "You can't say that"
-	line "you've met it yet…"
+	para "Todavía no puedes"
+	line "decir que le"
+	cont "conoces…"
 	done
 
 UnknownText_0x1c4955::
-	text "Fufufu! I saw that"
-	line "you'd do nothing!"
+	text "¡Fufufu! ¡Veo que"
+	line "no has hecho nada!"
 	done
 
 UnknownText_0x1c497a::
-	text "Incidentally…"
+	text "A propósito…"
 
-	para "It would be wise"
-	line "to raise your"
+	para "Estaría bien que"
+	line "trataras a tus"
 
-	para "#MON with a"
-	line "little more care."
+	para "#MON con un"
+	line "poco más de"
+	cont "cuidado."
 	done
 
 UnknownText_0x1c49c6::
-	text "Incidentally…"
+	text "A propósito…"
 
-	para "It seems to have"
-	line "grown a little."
+	para "Parece que ha"
+	line "crecido un poco."
 
-	para "@"
+	para "¡A @"
 	text_ram wSeerNickname
-	text " seems"
-	line "to be becoming"
-	cont "more confident."
+	text_start
+	line "se le ve más"
+	cont "seguro!"
 	done
 
 UnknownText_0x1c4a21::
-	text "Incidentally…"
+	text "A propósito…"
 
 	para "@"
 	text_ram wSeerNickname
-	text " has"
-	line "grown. It's gained"
-	cont "much strength."
+	text " ha"
+	line "crecido. Ha ganado"
+	cont "mucha fuerza."
 	done
 
 UnknownText_0x1c4a5b::
-	text "Incidentally…"
+	text "A propósito…"
 
-	para "It certainly has"
-	line "grown mighty!"
+	para "¡Ciertamente"
+	line "es enorme!"
 
-	para "This @"
+	para "Este @"
 	text_ram wSeerNickname
 	text_start
-	line "must have come"
+	line "debe de haber lu-"
+	cont "chado en numerosos"
+	cont "combates #MON."
 
-	para "through numerous"
-	line "#MON battles."
-
-	para "It looks brimming"
-	line "with confidence."
+	para "Se le ve muy"
+	line "seguro."
 	done
 
 UnknownText_0x1c4ae5::
-	text "Incidentally…"
+	text "A propósito…"
 
-	para "I'm impressed by"
-	line "your dedication."
+	para "Estoy impresionada"
+	line "con tu dedicación."
 
-	para "It's been a long"
-	line "time since I've"
+	para "Hacía mucho desde"
+	line "la última vez que"
 
-	para "seen a #MON as"
-	line "mighty as this"
-	cont "@"
+	para "vi a un #MON"
+	line "tan poderoso como"
+	cont "este @"
 	text_ram wSeerNickname
 	text "."
 
-	para "I'm sure that"
-	line "seeing @"
-	text_ram wSeerNickname
-	text_start
+	para "Estoy segura de"
+	line "que ver luchar a"
 
-	para "in battle would"
-	line "excite anyone."
+	para "@"
+	text_ram wSeerNickname
+	text " debe de"
+	line "ser emocionante."
 	done
 
 UnknownText_0x1c4b92::
-	text "Congratulations!"
-	line "Your @"
+	text "¡Enhorabuena!"
+	line "¡Tu @"
 	text_ram wStringBuffer2
 	text_end
 
@@ -449,308 +460,309 @@ UnknownText_0x1c4b92::
 
 UnknownText_0x1c4baf::
 	text_start
-
-	para "evolved into"
+	para "evolucionó en"
 	line "@"
 	text_ram wStringBuffer1
 	text "!"
 	done
 
 UnknownText_0x1c4bc5::
-	text "Huh? @"
+	text "¡@"
 	text_ram wStringBuffer2
 	text_start
-	line "stopped evolving!"
+	line "no evolucionó!"
 	prompt
 
 UnknownText_0x1c4be3::
-	text "What? @"
+	text "¡@"
 	text_ram wStringBuffer2
 	text_start
-	line "is evolving!"
+	text " está"
+	line "evolucionando!"
 	done
 
 UnknownText_0x1c4bfd::
-	text "How many?"
+	text "¿Cuántas unidades?"
 	done
 
 UnknownText_0x1c4c08::
 	text_decimal wItemQuantityChangeBuffer, 1, 2
-	text " @"
+	text " unidad/es"
+	line "de @"
 	text_ram wStringBuffer2
-	text "(S)"
-	line "will be ¥@"
+	text_start
+	cont "serán @"
 	text_decimal hMoneyTemp, 3, 6
-	text "."
+	text "¥."
 	done
 
 UnknownText_0x1c4c28::
-	text "Hello, dear."
-
-	para "I sell inexpensive"
-	line "herbal medicine."
-
-	para "They're good, but"
-	line "a trifle bitter."
-
-	para "Your #MON may"
-	line "not like them."
-
-	para "Hehehehe…"
+	text "Hola, joven."
+	para "Vendo hierbas"
+	line "medicinales."
+	para "Son buenas, pero"
+	line "un poco amargas."
+	para "Quizá tus #MON"
+	line "no las quieran."
+	para "¡Je, je, je…!"
 	done
 
 UnknownText_0x1c4ca3::
-	text "How many?"
+	text "¿Cuántas unidades?"
 	done
 
 UnknownText_0x1c4cae::
 	text_decimal wItemQuantityChangeBuffer, 1, 2
-	text " @"
+	text " unidad/es"
+	line "de @"
 	text_ram wStringBuffer2
-	text "(S)"
-	line "will be ¥@"
+	text_start
+	cont "serán @"
 	text_decimal hMoneyTemp, 3, 6
-	text "."
+	text "¥."
 	done
 
 UnknownText_0x1c4cce::
-	text "Thank you, dear."
-	line "Hehehehe…"
+	text "Gracias, joven."
+	line "¡Je, je, je…!"
 	done
 
 UnknownText_0x1c4cea::
-	text "Oh? Your PACK is"
-	line "full, dear."
+	text "¡Oh! Tu MOCHILA"
+	line "está llena, joven."
 	done
 
 UnknownText_0x1c4d08::
-	text "Hehehe… You don't"
-	line "have the money."
+	text "¡Je, je…! No"
+	line "tienes ese dinero."
 	done
 
 UnknownText_0x1c4d2a::
-	text "Come again, dear."
-	line "Hehehehe…"
+	text "Vuelve otra vez."
+	line "¡Je, je, je…!"
 	done
 
 UnknownText_0x1c4d47::
-	text "Hiya! Care to see"
-	line "some bargains?"
-
-	para "I sell rare items"
-	line "that nobody else"
-
-	para "carries--but only"
-	line "one of each item."
+	text "¡Oye! ¿Quieres ver"
+	line "unas gangas?"
+	para "Vendo objetos que"
+	line "nadie posee, pero"
+	para "sólo un objeto de"
+	line "cada tipo."
 	done
 
 UnknownText_0x1c4db0::
 	text_ram wStringBuffer2
-	text " costs"
-	line "¥@"
+	text_start
+	line "cuesta @"
 	text_decimal hMoneyTemp, 3, 6
-	text ". Want it?"
+	text "¥."
+	cont "¿Lo quieres?"
 	done
 
 UnknownText_0x1c4dcd::
-	text "Thanks."
+	text "Gracias."
 	done
 
 UnknownText_0x1c4dd6::
-	text "Uh-oh, your PACK"
-	line "is chock-full."
+	text "¡Oh! Tu MOCHILA"
+	line "está a tope."
 	done
 
 UnknownText_0x1c4df7::
-	text "You bought that"
-	line "already. I'm all"
-	cont "sold out of it."
+	text "Eso ya lo has"
+	line "comprado. No me"
+	cont "quedan más."
 	done
 
 UnknownText_0x1c4e28::
-	text "Uh-oh, you're"
-	line "short on funds."
+	text "¡Oh! No tienes"
+	line "suficiente dinero."
 	done
 
 UnknownText_0x1c4e46::
-	text "Come by again"
-	line "sometime."
+	text "Vuelve en otra"
+	line "ocasión."
 	done
 
 UnknownText_0x1c4e5f::
-	text "What's up? Need"
-	line "some medicine?"
+	text "¿Qué quieres?"
+	line "¿Alguna medicina?"
 	done
 
 UnknownText_0x1c4e7e::
-	text "How many?"
+	text "¿Cuántas unidades?"
 	done
 
 UnknownText_0x1c4e89::
 	text_decimal wItemQuantityChangeBuffer, 1, 2
-	text " @"
+	text " unidad/es"
+	line "de @"
 	text_ram wStringBuffer2
-	text "(S)"
-	line "will cost ¥@"
+	text_start
+	cont "serán @"
 	text_decimal hMoneyTemp, 3, 6
-	text "."
+	text "¥."
 	done
 
 UnknownText_0x1c4eab::
-	text "Thanks much!"
+	text "¡Muchas gracias!"
 	done
 
 UnknownText_0x1c4eb9::
-	text "You don't have any"
-	line "more space."
+	text "No te queda sitio."
 	done
 
 UnknownText_0x1c4ed8::
-	text "Huh? That's not"
-	line "enough money."
+	text "¿Eh? No tienes"
+	line "bastante dinero."
 	done
 
 UnknownText_0x1c4ef6::
-	text "All right."
-	line "See you around."
+	text "De acuerdo."
+	line "Hasta luego."
 	done
 
 UnknownText_0x1c4f12::
-	text "You don't have"
-	line "anything to sell."
+	text "No tienes nada"
+	line "para vender."
 	prompt
 
 UnknownText_0x1c4f33::
-	text "How many?"
+	text "¿Cuántas unidades?"
 	done
 
 UnknownText_0x1c4f3e::
-	text "I can pay you"
-	line "¥@"
+	text "Puedo pagarte"
+	line "@"
 	text_decimal hMoneyTemp, 3, 6
-	text "."
-
-	para "Is that OK?"
+	text "¥."
+	para "¿Te parece bien?"
 	done
 
 UnknownText_0x1c4f62::
-	text "Welcome! How may I"
-	line "help you?"
+	text "¡Hola!"
+	line "¿Qué deseas?"
 	done
 
 UnknownText_0x1c4f80::
-	text "Here you are."
-	line "Thank you!"
+	text "Aquí tienes."
+	line "¡Gracias!"
 	done
 
 UnknownText_0x1c4f9a::
-	text "You don't have"
-	line "enough money."
+	text "No tienes"
+	line "suficiente dinero."
 	done
 
 UnknownText_0x1c4fb7::
-	text "You can't carry"
-	line "any more items."
+	text "No puedes llevar"
+	line "más objetos."
 	done
 
 UnknownText_0x1c4fd7::
-	text "Sorry, I can't buy"
-	line "that from you."
+	text "Lo siento, no"
+	line "puedo comprártelo."
 	prompt
 
 UnknownText_0x1c4ff9::
-	text "Please come again!"
+	text "¡Vuelve cuando"
+	line "quieras!"
 	done
 
 UnknownText_0x1c500d::
-	text "Can I do anything"
-	line "else for you?"
+	text "¿Puedo ayudarte"
+	line "en algo más?"
 	done
 
 UnknownText_0x1c502e::
-	text "Got ¥@"
+	text "Recibiste @"
 	text_decimal hMoneyTemp, 3, 6
-	text " for"
-	line "@"
+	text " ¥"
+	line "por @"
 	text_ram wStringBuffer2
-	text "(S)."
+	text "."
 	done
 
 UnknownText_0x1c5049::
-	text "Bet how many"
-	line "coins?"
+	text "¿Cuántas"
+	line "fichas?"
 	done
 
 UnknownText_0x1c505e::
-	text "Start!"
+	text "¡Adelante!"
 	done
 
 UnknownText_0x1c5066::
-	text "Not enough"
-	line "coins."
+	text "No tienes"
+	line "bastantes fichas."
 	prompt
 
 UnknownText_0x1c5079::
-	text "Darn… Ran out of"
-	line "coins…"
+	text "¡Vaya…! No me"
+	line "quedan fichas…"
 	done
 
 UnknownText_0x1c5092::
-	text "Play again?"
+	text "¿Vuelves a"
+	line "jugar?"
 	done
 
 UnknownText_0x1c509f::
-	text "lined up!"
-	line "Won @"
+	text "¡Línea! ¡Has"
+	line "ganado @"
 	text_ram wStringBuffer2
-	text " coins!"
+	text " fichas!"
 	done
 
 UnknownText_0x1c50bb::
-	text "Darn!"
+	text "¡Fallaste!"
 	done
 
 _MobileStadiumEntryText::
-	text "Data for use in"
-	line "the MOBILE STADIUM"
+	text "Los datos para"
+	line "utilizar en el"
 
-	para "of the N64 #MON"
-	line "STADIUM 2 can be"
-	cont "read here."
+	para "#MON STADIUM 2"
+	line "de Nintendo 64"
 
-	para "Read the data?"
+	para "pueden leerse"
+	line "aquí."
+
+	para "¿Lees los datos?"
 	done
 
 _MobileStadiumSuccessText::
-	text "Data transfer is"
-	line "complete."
+	text "Datos"
+	line "transferidos."
 
-	para "We hope you enjoy"
-	line "MOBILE STADIUM"
+	para "Esperamos que"
+	line "disfrutes con los"
 
-	para "battles in the N64"
-	line "#MON STADIUM 2."
+	para "combates en"
+	line "#MON STADIUM 2"
+	cont "de N64."
 
 	para ""
 	done
 
 UnknownText_0x1c5182::
-	text "Clock time unknown"
+	text "Hora desconocida"
 	done
 
 UnknownText_0x1c5196::
-	text "Delete the saved"
-	line "LOG-IN PASSWORD?"
+	text "¿Borras la CONTRA-"
+	line "SEÑA de ACCESO?"
 	done
 
 UnknownText_0x1c51b9::
-	text "Deleted the LOG-IN"
-	line "PASSWORD."
+	text "CONTRASEÑA de"
+	line "ACCESO borrada."
 	done
 
 UnknownText_0x1c51d7::
-	text "Pick three #MON"
-	line "for battle."
+	text "Elige tres #MON"
+	line "para luchar."
 	prompt
 
 UnknownText_0x1c51f4::
@@ -758,128 +770,127 @@ UnknownText_0x1c51f4::
 	text ","
 	line "@"
 	text_ram wMobileParticipant2Nickname
-	text " and"
+	text " y"
 	cont "@"
 	text_ram wMobileParticipant3Nickname
 	text "."
 
-	para "Use these three?"
+	para "¿Usas estos tres?"
 	done
 
 UnknownText_0x1c521c::
-	text "Only three #MON"
-	line "may enter."
+	text "Sólo pueden entrar"
+	line "tres #MON."
 	prompt
 
 UnknownText_0x1c5238::
-	text "The CARD FOLDER"
-	line "stores your and"
+	text "El TARJETERO"
+	line "guarda tus"
 
-	para "your friends'"
-	line "CARDS."
+	para "TARJETAS y las de"
+	line "tus amigos/as."
 
-	para "A CARD contains"
-	line "information like"
+	para "Una TARJETA con-"
+	line "tiene información,"
 
-	para "the person's name,"
-	line "phone number and"
-	cont "profile."
+	para "como el nombre de"
+	line "la persona, su"
 
-	para ""
+	para "número de teléfono"
+	line "y su perfil."
 	done
 
 UnknownText_0x1c52bc::
-	text "This is your CARD."
+	text "Ésta es tu"
+	line "TARJETA."
 
-	para "Once you've"
-	line "entered your phone"
+	para "Una vez hayas in-"
+	line "troducido tu núme-"
+	cont "ro de teléfono,"
+	cont "podrás cambiar"
 
-	para "number, you can"
-	line "trade CARDS with"
-	cont "your friends."
-
-	para ""
+	para "TARJETAS con tus"
+	line "amigos/as."
 	done
 
 UnknownText_0x1c531e::
-	text "If you have your"
-	line "friend's CARD, you"
+	text "Si tienes la"
+	line "TARJETA de un/a"
 
-	para "can use it to make"
-	line "a call from a"
+	para "amigo/a, podrás"
+	line "usarla para llamar"
 
-	para "mobile phone on"
-	line "the 2nd floor of a"
-	cont "#MON CENTER."
+	para "a un teléfono"
+	line "móvil desde el 2°"
 
-	para ""
+	para "piso de los"
+	line "CENTROS #MON."
 	done
 
 UnknownText_0x1c5394::
-	text "To safely store"
-	line "your collection of"
+	text "Para guardar tu"
+	line "colección de"
 
-	para "CARDS, you must"
-	line "set a PASSCODE for"
-	cont "your CARD FOLDER."
+	para "TARJETAS de manera"
+	line "segura, asigna una"
 
-	para ""
+	para "CONTRASEÑA a tu"
+	line "TARJETERO."
 	done
 
 UnknownText_0x1c53ee::
-	text "If the CARD FOLDER"
-	line "is deleted, all"
+	text "Si se borra el"
+	line "TARJETERO, todas"
 
-	para "its CARDS and the"
-	line "PASSCODE will also"
-	cont "be deleted."
+	para "las TARJETAS y la"
+	line "CONTRASEÑA también"
+	cont "se borrarán."
 
-	para "Beware--a deleted"
-	line "CARD FOLDER can't"
-	cont "be restored."
+	para "¡Cuidado! Un TAR-"
+	line "JETERO borrado no"
+	cont "puede recuperarse."
 
-	para "Want to delete"
-	line "your CARD FOLDER?"
+	para "¿Quieres borrar"
+	line "tu TARJETERO?"
 	done
 
 UnknownText_0x1c5494::
-	text "Are you sure you"
-	line "want to delete it?"
+	text "¿Seguro que"
+	line "quieres borrarlo?"
 	done
 
 UnknownText_0x1c54b9::
-	text "The CARD FOLDER"
-	line "has been deleted."
+	text "El TARJETERO"
+	line "ha sido borrado."
 
 	para ""
 	done
 
 UnknownText_0x1c54dd::
-	text "There is an older"
-	line "CARD FOLDER from a"
-	cont "previous journey."
+	text "Hay un TARJETERO"
+	line "antiguo de un"
+	cont "viaje anterior."
 
-	para "Do you want to"
-	line "open it?"
+	para "¿Quieres abrirlo?"
 	done
 
 UnknownText_0x1c552d::
-	text "Delete the old"
-	line "CARD FOLDER?"
+	text "¿Borras el TARJE-"
+	line "TERO antiguo?"
 	done
 
 UnknownText_0x1c554a::
-	text "Finish registering"
-	line "CARDS?"
+	text "¿Acabas de regis-"
+	line "trar TARJETAS?"
 	done
 
 UnknownText_0x1c5565::
-	text "Huh? Sorry, wrong"
-	line "number!"
+	text "¿Eh? Perdona,"
+	line "n.° equivocado."
 	done
 
 UnknownText_0x1c5580::
-	text "Click!"
+	text "¡Clic!"
 	done
 
 UnknownText_0x1c5588::
@@ -887,17 +898,18 @@ UnknownText_0x1c5588::
 	done
 
 UnknownText_0x1c558b::
-	text "That number is out"
-	line "of the area."
+	text "Ese número no es"
+	line "de esta zona."
 	done
 
 UnknownText_0x1c55ac::
-	text "Just go talk to"
-	line "that person!"
+	text "¡No es necesario"
+	line "llamar, está muy"
+	cont "cerca!"
 	done
 
 UnknownText_0x1c55ca::
-	text "Thank you!"
+	text "¡Gracias!"
 	done
 
 UnknownText_0x1c55d6::
@@ -905,33 +917,36 @@ UnknownText_0x1c55d6::
 	done
 
 UnknownText_0x1c55db::
-;	text "Password OK."
-	text "Select CONTINUE &"
-	line "reset settings."
+	text "Elige CONTINUAR"
+	line "y cambia las"
+	cont "opciones."
 	prompt
 
 UnknownText_0x1c560b::
-	text "Wrong password!"
+	text "¡Contraseña"
+	line "no válida!"
 	prompt
 
 UnknownText_0x1c561c::
-	text "Reset the clock?"
+	text "¿Cambias la hora?"
 	done
 
 UnknownText_0x1c562e::
-	text "Please enter the"
-	line "password."
+	text "Introduce la"
+	line "contraseña."
 	done
 
 UnknownText_0x1c564a::
-	text "Clear all save"
-	line "data?"
+	text "¿Borras todos los"
+	line "datos guardados?"
 	done
 
 UnknownText_0x1c5660::
+	text "¡@"
 	text_ram wMonOrItemNameBuffer
-	text " learned"
-	line "@"
+	text_start
+	line "ha aprendido"
+	cont "@"
 	text_ram wStringBuffer2
 	text "!@"
 	sound_dex_fanfare_50_79
@@ -941,12 +956,12 @@ UnknownText_0x1c5660::
 	text_end ; unused
 
 UnknownText_0x1c5678::
-	text "Which move should"
-	next "be forgotten?"
+	text "¿Qué movimiento"
+	next "debería olvidar?"
 	done
 
 UnknownText_0x1c5699::
-	text "Stop learning"
+	text "¿Deja de aprender"
 	line "@"
 	text_ram wStringBuffer2
 	text "?"
@@ -955,7 +970,7 @@ UnknownText_0x1c5699::
 UnknownText_0x1c56af::
 	text_ram wMonOrItemNameBuffer
 	text_start
-	line "did not learn"
+	line "no aprendió"
 	cont "@"
 	text_ram wStringBuffer2
 	text "."
@@ -963,85 +978,92 @@ UnknownText_0x1c56af::
 
 UnknownText_0x1c56c9::
 	text_ram wMonOrItemNameBuffer
-	text " is"
-	line "trying to learn"
+	text_start
+	line "intenta aprender"
 	cont "@"
 	text_ram wStringBuffer2
 	text "."
 
-	para "But @"
+	para "Pero"
+	line "@"
 	text_ram wMonOrItemNameBuffer
 	text_start
-	line "can't learn more"
-	cont "than four moves."
 
-	para "Delete an older"
-	line "move to make room"
-	cont "for @"
+	para "no puede aprender"
+	line "más de cuatro"
+	cont "movimientos."
+
+	para "¿Borras movimiento"
+	line "anterior para"
+
+	para "dejar sitio a"
+	line "@"
 	text_ram wStringBuffer2
 	text "?"
 	done
 
 UnknownText_0x1c5740::
-	text "1, 2 and…@"
+	text "1, 2 y…@"
 	text_pause
 	text_end
 
 	text_end ; unused
 
 UnknownText_0x1c574e::
-	text " Poof!@"
+	text " ¡Puf!@"
 	text_pause
 	text_start
 
 	para "@"
 	text_ram wMonOrItemNameBuffer
-	text " forgot"
-	line "@"
+	text_start
+	line "olvidó"
+	cont "@"
 	text_ram wStringBuffer1
 	text "."
 
-	para "And…"
+	para "Y…"
 	prompt
 
 UnknownText_0x1c5772::
-	text "HM moves can't be"
-	line "forgotten now."
+	text "Los movimientos MO"
+	line "no se pueden"
+	cont "olvidar ahora."
 	prompt
 
 UnknownText_0x1c5793::
-	text "Play with three"
-	line "coins?"
+	text "¿Quieres apostar"
+	line "tres?"
 	done
 
 UnknownText_0x1c57ab::
-	text "Not enough coins…"
+	text "Faltan fichas."
 	prompt
 
 UnknownText_0x1c57be::
-	text "Choose a card."
+	text "Elige una carta."
 	done
 
 UnknownText_0x1c57ce::
-	text "Place your bet."
+	text "Haz tu apuesta."
 	done
 
 UnknownText_0x1c57df::
-	text "Want to play"
-	line "again?"
+	text "¿Vuelves a"
+	line "jugar?"
 	done
 
 UnknownText_0x1c57f4::
-	text "The cards have"
-	line "been shuffled."
+	text "Has barajado el"
+	line "mazo."
 	prompt
 
 UnknownText_0x1c5813::
-	text "Yeah!"
+	text "¡Sí!"
 	done
 
 UnknownText_0x1c581a::
-	text "Darn…"
+	text "¡Fallaste…!"
 	done
 
 UnknownText_0x1c5821::
@@ -1055,165 +1077,167 @@ UnknownText_0x1c5824::
 	done
 
 UnknownText_0x1c5827::
-	text "You're out of the"
-	line "service area."
+	text "Estás fuera de"
+	line "cobertura."
 	prompt
 
 UnknownText_0x1c5847::
-	text "Who do you want"
-	line "to call?"
+	text "¿A quién quieres"
+	line "llamar?"
 	done
 
 UnknownText_0x1c5862::
-	text "Press any button"
-	line "to exit."
+	text "Pulsa un botón"
+	line "para salir."
 	done
 
 UnknownText_0x1c587d::
-	text "Delete this stored"
-	line "phone number?"
+	text "¿Borras este"
+	line "n.° de teléfono?"
 	done
 
 UnknownText_0x1c589f::
-	text "Which prize would"
-	line "you like?"
+	text "¿Qué premio"
+	line "quieres?"
 	done
 
 UnknownText_0x1c58bc::
+	text "¿@"
 	text_ram wStringBuffer1
 	text "?"
-	line "Is that right?"
+	line "¿Vale?"
 	done
 
 UnknownText_0x1c58d1::
-	text "Here you go!"
+	text "¡Vale!"
 
 	para ""
 	done
 
 UnknownText_0x1c58e0::
-	text "You don't have"
-	line "enough points."
+	text "No tienes puntos"
+	line "suficientes."
 
 	para ""
 	done
 
 UnknownText_0x1c58ff::
-	text "You have no room"
-	line "for it."
+	text "No tienes sitio"
+	line "para esto."
 
 	para ""
 	done
 
 UnknownText_0x1c591a::
-	text "Oh. Please come"
-	line "back again!"
+	text "Oh. ¡Por favor,"
+	line "vuelve en otra"
+	cont "ocasión!"
 	done
 
 UnknownText_0x1c5937::
-	text "Excuse me!"
+	text "¡Disculpa!"
 
 	para ""
 	done
 
 Text_ExcuseMeYoureNotReady::
-	text "Excuse me."
-	line "You're not ready."
+	text "Discúlpame."
+	line "No estás a punto."
 
 	para ""
 	done
 
 UnknownText_0x1c5962::
-	text "Please return when"
-	line "you're ready."
+	text "Por favor, vuelve"
+	line "cuando estés a"
+	cont "punto."
 	done
 
 UnknownText_0x1c5983::
-	text "You need at least"
-	line "three #MON."
+	text "Necesitas al menos"
+	line "tres #MON."
 
 	para ""
 	done
 
 UnknownText_0x1c59a3::
-	text "Sorry, an EGG"
-	line "doesn't qualify."
+	text "Lo siento."
+	line "Un HUEVO no vale."
 
 	para ""
 	done
 
 Text_OnlyThreeMonMayBeEntered::
-	text "Only three #MON"
-	line "may be entered."
+	text "Sólo puedes usar"
+	line "tres #MON."
 
 	para ""
 	done
 
 Text_TheMonMustAllBeDifferentKinds::
-	text "The @"
+	text "Los @"
 	text_ram wStringBuffer2
 	text " #MON"
-	line "must all be"
-	cont "different kinds."
+	line "deben ser diferen-"
+	cont "tes."
 
 	para ""
 	done
 
 Text_TheMonMustNotHoldTheSameItems::
-	text "The @"
+	text "Los @"
 	text_ram wStringBuffer2
-	text " #MON"
-	line "must not hold the"
-	cont "same items."
+	text " #MON no"
+	line "pueden llevar los"
+	cont "mismos objetos."
 
 	para ""
 	done
 
 Text_YouCantTakeAnEgg::
-	text "You can't take an"
-	line "EGG!"
+	text "¡No puedes llevar"
+	line "un HUEVO!"
 
 	para ""
 	done
 
 UnknownText_0x1c5a5a::
-	text "It dodged the"
-	line "thrown BALL!"
-
-	para "This #MON"
-	line "can't be caught!"
+	text "¡Esquivó la BALL!"
+	para "¡Imposible atrapar"
+	line "a este #MON!"
 	prompt
 
 UnknownText_0x1c5a90::
-	text "You missed the"
+	text "¡Has perdido al"
 	line "#MON!"
 	prompt
 
 UnknownText_0x1c5aa6::
-	text "Oh no! The #MON"
-	line "broke free!"
+	text "¡No! ¡El #MON"
+	line "se ha escapado!"
 	prompt
 
 UnknownText_0x1c5ac3::
-	text "Aww! It appeared"
-	line "to be caught!"
+	text "¡Parecía que lo"
+	line "habías atrapado!"
 	prompt
 
 UnknownText_0x1c5ae3::
-	text "Aargh!"
-	line "Almost had it!"
+	text "¡Vaya!"
+	line "¡Te faltó poco!"
 	prompt
 
 UnknownText_0x1c5afa::
-	text "Shoot! It was so"
-	line "close too!"
+	text "¡Caray! ¡Casi"
+	line "lo consigues!"
 	prompt
 
 UnknownText_0x1c5b17::
-	text "Gotcha! @"
+	text "¡Ya está!"
+	line "¡@"
 	text_ram wEnemyMonNick
 	text_start
-	line "was caught!@"
+	cont "atrapado!@"
 	sound_caught_mon
 	text_end
 
@@ -1227,15 +1251,19 @@ Text_Waitbutton_2::
 
 UnknownText_0x1c5b38::
 	text_ram wMonOrItemNameBuffer
-	text " was"
-	line "sent to BILL's PC."
+	text_start
+	line "fue enviado al PC"
+	cont "de BILL."
 	prompt
 
 UnknownText_0x1c5b53::
+	text "Registrados en la"
+	line "#DEX los datos"
+
+	para "de @"
 	text_ram wEnemyMonNick
-	text "'s data"
-	line "was newly added to"
-	cont "the #DEX.@"
+	text "."
+	line "@"
 	sound_slot_machine_start
 	text_waitbutton
 	text_end
@@ -1243,61 +1271,62 @@ UnknownText_0x1c5b53::
 	text_end ; unused
 
 UnknownText_0x1c5b7f::
-	text "Give a nickname to"
-	line "@"
+	text "¿Quieres darle"
+	line "un mote a"
+	cont "@"
 	text_ram wStringBuffer1
 	text "?"
 	done
 
 UnknownText_0x1c5b9a::
-	text_ram wStringBuffer1
-	text "'s"
-	line "@"
 	text_ram wStringBuffer2
-	text " rose."
+	text " de"
+	line "@"
+	text_ram wStringBuffer1
+	text " creció."
 	prompt
 
 UnknownText_0x1c5bac::
-	text "That can't be used"
-	line "on this #MON."
+	text "Eso no se puede"
+	line "usar con este"
+	cont "#MON."
 	prompt
 
 Text_RepelUsedEarlierIsStillInEffect::
-	text "The REPEL used"
-	line "earlier is still"
-	cont "in effect."
+	text "Todavía funciona"
+	line "el REPELENTE que"
+	cont "usaste antes."
 	prompt
 
 UnknownText_0x1c5bf9::
-	text "Played the #"
-	line "FLUTE."
-
-	para "Now, that's a"
-	line "catchy tune!"
+	text "Tocaste la"
+	line "# FLAUTA."
+	para "¡Es una canción"
+	line "muy pegadiza!"
 	prompt
 
 UnknownText_0x1c5c28::
-	text "All sleeping"
-	line "#MON woke up."
+	text "Se han despertado"
+	line "todos los #MON."
 	prompt
 
 UnknownText_0x1c5c44::
-	text "<PLAYER> played the"
-	line "# FLUTE.@"
+	text "<PLAYER> tocó la"
+	line "# FLAUTA.@"
 	text_waitbutton
 	text_end
 
 	text_end ; unused
 
 UnknownText_0x1c5c5e::
-	text "You now have"
+	text "Ahora tienes"
 	line "@"
 	text_decimal wBlueCardBalance, 1, 2
-	text " points."
+	text " punto/s."
 	done
 
 UnknownText_0x1c5c7b::
-	text "Coins:"
+	text "Fichas:"
 	line "@"
 	text_decimal wCoins, 2, 4
 	text_end
@@ -1305,217 +1334,216 @@ UnknownText_0x1c5c7b::
 	text_end ; unused
 
 Text_RaiseThePPOfWhichMove::
-	text "Raise the PP of"
-	line "which move?"
+	text "¿A qué movimiento"
+	line "quieres añadir PP?"
 	done
 
 Text_RestoreThePPOfWhichMove::
-	text "Restore the PP of"
-	line "which move?"
+	text "¿Restaurar los PP"
+	line "de qué movimiento?"
 	done
 
 Text_PPIsMaxedOut::
+	text "Los PP de"
+	line "@"
 	text_ram wStringBuffer2
-	text "'s PP"
-	line "is maxed out."
+	cont "están al máximo."
 	prompt
 
 Text_PPsIncreased::
+	text "Los PP de"
+	line "@"
 	text_ram wStringBuffer2
-	text "'s PP"
-	line "increased."
+	cont "han aumentado."
 	prompt
 
 UnknownText_0x1c5cf1::
-	text "PP was restored."
+	text "PP restaurados."
 	prompt
 
 UnknownText_0x1c5d03::
-	text "There was a trophy"
-	line "inside!@"
+	text "¡Había un trofeo"
+	line "dentro!@"
 	sound_dex_fanfare_50_79
 	text_start
 
 	para "@"
 	text_ram wPlayerName
-	text " sent the"
-	line "trophy home."
+	text " envió"
+	line "el trofeo a casa."
 	prompt
 
 UnknownText_0x1c5d3e::
-	text "It looks bitter…"
+	text "Parece amarga…"
 	prompt
 
 UnknownText_0x1c5d50::
-	text "That can't be used"
-	line "on an EGG."
+	text "Eso no se puede"
+	line "usar con un HUEVO."
 	prompt
 
 UnknownText_0x1c5d6e::
-	text "OAK: <PLAYER>!"
-	line "This isn't the"
-	cont "time to use that!"
+	text "OAK: ¡<PLAYER>!"
+	line "¡Éste no es el"
+	cont "momento de usarlo!"
 	prompt
 
 UnknownText_0x1c5d97::
-	text "That belongs to"
-	line "someone else!"
+	text "¡Eso pertenece"
+	line "a alguien!"
 	prompt
 
 UnknownText_0x1c5db6::
-	text "It won't have any"
-	line "effect."
+	text "No tendrá"
+	line "ningún efecto."
 	prompt
 
 UnknownText_0x1c5dd0::
-	text "The trainer"
-	line "blocked the BALL!"
+	text "¡El entrenador"
+	line "bloqueó la BALL!"
 	prompt
 
 UnknownText_0x1c5def::
-	text "Don't be a thief!"
+	text "¡No robes #MON!"
 	prompt
 
 UnknownText_0x1c5e01::
-	text "Cycling isn't"
-	line "allowed here."
+	text "Aquí no se permite"
+	line "ir en bici."
 	prompt
 
 UnknownText_0x1c5e1d::
-	text "Can't get on your"
-	line "@"
+	text "No puedes subir a"
+	line "tu @"
 	text_ram wStringBuffer1
-	text " now."
+	text "."
 	prompt
 
 UnknownText_0x1c5e3a::
-	text "The #MON BOX"
-	line "is full. That"
-	cont "can't be used now."
+	text "La CAJA de #MON"
+	line "está llena. Ahora"
+	cont "no puedes usarla."
 	prompt
 
 UnknownText_0x1c5e68::
-	text "<PLAYER> used the@"
-	text_low
+	text "<PLAYER> usó"
+	line "@"
 	text_ram wStringBuffer2
 	text "."
 	done
 
 UnknownText_0x1c5e7b::
-	text "<PLAYER> got on the@"
-	text_low
+	text "<PLAYER> se montó@"
 	text_ram wStringBuffer2
+	text "en la @"
 	text "."
 	prompt
 
 UnknownText_0x1c5e90::
-	text "<PLAYER> got off@"
-	text_low
-	text "the @"
+	text "<PLAYER> se bajó de@"
 	text_ram wStringBuffer2
+	text "la @"
 	text "."
 	prompt
 
 UnknownText_0x1c5ea8::
 	text_ram wStringBuffer1
-	text " knows"
-	line "@"
+	text_start
+	line "ya conoce"
+	cont "@"
 	text_ram wStringBuffer2
 	text "."
 	prompt
 
 UnknownText_0x1c5eba::
-	text "That #MON knows"
-	line "only one move."
+	text "Ese #MON"
+	line "sólo conoce un"
+	cont "movimiento."
 	done
 
 UnknownText_0x1c5eda::
-	text "Oh, make it forget"
+	text "¿Le haces olvidar"
 	line "@"
 	text_ram wStringBuffer1
 	text "?"
 	done
 
 UnknownText_0x1c5ef5::
-	text "Done! Your #MON"
-	line "forgot the move."
+	text "¡Hecho! Tu #MON"
+	line "olvidó el movi-"
+	cont "miento."
 	done
 
 UnknownText_0x1c5f17::
-	text "An EGG doesn't"
-	line "know any moves!"
+	text "¡Los HUEVOS no"
+	line "saben movimientos!"
 	done
 
 UnknownText_0x1c5f36::
-	text "No? Come visit me"
-	line "again."
+	text "¿No? Vuelve"
+	line "cuando quieras."
 	done
 
 UnknownText_0x1c5f50::
-	text "Which move should"
-	line "it forget, then?"
+	text "¿Qué movimiento"
+	line "debería olvidar?"
 	prompt
 
 UnknownText_0x1c5f74::
-	text "Um… Oh, yes, I'm"
-	line "the MOVE DELETER."
-
-	para "I can make #MON"
-	line "forget moves."
-
-	para "Shall I make a"
-	line "#MON forget?"
+	text "Soy el QUITA-"
+	line "MOVIMIENTOS. Hago"
+	para "olvidar movimien-"
+	line "tos a los #MON."
+	para "¿Quieres que"
+	line "olviden algún"
+	cont "movimiento?"
 	done
 
 UnknownText_0x1c5fd1::
-	text "Which #MON?"
+	text "¿Qué #MON?"
 	prompt
 
 Text_DSTIsThatOK::
-	text " DST,"
-	line "is that OK?"
+	text "."
+	line "¿Correcto?"
 	done
 
 UnknownText_0x1c5ff1::
-	text ","
-	line "is that OK?"
+	text "."
+	line "¿Correcto?"
 	done
 
 UnknownText_0x1c6000::
-	text "Do you want to"
-	line "switch to Daylight"
-	cont "Saving Time?"
+	text "¿Quieres cambiar"
+	line "el reloj al"
+	cont "horario de verano?"
 	done
 
 UnknownText_0x1c6030::
-	text "I set the clock"
-	line "forward by one"
-	cont "hour."
+	text "He adelantado el"
+	line "reloj una hora."
 	prompt
 
 UnknownText_0x1c6056::
-	text "Is Daylight Saving"
-	line "Time over?"
+	text "¿Terminó el"
+	line "horario de verano?"
 	done
 
 UnknownText_0x1c6075::
-	text "I put the clock"
-	line "back one hour."
+	text "He atrasado el"
+	line "reloj una hora."
 	prompt
 
 UnknownText_0x1c6095::
-	text "Do you want to"
-	line "adjust your clock"
-
-	para "for Daylight"
-	line "Saving Time?"
+	text "¿Quieres cambiar"
+	line "el reloj al"
+	cont "horario de verano?"
 	done
 
 UnknownText_0x1c60d1::
-	text "I lost the in-"
-	line "struction booklet"
-	cont "for the #GEAR."
-
-	para "Come back again in"
-	line "a while."
+	text "He perdido las"
+	line "instrucciones del"
+	para "#GEAR."
+	line "Vuelve dentro de"
+	cont "un rato."
 	prompt

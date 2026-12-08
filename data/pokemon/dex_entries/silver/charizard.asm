@@ -1,10 +1,10 @@
-	db "FLAME@" ; species name
-	dw 507, 2000 ; height, weight
+	db "LLAMA@" ; species name
+	dw 17, 905 ; height, weight
 
-	db   "Breathing intense,"
-	next "hot flames, it can"
-	next "melt almost any-"
+	db   "Utiliza las alas"
+	next "para volar muy"
+	next "alto. La tempera-"
 
-	page "thing. Its breath"
-	next "inflicts terrible"
-	next "pain on enemies.@"
+	page "tura de su fuego"
+	next "aumenta al ganar"
+	next "experiencia.@"

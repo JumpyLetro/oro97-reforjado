@@ -1,10 +1,10 @@
-	db "ARMOR BIRD@" ; species name
-	dw 507, 1110 ; height, weight
+	db "CORAZA-AVE@" ; species name
+	dw 17, 505 ; height, weight
 
-	db   "After nesting in"
-	next "bramble bushes,"
-	next "the wings of its"
+	db   "Tiene unas plumas"
+	next "en las alas muy"
+	next "afiladas. Dicen"
 
-	page "chicks grow hard"
-	next "from scratches by"
-	next "thorns.@"
+	page "que, antiguamente,"
+	next "se utilizaban a"
+	next "modo de espadas.@"

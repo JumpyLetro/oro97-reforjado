@@ -20,41 +20,39 @@ OaksLabKantoPC:
 	jumptext OaksLabKantoPCText
 
 OaksLabKantoPoster1Text:
-	text "Press START to"
-	line "open the MENU."
+	text "Pulsa START para"
+	line "acceder al MENÚ."
 	done
 
 OaksLabKantoPoster2Text:
-	text "The SAVE option is"
-	line "on the MENU."
-
-	para "Use it in a timely"
-	line "manner."
+	text "La opción GUARDAR"
+	line "está en el MENÚ."
+	para "Utilízala con"
+	line "frecuencia."
 	done
 
 OaksLabKantoPCText:
-	text "It isn't turned"
-	line "on…"
+	text "No está encendido…"
 	done
 
 KantoAide1:
 	jumptextfaceplayer KantoAide1Text
 	
 KantoAide1Text:
-	text "When PROF.OAK up"
-	line "and moved base to"
-	cont "SILENT TOWN, we"
-	cont "had to stay back"
-	cont "to pack up the"
-	cont "old lab."
+	text "Cuando el PROF."
+	line "se mudó a PUEBLO"
+	cont "SILENTE, tuvimos"
+	cont "quedarnos y empa-"
+	cont "quetar las cosas"
+	cont "del antiguo"
+	cont "laboratorio."
 	
-	para "I suppose it's a"
-	line "lot easier to"
-	cont "study #MON"
-	cont "out in the"
-	cont "countryside as"
-	cont "opposed to urban"
-	cont "KANTO."
+	para "Supongo que es"
+	line "mucho más fácil"
+	cont "estudiar a los"
+	cont "#MON en el"
+	cont "campo que en la"
+	cont "urbana KANTO."
 	done
 
 KantoAide2:
@@ -77,31 +75,30 @@ AideGivenLevelBall:
 	jumptextfaceplayer AideGivenLevelBallText
 
 AideGivingLevelBallText:
-	text "PROF.OAK ordered"
-	line "a whole bunch of"
-	cont "custom # BALLS"
-	cont "for his research."
+	text "El PROF. OAK"
+	line "encargó un montón"
+	cont "de # BALLS"
+	cont "especiales para su"
+	cont "investigación."
 	
-	para "I keep finding"
-	line "them while"
-	cont "sweeping up."
+	para "No paro de encon-"
+	line "trarlas mientras"
+	cont "recojo."
 	
-	para "Here, you can"
-	line "probably make"
-	cont "better use of"
-	cont "one of these."
+	para "Toma. Seguro"
+	line "que tú les"
+	cont "darás mejor"
+	cont "uso que yo."
 	done
 
 AideGivenLevelBallText:
-	text "He told me that"
-	line "a lot of these"
-	cont "BALLS were made"
-	cont "by none other"
-	cont "than the famous"
-	cont "KURT from PAGOTA"
-	cont "CITY!"
+	text "Me dijo que muchas"
+	line "de esas BALLS"
+	cont "las fabricó el"
+	cont "mismísimo KURT"
+	cont "de CIUDAD PAGOTA."
 	
-	para "Use it wisely!"
+	para "¡Dales buen uso!"
 	done
 
 

@@ -1,61 +1,58 @@
 WiltonAskNumber1Text:
-	text "Eh, our battle was"
-	line "fun, I'd say…"
-
-	para "When I'm fishing,"
-	line "I sometimes snag"
-
-	para "items that people"
-	line "have dropped."
-
-	para "Do you want them?"
-	line "What's the number?"
+	text "Eh, nuestra lucha"
+	line "fue divertida…"
+	para "Cuando pesco, a"
+	line "veces recojo"
+	para "objetos que ha"
+	line "perdido la gente."
+	para "¿Los quieres?"
+	line "¿Cuál es tu número"
+	cont "de teléfono?"
 	done
 
 WiltonAskNumber2Text:
-	text "If I snag an item"
-	line "while I'm fishing,"
-
-	para "it's yours. What's"
-	line "your number?"
+	text "Si recojo algún"
+	line "objeto mientras"
+	cont "pesco, es tuyo."
+	para "¿Cuál es tu número"
+	line "de teléfono?"
 	done
 
 WiltonNumberAcceptedText:
-	text "If I snag anything"
-	line "good, I'll be sure"
-	cont "to let you know."
+	text "Si atrapo algo"
+	line "bueno, te avisaré."
 	done
 
 WiltonNumberDeclinedText:
-	text "All right… Come"
-	line "back if you have a"
-	cont "change of heart."
+	text "Muy bien… Vuelve"
+	line "si cambias de"
+	cont "opinión."
 	done
 
 WiltonPhoneFullText:
-	text "You can't register"
-	line "another number."
+	text "No puedes guardar"
+	line "más números de"
+	cont "teléfono."
 	done
 
 WiltonRematchText:
-	text "Argh! You startled"
-	line "POLIWAG into"
-	cont "fleeing again!"
+	text "¡Argh! ¡Has"
+	line "asustado a POLIWAG"
+	cont "y ha huido!"
 	done
 
 WiltonGiftText:
-	text "So here you are."
-
-	para "See this?"
-	line "I snagged it just"
-
-	para "a little while"
-	line "ago. It's yours."
+	text "Así que has"
+	line "venido."
+	para "¿Lo ves?"
+	line "Lo he recogido"
+	para "hace un rato."
+	line "Es tuyo."
 	done
 
 WiltonPackFullText:
-	text "Your PACK's full?"
-
-	para "I'll give it to"
-	line "you later."
+	text "¿Tu MOCHILA está"
+	line "llena?"
+	para "Te lo daré más"
+	line "tarde."
 	done

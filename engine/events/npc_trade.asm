@@ -505,9 +505,44 @@ TradeAfterText2:
 	text_end
 
 TradeIntroText4:
-	; 's cute, but I don't have it. Do you have @ ? Want to trade it for my @ ?
-	text_far UnknownText_0x1bd621
-	text_end
+    text_asm
+    ld a, [wGBPrinter]
+    cp GBPRINTER_LIGHTEST
+    jr z, .English
+    cp GBPRINTER_LIGHTER
+    jr z, .Spanish
+    cp GBPRINTER_NORMAL
+    jr z, .English
+    cp GBPRINTER_DARKER
+    jr z, .Spanish
+    cp GBPRINTER_DARKEST
+    jr z, .Japanese
+
+.English:
+    ld hl, .Text_ENG
+    jr .Print
+
+.Spanish:
+    ld hl, .Text_ESP
+    jr .Print
+
+.Japanese:
+    ld hl, .Text_JPN
+
+.Print:
+    ret
+
+.Text_ENG:
+    text_far UnknownText_0x1bd621_ENG
+    text_end
+
+.Text_ESP:
+    text_far UnknownText_0x1bd621_ESP
+    text_end
+
+.Text_JPN:
+    text_far UnknownText_0x1bd621_JPN
+    text_end
 
 TradeCancelText4:
 	; You don't want to trade? Oh, darn…

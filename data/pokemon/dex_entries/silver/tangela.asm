@@ -1,10 +1,10 @@
-	db "VINE@" ; species name
-	dw 303, 770 ; height, weight
+	db "ENREDADERA@" ; species name
+	dw 10, 350 ; height, weight
 
-	db   "It tangles any"
-	next "moving thing with"
-	next "its vines. Their"
+	db   "Durante el combate"
+	next "no deja de mover"
+	next "los tentáculos que"
 
-	page "subtle shaking"
-	next "is ticklish if you"
-	next "get ensnared.@"
+	page "cubren su cuerpo"
+	next "para molestar a"
+	next "sus enemigos.@"

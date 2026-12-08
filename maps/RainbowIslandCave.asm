@@ -162,84 +162,83 @@ LegendsDanceStep7:
 
 
 BlueAfterEventText:
-	text "Quick! Outside!"
+	text "¡Rápido! ¡Afuera!"
 	
-	para "Meet me on the"
-	line "northmost point!"
+	para "¡Reúnete conmigo"
+	line "en la punta norte!"
 	done
 
 BlueDontHaveMonsText:
-	text "If you can get"
-	line "both LEGENDARY"
-	cont "#MON somehow,"
-	cont "stand there!"
+	text "¡Cuando consigas"
+	line "a los dos #MON"
+	cont "LEGENDARIOS,"
+	cont "ponte ahí!"
 	done
 
 BlueHaveThemBothText:
-	text "Woah!? You went"
-	line "and actually got"
-	cont "HO-OH and LUGIA!?"
-	
-	para "This is amazing!"
-	
-	para "Alright! Send em'"
-	line "out and let's get"
-	cont "things started!"
+	text "¿¡Qué!? ¿¡De"
+	line "verdad has traído"
+	cont "a HO-OH y LUGIA!?"
+
+	para "¡Esto es tremendo!"
+
+	para "¡Muy bien!"
+
+	para "¡Sácalos y"
+	line "empecemos!"
 	done
 
 BlueTellsLegendText:
-	text "Alright, you made"
-	line "it here!"
-	
-	para "So here's what I"
-	line "found out…"
-	
-	para "This island used"
-	line "to be home to a"
-	cont "tribe of people"
-	cont "that performed a"
-	cont "ritual here to"
-	cont "summon a pair"
-	cont "of LEGENDARY"
-	cont "#MON!"
-	
-	para "In the text it"
-	line "said that the"
-	cont "rainbows that"
-	cont "cover the island"
-	cont "were made when"
-	cont "LUGIA's rains"
-	cont "filled the sky,"
-	cont "then were cleared"
-	cont "by HO-OH's SACRED"
-	cont "FIRE!"
-	
-	para "What the text"
-	line "lacked was any"
-	cont "description of"
-	cont "how to perform"
-	cont "the ritual!"
-	
-	para "So, I have no"
-	line "idea how to get"
-	cont "HO-OH and LUGIA"
-	cont "here to perform."
+	text "¡Bien, has"
+	line "logrado venir!"
+
+	para "Esto es lo que"
+	line "he averiguado…"
+
+	para "Hace mucho, esta"
+	line "isla era el hogar"
+	cont "de una tribu que"
+	cont "realizaba aquí un"
+	cont "ritual para invo-"
+	cont "ar a dos #MON"
+	cont "LEGENDARIOS."
+
+	para "El texto decía que"
+	line "los arcoíris que"
+	cont "cubrían la isla"
+	cont "aparecían cuando"
+	cont "las lluvias de"
+	cont "LUGIA cubrían"
+	cont "el cielo y el"
+	cont "FUEGO SAGRADO"
+	cont "de HO-OH los"
+	cont "despejaba."
+
+	para "Lo que el texto"
+	line "no explicaba era"
+	cont "cómo realizar"
+	cont "ese ritual."
+
+	para "Así que no tengo"
+	line "ni idea de cómo"
+	cont "hacer que HO-OH"
+	cont "y LUGIA vuelvan"
+	cont "hasta aquí."
 	done
 	
 BlueTellsYouToGoThereText:
-	text "This might be an"
-	line "extra tall order,"
-	cont "but if you can"
-	cont "somehow get both"
-	cont "HO-OH and LUGIA"
-	cont "here, maybe we"
-	cont "can restore the"
-	cont "island!"
-	
-	para "If you do, stand"
-	line "over on the other"
-	cont "side of this"
-	cont "waterfall!"
+	text "Creo que es pedir"
+	line "demasiado, pero"
+	cont "si consiguieras"
+	cont "traer aquí a"
+	cont "HO-OH y LUGIA,"
+	cont "¡quizá podríamos"
+	cont "restaurar la isla!"
+
+	para "Si lo logras,"
+	line "colócate al otro"
+	cont "lado de esta"
+	cont "cascada."
 	done
 
 

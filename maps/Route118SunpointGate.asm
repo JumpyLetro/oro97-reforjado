@@ -2,6 +2,11 @@
 	const ROUTE7SAFFRONGATE_OFFICER
 	const ROUTE118SUNPOINTGATE_CLERK
 
+GetLanguage_Route118SunpointGate:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 Route118SunpointGate_MapScripts:
 	db 0 ; scene scripts
 
@@ -31,7 +36,19 @@ TravelingDollSalesmanTuesday:
 DollSalesmanTuesday_LoopScript:
 	writetext DollSalesmanTextTuesday_AskWhichPrizeText
 	special PlaceMoneyTopRight
-	loadmenu DollSalesmanTuesdayMenu
+	callasm GetLanguage_Route118SunpointGate
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	loadmenu DollSalesmanTuesdayMenu_ENG
+	jump .Menu
+.Spanish:
+	loadmenu DollSalesmanTuesdayMenu_ESP
+	jump .Menu
+.Japanese:
+	loadmenu DollSalesmanTuesdayMenu_JPN
+.Menu:
 	verticalmenu
 	closewindow
 	ifequal 1, .Doll1
@@ -84,7 +101,7 @@ DollSalesmanTuesday_LoopScript:
 	jump DollSalesmanTuesday_LoopScript
 
 	
-DollSalesmanTuesdayMenu:
+DollSalesmanTuesdayMenu_ENG:
 	db MENU_BACKUP_TILES ; flags
 	menu_coords 0, 2, 19, TEXTBOX_Y - 1
 	dw .MenuData
@@ -93,10 +110,38 @@ DollSalesmanTuesdayMenu:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "CHARMANDER  ¥5000@"
-	db "DIGLETT     ¥5000@"
-	db "STARYU      ¥5000@"
-	db "CANCEL@"
+	db "CHARMANDER  5000¥@"
+	db "DIGLETT     5000¥@"
+	db "STARYU      5000¥@"
+	db "SALIR@"
+
+DollSalesmanTuesdayMenu_ESP:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 19, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1 ; default option
+
+.MenuData:
+	db STATICMENU_CURSOR ; flags
+	db 4 ; items
+	db "SALAMECHA   5000¥@"
+	db "TOPICO      5000¥@"
+	db "EZTRELLA    5000¥@"
+	db "SALIR@"
+
+DollSalesmanTuesdayMenu_JPN:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 19, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1 ; default option
+
+.MenuData:
+	db STATICMENU_CURSOR ; flags
+	db 4 ; items
+	db "HITOKAGE    5000¥@"
+	db "DIGDA       5000¥@"
+	db "HITODEMAN   5000¥@"
+	db "SALIR@"
 	
 DollSalesmanTuesday_FinishScript:
 	waitsfx
@@ -119,67 +164,71 @@ DollSalesmanTuesdayNoMoney:
 	end
 	
 SendItemToPCTextDollTuesday:
-	text "Send this DOLL to"
-	line "your bedroom PC?"
+	text "¿Quieres enviar"
+	line "este MUÑECO al PC"
+	cont "de tu dormitorio?"
 	done
 
 AlreadyHaveDecorItemTextSalesmanTuesday:
-	text "You already have"
-	line "this DOLL!"
+	text "¡Ya tienes este"
+	line "MUÑECO!"
 	done
 
 DollSalesmanTuesday_HereYouGoText:
-	text "Here you go!"
+	text "¡Listo!"
 	done
 	
 DollSalesmanTuesdayComeAgain:
-	text "Hope to see you"
-	line "again somewhere!"
+	text "¡Espero que"
+	line "volvamos a vernos!"
 	done
 	
 DollSalesmanTuesdayNoMoneyText:
-	text "Sorry, you'll"
-	line "need more money!"
+	text "¡Lo siento, no"
+	line "tienes suficiente"
+	cont "dinero!"
 	done
 	
 DollSalesmanTextTuesday:
-	text "Hiya!"
-	para "I'm a traveling"
-	line "DOLL salesman!"
-	para "What does that"
-	line "mean?"
-	para "It means that I'm"
-	line "who you talk to"
-	para "if you want to"
-	line "deck out your"
-	cont "bedroom!"
-	para "My stock and my"
-	line "location change"
-	para "daily, so keep an"
-	line "eye out for me!"
+	text "¡Hola!"
+	para "¡Soy un vendedor"
+	line "de MUÑECOS"
+	cont "ambulante!"
+	para "¿Sabes lo que"
+	line "significa?"
+	para "¡Que soy la"
+	line "persona que buscas"
+	para "si quieres decorar"
+	line "tu dormitorio!"
+	para "¡Mi ubicación y lo"
+	line "que vendo cambia a"
+	para "diario, así que no"
+	line "me pierdas de"
+	cont "vista!"
 	done
 	
 DollSalesmanTextTuesday_AskWhichPrizeText:
-	text "Now which DOLL"
-	line "would you like?"
+	text "¿Qué MUÑECO"
+	line "quieres?"
 	done
 	
 ;---------------------------------
 
 Route7SaffronGuardSeriousText:
-	text "Have you ever"
-	line "wondered why this"
-	para "city is called"
-	line "SUNPOINT?"
-	para "It's because of"
-	line "shipping routes of"
-	para "countries north of"
-	line "NIHON."
-	para "When they come to"
-	line "do business with"
-	para "us, this city is"
-	line "the sunniest part"
-	cont "of their travels."	
+	text "¿Alguna vez te has"
+	line "preguntado por qué"
+	para "esta ciudad se"
+	line "llama CALORINA?"
+	para "Pues es por las"
+	line "rutas de envío de"
+	para "los países al"
+	line "norte de NIHON."
+	para "Cuando vienen a"
+	line "negociar con noso-"
+	para "tros, esta ciudad"
+	line "siempre es la más"
+	cont "calurosa en sus"
+	cont "viajes."	
 	done
 
 Route118SunpointGate_MapEvents:

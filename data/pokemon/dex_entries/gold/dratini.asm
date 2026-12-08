@@ -1,10 +1,10 @@
-	db "DRAGON@" ; species name
-	dw 511, 70 ; height, weight
+	db "DRAGÓN@" ; species name
+	dw 18, 33 ; height, weight
 
-	db   "It is born large"
-	next "to start with. It"
-	next "repeatedly sheds"
+	db   "Durante la etapa"
+	next "de crecimiento,"
+	next "muda muchas veces"
 
-	page "its skin as it"
-	next "steadily grows"
-	next "longer.@"
+	page "de piel y se"
+	next "protege mediante"
+	next "la CASCADA.@"

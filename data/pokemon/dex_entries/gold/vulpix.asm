@@ -1,10 +1,10 @@
-	db "FOX@" ; species name
-	dw 200, 220 ; height, weight
+	db "ZORRO@" ; species name
+	dw 6, 99 ; height, weight
 
-	db   "As it develops, "
-	next "its single white"
-	next "tail gains color"
+	db   "A medida que crece"
+	next "se le embellecen"
+	next "las seis colas."
 
-	page "and splits into"
-	next "six. It is quite"
-	next "warm and cuddly.@"
+	page "Además, adquiere"
+	next "un elegante"
+	next "pelaje.@"

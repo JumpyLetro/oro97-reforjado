@@ -20,7 +20,22 @@ InitList:
 	cp INIT_MON_LIST
 	jr nz, .check_item_name
 	ld hl, wCurMart
+	ld a, [wGBPrinter]
+	cp GBPRINTER_NORMAL
+	jr z, .Spanish
+	cp GBPRINTER_DARKER
+	jr z, .Spanish
+	cp GBPRINTER_DARKEST
+	jr z, .Japanese
+.English:
 	ld de, PokemonNames
+	jr .got_mon_names
+.Spanish:
+	ld de, NombresPokemon
+	jr .got_mon_names
+.Japanese:
+	ld de, PokemonNamae
+.got_mon_names
 	ld a, MON_NAME
 	jr .done
 

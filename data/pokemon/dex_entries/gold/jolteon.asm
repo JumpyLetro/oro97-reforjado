@@ -1,10 +1,10 @@
-	db "LIGHTNING@" ; species name
-	dw 207, 540 ; height, weight
+	db "RELÁMPAGO@" ; species name
+	dw 8, 245 ; height, weight
 
-	db   "It concentrates"
-	next "the weak electric"
-	next "charges emitted"
+	db   "Los iones que le"
+	next "rodean el cuerpo"
+	next "tienen carga nega-"
 
-	page "by its cells and"
-	next "launches wicked"
-	next "lightning bolts.@"
+	page "tiva y provocan"
+	next "un continuo"
+	next "chisporroteo.@"

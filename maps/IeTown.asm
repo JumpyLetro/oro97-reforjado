@@ -22,15 +22,17 @@ TMShopSign:
 	jumptext TMShopSignText
 	
 IeTownSignText:
-	text "IE TOWN -"
-	line "The stalwart"
-	cont "castle town."
+	text "PUEBLO IE"
+
+	para "El leal pueblo"
+	line "del castillo"
 	done
 
 TMShopSignText:
-	text "TM EMPORIUM"
-	line "Get the hottest"
-	cont "competitive moves"
+	text "EMPORIO DE TM"
+	line "Consigue los"
+	cont "movimientos más"
+	cont "competitivos"
 	done
 
 IeTownNPC1Script:
@@ -41,28 +43,26 @@ IeTownNPC2Script:
 
 
 IeTownNPC1Text:
-	text "People here have"
-	line "been hearing odd"
-	cont "noises coming"
-	cont "from the CASTLE"
-	cont "at night."
+	text "La gente oye"
+	line "ruidos extraños"
+	cont "que vienen del"
+	cont "CASTILLO por"
+	cont "las noches."
 	
-	para "I wonder if it's"
-	line "the GREEN DRAGON"
-	cont "that supposedly"
-	cont "lives somewhere"
-	cont "inside…"
+	para "¿Será el DRAGÓN"
+	line "VERDE que dicen"
+	cont "que vive en algún"
+	cont "de su interior…?"
 	done
 
 IeTownNPC2Text:
-	text "I've seen some"
-	line "shady guys around"
-	cont "the CASTLE at"
-	cont "night."
+	text "He visto a unos"
+	line "tipos sospechosos"
+	cont "cerca del CASTILLO"
+	cont "por la noche."
 	
-	para "I don't think"
-	line "they're from"
-	cont "around here."
+	para "No creo que sean"
+	line "de por aquí."
 	done
 
 

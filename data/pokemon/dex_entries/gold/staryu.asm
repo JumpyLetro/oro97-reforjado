@@ -1,10 +1,10 @@
-	db "STARSHAPE@" ; species name
-	dw 207, 760 ; height, weight
+	db "ESTRELLA@" ; species name
+	dw 8, 345 ; height, weight
 
-	db   "At night, the cen-"
-	next "ter of its body"
-	next "slowly flickers"
+	db   "Por la noche, con"
+	next "el centelleo de"
+	next "las estrellas,"
 
-	page "with the same"
-	next "rhythm as a human"
-	next "heartbeat.@"
+	page "emergen del agua y"
+	next "les parpadea el"
+	next "núcleo del cuerpo.@"

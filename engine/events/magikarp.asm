@@ -6,10 +6,10 @@ CheckMagikarpLength:
 
 	; Let's start by selecting a Magikarp.
 	farcall SelectMonFromParty
-	jr c, .declined
+    jp c, .declined
 	ld a, [wCurPartySpecies]
 	cp MAGIKARP
-	jr nz, .not_magikarp
+	jp nz, .not_magikarp
 
 	; Now let's compute its length based on its DVs and ID.
 	ld a, [wCurPartyMon]
@@ -29,8 +29,31 @@ CheckMagikarpLength:
 	call CalcMagikarpLength
 	call PrintMagikarpLength
 	farcall StubbedTrainerRankings_MagikarpLength
-	ld hl, .MeasureItText
-	call PrintText
+    ld a, [wGBPrinter]
+    cp GBPRINTER_LIGHTEST
+    jp z, .English
+    cp GBPRINTER_LIGHTER
+    jp z, .Spanish
+    cp GBPRINTER_NORMAL
+    jp z, .English
+    cp GBPRINTER_DARKER
+    jp z, .Spanish
+    cp GBPRINTER_DARKEST
+    jp z, .Japanese
+
+.English:
+    ld hl, .MeasureItText_ENG
+    jr .PrintMeasure
+
+.Spanish:
+    ld hl, .MeasureItText_ESP
+    jr .PrintMeasure
+
+.Japanese:
+    ld hl, .MeasureItText_JPN
+
+.PrintMeasure:
+    call PrintText
 
 	; Did we beat the record?
 	ld hl, wMagikarpLength
@@ -71,10 +94,17 @@ CheckMagikarpLength:
 	ld [wScriptVar], a
 	ret
 
-.MeasureItText:
-	; Let me measure that MAGIKARP. …Hm, it measures @ .
-	text_far UnknownText_0x1c1203
-	text_end
+.MeasureItText_ENG:
+    text_far UnknownText_0x1c1203_ENG
+    text_end
+
+.MeasureItText_ESP:
+    text_far UnknownText_0x1c1203_ESP
+    text_end
+
+.MeasureItText_JPN:
+    text_far UnknownText_0x1c1203_JPN
+    text_end
 
 PrintMagikarpLength:
 	ld hl, wStringBuffer1

@@ -1,10 +1,10 @@
-	db "HYPNOSIS@" ; species name
-	dw 303, 710 ; height, weight
+	db "HIPNOSIS@" ; species name
+	dw 10, 324 ; height, weight
 
-	db   "If you think that"
-	next "you had a good"
-	next "dream, but you"
+	db   "Cuando tuerce el"
+	next "hocico, nota si"
+	next "hay alguien"
 
-	page "can't remember it,"
-	next "a DROWZEE has"
-	next "probably eaten it.@"
+	page "dormido y con qué"
+	next "está soñando en"
+	next "ese momento.@"

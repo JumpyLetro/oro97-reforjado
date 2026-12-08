@@ -1,10 +1,10 @@
-	db "GENETIC@" ; species name
-	dw 607, 2690 ; height, weight
+	db "GENÉTICO@" ; species name
+	dw 20, 1220 ; height, weight
 
-	db   "Because its battle"
-	next "abilities were"
-	next "raised to the"
+	db   "Parece que descan-"
+	next "sa tranquilamente"
+	next "en un laboratorio"
 
-	page "ultimate level, it"
-	next "thinks only of de-"
-	next "feating its foes.@"
+	page "abandonado. Fue"
+	next "creado expresa-"
+	next "mente para luchar.@"

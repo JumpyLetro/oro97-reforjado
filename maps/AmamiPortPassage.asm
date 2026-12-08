@@ -20,6 +20,10 @@ AmamiPortPassage_MapScripts:
 	appear AMAMIPORTPASSAGE_CLERK
 	return
 	
+GetLanguage_AmamiPortPassage:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 TravelingDollSalesmanFriday:
 	faceplayer
@@ -29,7 +33,21 @@ TravelingDollSalesmanFriday:
 DollSalesmanFriday_LoopScript:
 	writetext DollSalesmanTextFriday_AskWhichPrizeText
 	special PlaceMoneyTopRight
-	loadmenu DollSalesmanFridayMenu
+	callasm GetLanguage_AmamiPortPassage
+	ifequal GBPRINTER_LIGHTEST, .LoadEnglishMenu
+	ifequal GBPRINTER_LIGHTER, .LoadEnglishMenu
+	ifequal GBPRINTER_NORMAL, .LoadSpanishMenu
+	ifequal GBPRINTER_DARKER, .LoadSpanishMenu
+	ifequal GBPRINTER_DARKEST, .LoadJapaneseMenu
+.LoadEnglishMenu:
+	loadmenu DollSalesmanFridayMenu_ENG
+	jump .MenuLoaded
+.LoadSpanishMenu:
+	loadmenu DollSalesmanFridayMenu_ESP
+	jump .MenuLoaded
+.LoadJapaneseMenu:
+	loadmenu DollSalesmanFridayMenu_JPN
+.MenuLoaded:
 	verticalmenu
 	closewindow
 	ifequal 1, .Doll1
@@ -82,7 +100,7 @@ DollSalesmanFriday_LoopScript:
 	jump DollSalesmanFriday_LoopScript
 
 	
-DollSalesmanFridayMenu:
+DollSalesmanFridayMenu_ENG:
 	db MENU_BACKUP_TILES ; flags
 	menu_coords 0, 2, 19, TEXTBOX_Y - 1
 	dw .MenuData
@@ -91,10 +109,37 @@ DollSalesmanFridayMenu:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "VOLTORB     ¥5000@"
-	db "WEEDLE      ¥5000@"
-	db "GEODUDE     ¥5000@"
-	db "CANCEL@"
+	db "VOLTORB     5000¥@"
+	db "WEEDLE      5000¥@"
+	db "GEODUDE     5000¥@"
+	db "SALIR@"
+
+
+DollSalesmanFridayMenu_ESP:
+	db MENU_BACKUP_TILES
+	menu_coords 0, 2, 19, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1
+.MenuData:
+	db STATICMENU_CURSOR
+	db 4
+	db "VOLTIORBE   5000¥@"
+	db "AGUSA       5000¥@"
+	db "GRAVITA     5000¥@"
+	db "SALIR@"
+
+DollSalesmanFridayMenu_JPN:
+	db MENU_BACKUP_TILES
+	menu_coords 0, 2, 19, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1
+.MenuData:
+	db STATICMENU_CURSOR
+	db 4
+	db "BIRIRIDAMA  5000¥@"
+	db "BEEDLE      5000¥@"
+	db "ISITSUBUTE  5000¥@"
+	db "SALIR@"
 	
 DollSalesmanFriday_FinishScript:
 	waitsfx
@@ -117,49 +162,52 @@ DollSalesmanFridayNoMoney:
 	end
 	
 SendItemToPCTextDollFriday:
-	text "Send this DOLL to"
-	line "your bedroom PC?"
+	text "¿Quieres enviar"
+	line "este MUÑECO al PC"
+	cont "de tu dormitorio?"
 	done
 
 AlreadyHaveDecorItemTextSalesmanFriday:
-	text "You already have"
-	line "this DOLL!"
+	text "¡Ya tienes este"
+	line "MUÑECO!"
 	done
 
 DollSalesmanFriday_HereYouGoText:
-	text "Here you go!"
+	text "¡Listo!"
 	done
 	
 DollSalesmanFridayComeAgain:
-	text "Hope to see you"
-	line "again somewhere!"
+	text "¡Espero que"
+	line "volvamos a vernos!"
 	done
 	
 DollSalesmanFridayNoMoneyText:
-	text "Sorry, you'll"
-	line "need more money!"
+	text "¡Lo siento, no"
+	line "tienes suficiente"
+	cont "dinero!"
 	done
 	
 DollSalesmanTextFriday:
-	text "Hiya!"
-	para "I'm a traveling"
-	line "DOLL salesman!"
-	para "What does that"
-	line "mean?"
-	para "It means that I'm"
-	line "who you talk to"
-	para "if you want to"
-	line "deck out your"
-	cont "bedroom!"
-	para "My stock and my"
-	line "location change"
-	para "daily, so keep an"
-	line "eye out for me!"
+	text "¡Hola!"
+	para "¡Soy un vendedor"
+	line "de MUÑECOS"
+	cont "ambulante!"
+	para "¿Sabes lo que"
+	line "significa?"
+	para "¡Que soy la"
+	line "persona que buscas"
+	para "si quieres decorar"
+	line "tu dormitorio!"
+	para "¡Mi ubicación y lo"
+	line "que vendo cambia a"
+	para "diario, así que no"
+	line "me pierdas de"
+	cont "vista!"
 	done
 	
 DollSalesmanTextFriday_AskWhichPrizeText:
-	text "Now which DOLL"
-	line "would you like?"
+	text "¿Qué MUÑECO"
+	line "quieres?"
 	done
 	
 
@@ -203,45 +251,46 @@ AbraScript:
 
 
 AmamiPortPassageTeacherText:
-	text "The S.S.AQUA sails"
-	line "to WESTPORT CITY"
-	para "on Wednesdays and"
-	line "Sundays."
+	text "El S.S. AQUA zarpa"
+	line "hacia PONIENTE"
+	cont "los miércoles y"
+	cont "domingos."
 	done
 	
 
 TeleportGuyText1:
-	text "Don't feel like"
-	line "taking the ship?"
-	para "Or maybe it isn't"
-	line "running today?"
-	para "Well look here!"
-	para "My beloved ABRA"
-	line "can send you back"
-	para "to the mainland in"
-	line "an instant!"
-	para "I got a buddy "
-	line "waiting at the"
-	cont "WESTPORT DOCKS."
-	para "I'll send you to"
-	line "him!"
-	para "How about it?"
+	text "¿No quieres subir"
+	line "al barco?"
+	para "¿O es que hoy no"
+	line "va a zarpar?"
+	para "Bueno, escucha."
+	para "¡Mi querido ABRA"
+	line "puede llevarte de"
+	para "vuelta al"
+	line "continente en un"
+	cont "instante!"
+	para "Tengo a un amigo"
+	line "esperándome en el"
+	cont "MUELLE PONIENTE."
+	para "¡Te enviaré con"
+	line "él!"
+	para "¿Qué me dices?"
 	done
 	
 TeleportGuyText1_2:
-	text "Want to go to"
-	line "WESTPORT CITY?"
+	text "¿Quieres ir a"
+	line "CIUDAD PONIENTE?"
 	done
 
 TeleportGuyYesText:
-	text "OK, OK. Picture"
-	line "WESTPORT CITY in"
-	cont "your mind…"
+	text "Vale. Concéntrate"
+	line "en la imagen de"
+	cont "CIUDAD PONIENTE…"
 	done
 
 TeleportGuyNoText:
-	text "OK, OK. I'll be"
-	line "here!"
+	text "Vale, vale."
+	line "¡Aquí estaré!"
 	done
 
 AbraText:

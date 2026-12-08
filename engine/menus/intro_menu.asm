@@ -28,16 +28,16 @@ PrintDayOfWeek:
 	ret
 
 .Days:
-	db "SUN@"
-	db "MON@"
-	db "TUES@"
-	db "WEDNES@"
-	db "THURS@"
-	db "FRI@"
-	db "SATUR@"
+	db "DOMINGO@"
+	db "LUNES@"
+	db "MARTES@"
+	db "MIÉRCOLES@"
+	db "JUEVES@"
+	db "VIERNES@"
+	db "SÁBADO@"
 
 .Day:
-	db "DAY@"
+	db "@"
 
 NewGame_ClearTileMapEtc:
 	xor a
@@ -255,7 +255,7 @@ SetDefaultBoxNames:
 	ret
 
 .Box:
-	db "BOX@"
+	db "CAJA @"
 
 InitializeMagikarpHouse:
 	ld hl, wBestMagikarpLengthFeet
@@ -268,7 +268,7 @@ InitializeMagikarpHouse:
 	ret
 
 .Ralph:
-	db "RALPH@"
+	db "JOSERRA@"
 
 InitializeNPCNames:
 	ld hl, .Rival
@@ -291,10 +291,10 @@ InitializeNPCNames:
 	call CopyBytes
 	ret
 
-.Rival:  db "???@"
-.Red:    db "RED@"
-.Green:  db "GREEN@"
-.Mom:    db "MOM@"
+.Rival:  db "¿¿??@"
+.Red:    db "ROJO@"
+.Green:  db "VERDE@"
+.Mom:    db "MAMÁ@"
 
 InitializeWorld:
 	call ShrinkPlayer
@@ -529,10 +529,10 @@ Continue_LoadMenuHeader:
 .MenuData_Dex:
 	db 0 ; flags
 	db 4 ; items
-	db "PLAYER@"
-	db "BADGES@"
+	db "JUGAD.@"
+	db "MEDALLAS@"
 	db "#DEX@"
-	db "TIME@"
+	db "TIEMPO J.@"
 
 .MenuHeader_NoDex:
 	db MENU_BACKUP_TILES ; flags
@@ -543,10 +543,10 @@ Continue_LoadMenuHeader:
 .MenuData_NoDex:
 	db 0 ; flags
 	db 4 ; items
-	db "PLAYER <PLAYER>@"
-	db "BADGES@"
+	db "JUGAD.@"
+	db "MEDALLAS@"
 	db " @"
-	db "TIME@"
+	db "TIEMPO J.@"
 
 Continue_DisplayBadgesDexPlayerName:
 	call MenuBoxCoord2Tile
@@ -585,7 +585,7 @@ Continue_UnknownGameTime:
 	ret
 
 .three_question_marks
-	db " ???@"
+	db " ¿?@"
 
 Continue_DisplayBadgeCount:
 	push hl
@@ -776,9 +776,9 @@ NamePlayer:
 	ret
 
 .Chris:
-	db "GOLD@@@@@@@"
+	db "ANTONIO@@@@"
 .Kris:
-	db "KRIS@@@@@@@"
+	db "CRIS@@@@@@@"
 
 Unreferenced_Function60e9:
 	call LoadMenuHeader
@@ -1042,6 +1042,7 @@ CopyrightString:
 	db   $73, $74, $75, $76, $77, $78, $79, $7a, $7b, $7c
 
 	db "@"
+
 
 GameInit::
 	farcall TryLoadSaveData

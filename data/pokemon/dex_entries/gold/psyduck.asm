@@ -1,10 +1,10 @@
-	db "DUCK@" ; species name
-	dw 207, 430 ; height, weight
+	db "PATO@" ; species name
+	dw 8, 196 ; height, weight
 
-	db   "It has mystical"
-	next "powers but doesn't"
-	next "recall that it has"
+	db   "Está dotado de un"
+	next "poder psíquico que"
+	next "no podrá usar"
 
-	page "used them. That is"
-	next "why it always"
-	next "looks puzzled.@"
+	page "si no tiene las"
+	next "neuronas despier-"
+	next "tas del todo.@"

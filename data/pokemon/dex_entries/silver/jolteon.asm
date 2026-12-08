@@ -1,10 +1,10 @@
-	db "LIGHTNING@" ; species name
-	dw 207, 540 ; height, weight
+	db "RELÁMPAGO@" ; species name
+	dw 8, 245 ; height, weight
 
-	db   "Every hair on its"
-	next "body starts to"
-	next "stand sharply on"
+	db   "Los iones que le"
+	next "rodean el cuerpo"
+	next "tienen carga nega-"
 
-	page "end if it becomes"
-	next "charged with"
-	next "electricity.@"
+	page "tiva y provocan"
+	next "un continuo"
+	next "chisporroteo.@"

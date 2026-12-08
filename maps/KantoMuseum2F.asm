@@ -14,44 +14,46 @@ MuseumYoungster:
 	jumptextfaceplayer MuseumYoungsterText
 	
 MuseumYoungsterText:
-	text "If MOON STONES"
-	line "come from MT.MOON"
-	cont "does that mean"
-	cont "there's a MT.SUN"
-	cont "somewhere full of"
-	cont "SUN STONES?"
+	text "Si la PIEDRA LUNAR"
+	line "viene del MT. MOON"
+	
+	para "¿eso implica que"
+	line "hay un MT. SOL en"
+	cont "algún lado lleno"
+	cont "PIEDRAS SOLARES?"
 	done
 	
 MuseumUpstairGramps:
 	jumptextfaceplayer MuseumUpstairGrampsText
 	
 MuseumUpstairGrampsText:
-	text "Never take your"
-	line "life for granted."
-	
-	para "One day they could"
-	line "dig up your bones"
-	cont "and put YOU in a"
-	cont "museum!"
+	text "Nunca des por"
+	line "sentada tu vida."
+
+	para "¡Puede que algún"
+	line "día desentierren"
+	cont "tus huesos y te"
+	cont "expongan en un"
+	cont "museo!"
 	done
 
 MuseumUpstairScientist:
 	jumptextfaceplayer MuseumUpstairScientistText
 	
 MuseumUpstairScientistText:
-	text "Welcome to our"
-	line "space exhibit!"
+	text "¡Esta es la exhi-"
+	line "bición espacial!"
 	done
 	
 MuseumKid:
 	jumptextfaceplayer MuseumKidText
 	
 MuseumKidText:
-	text "Aw, come on big"
-	line "sis! If dad got"
-	cont "you a PIKACHU"
-	cont "then I can at"
-	cont "least have a"
+	text "¡Vamos, hermana!"
+	line "Si papá te compró"
+	cont "un PIKACHU, ¡yo"
+	cont "por lo menos"
+	cont "podría tener un"
 	cont "PICHU!"
 	done
 
@@ -60,25 +62,25 @@ MuseumLass:
 	jumptextfaceplayer MuseumLassText
 	
 MuseumLassText:
-	text "Kids grow up"
-	line "so fast…"
+	text "Los niños crecen"
+	line "tan deprisa…"
 	done
 
 Columbia:
 	jumptext _Museum2FText6
 
 _Museum2FText6:
-	text "SPACE SHUTTLE"
-	line "COLUMBIA"
+	text "TRANSBORDADOR"
+	line "ESPACIAL COLUMBIA"
 	done
 
 MoonStones:
 	jumptext _Museum2FText7
 
 _Museum2FText7:
-	text "Meteorite that"
-	line "fell on MT.MOON."
-	cont "(MOON STONE?)"
+	text "Meteorito caído"
+	line "en el MT. MOON."
+	cont "(¿PIEDRA LUNAR?)"
 	done
 
 KantoMuseum2F_MapEvents:

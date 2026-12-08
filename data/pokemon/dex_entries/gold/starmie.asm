@@ -1,10 +1,10 @@
-	db "MYSTERIOUS@" ; species name
-	dw 307, 1760 ; height, weight
+	db "MISTERIOSO@" ; species name
+	dw 11, 800 ; height, weight
 
-	db   "The center section"
-	next "of its body is"
-	next "called the core."
+	db   "Parece ser que"
+	next "utiliza el núcleo"
+	next "multicolor que"
 
-	page "It glows in a dif-"
-	next "ferent color each"
-	next "time it is seen.@"
+	page "tiene para enviar"
+	next "ondas eléctricas"
+	next "al espacio.@"

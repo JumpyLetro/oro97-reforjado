@@ -1,1991 +1,1784 @@
 UnknownText_0x1b4dc5:
-	text "Hello. This is"
+	text "Hola. Soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Good morning,"
+	para "¡Buenos días,"
 	line "<PLAY_G>!"
 	done
 
 UnknownText_0x1b4ded:
-	text "Hello. This is"
+	text "Hola. Soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "How's it going,"
+	para "¿Qué tal vas,"
 	line "<PLAY_G>?"
 	done
 
 UnknownText_0x1b4e16:
-	text "Hello. This is"
+	text "Hola. Soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Good evening,"
+	para "¡Buenas noches,"
 	line "<PLAY_G>!"
 	done
 
 UnknownText_0x1b4e3e:
-	text "<PLAY_G>, good"
-	line "morning!"
-
-	para "It's me, @"
+	text "¡<PLAY_G>, buenos"
+	line "días!"
+	para "Soy yo, @"
 	text_ram wStringBuffer3
 	text "."
-	line "How are you doing?"
+	line "¿Qué tal vas?"
 	done
 
 UnknownText_0x1b4e72:
-	text "<PLAY_G>, howdy!"
-
-	para "It's me, @"
+	text "¡Hola, <PLAY_G>!"
+	para "Soy yo, @"
 	text_ram wStringBuffer3
 	text "."
-	line "Isn't it nice out?"
+	line "¡Se está tan bien!"
 	done
 
 UnknownText_0x1b4e9e:
-	text "<PLAY_G>, good"
-	line "evening!"
-
-	para "It's me, @"
+	text "¡<PLAY_G>,"
+	line "buenas noches!"
+	para "Soy yo, @"
 	text_ram wStringBuffer3
 	text "."
-	line "Got a minute?"
+	line "¿Tienes un minuto?"
 	done
 
 UnknownText_0x1b4ecd:
-	text "How are your"
-	line "#MON doing?"
-
-	para "My @"
+	text "¿Qué tal lo están"
+	line "haciendo tus"
+	cont "#MON?"
+	para "Mi @"
 	text_ram wStringBuffer4
-	text " is"
-	line "so curious, it's a"
-
-	para "problem. Maybe"
-	line "it's like me…"
+	text " es"
+	line "muy curioso, es un"
+	para "problema. Quizá"
+	line "es como yo…"
 	done
 
 UnknownText_0x1b4f21:
-	text "Hello, this is"
+	text "Hola, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "."
-
-	para "Oh! Good morning,"
+	para "¡Oh! Buenos días,"
 	line "<PLAYER>."
 	done
 
 UnknownText_0x1b4f4d:
-	text "Hello, this is"
+	text "Hola, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "."
-
-	para "Oh! Good day,"
-	line "<PLAYER>."
+	para "¡Oh! ¿Qué tal,"
+	line "<PLAYER>?"
 	done
 
 UnknownText_0x1b4f75:
-	text "Hello, this is"
+	text "Hola, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "."
-
-	para "Oh! Good evening,"
-	line "<PLAYER>."
+	para "¡Oh! Buenas"
+	line "noches, <PLAYER>."
 	done
 
 UnknownText_0x1b4fa1:
-	text "Hello, <PLAYER>."
-	line "Good morning."
-
-	para "This is @"
+	text "Hola, <PLAYER>."
+	line "Buenos días."
+	para "Soy @"
 	text_ram wStringBuffer3
 	text "."
-	line "Were you asleep?"
+	line "¿Estabas"
+	cont "durmiendo?"
 	done
 
 UnknownText_0x1b4fda:
-	text "Hi, <PLAYER>."
-	line "This is @"
+	text "Hola, <PLAYER>."
+	line "Soy @"
 	text_ram wStringBuffer3
 	text "."
-
-	para "How are you doing?"
+	para "¿Qué tal vas?"
 	done
 
 UnknownText_0x1b5004:
-	text "Hi, <PLAYER>."
-	line "This is @"
+	text "Hola, <PLAYER>."
+	line "Soy @"
 	text_ram wStringBuffer3
 	text "."
-
-	para "Were you awake?"
+	para "¿Ya te has"
+	line "despertado?"
 	done
 
 UnknownText_0x1b502b:
-	text "Keeping your"
-	line "#MON happy?"
-
-	para "My @"
+	text "¿Son felices tus"
+	line "#MON?"
+	para "Mi @"
 	text_ram wStringBuffer4
-	text " is"
-	line "healthy. It eats a"
-	cont "lot every day."
+	line "está sano."
+	para "Come mucho todos"
+	line "los días."
 	done
 
 UnknownText_0x1b5073:
-	text "Yeah, this is"
+	text "Sí, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "."
-
-	para "Huh? What's up,"
+	para "¿Eh? ¿Qué pasa,"
 	line "<PLAYER>?"
 	done
 
 UnknownText_0x1b509b:
-	text "Yeah, this is"
+	text "Sí, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "."
-
-	para "Huh? What's up"
+	para "¿Eh? ¿Qué pasa,"
 	line "<PLAYER>?"
 	done
 
 UnknownText_0x1b50c2:
-	text "Yeah, this is"
+	text "Sí, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "."
-
-	para "Huh? What's up"
+	para "¿Eh? ¿Qué pasa,"
 	line "<PLAYER>?"
 	done
 
 UnknownText_0x1b50e9:
-	text "Yo, <PLAYER>!"
-	line "You awake?"
-
-	para "It's me, @"
+	text "¡Hola, <PLAYER>!"
+	line "¿Sigues durmiendo?"
+	para "¡Soy yo, @"
 	text_ram wStringBuffer3
 	text "!"
-	line "How's it going?"
+	line "¿Qué tal estás?"
 	done
 
 UnknownText_0x1b511a:
-	text "Yo, <PLAYER>! You"
-	line "free right now?"
-
-	para "It's me, @"
+	text "¡Hola, <PLAYER>!"
+	line "¿Estás libre?"
+	para "¡Soy yo, @"
 	text_ram wStringBuffer3
 	text "!"
-	line "How's it going?"
+	line "¿Qué tal estás?"
 	done
 
 UnknownText_0x1b5154:
-	text "Yo, <PLAYER>!"
-	line "Were you asleep?"
-
-	para "It's me, @"
+	text "¡Hola, <PLAYER>!"
+	line "¿Estás durmiendo?"
+	para "¡Soy yo, @"
 	text_ram wStringBuffer3
 	text "!"
-	line "How's it going?"
+	line "¿Qué tal estás?"
 	done
 
 UnknownText_0x1b518b:
-	text "How are your"
-	line "#MON doing?"
-
-	para "My #MON are a"
-	line "bit too energetic."
-
-	para "@"
+	text "¿Qué tal van tus"
+	line "#MON?"
+	para "Mis #MON son"
+	line "agotadores…"
+	para "Sobre todo,"
+	line "@"
 	text_ram wStringBuffer4
-	text ","
-	line "especially."
-
-	para "Every time it"
-	line "spots a trainer,"
-	cont "it has to battle."
-
-	para "It gets to be a"
-	line "bit much for me!"
+	text "."
+	para "Cada vez que ve a"
+	line "un entrenador,"
+	cont "tiene que luchar."
+	para "¡Es demasiado para"
+	line "mí!"
 	done
 
 UnknownText_0x1b522b:
-	text "My @"
+	text "Mi @"
 	text_ram wStringBuffer4
-	text "'s"
-	line "looking tougher"
-	cont "than ever."
-
-	para "It looks even"
-	line "tougher than me!"
+	line "parece más duro"
+	cont "que nunca."
+	para "¡Parece más fuerte"
+	line "que yo!"
 	done
 
 UnknownText_0x1b5270:
-	text "Hello, this is"
+	text "Hola, al habla"
 	line "@"
 	text_ram wStringBuffer3
-	text " speaking…"
-
-	para "Hi, <PLAY_G>!"
-	line "Good morning!"
+	text "…"
+	para "¡Hola, <PLAY_G>!"
+	line "¡Buenos días!"
 	done
 
 UnknownText_0x1b52a5:
-	text "Hello, this is"
+	text "Hola, al habla"
 	line "@"
 	text_ram wStringBuffer3
-	text " speaking…"
-
-	para "Hi, <PLAY_G>!"
+	text "…"
+	para "¡Hola, <PLAY_G>!"
 	done
 
 UnknownText_0x1b52cc:
-	text "Hello, this is"
+	text "Hola, al habla"
 	line "@"
 	text_ram wStringBuffer3
-	text " speaking…"
-
-	para "Hi, <PLAY_G>!"
-	line "Good evening!"
+	text "…"
+	para "¡Hola, <PLAY_G>!"
+	line "¡Buenas noches!"
 	done
 
 UnknownText_0x1b5301:
-	text "<PLAY_G>, good"
-	line "morning!"
-
-	para "It's me, @"
+	text "¡<PLAY_G>,"
+	line "buenos días!"
+	para "Soy yo, @"
 	text_ram wStringBuffer3
 	text "."
-	line "How are you doing?"
+	line "¿Qué tal estás?"
 	done
 
 UnknownText_0x1b5335:
-	text "Hi, <PLAY_G>!"
-
-	para "It's me, @"
+	text "¡Hola, <PLAY_G>!"
+	para "Soy yo, @"
 	text_ram wStringBuffer3
 	text "."
-	line "How are you doing?"
+	line "¿Qué tal vas?"
 	done
 
 UnknownText_0x1b535f:
-	text "<PLAY_G>, good"
-	line "evening!"
-
-	para "It's me, @"
+	text "¡<PLAY_G>, buenas"
+	line "noches!"
+	para "Soy yo, @"
 	text_ram wStringBuffer3
 	text "."
-	line "How are you doing?"
+	line "¿Qué tal vas?"
 	done
 
 UnknownText_0x1b5393:
-	text "How are your"
-	line "#MON doing?"
-
-	para "My @"
+	text "¿Qué tal van tus"
+	line "#MON?"
+	para "Mi @"
 	text_ram wStringBuffer4
-	text "'s"
-	line "doing as great as"
-	cont "ever."
-
-	para "Let's keep at it"
-	line "and become #MON"
-	cont "CHAMPS!"
+	line "lo está haciendo"
+	cont "mejor que nunca."
+	para "¡Si seguimos así,"
+	line "seremos CAMPEONES"
+	cont "#MON!"
 	done
 
 UnknownText_0x1b53f7:
-	text "Hello, this is"
+	text "Hola, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "."
-
 	para "Oh, <PLAY_G>."
-	line "Good morning."
-
-	para ""
+	line "Buenos días."
 	done
 
 UnknownText_0x1b5424:
-	text "Hello, this is"
+	text "Hola, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "."
-
-	para "Oh. Hi, <PLAY_G>."
+	para "Oh. Hola, <PLAY_G>."
 	done
 
 UnknownText_0x1b5446:
-	text "Hello, this is"
+	text "Hola, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "."
-
 	para "Oh, <PLAY_G>."
-	line "Good evening."
+	line "Buenas noches."
 	done
 
 UnknownText_0x1b5472:
-	text "Good morning,"
+	text "¡Buenos días,"
 	line "<PLAY_G>!"
-
-	para "This is @"
+	para "Soy @"
 	text_ram wStringBuffer3
 	text "."
-	line "Were you sleeping?"
+	line "¿Dormías?"
 	done
 
 UnknownText_0x1b54a6:
-	text "<PLAY_G>, hi!"
-	line "This is @"
+	text "¡<PLAY_G>, hola!"
+	line "Soy @"
 	text_ram wStringBuffer3
 	text "."
-
-	para "Do you have some"
-	line "time?"
+	para "¿Tienes tiempo?"
 	done
 
 UnknownText_0x1b54d4:
-	text "Hi, <PLAY_G>."
-	line "Good evening."
-
-	para "This is @"
+	text "Hola, <PLAY_G>."
+	line "Buenas noches."
+	para "Soy @"
 	text_ram wStringBuffer3
 	text "."
-
-	para "I hope you were"
-	line "awake."
+	para "No estabas dur-"
+	line "miendo, ¿verdad?"
 	done
 
 UnknownText_0x1b5510:
-	text "Are you the kind"
-	line "of person who goes"
-
-	para "to #MON CENTERS"
-	line "often?"
-
-	para "I go every day."
-	line "Watching out for"
-
-	para "the health of your"
-	line "#MON is a basic"
-
-	para "part of being a"
-	line "#MON trainer."
+	text "¿Eres del tipo de"
+	line "persona que va a"
+	para "menudo a los"
+	line "CENTROS #MON?"
+	para "Yo voy todos los"
+	line "días. Cuidar de"
+	para "la salud de tus"
+	line "#MON es uno de"
+	para "los principios"
+	line "básicos de"
+	cont "entrenar #MON."
 	done
 
 UnknownText_0x1b55ae:
-	text "Hello, this is"
+	text "¿Hola? Soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Oh, <PLAY_G>?"
-	line "Good morning!"
+	para "¡Oh, <PLAY_G>!"
+	line "¡Buenos días!"
 	done
 
 UnknownText_0x1b55da:
-	text "Hello, this is"
+	text "Hola, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Oh, <PLAY_G>? Hi!"
+	para "Oh, ¿<PLAY_G>?"
+	line "¡Hola!"
 	done
 
 UnknownText_0x1b55fc:
-	text "Hello, this is"
+	text "¿Hola? Soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Oh, <PLAY_G>?"
-	line "Good evening!"
+	para "¡Oh, <PLAY_G>!"
+	line "¡Buenas noches!"
 	done
 
 UnknownText_0x1b5628:
-	text "Oh, <PLAY_G>?"
-
-	para "Tweet! Yeah, it's"
-	line "me, @"
+	text "Oh, ¿<PLAY_G>?"
+	para "¡Genial! Sí, soy"
+	line "yo, @"
 	text_ram wStringBuffer3
 	text "."
 	done
 
 UnknownText_0x1b564c:
-	text "Oh, <PLAY_G>?"
-
-	para "Tweet! Yeah, it's"
-	line "me, @"
+	text "Oh, ¿<PLAY_G>?"
+	para "¡Genial! Sí, soy"
+	line "yo, @"
 	text_ram wStringBuffer3
 	text "."
 	done
 
 UnknownText_0x1b5670:
-	text "Oh, <PLAY_G>?"
-
-	para "Tweet! Yeah, it's"
-	line "me, @"
+	text "Oh, ¿<PLAY_G>?"
+	para "¡Genial! Sí, soy"
+	line "yo, @"
 	text_ram wStringBuffer3
 	text "."
 	done
 
 UnknownText_0x1b5694:
-	text "Are your #MON"
-	line "still cooking?"
-
-	para "My @"
+	text "Tus #MON,"
+	line "¿aún se entrenan?"
+	para "Mi @"
 	text_ram wStringBuffer4
-	text " has"
-	line "too much energy."
-
-	para "Once it takes off,"
-	line "it won't come back"
-	cont "for a while."
+	line "tiene mucha"
+	cont "energía."
+	para "Cuando despega, no"
+	line "vuelve en un rato."
 	done
 
 UnknownText_0x1b5702:
-	text "Hello, this is"
+	text "Hola, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Oh. Hi, <PLAYER>."
-	line "What's up?"
+	para "Oh. Hola, <PLAYER>."
+	line "¿Qué pasa?"
 	done
 
 UnknownText_0x1b572e:
-	text "Hello, this is"
+	text "Hola, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Oh, hi, <PLAYER>,"
-	line "what's up?"
+	para "Oh, hola, <PLAYER>."
+	line "¿Qué pasa?"
 	done
 
 UnknownText_0x1b575a:
-	text "Hello, this is"
+	text "Hola, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Oh, hi, <PLAYER>,"
-	line "what's up?"
+	para "Oh, hola, <PLAYER>."
+	line "¿Qué pasa?"
 	done
 
 UnknownText_0x1b5786:
-	text "You're slow! Hurry"
-	line "up and answer!"
-
-	para "It's me, @"
+	text "¡Qué lentitud! "
+	line "¡Date prisa y"
+	cont "contesta!"
+	para "¡Soy yo, @"
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 UnknownText_0x1b57b7:
-	text "You're slow! Hurry"
-	line "up and answer!"
-
-	para "It's me, @"
+	text "¡Qué lentitud! "
+	line "¡Date prisa y"
+	cont "contesta!"
+	para "¡Soy yo, @"
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 UnknownText_0x1b57e8:
-	text "You're slow! Hurry"
-	line "up and answer!"
-
-	para "It's me, @"
+	text "¡Qué lentitud! "
+	line "¡Date prisa y"
+	cont "contesta!"
+	para "¡Soy yo, @"
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 UnknownText_0x1b5819:
-	text "Hey, how are your"
-	line "#MON doing?"
-
-	para "What? Great?"
-	line "I see…"
-
-	para "What? My #MON?"
-
-	para "Of course they're"
-	line "doing great! What"
-
-	para "kind of a question"
-	line "is that?"
+	text "Eh, ¿qué tal van"
+	line "tus #MON?"
+	para "¿Cómo? ¿Genial?"
+	line "Ya veo…"
+	para "¿Qué? ¿Mis"
+	line "#MON?"
+	para "¡Claro que lo"
+	line "están haciendo"
+	para "bien! ¿A qué te"
+	line "refieres?"
 	done
 
 UnknownText_0x1b589a:
-	text "Hi, @"
+	text "¡Hola, soy"
+	line "@"
 	text_ram wStringBuffer3
-	text " here!"
-
-	para "Oh, <PLAYER>? You"
-	line "doing well?"
+	text "!"
+	para "Oh, ¿<PLAYER>?"
+	line "¿Qué tal estás?"
 	done
 
 UnknownText_0x1b58c2:
-	text "Hi, @"
+	text "¡Hola, soy"
+	line "@"
 	text_ram wStringBuffer3
-	text " here!"
-
-	para "Oh, <PLAYER>? You"
-	line "doing well?"
+	text "!"
+	para "Oh, ¿<PLAYER>?"
+	line "¿Qué tal estás?"
 	done
 
 UnknownText_0x1b58ea:
-	text "Hi, @"
+	text "¡Hola, soy"
+	line "@"
 	text_ram wStringBuffer3
-	text " here!"
-
-	para "Oh, <PLAYER>? You"
-	line "doing well?"
+	text "!"
+	para "Oh, ¿<PLAYER>?"
+	line "¿Qué tal estás?"
 	done
 
 UnknownText_0x1b5912:
-	text "Yo, <PLAYER>!"
-	line "How're you doing?"
-
-	para "This is @"
+	text "¡Hola, <PLAYER>!"
+	line "¿Qué tal estás?"
+	para "Soy @"
 	text_ram wStringBuffer3
-	text ","
-	line "got a minute?"
+	text "."
+	line "¿Tienes un minuto?"
 	done
 
 UnknownText_0x1b5948:
-	text "Yo, <PLAYER>! How's"
-	line "it going?"
-
-	para "This is @"
+	text "¡Hola, <PLAYER>!"
+	line "¿Qué tal estás?"
+	para "Soy @"
 	text_ram wStringBuffer3
 	text "."
-	line "Got a minute?"
+	line "¿Tienes un minuto?"
 	done
 
 UnknownText_0x1b597c:
-	text "Yo, <PLAYER>!"
-	line "How're you doing?"
-
-	para "This is @"
+	text "¡Hola, <PLAYER>!"
+	line "¿Qué tal estás?"
+	para "Soy @"
 	text_ram wStringBuffer3
-	text ","
-	line "got a minute?"
+	text "."
+	line "¿Tienes un minuto?"
 	done
 
 UnknownText_0x1b59b2:
-	text "How are your"
-	line "#MON doing?"
-
-	para "My @"
+	text "¿Qué tal van tus"
+	line "#MON?"
+	para "Mi @"
 	text_ram wStringBuffer4
-	text "'s"
-	line "raring to go, just"
-	cont "like always."
-
-	para "It's the only one"
-	line "I have. I'm going"
-
-	para "to become a great"
-	line "trainer with it!"
+	line "está ansioso por"
+	para "luchar, como"
+	line "siempre."
+	para "Es el único que"
+	line "tengo. ¡Con él,"
+	para "llegaré a ser un"
+	line "gran entrenador!"
 	done
 
 UnknownText_0x1b5a3b:
-	text "Hello? This is"
+	text "¿Diga? Al habla"
 	line "@"
 	text_ram wStringBuffer3
-	text " speaking."
-
-	para "Oh. Hi, <PLAY_G>!"
-	line "Good morning!"
+	text "."
+	para "¡Hola, <PLAY_G>!"
+	line "¡Buenos días!"
 	done
 
 UnknownText_0x1b5a74:
-	text "Hello? This is"
+	text "¿Diga? Al habla"
 	line "@"
 	text_ram wStringBuffer3
-	text " speaking."
-
-	para "Oh, hi, <PLAY_G>!"
+	text "."
+	para "¡Hola, <PLAY_G>!"
 	done
 
 UnknownText_0x1b5a9f:
-	text "Hello? This is"
+	text "¿Hola? Al habla"
 	line "@"
 	text_ram wStringBuffer3
-	text " speaking."
-
-	para "Oh, hi, <PLAY_G>!"
-	line "Good evening!"
+	text "."
+	para "¡Hola, <PLAY_G>!"
+	line "¡Buenas noches!"
 	done
 
 UnknownText_0x1b5ad8:
-	text "<PLAY_G>, good"
-	line "morning!"
-
-	para "It's me, @"
+	text "¡<PLAY_G>, buenos"
+	line "días!"
+	para "Soy yo, @"
 	text_ram wStringBuffer3
 	text "."
-	line "Isn't it nice out?"
+	line "¿A que hace un día"
+	cont "estupendo?"
 	done
 
 UnknownText_0x1b5b0b:
-	text "<PLAY_G>, howdy!"
-
-	para "It's me, @"
+	text "¡Hola, <PLAYER>!"
+	para "Soy yo, @"
 	text_ram wStringBuffer3
 	text "."
-	line "Isn't it nice out?"
+	line "¿A que hace un día"
+	cont "estupendo?"
 	done
 
 UnknownText_0x1b5b37:
-	text "Good evening,"
+	text "¡Buenas noches,"
 	line "<PLAY_G>!"
-
-	para "It's me, @"
+	para "Soy yo, @"
 	text_ram wStringBuffer3
 	text "."
-	line "Were you awake?"
+	line "¿Estabas"
+	cont "durmiendo?"
 	done
 
 UnknownText_0x1b5b68:
-	text "How are your"
-	line "#MON doing?"
-
-	para "My #MON have"
-	line "too much energy to"
-
-	para "burn. It gets to"
-	line "be a problem."
-
-	para "Of all my #MON,"
-	line "@"
+	text "¿Qué tal están tus"
+	line "#MON?"
+	para "Mis #MON tienen"
+	line "demasiada energía."
+	para "Puede llegar a ser"
+	line "un problema."
+	para "De todos mis #-"
+	line "MON, @"
 	text_ram wStringBuffer4
-	text " is the"
-	cont "hardest to handle."
-
-	para "Working with it is"
-	line "exhausting."
+	text " es"
+	para "el más difícil de"
+	line "controlar."
+	para "Trabajar con él"
+	line "cansa mucho."
 	done
 
 UnknownText_0x1b5c10:
-	text "Yes? Ah, <PLAY_G>."
-
-	para "You're courteous"
-	line "enough to state"
-
-	para "your name when you"
-	line "call on the phone."
+	text "¿Sí? Ah, <PLAY_G>."
+	para "Eres muy cortés"
+	line "al presentarte"
+	para "cuando llamas por"
+	line "teléfono."
 	done
 
 UnknownText_0x1b5c63:
-	text "Yes? Ah, <PLAY_G>."
-
-	para "You're courteous"
-	line "enough to state"
-
-	para "your name when you"
-	line "call on the phone."
+	text "¿Sí? Ah, <PLAY_G>."
+	para "Eres muy cortés"
+	line "al presentarte"
+	para "cuando llamas por"
+	line "teléfono."
 	done
 
 UnknownText_0x1b5cb6:
-	text "Yes? Ah, <PLAY_G>."
-
-	para "You're courteous"
-	line "enough to state"
-
-	para "your name when you"
-	line "call on the phone."
+	text "¿Sí? Ah, <PLAY_G>."
+	para "Eres muy cortés"
+	line "al presentarte"
+	para "cuando llamas por"
+	line "teléfono."
 	done
 
 UnknownText_0x1b5d09:
-	text "Hiya, it's Uncle"
+	text "Hola, soy el tío"
 	line "@"
 	text_ram wStringBuffer3
 	text "."
 	done
 
 UnknownText_0x1b5d21:
-	text "Hiya, it's Uncle"
+	text "Hola, soy el tío"
 	line "@"
 	text_ram wStringBuffer3
 	text "."
 	done
 
 UnknownText_0x1b5d39:
-	text "Hiya, it's Uncle"
+	text "Hola, soy el tío"
 	line "@"
 	text_ram wStringBuffer3
 	text "."
 	done
 
 UnknownText_0x1b5d51:
-	text "Are you taking"
-	line "good care of your"
-
-	para "#MON? You have"
-	line "to be good to your"
-	cont "partners!"
+	text "¿Estás cuidando"
+	line "bien de tus"
+	para "#MON? ¡Debes"
+	line "tratar bien a tus"
+	cont "compañeros!"
 	done
 
 UnknownText_0x1b5d9f:
-	text "Hello, @"
+	text "Hola. @"
 	text_ram wStringBuffer3
 	text_start
-	line "speaking."
-
+	line "al habla."
 	para "Oh, <PLAY_G>."
-	line "Good morning."
+	line "Buenos días."
 	done
 
 UnknownText_0x1b5dcc:
-	text "Hello, @"
+	text "Hola. @"
 	text_ram wStringBuffer3
 	text_start
-	line "speaking."
-
+	line "al habla."
 	para "Oh, <PLAY_G>."
-	line "How are you?"
+	line "¿Qué tal estás?"
 	done
 
 UnknownText_0x1b5df8:
-	text "Hello, @"
+	text "Hola. @"
 	text_ram wStringBuffer3
 	text_start
-	line "speaking."
-
+	line "al habla."
 	para "Oh, <PLAY_G>."
-	line "Good evening."
+	line "Buenas noches."
 	done
 
 UnknownText_0x1b5e25:
-	text "Good morning,"
+	text "Buenos días,"
 	line "<PLAY_G>."
-
-	para "This is @"
+	para "Soy @"
 	text_ram wStringBuffer3
 	text "."
-	line "Were you sleeping?"
+	line "¿Dormías?"
 	done
 
 UnknownText_0x1b5e59:
-	text "Hi, <PLAY_G>."
-	line "This is @"
+	text "Hola, <PLAY_G>."
+	line "Soy @"
 	text_ram wStringBuffer3
 	text "."
-
-	para "How are things"
-	line "going for you?"
+	para "¿Qué tal te van"
+	line "las cosas?"
 	done
 
 UnknownText_0x1b5e8e:
-	text "Good evening,"
+	text "Buenas noches,"
 	line "<PLAY_G>."
-
-	para "This is @"
+	para "Soy @"
 	text_ram wStringBuffer3
 	text "."
-	line "Are you awake?"
+	line "¿Aún sin dormir?"
 	done
 
 UnknownText_0x1b5ebe:
-	text "I had some time,"
-	line "so I called you."
-
-	para "So anyway, how are"
-	line "your #MON?"
-
-	para "Me, I take my"
+	text "Tenía algo de"
+	line "tiempo, así que"
+	cont "pensé en llamarte."
+	para "De todos modos,"
+	line "¿qué tal están tus"
+	cont "#MON?"
+	para "Yo llevo a mi"
 	line "@"
 	text_ram wStringBuffer4
-	text " to the"
-
-	para "#MON CENTER in"
-	line "VIOLET every day,"
-
-	para "so it's doing just"
-	line "fantastic!"
-
-	para "I'm friends with"
-	line "the receptionist!"
+	text " al"
+	para "CENTRO #MON de"
+	line "CIUDAD MALVA todos"
+	para "los días, así que"
+	line "está fantástico."
+	para "¡Soy amiga de la"
+	line "recepcionista!"
 	done
 
 UnknownText_0x1b5f7a:
-	text "Yeah, @"
+	text "Soy @"
 	text_ram wStringBuffer3
-	text " the"
-	line "HIKER here."
-
-	para "Ah, <PLAYER>!"
+	text ", el"
+	line "MONTAÑERO."
+	para "¡Ah, <PLAYER>!"
 	done
 
 UnknownText_0x1b5f9e:
-	text "Yeah, @"
+	text "Soy @"
 	text_ram wStringBuffer3
-	text " the"
-	line "HIKER here."
-
-	para "Ah, <PLAYER>,"
-	line "right?"
+	text ", el"
+	line "MONTAÑERO."
+	para "¡Ah, <PLAYER>!"
 	done
 
 UnknownText_0x1b5fc9:
-	text "Yeah, @"
+	text "Soy @"
 	text_ram wStringBuffer3
-	text " the"
-	line "HIKER here."
-
-	para "Ah, <PLAYER>, isn't"
-	line "it?"
+	text ", el"
+	line "MONTAÑERO."
+	para "¡Ah, <PLAYER>!"
 	done
 
 UnknownText_0x1b5ff6:
-	text "Yo, <PLAYER>?"
-
-	para "This is @"
+	text "¿<PLAYER>?"
+	para "¡Soy @"
 	text_ram wStringBuffer3
 	text_start
-	line "the HIKER!"
+	text ","
+	line "el MONTAÑERO!"
 	done
 
 UnknownText_0x1b6017:
-	text "Hey, is this"
-	line "<PLAYER>?"
-
-	para "This is @"
+	text "¿Eres <PLAYER>?"
+	para "¡Soy @"
 	text_ram wStringBuffer3
 	text_start
-	line "the HIKER!"
+	text ","
+	line "el MONTAÑERO!"
 	done
 
 UnknownText_0x1b6041:
-	text "<PLAYER>, you still"
-	line "awake?"
-
-	para "This is @"
+	text "¿No te has acos-"
+	line "tado, <PLAYER>?"
+	para "¡Soy @"
 	text_ram wStringBuffer3
 	text_start
-	line "the HIKER!"
+	text ","
+	line "el MONTAÑERO!"
 	done
 
 UnknownText_0x1b606f:
-	text "Are your #MON"
-	line "as feisty as ever?"
-
-	para "My @"
+	text "¿Están tus #MON"
+	line "tan animados como"
+	cont "siempre?"
+	para "Mi @"
 	text_ram wStringBuffer4
-	text " and"
-	line "me--we have energy"
-
-	para "to burn. We hike"
-	line "up mountains every"
-
-	para "day to work out"
-	line "all our energy."
+	text " y"
+	line "yo tenemos mucha"
+	para "energía. Escalamos"
+	line "montañas todos los"
+	para "días a modo de"
+	line "entrenamiento."
 	done
 
 UnknownText_0x1b60f5:
-	text "Yes? This is"
+	text "¿Sí? Al habla"
 	line "@"
 	text_ram wStringBuffer3
-	text " speaking."
-
-	para "Hey, <PLAY_G>!"
+	text "."
+	para "¡Hola, <PLAY_G>!"
 	done
 
 UnknownText_0x1b611b:
-	text "Yes? This is"
+	text "¿Sí? Al habla"
 	line "@"
 	text_ram wStringBuffer3
-	text " speaking."
-
-	para "This must be"
+	text "."
+	para "Debes de ser"
 	line "<PLAY_G>."
 	done
 
 UnknownText_0x1b6149:
-	text "Yes? This is"
+	text "¿Sí? Al habla"
 	line "@"
 	text_ram wStringBuffer3
-	text " speaking."
-
-	para "Ah, <PLAY_G>!"
+	text "."
+	para "Ah, <PLAY_G>."
 	done
 
 UnknownText_0x1b616e:
-	text "Hello, this is"
+	text "Hola, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "."
-
-	para "<PLAY_G>, right?"
+	para "<PLAY_G>, ¿verdad?"
 	done
 
 UnknownText_0x1b618f:
-	text "Hello, this is"
+	text "Hola, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "."
-
-	para "<PLAY_G>, what are"
-	line "you doing?"
+	para "¿<PLAY_G>, qué"
+	line "estás haciendo?"
 	done
 
 UnknownText_0x1b61bd:
-	text "Hello, this is"
+	text "Hola, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "."
-
-	para "<PLAY_G>, sorry to"
-	line "call you so late."
+	para "<PLAY_G>, siento"
+	line "llamar tan tarde."
 	done
 
 UnknownText_0x1b61f2:
-	text "How do you raise"
-	line "your #MON?"
-
-	para "I do all sorts"
-	line "of things, like"
-
-	para "leaving them in"
-	line "DAY-CARE and"
-
-	para "toughening them up"
-	line "with items."
+	text "¿Cómo mejoras a"
+	line "tus #MON?"
+	para "Yo hago toda clase"
+	line "de cosas, como"
+	para "dejarles en la"
+	line "GUARDERÍA y forta-"
+	cont "lecerlos con"
+	cont "objetos."
 	done
 
 UnknownText_0x1b626a:
-	text "Hello? This is"
+	text "Hola, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Oh, <PLAY_G>!"
-	line "Good morning!"
+	para "Oh, ¿<PLAY_G>?"
+	line "¡Buenos días!"
 	done
 
 UnknownText_0x1b6296:
-	text "Hello? This is"
+	text "¿Hola? Soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Oh, <PLAY_G>!"
-	line "Hi, how are you?"
+	para "¡Oh, <PLAY_G>!"
+	line "¿Qué tal estás?"
 	done
 
 UnknownText_0x1b62c5:
-	text "Hello? This is"
+	text "Hola, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Oh, <PLAY_G>!"
-	line "Good evening!"
+	para "Oh, ¿<PLAY_G>?"
+	line "¡Buenas noches!"
 	done
 
 UnknownText_0x1b62f1:
-	text "<PLAY_G>?"
-
-	para "It's @"
+	text "¡<PLAY_G>!"
+	para "¡Soy @"
 	text_ram wStringBuffer3
-	text "."
-	line "Good morning!"
+	text "!"
+	line "¡Buenos días!"
 	done
 
 UnknownText_0x1b630e:
-	text "<PLAY_G>?"
-
-	para "It's @"
+	text "¿<PLAY_G>?"
+	para "Soy @"
 	text_ram wStringBuffer3
-	text ". Is"
-	line "this a bad time?"
+	text "."
+	line "¿Te pillo en mal"
+	cont "momento?"
 	done
 
 UnknownText_0x1b6331:
-	text "<PLAY_G>?"
-
-	para "It's @"
+	text "¿<PLAY_G>?"
+	para "Soy @"
 	text_ram wStringBuffer3
 	text "."
-	line "Got time to chat?"
+	line "¿Tienes tiempo"
+	cont "para hablar?"
 	done
 
 UnknownText_0x1b6352:
-	text "Are your #MON"
-	line "still tough?"
-
-	para "I train every day"
-	line "with @"
+	text "¿Tus #MON son"
+	line "duros?"
+	para "Yo me entreno"
+	line "todos los días con"
+	cont "@"
 	text_ram wStringBuffer4
 	text "."
 	done
 
 UnknownText_0x1b638c:
-	text "Hello? @"
+	text "¿Hola? Soy"
+	line "@"
 	text_ram wStringBuffer3
 	text_start
-	line "here…"
-
-	para "Hey, <PLAY_G>!"
+	text "…"
+	para "¡Hola, <PLAY_G>!"
 	done
 
 UnknownText_0x1b63a8:
-	text "Hello? @"
+	text "¿Hola? Soy"
+	line "@"
 	text_ram wStringBuffer3
 	text_start
-	line "here…"
-
-	para "Wow, <PLAY_G>!"
+	text "…"
+	para "¡Uau, <PLAY_G>!"
 	done
 
 UnknownText_0x1b63c4:
-	text "Hello? @"
+	text "¿Hola? Soy"
+	line "@"
 	text_ram wStringBuffer3
 	text_start
-	line "here…"
-
-	para "Yippee, <PLAY_G>!"
+	text "…"
+	para "¡Yupi, <PLAY_G>!"
 	done
 
 UnknownText_0x1b63e3:
-	text "Uh, hello."
-	line "<PLAY_G>?"
-
-	para "It's your pal,"
+	text "Eh, hola."
+	line "¿<PLAY_G>?"
+	para "¡Soy tu amigo,"
 	line "@"
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 UnknownText_0x1b6407:
-	text "Uh, hello,"
-	line "<PLAY_G>?"
-
-	para "It's your buddy"
+	text "Uh, hola."
+	line "¿<PLAY_G>?"
+	para "¡Soy tu colega,"
 	line "@"
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 UnknownText_0x1b642c:
-	text "Uh, hello,"
-	line "<PLAY_G>?"
-
-	para "It's your sidekick"
+	text "Uh, hola."
+	line "¿<PLAY_G>?"
+	para "¡Soy tu camarada,"
 	line "@"
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 UnknownText_0x1b6454:
-	text "Yeah, hello."
-	line "This is @"
+	text "Sí, hola."
+	line "Soy @"
 	text_ram wStringBuffer3
 	text "."
-
-	para "…Huh, <PLAY_G>? Yo!"
+	para "Eh… ¿<PLAY_G>?"
 	done
 
 UnknownText_0x1b647e:
-	text "Yeah, hello, you"
-	line "got @"
+	text "Sí, hola. Has lla-"
+	line "mado a @"
 	text_ram wStringBuffer3
 	text "."
-
-	para "…Huh, <PLAY_G>? Yo!"
+	para "Huh… ¿<PLAY_G>?"
 	done
 
 UnknownText_0x1b64a8:
-	text "Yeah, hello, you"
-	line "got @"
+	text "Sí, hola. Has lla-"
+	line "mado a @"
 	text_ram wStringBuffer3
 	text "."
-
-	para "…Huh, <PLAY_G>? Yo!"
+	para "Huh… ¿<PLAY_G>?"
 	done
 
 UnknownText_0x1b64d2:
-	text "Yeah, hello?"
-	line "@"
+	text "Sí, ¿hola?"
+	line "Soy @"
 	text_ram wStringBuffer3
-	text " calling."
-
-	para "What are you up"
-	line "to, <PLAY_G>?"
+	text "."
+	para "¿Qué estás"
+	line "haciendo, <PLAY_G>?"
 	done
 
 UnknownText_0x1b6506:
-	text "Yeah, hello?"
-	line "@"
+	text "Sí, ¿hola?"
+	line "Soy @"
 	text_ram wStringBuffer3
-	text " calling."
-
-	para "Where are you now,"
-	line "<PLAY_G>?"
+	text "."
+	para "¿Dónde estás"
+	line "ahora, <PLAY_G>?"
 	done
 
 UnknownText_0x1b6539:
-	text "Yeah, hello?"
-	line "@"
+	text "Sí, ¿hola?"
+	line "Soy @"
 	text_ram wStringBuffer3
-	text " calling."
-
-	para "Are you awake now,"
-	line "<PLAY_G>?"
+	text "."
+	para "¿Aún no te has"
+	line "dormido, <PLAY_G>?"
 	done
 
 UnknownText_0x1b656c:
-	text "I bet your #MON"
-	line "are a lot stronger"
-	cont "than before."
+	text "Seguro que tus"
+	line "#MON son más"
+	cont "fuertes que antes."
 	done
 
 UnknownText_0x1b659d:
-	text "Yup, it's @"
+	text "¡Soy @"
 	text_ram wStringBuffer3
 	text "!"
-
-	para "Is this <PLAY_G>?"
-	line "Good morning!"
+	para "¿Eres <PLAY_G>?"
+	line "¡Buenos días!"
 	done
 
 UnknownText_0x1b65c7:
-	text "Yup, it's @"
+	text "¡Soy @"
 	text_ram wStringBuffer3
 	text "!"
-
-	para "Is that <PLAY_G>?"
+	para "¿Eres <PLAY_G>?"
 	done
 
 UnknownText_0x1b65e3:
-	text "Yup, it's @"
+	text "¡Soy @"
 	text_ram wStringBuffer3
 	text "!"
-
-	para "Is that <PLAY_G>?"
-	line "Good evening!"
+	para "¿Eres <PLAY_G>?"
+	line "¡Buenas noches!"
 	done
 
 UnknownText_0x1b660d:
-	text "Hello! It's me,"
+	text "¡Hola! ¡Soy yo,"
 	line "@"
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 UnknownText_0x1b6624:
-	text "Hello! It's me,"
+	text "¡Hola! ¡Soy yo,"
 	line "@"
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 UnknownText_0x1b663b:
-	text "Hello! It's me,"
+	text "¡Hola! ¡Soy yo,"
 	line "@"
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 UnknownText_0x1b6652:
-	text "<PLAY_G>, are you"
-	line "raising your"
-	cont "#MON properly?"
-
-	para "I read in a book"
-	line "that you should"
-
-	para "raise any #MON"
-	line "you catch with"
-	cont "love and care."
+	text "<PLAY_G>… ¿estás"
+	line "cuidando de tus"
+	para "#MON"
+	line "adecuadamente?"
+	para "He leído en un"
+	line "libro que debes"
+	para "cuidar a los"
+	line "#MON que cojas"
+	cont "con amor y cariño."
 	done
 
 UnknownText_0x1b66c8:
-	text "Hi, @"
+	text "Hola, al habla"
+	line "@"
 	text_ram wStringBuffer3
-	text " on the"
-	line "line."
-
-	para "Hey! It's <PLAY_G>!"
+	text "."
+	para "¡Eh! ¡Pero si es"
+	line "<PLAY_G>!"
 	done
 
 UnknownText_0x1b66ec:
-	text "Hi, @"
+	text "Hola, al habla"
+	line "@"
 	text_ram wStringBuffer3
-	text " on the"
-	line "line."
-
-	para "I know!"
-	line "It's <PLAY_G>!"
+	text "."
+	para "¡Ya sé!"
+	line "¡Eres <PLAY_G>!"
 	done
 
 UnknownText_0x1b6713:
-	text "Hi, @"
+	text "Hola, al habla"
+	line "@"
 	text_ram wStringBuffer3
-	text " on the"
-	line "line."
-
-	para "<PLAY_G>?"
-	line "What's up?"
+	text "."
+	para "¿<PLAY_G>?"
+	line "¿Qué pasa?"
 	done
 
 UnknownText_0x1b6738:
-	text "Uh, <PLAY_G>?"
-
-	para "It's me!"
-	line "It's me, @"
+	text "Uh… ¿<PLAY_G>?"
+	para "¡Soy yo!"
+	line "¡Soy @"
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 UnknownText_0x1b6757:
-	text "Uh, <PLAY_G>?"
-
-	para "It's me!"
-	line "It's me, @"
+	text "Uh… ¿<PLAY_G>?"
+	para "¡Soy yo!"
+	line "¡Soy @"
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 UnknownText_0x1b6776:
-	text "Uh, <PLAY_G>?"
-
-	para "It's me!"
-	line "It's me, @"
+	text "Uh… ¿<PLAY_G>?"
+	para "¡Soy yo!"
+	line "¡Soy, @"
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 UnknownText_0x1b6795:
-	text "My @"
+	text "Mi @"
 	text_ram wStringBuffer4
-	text " is"
-	line "so full of energy,"
-
-	para "it's a little"
-	line "scary."
-
-	para "How are your"
-	line "#MON doing?"
+	line "está tan lleno de"
+	para "energía que da un"
+	line "poco de miedo."
+	para "¿Qué tal van tus"
+	line "#MON?"
 	done
 
 UnknownText_0x1b67e2:
-	text "Hello, this is"
+	text "Hola, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Hi, <PLAY_G>!"
-	line "Good morning!"
+	para "¡Hola, <PLAY_G>!"
+	line "¡Buenos días!"
 	done
 
 UnknownText_0x1b680e:
-	text "Hello, this is"
+	text "Hola, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Hi, <PLAY_G>, good"
-	line "day!"
+	para "¡Hola, <PLAY_G>!"
 	done
 
 UnknownText_0x1b6836:
-	text "Hello, this is"
+	text "Hola, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Hi, <PLAY_G>, good"
-	line "evening!"
+	para "¡Hola, <PLAY_G>!"
+	line "¡Buenas noches!"
 	done
 
 UnknownText_0x1b6862:
-	text "Hi, <PLAY_G>, good"
-	line "morning!"
-
-	para "It's @"
+	text "Hola, <PLAY_G>."
+	line "¡Buenos días!"
+	para "Soy @"
 	text_ram wStringBuffer3
 	text "."
-	line "How are you?"
+	line "¿Qué tal estás?"
 	done
 
 UnknownText_0x1b6890:
-	text "Hi, <PLAY_G>, good"
-	line "day!"
-
-	para "It's @"
+	text "Hola, <PLAY_G>."
+	line "¡Muy buenos días!"
+	para "Soy @"
 	text_ram wStringBuffer3
 	text "."
-	line "How are you?"
+	line "¿Qué tal estás?"
 	done
 
 UnknownText_0x1b68ba:
-	text "Hi, <PLAY_G>, good"
-	line "evening!"
-
-	para "It's @"
+	text "Hola, <PLAY_G>."
+	line "¡Buenas noches!"
+	para "Soy @"
 	text_ram wStringBuffer3
 	text "."
-	line "How are you?"
+	line "¿Qué tal estás?"
 	done
 
 UnknownText_0x1b68e8:
-	text "How are your"
-	line "#MON doing?"
-
-	para "You know PROF.OAK,"
-	line "so of course your"
-	cont "#MON are fine!"
-
-	para "My #MON are"
-	line "doing well too."
-
-	para "But then, I am"
-	line "trying to become a"
-
-	para "#MON professor,"
-	line "so that shouldn't"
-	cont "be a big surprise."
+	text "¿Qué tal van tus"
+	line "#MON?"
+	para "¡Conoces al PROF."
+	line "OAK, entonces tus"
+	para "#MON deben de"
+	line "estar bien!"
+	para "Mis #MON"
+	line "también van bien."
+	para "Pero bueno, es"
+	line "lógico teniendo en"
+	para "cuenta que estoy"
+	line "intentando ser un"
+	cont "profesor #MON."
 	done
 
 UnknownText_0x1b69a8:
-	text "Hi, <PLAY_G>?"
-
-	para "Good morning pika."
-	line "What's up pika?"
+	text "Hola, ¿<PLAY_G>?"
+	para "Buenos días, pika."
+	line "¿Qué pasa, pika?"
 	done
 
 UnknownText_0x1b69d2:
-	text "Hi, <PLAY_G>?"
-
-	para "Good day pika,"
-	line "what's up pika?"
+	text "Hola, ¿<PLAY_G>?"
+	para "Buenos días, pika."
+	line "¿Qué pasa, pika?"
 	done
 
 UnknownText_0x1b69f8:
-	text "Hi, <PLAY_G>?"
-
-	para "Good evening pika,"
-	line "what's up pika?"
+	text "Hola, ¿<PLAY_G>?"
+	para "Buenas noches,"
+	line "pika."
+	cont "¿Qué pasa, pika?"
 	done
 
 UnknownText_0x1b6a22:
-	text "<PLAY_G> pika, good"
-	line "morning!"
-
-	para "It's @"
+	text "¡<PLAY_G>, pika!"
+	line "¡Buenos días!"
+	para "Soy @"
 	text_ram wStringBuffer3
-	text ", how"
-	line "pika are you?"
+	text "."
+	line "¿Cómo pika estás?"
 	done
 
 UnknownText_0x1b6a56:
-	text "<PLAY_G> pika, good"
-	line "pika day!"
-
-	para "It's @"
+	text "¡<PLAY_G>, pika!"
+	line "¡Buenos pika días!"
+	para "Soy @"
 	text_ram wStringBuffer3
-	text ", how"
-	line "pika are you?"
+	text "."
+	line "¿Cómo pika estás?"
 	done
 
 UnknownText_0x1b6a8b:
-	text "<PLAY_G> pika, good"
-	line "evening!"
-
-	para "It's @"
+	text "¡<PLAY_G>, pika!"
+	line "¡Buenas noches!"
+	para "Soy @"
 	text_ram wStringBuffer3
-	text ". Were"
-	line "you pika awake?"
+	text "."
+	line "¿Cómo pika estás?"
 	done
 
 UnknownText_0x1b6ac2:
-	text "You have to hear"
-	line "this! My lovable"
-
+	text "¡Tienes que oír"
+	line "esto! ¡Mi adorable"
 	para "@"
 	text_ram wStringBuffer4
-	text " looked"
-	line "at me and grinned!"
-
-	para "It must be because"
-	line "our hearts beat"
-	cont "together as one!"
+	text " me"
+	line "miró y me sonrió!"
+	para "¡Será porque"
+	line "somos almas"
+	cont "gemelas!"
 	done
 
 UnknownText_0x1b6b39:
-	text "Hello, this is"
+	text "Hola, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Oh, Good morning,"
+	para "Oh, buenos días,"
 	line "<PLAY_G>."
 	done
 
 UnknownText_0x1b6b65:
-	text "Hello, this is"
+	text "Hola, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "That voice…"
-	line "<PLAY_G>, right?"
+	para "Esa voz…"
+	line "<PLAY_G>, ¿verdad?"
 	done
 
 UnknownText_0x1b6b92:
-	text "Hello, this is"
+	text "Hola, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "This must be"
+	para "¡Debes de ser"
 	line "<PLAY_G>!"
 	done
 
 UnknownText_0x1b6bb9:
-	text "Hello!"
-	line "@"
+	text "¡Hola!"
+	line "Aquí @"
 	text_ram wStringBuffer3
-	text " here…"
-
-	para "Good morning! The"
-	line "weather's great!"
+	text "…"
+	para "¡Buenos días!"
+	line "¡Hace un tiempo"
+	cont "genial!"
 	done
 
 UnknownText_0x1b6bef:
-	text "Hello!"
-	line "@"
+	text "¡Hola!"
+	line "Aquí @"
 	text_ram wStringBuffer3
-	text " here…"
-
-	para "What a perfect day"
-	line "for fishing!"
+	text "…"
+	para "¡Hace un día per-"
+	line "fecto para pescar!"
 	done
 
 UnknownText_0x1b6c23:
-	text "Hello!"
-	line "@"
+	text "¡Hola!"
+	line "Aquí @"
 	text_ram wStringBuffer3
-	text " here…"
-
-	para "It's a great night"
-	line "for fishing!"
+	text "…"
+	para "¡Hace una noche"
+	line "ideal para pescar!"
 	done
 
 UnknownText_0x1b6c56:
-	text "How's your trip"
-	line "coming along?"
-
-	para "I can't complain"
-	line "about my fishing!"
+	text "¿Qué tal va tu"
+	line "viaje?"
+	para "¡No puedo quejarme"
+	line "de mi pesca!"
 	done
 
 UnknownText_0x1b6c96:
-	text "Yes? @"
+	text "¿Sí? Soy @"
 	text_ram wStringBuffer3
-	text " here…"
-
-	para "Ah, <PLAYER>. What"
-	line "can I do for you?"
+	text "…"
+	para "Ah, <PLAYER>."
+	line "¿Puedo ayudarte?"
 	done
 
 UnknownText_0x1b6cc6:
-	text "Yes? @"
+	text "¿Sí? Soy @"
 	text_ram wStringBuffer3
-	text " here…"
-
-	para "Ah, <PLAYER>. What"
-	line "can I do for you?"
+	text "…"
+	para "Ah, <PLAYER>."
+	line "¿Puedo ayudarte?"
 	done
 
 UnknownText_0x1b6cf6:
-	text "Yes? @"
+	text "¿Sí? Aquí @"
 	text_ram wStringBuffer3
-	text " here…"
-
-	para "Ah, <PLAYER>. What"
-	line "can I do for you?"
+	text "…"
+	para "Ah, <PLAYER>. ¿En"
+	line "qué puedo ayudar-"
+	cont "te?"
 	done
 
 UnknownText_0x1b6d26:
-	text "Hiya, <PLAYER>. How"
-	line "are you doing?"
-
-	para "Hey! It's me,"
+	text "Hola, <PLAYER>."
+	line "¿Qué tal te va?"
+	para "¡Eh! Soy yo,"
 	line "@"
 	text_ram wStringBuffer3
 	text "."
 	done
 
 UnknownText_0x1b6d57:
-	text "Hiya, <PLAYER>, how"
-	line "are you doing?"
-
-	para "Hey, it's me,"
+	text "Hola, <PLAYER>."
+	line "¿Qué tal te va?"
+	para "¡Eh! Soy yo,"
 	line "@"
 	text_ram wStringBuffer3
 	text "."
 	done
 
 UnknownText_0x1b6d88:
-	text "Hiya, <PLAYER>, how"
-	line "are you doing?"
-
-	para "Hey, it's me,"
+	text "Hola, <PLAYER>."
+	line "¿Qué tal te va?"
+	para "¡Eh! Soy yo,"
 	line "@"
 	text_ram wStringBuffer3
 	text "."
 	done
 
 UnknownText_0x1b6db9:
-	text "Oh yeah, I saw you"
-	line "coming out of a"
-
-	para "#MON CENTER the"
-	line "other day."
-
-	para "You heal your"
-	line "#MON regularly,"
-
-	para "don't you?"
-	line "I'm impressed."
-
-	para "Heh, my @"
+	text "Ah, sí. El otro"
+	line "día vi como salías"
+	para "de un CENTRO"
+	line "#MON."
+	para "Curas a tus #-"
+	line "MON habitualmente,"
+	para "¿verdad?"
+	line "Me impresiona."
+	para "Eh, mi @"
 	text_ram wStringBuffer4
 	text_start
-	line "is so tough, it"
-
-	para "doesn't need to go"
-	line "to #MON CENTERS"
-	cont "often. Heheh!"
+	line "es tan duro, que"
+	para "no necesita ir a"
+	line "los CENTROS #-"
+	cont "MON a menudo. ¡Je!"
 	done
 
 UnknownText_0x1b6e7c:
-	text "Yes? This is"
+	text "¿Sí? Soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "."
-
 	para "Oh, <PLAY_G>."
-	line "Good morning."
+	line "Buenos días."
 	done
 
 UnknownText_0x1b6ea6:
-	text "Yes? This is"
+	text "¿Sí? Soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "."
-
 	para "Oh, <PLAY_G>."
-	line "Hello."
+	line "Hola."
 	done
 
 UnknownText_0x1b6ec9:
-	text "Yes? This is"
+	text "¿Sí? Soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "."
-
-	para "Oh, <PLAY_G>, good"
-	line "evening."
+	para "Oh, <PLAY_G>."
+	line "Buenas noches."
 	done
 
 UnknownText_0x1b6ef3:
-	text "Is this <PLAY_G>?"
-
-	para "Good morning. This"
-	line "is @"
+	text "¿Eres <PLAY_G>?"
+	para "Buenos días. Soy"
+	line "@"
 	text_ram wStringBuffer3
 	text "."
 	done
 
 UnknownText_0x1b6f1c:
-	text "Is this <PLAY_G>?"
-
-	para "Hi, it's @"
+	text "¿Eres <PLAY_G>?"
+	para "Hola, soy"
+	line "@"
 	text_ram wStringBuffer3
 	text "."
 	done
 
 UnknownText_0x1b6f37:
-	text "Is this <PLAY_G>?"
-
-	para "Good evening. This"
-	line "is @"
+	text "¿Eres <PLAY_G>?"
+	para "Buenas noches. Soy"
+	line "@"
 	text_ram wStringBuffer3
 	text "."
 	done
 
 UnknownText_0x1b6f60:
-	text "Are your #MON"
-	line "doing well?"
-
-	para "I hope you take"
-	line "them to a #MON"
-	cont "CENTER every day."
-
-	para "Don't push them"
-	line "too hard."
-
-	para "My @"
+	text "¿Qué tal van tus"
+	line "#MON?"
+	para "Espero que les"
+	line "lleves a un CENTRO"
+	cont "#MON todos los"
+	cont "días."
+	para "Dosifica sus"
+	line "fuerzas."
+	para "Mi @"
 	text_ram wStringBuffer4
-	text " is"
-	line "cute and lively"
-
-	para "precisely because"
-	line "I take it to a"
-
-	para "#MON CENTER"
-	line "every day."
+	text " es"
+	line "bonito y vivaracho"
+	para "precisamente"
+	line "porque le llevo"
+	para "todos los días a"
+	line "un CENTRO #MON."
 	done
 
 UnknownText_0x1b7019:
-	text "Yes, hello?"
-	line "@"
+	text "¿Sí, diga?"
+	line "¡Soy @"
 	text_ram wStringBuffer3
-	text " here!"
-
-	para "Morning, <PLAY_G>!"
-
-	para "Are you using bird"
-	line "#MON?"
+	text "!"
+	para "¡Hola, <PLAY_G>!"
+	para "¿Estás usando"
+	line "#MON pájaro?"
 	done
 
 UnknownText_0x1b7057:
-	text "Yes, hello?"
-	line "@"
+	text "¿Sí, diga?"
+	line "¡Soy @"
 	text_ram wStringBuffer3
-	text " here!"
-
-	para "Hi, <PLAY_G>!"
-
-	para "Are your bird"
-	line "#MON flying?"
+	text "!"
+	para "¡Hola, <PLAY_G>!"
+	para "¿Están tus #MON"
+	line "pájaro volando?"
 	done
 
 UnknownText_0x1b7092:
-	text "Yes, hello?"
-	line "@"
+	text "¿Sí, diga?"
+	line "¡Soy @"
 	text_ram wStringBuffer3
-	text " here!"
-
-	para "Evening, <PLAY_G>!"
-	line "Are you letting"
-
-	para "your bird #MON"
-	line "see some action?"
+	text "!"
+	para "¡Buenas noches,"
+	line "<PLAY_G>!"
+	para "¿Les das a tus"
+	line "#MON pájaro"
+	cont "algo de acción?"
 	done
 
 UnknownText_0x1b70e7:
-	text "Good morning,"
+	text "¡Buenos días,"
 	line "<PLAY_G>!"
-
-	para "It's @"
+	para "¡Soy @"
 	text_ram wStringBuffer3
 	text "!"
-	line "Good morning!"
 	done
 
 UnknownText_0x1b7112:
-	text "Hi, <PLAY_G>!"
-
-	para "It's @"
+	text "¡Hola, <PLAY_G>!"
+	para "¡Soy @"
 	text_ram wStringBuffer3
 	text "!"
-	line "Remember me?"
+	line "¿Me recuerdas?"
 	done
 
 UnknownText_0x1b7132:
-	text "Good evening,"
+	text "¡Buenas noches,"
 	line "<PLAY_G>!"
-
-	para "It's @"
+	para "¡Soy @"
 	text_ram wStringBuffer3
 	text "!"
-	line "Are you free now?"
+	line "¿Estás libre?"
 	done
 
 UnknownText_0x1b7161:
-	text "Are you and your"
-	line "#MON fine?"
-
-	para "My @"
+	text "¿Estáis bien tus"
+	line "#MON y tú?"
+	para "¡Mi @"
 	text_ram wStringBuffer4
 	text_start
-	line "looks like it will"
-
-	para "get tough enough"
-	line "to face and beat"
-
-	para "the legendary bird"
-	line "#MON!"
+	line "parece que llegará"
+	para "a ser tan duro"
+	line "como para enfren-"
+	cont "tarse y derrotar a"
+	cont "los legendarios"
+	cont "pájaros #MON!"
 	done
 
 UnknownText_0x1b71d5:
-	text "Hello, you have"
-	line "reached @"
+	text "Hola. Hablas"
+	line "con @"
 	text_ram wStringBuffer3
 	text "…"
-
 	para "Ah, <PLAY_G>."
 	done
 
 UnknownText_0x1b71fc:
-	text "Hello, you have"
-	line "reached @"
+	text "Hola. Hablas"
+	line "con @"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Ah, <PLAY_G>, is"
-	line "it?"
+	para "Ah, <PLAY_G>,"
+	line "¿verdad?"
 	done
 
 UnknownText_0x1b722a:
-	text "Hello, you have"
-	line "reached @"
+	text "Hola. Hablas"
+	line "con @"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Ah, if it isn't"
+	para "Ah, pero si es"
 	line "<PLAY_G>."
 	done
 
 UnknownText_0x1b725c:
-	text "Ah, it's @"
+	text "Ah, soy @"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Have you got a"
-	line "moment?"
+	para "¿Tienes un"
+	line "momento?"
 	done
 
 UnknownText_0x1b7283:
-	text "Ah, it's @"
+	text "Ah, soy @"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Can you talk now?"
+	para "¿Puedo hablar"
+	line "contigo?"
 	done
 
 UnknownText_0x1b72a5:
-	text "Ah, it's @"
+	text "Ah, soy @"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Sorry for calling"
-	line "so late."
+	para "Siento llamarte"
+	line "tan tarde."
 	done
 
 UnknownText_0x1b72d0:
-	text "Have your #MON"
-	line "grown any?"
-
-	para "My @"
+	text "¿Han crecido algo"
+	line "tus #MON?"
+	para "Mi @"
 	text_ram wStringBuffer4
-	text " has"
-	line "grown quite a bit."
+	text " ha"
+	line "crecido un poco."
 	done
 
 UnknownText_0x1b730b:
+	text "Soy @"
 	text_ram wStringBuffer3
-	text " here…"
-
-	para "<PLAYER>! Beautiful"
-	line "morning, hey?"
+	text "…"
+	para "¡<PLAYER>! Bonita"
+	line "mañana, ¿verdad?"
 	done
 
 UnknownText_0x1b7331:
+	text "Soy @"
 	text_ram wStringBuffer3
-	text " here…"
-
-	para "<PLAYER>! Beautiful"
-	line "weather, hey?"
+	text "…"
+	para "¡<PLAYER>! Qué buen"
+	line "tiempo, ¿verdad?"
 	done
 
 UnknownText_0x1b7357:
+	text "Soy @"
 	text_ram wStringBuffer3
-	text " here…"
-
-	para "<PLAYER>! Beautiful"
-	line "moonlight, hey?"
+	text "…"
+	para "¡<PLAYER>! Bonita"
+	line "luna, ¿verdad?"
 	done
 
 UnknownText_0x1b737f:
-	text "Hey, <PLAYER>!"
-	line "This is @"
+	text "¡Eh, <PLAYER>!"
+	line "¡Soy @"
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 UnknownText_0x1b7397:
-	text "Hey, <PLAYER>!"
-	line "This is @"
+	text "¡Eh, <PLAYER>!"
+	line "¡Soy @"
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 UnknownText_0x1b73af:
-	text "Hey, <PLAYER>!"
-	line "This is @"
+	text "¡Eh, <PLAYER>!"
+	line "¡Soy @"
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 UnknownText_0x1b73c7:
-	text "Yup, yup!"
-	line "It's @"
+	text "¡Yup, yup!"
+	line "¡Soy @"
 	text_ram wStringBuffer3
 	text "!"
-
-	para "Hah, and here's"
+	para "Ah… ¡y aquí está"
 	line "<PLAY_G>!"
 	done
 
 UnknownText_0x1b73ef:
-	text "Yup, yup!"
-	line "It's @"
+	text "¡Yup, yup!"
+	line "¡Soy @"
 	text_ram wStringBuffer3
 	text "!"
-
-	para "Hah, and here's"
+	para "Ah… ¡y aquí está"
 	line "<PLAY_G>!"
 	done
 
 UnknownText_0x1b7417:
-	text "Yup, yup!"
-	line "It's @"
+	text "¡Yup, yup!"
+	line "¡Soy @"
 	text_ram wStringBuffer3
 	text "!"
-
-	para "Hah, and here's"
+	para "Ah… ¡y aquí está"
 	line "<PLAY_G>!"
 	done
 
 UnknownText_0x1b743f:
-	text "<PLAY_G>, it's"
+	text "¡<PLAY_G>, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "!"
-
-	para "Have you had a"
-	line "proper breakfast?"
+	para "¿Has desayunado"
+	line "bien?"
 	done
 
 UnknownText_0x1b746f:
-	text "<PLAY_G>, it's"
+	text "¡<PLAY_G>, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "!"
-
-	para "Have you had a"
-	line "proper lunch?"
+	para "¿Has comido bien?"
 	done
 
 UnknownText_0x1b749b:
-	text "<PLAY_G>, it's"
+	text "¡<PLAY_G>, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "!"
-
-	para "Have you had a"
-	line "proper dinner?"
+	para "¿Has cenado bien?"
 	done
 
 UnknownText_0x1b74c8:
-	text "Are your #MON"
-	line "looking good?"
-
-	para "My @"
+	text "¿Qué tal están tus"
+	line "#MON?"
+	para "¡Mi @"
 	text_ram wStringBuffer4
-	text " and"
-	line "me--we're looking"
-
-	para "mighty dandy!"
-	line "Hahahah!"
+	text " y yo"
+	line "estamos muy bien!"
+	cont "¡Ja, ja, ja, ja!"
 	done
 
 UnknownText_0x1b751a:
-	text "Yes, this is"
+	text "Sí, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Oh. Hi, <PLAY_G>!"
-	line "Good morning!"
+	para "¡Hola, <PLAY_G>!"
+	line "¡Buenos días!"
 	done
 
 UnknownText_0x1b7548:
-	text "Yes, this is"
+	text "Sí, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Oh, hi, <PLAY_G>!"
-	line "Yahoo!"
+	para "¡Hola, <PLAY_G>!"
+	line "¡Yuju!"
 	done
 
 UnknownText_0x1b756f:
-	text "Yes, this is"
+	text "Sí, soy"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Oh, hi, <PLAY_G>!"
+	para "¡Hola, <PLAY_G>!"
 	done
 
 UnknownText_0x1b758f:
-	text "<PLAY_G>!"
-
-	para "It's @"
+	text "¿<PLAY_G>?"
+	para "Soy @"
 	text_ram wStringBuffer3
-	text "!"
-	line "Good morning!"
+	text "."
+	line "¡Buenos días!"
 	done
 
 UnknownText_0x1b75ac:
-	text "<PLAY_G>!"
-
-	para "It's @"
+	text "¡<PLAY_G>!"
+	para "¡Soy @"
 	text_ram wStringBuffer3
 	text "!"
-	line "Working hard?"
+	line "¿Trabajando mucho?"
 	done
 
 UnknownText_0x1b75c9:
-	text "<PLAY_G>!"
-
-	para "It's @"
+	text "¡<PLAY_G>!"
+	para "¡Soy @"
 	text_ram wStringBuffer3
 	text "!"
-	line "Were you up?"
+	line "¿Dónde estás?"
 	done
 
 UnknownText_0x1b75e5:
-	text "Are you raising"
-	line "your #MON?"
-
-	para "Hey, @"
+	text "¿Estás mejorando"
+	line "a tus #MON?"
+	para "¡El @"
 	text_ram wStringBuffer3
-	text "'s"
+	text " de"
 	line "@"
 	text_ram wStringBuffer4
-	text " is"
-	cont "looking good!"
+	text " está"
+	cont "muy bien!"
 	done
 
 UnusedPhoneText:
-	text "Good morning."
+	text "Buenos días."
 	done

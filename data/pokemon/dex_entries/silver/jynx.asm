@@ -1,10 +1,10 @@
-	db "HUMANSHAPE@" ; species name
-	dw 407, 900 ; height, weight
+	db "F. HUMANA@" ; species name
+	dw 14, 406 ; height, weight
 
-	db   "It speaks a lan-"
-	next "guage similar to"
-	next "that of humans."
+	db   "Uno de sus rasgos"
+	next "es el amplio aba-"
+	next "nico de alaridos"
 
-	page "However, it seems"
-	next "to use dancing to"
-	next "communicate.@"
+	page "que tiene. Según"
+	next "parece, cada uno"
+	next "significa algo.@"

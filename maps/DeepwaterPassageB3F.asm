@@ -44,51 +44,47 @@ DeepwaterPassageB3FPryceScript:
 	end
 
 PryceGreetingText:
-	text "Ah, hello."
+	text "Oh, hola."
+	para "No suelo recibir"
+	line "visitas aquí."
+
+	para "Mi nombre es"
+	line "FREDO."
 	
-	para "It's not often"
-	line "that I get any"
-	cont "visitors here."
+	para "Soy el LÍDER de"
+	line "GIMNASIO del"
+	cont "BOSQUE AZUL."
 	
-	para "My name is PRYCE."
-	
-	para "I am the GYM"
-	line "LEADER in BLUE"
-	cont "FOREST."
-	
-	para "This CAVE is where"
-	line "I come to train"
-	cont "and discipline"
-	cont "myself."
+	para "Pero me gusta"
+	line "salir a menudo de"
+	para "mi GIMNASIO para"
+	line "venir a entrenar"
+	cont "en esta cueva."
 	
 	para "…"
-	
-	para "A challenge?"
-	
-	para "It will have to"
-	line "wait."
-	
-	para "I have family that"
-	line "live in FROSTPOINT"
-	cont "TOWN."
-	
-	para "I have already"
-	line "informed them that"
-	cont "I would be coming"
-	cont "to visit."
 
-	para "Family is very"
-	line "important."
+	para "¿Un combate?"
+		
+	para "Lo haré en su"
+	line "debido momento."
+	para "Mi familia vive en"
+	line "PUEBLO ESCARCHA."
+	
+	para "Ya les he dicho"
+	line "que iría de"
+	cont "visita."
+	
+	para "La familia es"
+	line "lo más importante."
 
-	para "If you insist on a"
-	line "battle, come visit"
-	cont "my family home in"
-	cont "FROSTPOINT TOWN."
-
-	para "I will then return"
-	line "to the GYM once I"
-	cont "have completed my"
-	cont "visit."
+	para "Si insistes en"
+	line "combatir, ven a"
+	para "vernos a mí y a mi"
+	line "familia en PUEBLO"
+	cont "ESCARCHA."
+	para "Regresaré al"
+	line "GIMNASIO cuando ya"
+	cont "los haya visitado."
 	done
 
 PryceLeavesMovement:

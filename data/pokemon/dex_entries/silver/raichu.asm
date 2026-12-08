@@ -1,10 +1,10 @@
-	db "MOUSE@" ; species name
-	dw 207, 660 ; height, weight
+	db "RATÓN@" ; species name
+	dw 8, 300 ; height, weight
 
-	db   "If the electric"
-	next "pouches in its"
-	next "cheeks become"
+	db   "Cuando descarga"
+	next "los mofletes,"
+	next "levanta la cola y"
 
-	page "fully charged,"
-	next "both ears will"
-	next "stand straight up.@"
+	page "absorbe la carga"
+	next "eléctrica que hay"
+	next "en el ambiente.@"

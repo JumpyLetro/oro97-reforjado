@@ -5,6 +5,11 @@
 	const RUINSOFALPHOUTSIDE_YOUNGSTER2
 	const RUINSOFALPHOUTSIDE_YOUNGSTER3
 
+GetLanguage_RuinsOfAlphOutside:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 RuinsOfAlphOutside_MapScripts:
 	db 2 ; scene scripts
 	scene_script .DummyScene0 ; SCENE_RUINSOFALPHOUTSIDE_NOTHING
@@ -85,7 +90,22 @@ RuinsOfAlphOutsideFisherScript:
 RuinsOfAlphOutsideYoungster1Script:
 	faceplayer
 	opentext
-	writetext RuinsOfAlphOutsideYoungster1Text
+	callasm GetLanguage_RuinsOfAlphOutside
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext RuinsOfAlphOutsideYoungster1Text_ENG
+	jump .Continue
+.Spanish:
+	writetext RuinsOfAlphOutsideYoungster1Text_ESP
+	jump .Continue
+.Japanese:
+	writetext RuinsOfAlphOutsideYoungster1Text_ENG
+	jump .Continue
+.Continue:
 	waitbutton
 	closetext
 	end
@@ -141,72 +161,65 @@ MovementData_0x580c5:
 	step_end
 
 RuinsOfAlphOutsideScientistText:
-	text "Hm? That's a #-"
-	line "DEX, isn't it?"
-	cont "May I see it?"
-
-	para "There are so many"
-	line "kinds of #MON."
-
-	para "Hm? What's this?"
-
-	para "What is this"
+	text "¿Eh? Es una"
+	line "#DEX, ¿verdad?"
+	cont "¿Puedo verla?"
+	para "Hay muchos tipos"
+	line "de #MON."
+	para "¿Y esto qué es?"
+	para "¿Cuál es este"
 	line "#MON?"
-
-	para "It looks like the"
-	line "strange writing on"
-
-	para "the walls of the"
-	line "RUINS."
-
-	para "If those drawings"
-	line "are really #-"
-	cont "MON, there should"
-	cont "be many more."
-
-	para "I know! Let me up-"
-	line "grade your #-"
-	cont "DEX."
-	
-	para "Come visit me in"
-	line "the lab just down"
-	cont "in SANSKRIT TOWN."
+	para "Se parece a las"
+	line "raras escrituras"
+	para "de las paredes"
+	line "de las RUINAS."
+	para "Si esos dibujos"
+	line "son #MON,"
+	para "debería haber"
+	line "muchos más."
+	para "¡Ya sé! Voy a"
+	line "actualizar tu"
+	cont "#DEX."
+	para "Ven a visitarme en"
+	line "el laboratorio que"
+	cont "hay en PUEBLO"
+	cont "SÁNSCRITO."
 	done
 
 SuperNerdStanSeenText:
-	text "What do you want?"
-	line "I'm studying--"
-	cont "don't disturb me!"
+	text "¿Qué quieres?"
+	line "Estoy estudiando."
+	cont "¡No me molestes!"
 	done
 
 SuperNerdStanBeatenText:
-	text "Sorry…"
-	line "I'm frustrated by"
-
-	para "our lack of real"
-	line "understanding…"
+	text "Perdona…"
+	line "Me deprime"
+	para "nuestra falta de"
+	line "conocimientos…"
 	done
 
 SuperNerdStanAfterBattleText:
-	text "The RUINS are from"
-	line "about 1500 years"
-	cont "ago."
+	text "Las RUINAS datan"
+	line "de hace unos"
+	cont "1500 años."
 
-	para "Nobody knows who"
-	line "built them."
+	para "Nadie sabe quién"
+	line "las construyó."
 
-	para "It's also not"
-	line "known if the #-"
-	cont "MON statues have"
-	cont "any meaning."
+	para "Tampoco se sabe"
+	line "si las estatuas"
+	cont "de #MON"
+	cont "tienen algún"
+	cont "significado."
 
-	para "It's all one big"
-	line "mystery…"
+	para "Todo es un gran"
+	line "misterio…"
 	done
 
 PsychicNathanSeenText:
-	text "Hmmm… This is a"
-	line "strange place."
+	text "Mmm… Este es un"
+	line "lugar extraño."
 	done
 
 PsychicNathanBeatenText:
@@ -214,52 +227,56 @@ PsychicNathanBeatenText:
 	done
 
 PsychicNathanAfterBattleText:
-	text "I like thinking"
-	line "here."
+	text "Me gusta venir"
+	line "a pensar aquí."
 	done
 
 
 RuinsOfAlphSignText:
-	text "RUINS OF ALPH"
+	text "RUINAS ALFA"
 	done
 
 RuinsOfAlphOutsideFisherText1:
-	text "While exploring"
-	line "the RUINS, we"
-
-	para "suddenly noticed"
-	line "an odd presence."
-
-	para "We all got scared"
-	line "and ran away."
-
-	para "You should be"
-	line "careful too."
+	text "Mientras explorá-"
+	line "bamos las RUINAS,"
+	para "de repente notamos"
+	line "una extraña"
+	cont "presencia."
+	para "Nos asustamos y"
+	line "huimos."
+	para "Tu también debes"
+	line "tener cuidado."
 	done
 
 RuinsOfAlphOutsideFisherText2:
-	text "The RUINS hide a"
-	line "huge secret!"
-
-	para "…I think…"
+	text "¡Las RUINAS"
+	line "esconden un gran"
+	cont "secreto!"
+	para "Creo…"
 	done
 
-RuinsOfAlphOutsideYoungster1Text:
-	text "There are many"
-	line "kinds of UNOWN, so"
-
-	para "we use them for"
-	line "our secret codes."
+RuinsOfAlphOutsideYoungster1Text_ENG:
+	text "Hay muchas clases"
+	line "de UNOWN, así que"
+	para "los utilizamos"
+	line "como nuestro"
+	cont "código secreto."
+	done
+RuinsOfAlphOutsideYoungster1Text_ESP:
+	text "Hay muchas clases"
+	line "de INOTO, así que"
+	para "los utilizamos"
+	line "como nuestro"
+	cont "código secreto."
 	done
 
 RuinsOfAlphOutsideYoungster2Text:
-	text "A… H… E… A… D…"
-	line "Hmm…"
-
-	para "What?"
-
-	para "I'm decoding this"
-	line "message!"
+	text "A… D… E… L…"
+	line "A… N… T… E…"
+	cont "Mmmmmm…"
+	para "¿Qué?"
+	para "¡Estoy descifrando"
+	line "el mensaje!"
 	done
 
 RuinsOfAlphOutside_MapEvents:
@@ -285,3 +302,4 @@ RuinsOfAlphOutside_MapEvents:
 	object_event  3, 29, SPRITE_YOUNGSTER, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphOutsideYoungster1Script, EVENT_RUINS_OF_ALPH_OUTSIDE_TOURIST_YOUNGSTERS
 	object_event  8, 27, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphOutsideYoungster2Script, EVENT_RUINS_OF_ALPH_OUTSIDE_TOURIST_YOUNGSTERS
 	object_event 11,  9, SPRITE_FRUIT_TREE, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, RuinsOfAlphFruitTree, -1
+

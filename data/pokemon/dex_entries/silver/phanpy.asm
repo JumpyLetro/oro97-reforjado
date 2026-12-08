@@ -1,10 +1,10 @@
-	db "LONG NOSE@" ; species name
-	dw 108, 740 ; height, weight
+	db "NARIZOTAS@" ; species name
+	dw 5, 335 ; height, weight
 
-	db   "As a sign of af-"
-	next "fection, it bumps"
-	next "with its snout."
+	db   "A primera hora de"
+	next "la mañana, se"
+	next "acerca al agua y"
 
-	page "However, it is so"
-	next "strong, it may"
-	next "send you flying.@"
+	page "se vale de la"
+	next "trompa para"
+	next "ducharse.@"

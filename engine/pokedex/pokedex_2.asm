@@ -124,17 +124,15 @@ DisplayDexEntry:
 	jr z, .skip_height
 	push hl
 	push de
-	ld hl, sp+$0
+; Print the height in metric (decimeters), with 1 digit before decimal point
+	ld hl, sp+0
 	ld d, h
 	ld e, l
-	hlcoord 12, 7
-	lb bc, 2, PRINTNUM_MONEY | 4
-	call PrintNum
 	hlcoord 14, 7
-	ld [hl], $5e ; ft symbol
+	lb bc, 2, (1 << 4) | 2   ; 2-byte value, 1 digit before decimal, 2 total digits
+	call PrintNum
 	pop af
 	pop hl
-
 .skip_height
 	pop af
 	push af
@@ -218,6 +216,12 @@ UnreferencedPOKeString:
 GetDexEntryPointer:
 ; return dex entry pointer b:de
 	push hl
+	call GetLocalizedDexEntryPointer
+	jr nc, .DefaultEntry
+	pop hl
+	ret
+
+.DefaultEntry:
 	ld hl, PokedexDataPointerTable
 	ld a, b
 	dec a
@@ -278,6 +282,51 @@ endr
 	ld d, h
 	ld e, l
 	pop hl
+	ret
+
+GetLocalizedDexEntryPointer:
+; Input: b = species. Preserve c (page number).
+; Carry set: b:de = localized entry. Carry clear: use default.
+	push bc
+	ld a, [wGBPrinter]
+	cp GBPRINTER_NORMAL
+	jr z, .Spanish
+	cp GBPRINTER_DARKER
+	jr z, .Spanish
+	cp GBPRINTER_DARKEST
+	jr z, .Japanese
+	jr .NotFound
+.Spanish:
+	ld c, 0
+	jr .Search
+.Japanese:
+	ld c, 3
+.Search:
+	ld hl, PokedexLanguagePointerTable
+.Loop:
+	ld a, [hli]
+	cp -1
+	jr z, .NotFound
+	cp b
+	jr z, .Found
+	ld de, 6
+	add hl, de
+	jr .Loop
+.Found:
+	ld e, c
+	ld d, 0
+	add hl, de
+	ld a, [hli]
+	ld e, [hl]
+	inc hl
+	ld d, [hl]
+	pop bc
+	ld b, a
+	scf
+	ret
+.NotFound:
+	pop bc
+	and a
 	ret
 
 INCLUDE "data/pokemon/dex_entry_pointers.asm"

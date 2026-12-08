@@ -1,10 +1,10 @@
-	db "HYPNOSIS@" ; species name
-	dw 503, 1670 ; height, weight
+	db "HIPNOSIS@" ; species name
+	dw 16, 756 ; height, weight
 
-	db   "When it is very"
-	next "hungry, it puts"
-	next "humans it meets to"
+	db   "Cuanto más haga"
+	next "oscilar el péndulo"
+	next "que sostiene, más"
 
-	page "sleep, then it"
-	next "feasts on their"
-	next "dreams.@"
+	page "duraderos serán"
+	next "los efectos de su"
+	next "HIPNOSIS.@"

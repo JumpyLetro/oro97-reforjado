@@ -37,9 +37,17 @@ AmamiTownLassScript:
 	waitbutton
 	closetext
 	end
-	
-.FirstTimeLass
+
+.FirstTimeLass:
+	checkflag ENGINE_PLAYER_IS_FEMALE
+	iftrue .Female
 	writetext AmamiTownLassText1
+	waitbutton
+	closetext
+	end
+
+.Female:
+	writetext AmamiTownLassText1F
 	waitbutton
 	closetext
 	end
@@ -48,55 +56,64 @@ AmamiTownGrampsScript:
 	jumptextfaceplayer AmamiTownGrampsText
 	
 AmamiTownGrampsText:
-	text "I've lived on this"
-	line "island my whole"
-	cont "life."
-	para "I wouldn't have"
-	line "had it any other"
-	cont "way."
+	text "He vivido toda mi"
+	line "vida en esta isla."
+	para "No lo hubiese"
+	line "querido de otra"
+	cont "manera."
 	done
 	
 AmamiTownLassText1:
-	text "This is your first"
-	line "visit to AMAMI"
-	cont "TOWN, right?"
-	para "Welcome!"
+	text "Es la primera vez"
+	line "que vienes a"
+	cont "PUEBLO AMAMI,"
+	cont "¿verdad?"
+	para "¡Bienvenido!"
 	done
-	
+
+AmamiTownLassText1F:
+	text "Es la primera vez"
+	line "que vienes a"
+	cont "PUEBLO AMAMI,"
+	cont "¿verdad?"
+	para "¡Bienvenida!"
+	done
+
 AmamiTownLassText2:
-	text "We get a lot of"
-	line "visitors here."
-	para "Tourism is a very"
-	line "important industry"
-	cont "in this area."
+	text "Viene mucha gente"
+	line "de visita."
+	para "El turismo es uno"
+	line "de nuestros"
+	cont "sectores más"
+	cont "importantes."
 	done
 
 AmamiTownBugCatcherText:
-	text "I've never been to"
-	line "the mainland."
-	para "One day, I want to"
-	line "ride on a FAST"
-	cont "SHIP!"
+	text "Nunca he ido al"
+	line "continente."
+	para "¡Un día, quiero"
+	line "subir a un FERRY!"
 	done
 
 AmamiTownSignText:
-	text "AMAMI TOWN"
-	para "A destination for"
-	line "adventurers!"
+	text "PUEBLO AMAMI"
+	para "¡Un destino para"
+	line "todo aventurero!"
 	done
 	
 AmamiPoolText:
-	text "AMAMI TOWN"
-	line "COMMUNITY POOL"
+	text "PISCINA"
+	line "COMUNITARIA DE"
+	cont "PUEBLO AMAMI"
 	done
 	
 AmamiBTSign:
 	jumptext AmamiBTSignText
 	
 AmamiBTSignText:
-	text "TATSUGO PATH &"
-	line "BATTLE TOWER"
-	cont "this way."
+	text "SENDA TATSUGO Y"
+	line "TORRE BATALLA"
+	cont "POR AQUÍ"
 	done
 	
 AmamiTown_MapEvents:

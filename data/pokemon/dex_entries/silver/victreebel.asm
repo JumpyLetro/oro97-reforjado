@@ -1,10 +1,10 @@
-	db "FLYCATCHER@" ; species name
-	dw 507, 340 ; height, weight
+	db "MATAMOSCAS@" ; species name
+	dw 17, 155 ; height, weight
 
-	db   "This horrifying"
-	next "plant #MON at-"
-	next "tracts prey with"
+	db   "Cuando este"
+	next "#MON ingiere"
+	next "algo, incluso el"
 
-	page "aromatic honey,"
-	next "then melts them in"
-	next "its mouth.@"
+	page "objeto más duro"
+	next "se disolverá al"
+	next "instante.@"

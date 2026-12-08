@@ -75,68 +75,62 @@ KikaiBrunoScript:
 	
 BrunoHooHahSmashText:
 	text "…"
-	
-	para "HOO HAH!"
+	para "¡UAARGH!"
 	done
 	
 BrunoPrebattleText:
-	text "I am BRUNO of the"
-	line "former ELITE FOUR."
-
-	para "I always train to"
-	line "the extreme be-"
-	cont "cause I believe in"
-	cont "our potential."
-
-	para "That is how we"
-	line "became strong."
-
-	para "Can you withstand"
-	line "our power?"
-
-	para "Hm? I see no fear"
-	line "in you. You look"
-
-	para "determined. Per-"
-	line "fect for battle!"
-
-	para "You will bow down"
-	line "to our overwhelm-"
-	cont "ing power!"
-
-	para "Hoo hah!"
+	text "Soy BRUNO, del"
+	line "antiguo ALTO"
+	cont "MANDO."
+	para "Me entreno siempre"
+	line "al máximo porque"
+	para "confío en nuestro"
+	line "potencial."
+	para "Por eso somos tan"
+	line "fuertes."
+	para "¿Resistirás"
+	line "nuestro poder?"
+	para "¿Mmm? No veo que"
+	line "tengas miedo."
+	para "Pareces audaz."
+	line "¡Perfecto!"
+	para "¡Te doblegarás"
+	line "ante nuestro"
+	cont "inmenso poder!"
+	para "¡Ja, ja!"
 	done
 
 BrunoWinText:
-	text "Why? How could we"
-	line "lose?"
+	text "¿Qué? ¿Cómo hemos"
+	line "podido perder?"
 	done
 	
 BrunoAfterBattletext:
-	text "Having lost, I"
-	line "have no right to"
-	cont "say anything…"
-
-	para "Go forth and face"
-	line "whatever challen-"
-	cont "ges you may find."
+	text "Como he perdido,"
+	line "no tengo derecho"
+	cont "a decir nada…"
+	para "Sigue adelante y"
+	line "afronta los"
+	cont "desafíos que te"
+	cont "encuentres."
 	done
 
 KikaiBlackBeltText:
-	text "This village is"
-	line "a popular place"
-	cont "for practicioners"
-	cont "of the martial"
-	cont "arts!"
+	text "¡Esta villa es un"
+	line "sitio popular"
+	para "entre los practi-"
+	line "cantes de las"
+	cont "artes marciales!"
 	done
 
 KikaiGrampsText:
-	text "The CALDERA is a"
-	line "training ground"
-	cont "for martial"
-	cont "artists, be ready"
-	cont "for a fight if"
-	cont "you enter!"
+	text "La CALDERA es un"
+	line "lugar de entrena-"
+	cont "miento para artis-"
+	cont "tas marciales."
+	para "Si entras,"
+	line "¡prepárate para"
+	cont "combatir!"
 	done
 
 KikaiSign:
@@ -146,14 +140,16 @@ CalderaSign:
 	jumptext CalderaSignText
 	
 KikaiSignText:
-	text "KIKAI VILLAGE"
-	line "The firey hot"
-	cont "fighters town!"
+	text "VILLA KIKAI"
+	para "¡Donde viven"
+	line "ardientes"
+	cont "luchadores!"
 	done
 
 CalderaSignText:
-	text "KIKAI CALDERA"
-	line "Be wary of lava."
+	text "CALDERA KIKAI"
+	para "Cuidado con la"
+	line "lava"
 	done
 
 KikaiVillage_MapEvents:

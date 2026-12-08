@@ -1,10 +1,10 @@
-	db "SPITFIRE@" ; species name
-	dw 403, 980 ; height, weight
+	db "ESCUPEFUE.@" ; species name
+	dw 13, 445 ; height, weight
 
-	db   "It dislikes cold"
-	next "places, so it"
-	next "blows scorching"
+	db   "Es más frecuente"
+	next "encontrarle en"
+	next "zonas cálidas. Se"
 
-	page "flames to make the"
-	next "environment suit-"
-	next "able for itself.@"
+	page "puede curar a sí"
+	next "mismo al sumer-"
+	next "girse en lava.@"

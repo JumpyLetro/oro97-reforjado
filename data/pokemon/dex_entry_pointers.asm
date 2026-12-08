@@ -253,3 +253,54 @@ PokedexDataPointerTable:
 	dw HoOhPokedexEntry
 	dw LeafeonPokedexEntry
 	dw AzumarillPokedexEntry
+
+PokedexLanguagePointerTable:
+	db BELLOSSOM
+	dba BellossomPokedexEntry_ESP
+	dba BellossomPokedexEntry_JPN
+	db BLISSEY
+	dba BlisseyPokedexEntry_ESP
+	dba BlisseyPokedexEntry_JPN
+	db DITTO
+	dba DittoPokedexEntry_ESP
+	dba DittoPokedexEntry_JPN
+	db DUGTRIO
+	dba DugtrioPokedexEntry_ESP
+	dba DugtrioPokedexEntry_JPN
+	db ELECTABUZZ
+	dba ElectabuzzPokedexEntry_ESP
+	dba ElectabuzzPokedexEntry_JPN
+	db EXEGGUTOR
+	dba ExeggutorPokedexEntry_ESP
+	dba ExeggutorPokedexEntry_JPN
+	db FLAMBEAR
+	dba FlambearPokedexEntry_ESP
+	dba FlambearPokedexEntry_JPN
+	db MACHOP
+	dba MachopPokedexEntry_ESP
+	dba MachopPokedexEntry_JPN
+	db MAGNETON
+	dba MagnetonPokedexEntry_ESP
+	dba MagnetonPokedexEntry_JPN
+	db MAROWAK
+	dba MarowakPokedexEntry_ESP
+	dba MarowakPokedexEntry_JPN
+	db MILTANK
+	dba MiltankPokedexEntry_ESP
+	dba MiltankPokedexEntry
+	db MURKROW
+	dba MurkrowPokedexEntry_ESP
+	dba MurkrowPokedexEntry_JPN
+	db PIDGEOT
+	dba PidgeotPokedexEntry_ESP
+	dba PidgeotPokedexEntry_JPN
+	db POLITOED
+	dba PolitoedPokedexEntry_ESP
+	dba PolitoedPokedexEntry_JPN
+	db SMEARGLE
+	dba SmearglePokedexEntry_ESP
+	dba SmearglePokedexEntry_JPN
+	db UNOWN
+	dba UnownPokedexEntry_ESP
+	dba UnownPokedexEntry
+	db -1

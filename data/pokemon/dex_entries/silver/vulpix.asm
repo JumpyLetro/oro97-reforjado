@@ -1,10 +1,10 @@
-	db "FOX@" ; species name
-	dw 200, 220 ; height, weight
+	db "ZORRO@" ; species name
+	dw 6, 99 ; height, weight
 
-	db   "If it is attacked"
-	next "by an enemy that"
-	next "is stronger than"
+	db   "A medida que crece"
+	next "se le embellecen"
+	next "las seis colas."
 
-	page "itself, it feigns"
-	next "injury to fool the"
-	next "enemy and escapes.@"
+	page "Además, adquiere"
+	next "un elegante"
+	next "pelaje.@"

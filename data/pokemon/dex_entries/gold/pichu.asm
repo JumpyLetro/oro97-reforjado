@@ -1,10 +1,10 @@
-	db "TINY MOUSE@" ; species name
-	dw 100, 40 ; height, weight
+	db "RATONCITO@" ; species name
+	dw 3, 20 ; height, weight
 
-	db   "It is not yet"
-	next "skilled at storing"
-	next "electricity."
+	db   "No se le da muy"
+	next "bien el almacena-"
+	next "miento de electri-"
 
-	page "It may send out a"
-	next "jolt if amused"
-	next "or startled.@"
+	page "cidad. A la mínima"
+	next "descargará energía"
+	next "sin darse cuenta.@"

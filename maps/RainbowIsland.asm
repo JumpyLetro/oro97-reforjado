@@ -148,59 +148,57 @@ BlueFirstScript:
 	end
 
 BluePt1Text:
-	text "Hey! <PLAY_G>!"
-	line "I'm surprised to"
-	cont "see you all the"
-	cont "way out here on"
-	cont "RAINBOW ISLAND!"
-	
-	para "I came out here"
-	line "to do #MON"
-	cont "research, but I"
-	cont "became intrigued"
-	cont "by something else…"
+	text "¡Ey, <PLAYER>!"
+	line "¡Menuda sorpresa"
+	cont "verte por aquí, en"
+	cont "la ISLA ARCOÍRIS!"
+
+	para "Vine para hacer"
+	line "investigación"
+	cont "#MON, pero"
+	cont "acabé intrigado"
+	cont "por otra cosa…"
 	done
 
 BluePt2Text:
-	text "Look at these"
-	line "palms and grass,"
-	cont "they're totally"
-	cont "brown!"
-	
-	para "Old stories and"
-	line "legends of this"
-	cont "island suggest"
-	cont "that it used to"
-	cont "be an amazingly"
-	cont "colorful place…"
-	
-	para "But now it looks"
-	line "like this? What"
-	cont "happened here?"
+	text "Fíjate en estas"
+	line "palmeras y en la"
+	cont "hierba. ¡Están"
+	cont "totalmente"
+	cont "marrones!"
+
+	para "Las viejas histo-"
+	line "rias y leyendas de"
+	cont "esta isla dicen"
+	cont "que antes era un"
+	cont "lugar lleno de"
+	cont "color…"
+
+	para "¿Y ahora está"
+	line "así? ¿Pero qué"
+	cont "ocurrió aquí?"
 	done
 
 BluePt3Text:
-	text "So I did some"
-	line "more research,"
-	cont "and I think I"
-	cont "might have a"
-	cont "theory!"
-	
-	para "Although…"
-	line "It's a long"
-	cont "shot to say the"
-	cont "least if I'm"
-	cont "correct."
-	
-	para "Meet me in the"
-	line "cave to the"
-	cont "northeast of the"
-	cont "island and I'll"
-	cont "explain more!"
-	
-	para "You'll need"
-	line "WATERFALL to get"
-	cont "there!"
+	text "Así que estuve"
+	line "investigando y"
+	cont "creo que tengo"
+	cont "una teoría."
+
+	para "Aunque…"
+
+	para "Todavía sé muy"
+	line "poco para poder"
+	cont "saber si estoy"
+	cont "en lo cierto."
+
+	para "Reúnete conmigo en"
+	line "la cueva al"
+	cont "noreste de la isla"
+	cont "y te lo explicaré."
+
+	para "¡Para llegar usa"
+	line "CASCADA!"
 	done
 
 BlueBattleScript:
@@ -280,121 +278,113 @@ BlueBattleScript:
 
 
 BlueCommendsText:
-	text "This is just"
-	line "incredible…"
-	
-	para "<PLAY_G>, you've"
-	line "really got a"
-	cont "talent for making"
-	cont "the impossible"
-	cont "happen!"
-	
-	para "You've grown so"
-	line "much as a trainer"
-	cont "since me and"
-	cont "gramps sent you"
-	cont "out from SILENT"
-	cont "TOWN…"
-	
-	para "But this HAS to"
-	line "take the cake for"
-	cont "the most amazing"
-	cont "thing I've ever"
-	cont "seen!"
-	
-	para "Truly it's been"
-	line "an honor helping"
-	cont "you get this far!"
+	text "Esto es"
+	line "increíble…"
+
+	para "<PLAYER>, tienes"
+	line "un verdadero don"
+	cont "para hacer posible"
+	cont "lo imposible."
+
+	para "Has crecido mucho"
+	line "como entrenador"
+	cont "desde que el"
+	cont "Abuelo y yo te"
+	cont "enviamos fuera de"
+	cont "PUEBLO SILENTE…"
+
+	para "¡Pero esto se"
+	line "lleva la palma!"
+	cont "Es lo más increí-"
+	cont "ble que he visto."
+
+	para "De verdad, ha sido"
+	line "un honor ayudarte"
+	cont "a volar tan lejos."
 	done
 
 BlueFirstChallengeText:
-	text "If I was to give"
-	line "you a reward for"
-	cont "an occasion like"
-	cont "this…"
+	text "Si tuviera que"
+	line "darte una"
+	cont "recompensa por"
+	cont "algo así…"
 
-	para "Well… There's"
-	line "only one thing"
-	cont "I could imagine"
-	cont "you'd want!"
-	
-	para "<PLAY_G>!"
-	
-	para "As the former"
-	line "CHAMPION of the"
-	cont "#MON LEAGUE,"
-	cont "I challenge you!"
+	para "Bueno… ¡Solo se"
+	line "me ocurre una"
+	cont "cosa que podrías"
+	cont "querer!"
+
+	para "¡<PLAYER>!"
+
+	para "¡Como antiguo"
+	line "CAMPEÓN de la"
+	cont "LIGA #MON,"
+	cont "te desafío!"
 	done
 	
 BlueFirstWinText:
-	text "It's all over!"
-	
-	para "That was a battle"
-	line "for the history"
-	cont "books, no doubt"
-	cont "about it!"
+	text "¡Se acabó!"
+	para "¡Ha sido un"
+	line "combate histórico,"
+	cont "sin duda!"
 	done
 
 BlueFirstAfterText:
-	text "Whew…"
+	text "Uf…"
+	para "¡Nadie me había"
+	line "puesto en tantos"
+	para "aprietos desde que"
+	line "combatí contra mi"
+	para "viejo amigo cuando"
+	line "era CAMPEÓN!"
+	para "Todavía parece"
+	line "que fue ayer…"
+	para "…"
+	para "¡Qué tiempos"
+	line "aquellos!"
+	para "En fin, <PLAYER>,"
+	line "supongo que ha"
+	para "llegado el momento"
+	line "de dar por"
+	para "concluida mi"
+	line "investigación."
 	
-	para "I haven't had"
-	line "someone give me a"
-	cont "run for my money"
-	cont "like that since"
-	cont "I fought my old"
-	cont "pal at INDIGO"
-	cont "PLATEAU!"
+	para "¡Qué divertido ha"
+	line "sido!"
 	
-	para "Man… That still"
-	line "feels like it was"
-	cont "just yesterday…"
-	
-	para "Welp! I guess its"
-	line "time for me to"
-	cont "wrap up my"
-	cont "research tour."
-	
-	para "What a time it's"
-	line "been!"
-	
-	para "<PLAY_G>! I guess"
-	line "I'll…"
-	
-	para "Smell ya later!"
+	para "¡Hasta luego!"
 	done
 
 
 BlueSecondChallengeText:
-	text "Hey <PLAY_G>!"
-	
-	para "Back for round"
-	line "two huh?"
-	
-	para "Well, don't think"
-	line "I'll go easy if"
-	cont "you've beat me"
-	cont "before!"
-	
-	para "Let's go!"
+	text "¡Ey, <PLAYER>!"
+
+	para "¿Vienes a por"
+	line "la revancha?"
+
+	para "¡Pues no creas que"
+	line "vaya a ponértelo"
+	cont "fácil porque ya me"
+	cont "hayas ganado!"
+
+	para "¡Vamos!"
 	done
 
 
 BlueSecondAfterText:
-	text "Whew! I'll be"
-	line "doing some more"
-	cont "training!"
-	
-	para "Until then, I'll"
-	line "see you around!"
+	text "¡Uf! Tendré que"
+	line "seguir entrenando."
+
+	para "¡Hasta la próxima!"
 	done
 
 
 BlueSecondWinText:
-	text "You're no joke!"
-	
-	para "Keep on getting"
-	line "stronger!"
+	text "¡No eres ninguna"
+	line "broma!"
+
+	para "¡Sigue haciéndote"
+	line "más fuerte!"
 	done
 
 

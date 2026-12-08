@@ -1,10 +1,10 @@
-	db "ROCK SNAKE@" ; species name
-	dw 2810, 4630 ; height, weight
+	db "SERP. ROCA@" ; species name
+	dw 88, 2100 ; height, weight
 
-	db   "It rapidly bores"
-	next "through the ground"
-	next "at 50 mph by"
+	db   "Al abrirse paso"
+	next "bajo tierra, va"
+	next "absorbiendo todo"
 
-	page "squirming and"
-	next "twisting its mas-"
-	next "sive, rugged body.@"
+	page "lo que encuentra."
+	next "Eso hace que su"
+	next "cuerpo sea sólido.@"

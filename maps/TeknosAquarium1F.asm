@@ -11,6 +11,10 @@
 	const AQUA1F_ROCKETF22 ;fighting whitney
 	const AQUA1F_ROCKET42 ;fighting whitney
 	const AQUA1F_TEST ;fighting whitney
+GetLanguage_TeknosAquarium1F:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 TeknosAquarium1F_MapScripts:
 	db 1 ; scene scripts
@@ -154,7 +158,24 @@ AquaYoungsterScript:
 	end
 
 .YoungsterNoRockets:
-	writetext AquaYoungsterNoRocketsText
+	callasm GetLanguage_TeknosAquarium1F
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext AquaYoungsterNoRocketsText_ENG
+	jump .Continued_71
+.Spanish:
+	writetext AquaYoungsterNoRocketsText_ESP
+	jump .Continued_71
+.Japanese:
+	writetext AquaYoungsterNoRocketsText_JPN
+.Continued_71:
+	waitbutton
+	writetext AquaYoungsterNoRocketsText_End
+	jump .Continue
+
+.Continue:
 	waitbutton
 	closetext
 	end
@@ -176,16 +197,73 @@ AquaLassScript:
 	end
 	
 Aqua1FExhibit1Script:
-	jumptext Aqua1FExhibit1Text
+	opentext
+	callasm GetLanguage_TeknosAquarium1F
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext Aqua1FExhibit1Text_ENG
+	jump .Continued_70
+.Spanish:
+	writetext Aqua1FExhibit1Text_ESP
+	jump .Continued_70
+.Japanese:
+	writetext Aqua1FExhibit1Text_JPN
+.Continued_70:
+	waitbutton
+	writetext Aqua1FExhibit1Text_End
+	jump .Continue
+
+.Continue:
+	waitbutton
+	closetext
+	end
 	
 Aqua1FExhibit2Script:
 	jumptext Aqua1FExhibit2Text
 	
 Aqua1FExhibit3Script:
-	jumptext Aqua1FExhibit3Text
+	opentext
+	callasm GetLanguage_TeknosAquarium1F
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext Aqua1FExhibit3Text_ENG
+	jump .Continued
+.Spanish:
+	writetext Aqua1FExhibit3Text_ESP
+	jump .Continued
+.Japanese:
+	writetext Aqua1FExhibit3Text_JPN
+.Continued:
+	waitbutton
+	writetext Aqua1FExhibit3Text_End
+	waitbutton
+	closetext
+	end
 	
 Aqua1FExhibit4Script:
-	jumptext Aqua1FExhibit4Text
+	opentext
+	callasm GetLanguage_TeknosAquarium1F
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext Aqua1FExhibit4Text_ENG
+	jump .Continued
+.Spanish:
+	writetext Aqua1FExhibit4Text_ESP
+	jump .Continued
+.Japanese:
+	writetext Aqua1FExhibit4Text_JPN
+.Continued:
+	waitbutton
+	writetext Aqua1FExhibit4Text_End
+	waitbutton
+	closetext
+	end
 	
 WhitneyAquariumScript:
 	jumptext WhitneyIwillHandlethisText
@@ -195,202 +273,288 @@ RocketGruntWhitney1Script:
 	
 RocketGruntWhitney2Script:
 	jumptext RocketGruntWhitney2Text
-	
 RocketGruntWhitney3Script:
-	jumptext RocketGruntWhitney3Text
-	
-Aqua1FExhibit1Text:
-	text "KRABBY like to"
-	line "hide under sand."
-	para "Look closely to"
-	line "find the burrowed"
-	cont "#MON."
-	done
-	
-Aqua1FExhibit2Text:
-	text "NEW EXHIBIT COMING"
-	line "SOON"
+	opentext
+	writetext RocketGruntWhitney3Text_Start
+	waitbutton
+	callasm GetLanguage_TeknosAquarium1F
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext RocketGruntWhitney3Text_ENG
+	jump .Continued
+.Spanish:
+	writetext RocketGruntWhitney3Text_ESP
+	jump .Continued
+.Japanese:
+	writetext RocketGruntWhitney3Text_ENG
+.Continued:
+	waitbutton
+	closetext
+	end
+
+Aqua1FExhibit1Text_ENG:
+	text "A los KRABBY les"
+	line "gusta esconderse"
+	cont "bajo la arena."
 	done
 
-Aqua1FExhibit3Text:
-	text "CORASUN and"
-	line "MAGIKARP can"
-	para "peacefully share"
-	line "the same living"
-	cont "space."
-	para "These #MON"
-	line "often inhabit"
-	cont "the same waters."
+Aqua1FExhibit1Text_ESP:
+	text "A los CANGRI les"
+	line "gusta esconderse"
+	cont "bajo la arena."
+	done
+
+Aqua1FExhibit1Text_JPN:
+	text "A los CRAB les"
+	line "gusta esconderse"
+	cont "bajo la arena."
+	done
+
+Aqua1FExhibit1Text_End:
+	text "Mira atentamente"
+	line "para descubrir a"
+	cont "los #MON"
+	cont "enterrados."
+	done
+
+Aqua1FExhibit2Text:
+	text "NUEVA EXHIBICIÓN"
+	line "PRÓXIMAMENTE"
+	done
+
+Aqua1FExhibit3Text_ENG:
+	text "Los CORASUN y"
+	line "los MAGIKARP"
+	done
+
+Aqua1FExhibit3Text_ESP:
+	text "Los CRIALUNA y"
+	line "los MAGICARPA"
+	done
+
+Aqua1FExhibit3Text_JPN:
+	text "Los MANBOU y"
+	line "los KOIKING"
+	done
+
+Aqua1FExhibit3Text_End:
+	text "pueden compartir"
+	line "sin problemas el"
+	cont "mismo espacio."
+	para "Estos #MON"
+	line "suelen vivir en"
+	cont "las mismas aguas."
 	done
 	
 GruntM2SeenText:
-	text "We're gonna come"
-	line "in here, take what"
-	para "we want, and sell"
-	line "it off!"
-	para "We need the money,"
-	line "cause we've got"
-	cont "big plans, kid!"
+	text "¡Vamos a entrar,"
+	line "robar lo que que-"
+	cont "ramos y venderlo!"
+	para "¡Necesitamos"
+	line "dinero porque"
+	para "tenemos grandes"
+	line "planes!"
 	done
 	
-Aqua1FExhibit4Text:
-	text "LAPRAS STATUE"
-	para "Occasional reports"
-	line "have claimed that"
-	para "LAPRAS can be"
-	line "found living deep"
-	para "in the MINE west"
-	line "of town."
+Aqua1FExhibit4Text_ENG:
+	text "ESTATUA DE LAPRAS"
+	para "Se ha informado en"
+	line "varias ocasiones"
+	para "de que se pueden"
+	line "encontrar LAPRAS"
+	done
+
+Aqua1FExhibit4Text_ESP:
+	text "ESTATUA DE LAPLAS"
+	para "Se ha informado en"
+	line "varias ocasiones"
+	para "de que se pueden"
+	line "encontrar LAPLAS"
+	done
+
+Aqua1FExhibit4Text_JPN:
+	text "ESTATUA DE LAPLACE"
+	para "Se ha informado en"
+	line "varias ocasiones"
+	para "de que se pueden"
+	line "encontrar LAPLACE"
+	done
+
+Aqua1FExhibit4Text_End:
+	text "en las profundida-"
+	line "des de la MINA"
+	cont "al oeste de la"
+	cont "ciudad."
 	done
 
 GruntM2BeatenText:
-	text "Just…"
-	line "Too strong…"
+	text "Solo diré…"
+	line "Eres muy fuerte…"
 	done
 
 GruntM2AfterBattleText:
-	text "You'll be seeing"
-	line "more of us!"
+	text "¡Pronto sabrás más"
+	line "de nosotros!"
 	done
 	
 
 AquaReceptionistRocketsText:
-	text "Be careful! Kids"
-	line "shouldn't be here"
-	cont "right now."
-	para "We're having an"
-	line "issue with"
-	para "dangerous criminal"
-	line "activity here."
+	text "¡Cuidado! No"
+	line "debería haber"
+	cont "niños aquí ahora."
+	para "Estamos teniendo"
+	line "problemas con una"
+	para "peligrosa activi-"
+	line "dad criminal."
 	done
 
 AquaReceptionistNoRocketsText:
-	text "Welcome to the"
-	line "TEKNOS CITY"
-	cont "AQUARIUM!"
-	para "Please feel free"
-	line "to look around."
+	text "¡Bienvenidos al"
+	line "ACUARIO DE CIUDAD"
+	cont "TEKNOS!"
+	para "No dudéis en echar"
+	line "un vistazo."
 	done
 
 GruntF1SeenText:
-	text "This place has"
-	line "rare #MON that"
-	para "we can steal and"
-	line "sell off!"
-	para "Don't get in our"
-	line "way, kid!"
+	text "¡Este sitio tiene"
+	line "#MON raros que"
+	para "podemos robar para"
+	line "venderlos!"
+	para "¡Aparta de nuestro"
+	line "camino, insolente!"
 	done
-	
+
 WhitneyThisisTerribleText:
-	text "Oh no!"
-	line "This is terrible!"
+	text "¡Oh, no!"
+	line "¡Esto es terrible!"
 	done
-	
+
 WhitneyIRememberYouText:
-	text "Hey! I remember"
-	line "you from the MINE!"
+	text "¡Eh! ¡Yo a ti"
+	line "te he visto en"
+	cont "la MINA!"
 	
-	para "Listen…"
+	para "¡El TEAM ROCKET"
+	line "intenta tomar el"
+	cont "ACUARIO!"
 	
-	para "TEAM ROCKET are"
-	line "trying to take"
-	cont "the AQUARIUM!"
+	para "¡Malnacidos!"
 	
-	para "Those meanies!"
+	para "Como LÍDER de"
+	line "GIMNASIO, no"
+	cont "pienso permitirlo."
 	
-	para "As GYM LEADER,"
-	line "I cannot allow it."
+	para "¿Me ayudas"
+	line "a detenerlos?"
 	
-	para "Can you help me"
-	line "fight them off?"
+	para "Su comandante debe"
+	line "de estar en la"
+	cont "planta de arriba…"
 	
-	para "Their commander"
-	line "must be on the"
-	cont "2nd Floor…"
-	
-	para "Let's get 'em!"
+	para "¡Vamos a por"
+	line "ellos!"
 	done
 	
 WhitneyWontGoEasyOnYouText:
-	text "…giggle…"
+	text "Je, je…"
 	
-	para "Don't expect me to"
-	line "go easy on you"
-	cont "just because I'm"
-	cont "a cutie!"
+	para "¡No esperéis que"
+	line "os lo ponga fácil"
+	cont "solo porque soy"
+	cont "una monada!"
 	done
 	
 WhitneyIwillHandlethisText:
-	text "I'll handle these"
-	line "jerks…"
-	
-	para "You go after the"
-	line "commander!"
+	text "¡Yo me encargo de"
+	line "estos idiotas…!"
+
+	para "¡Ve a por su"
+	line "comandante!"
 	done
 
 GruntF1BeatenText:
-	text "You rotten brat!"
+	text "¡Maldición!"
 	done
 
 GruntF1AfterBattleText:
-	text "TEAM ROCKET won't"
-	line "forget this!"
+	text "¡El TEAM ROCKET"
+	line "recordará esto!"
 	done
 	
 AquaYoungsterRocketsText:
-	text "Hmm… I don't"
-	line "think these guys"
-	para "in black are"
-	line "supposed to be"
-	cont "here…"
+	text "Mmm… Creo que esos"
+	line "tipos de negro no"
+	cont "deberían estar"
+	cont "aquí…"
 	done
 
-AquaYoungsterNoRocketsText:
-	text "I was hoping I'd"
-	line "see an ANCHORAGE"
-	para "in person, but"
-	line "there isn't one"
-	cont "here."
+AquaYoungsterNoRocketsText_ENG:
+	text "Esperaba ver un"
+	line "ANCHORAGE en vivo,"
 	done
-	
+
+AquaYoungsterNoRocketsText_ESP:
+	text "Esperaba ver un"
+	line "ANCÓLERA en vivo,"
+	done
+
+AquaYoungsterNoRocketsText_JPN:
+	text "Esperaba ver un"
+	line "IKARI en vivo,"
+	done
+
+AquaYoungsterNoRocketsText_End:
+	text "pero aquí no hay"
+	line "ninguno."
+	done
+
 AquaLassRocketsText:
-	text "Eeek!"
-	para "Oh, you're not"
-	line "with them."
-	para "These people here"
-	line "are scaring me."
-	para "I should probably"
-	line "leave."
+	text "¡Auxilio!"
+	para "Ah, no vas con"
+	line "ellos."
+	para "Esa gente me"
+	line "asusta."
+	para "Creo que debería"
+	line "irme."
 	done
 
 AquaLassNoRocketsText:
-	text "This AQUARIUM is"
-	line "pretty new."
-	para "They don't have"
-	line "too many exhibits"
-	cont "yet."
+	text "Este ACUARIO es"
+	line "nuevo."
+	para "Todavía no tienen"
+	line "mucho que mostrar."
 	done
 	
 RocketGruntWhitney1Text:
-	text "Get lost, brat!"
+	text "¡Lárgate, niñata!"
 	done
 	
 RocketGruntWhitney2Text:
-	text "Who do you think"
-	line "you are?"
+	text "¿Quién te crees"
+	line "que eres?"
 	
-	para "Find your own"
-	line "place to rob!"
+	para "¡Busca otro sitio"
+	line "que saquear!"
 	done
 	
-RocketGruntWhitney3Text:
-	text "Gah!"
+RocketGruntWhitney3Text_Start:
+	text "¡Argh!"
 	
-	para "She's cute but she"
-	line "is tough!"
-	
-	para "Especially that"
-	line "MILTANK."
+	para "¡Es mona, pero"
+	line "pelea muy bien!"
+	done
+
+RocketGruntWhitney3Text_ENG:
+	text "Sobre todo"
+	line "ese MILTANK."
+	done
+
+RocketGruntWhitney3Text_ESP:
+	text "Sobre todo"
+	line "ese LACTANQUE."
 	done
 
 TeknosAquarium1F_MapEvents:

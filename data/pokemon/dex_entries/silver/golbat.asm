@@ -1,10 +1,10 @@
-	db "BAT@" ; species name
-	dw 503, 1210 ; height, weight
+	db "MURCIÉLAGO@" ; species name
+	dw 16, 550 ; height, weight
 
-	db   "It can drink more"
-	next "than 10 ounces of"
-	next "blood at once. If"
+	db   "Al precipitarse"
+	next "sobre su víctima,"
+	next "le clava los col-"
 
-	page "it has too much,"
-	next "it gets heavy and"
-	next "flies clumsily.@"
+	page "millos al instante"
+	next "y le chupa más de"
+	next "300 ml de sangre.@"

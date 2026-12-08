@@ -1,10 +1,10 @@
-	db "COCONUT@" ; species name
-	dw 607, 2650 ; height, weight
+	db "COCO@" ; species name
+	dw 20, 1200 ; height, weight
 
-	db   "Its three heads"
-	next "think independent-"
-	next "ly. However, they"
+	db   "Deben estar en un"
+	next "buen entorno para"
+	next "que le crezcan"
 
-	page "are friendly and"
-	next "never appear to"
-	next "squabble.@"
+	page "cabezas. Si una se"
+	next "desprende, vivirá"
+	next "como EXEGGCUTE.@"

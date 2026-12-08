@@ -47,44 +47,44 @@ KumeCityRockerScript:
 	jumptextfaceplayer KumeCityRockerText
 	
 KumeCityFisherText:
-	text "It's cold over in"
-	line "ICED CAVERN."
-	para "Be prepared for"
-	line "that if you go"
-	cont "exploring."
+	text "Hace mucho frío en"
+	line "la GRUTA HELADA."
+	para "Prepárate si"
+	line "vas a explorarla."
 	done
 	
 KumeCityLassText:
-	text "You've been to"
-	line "FROSTPOINT TOWN?"
-	para "Wow, that's so far"
-	line "from here."
+	text "¿Has estado en"
+	line "PUEBLO ESCARCHA?"
+	para "Guau, eso está muy"
+	line "lejos de aquí."
 	done
 	
 KumeCityTeacherText:
-	text "You look like"
-	line "you're ready to go"
-	para "anywhere with"
-	line "#MON."
+	text "Parece que tienes"
+	line "todo para poder ir"
+	para "a cualquier lugar"
+	line "con tus #MON."
 	done
 	
 KumeCityRockerText:
-	text "The climate isn't"
-	line "as tropical here"
-	cont "as RYUKYU CITY,"
-	para "so we don't get as"
-	line "many tourists."
+	text "Aquí el clima no"
+	line "es tan tropical"
+	para "como en CIUDAD"
+	line "RYUKYU, por lo que"
+	para "no recibimos"
+	line "tantos turistas."
 	done
 	
 KumeCitySignText:
-	text "KUME CITY"
-	para "The rocky mountain"
-	line "town."
+	text "CIUDAD KUME"
+	para "La ciudad de"
+	line "montañas rocosas"
 	done
 	
 IcedCavernSignText:
-	text "ICED CAVERN"
-	line "ENTRANCE"
+	text "ENTRADA A LA"
+	line "GRUTA HELADA"
 	done
 
 KumeCity_MapEvents:

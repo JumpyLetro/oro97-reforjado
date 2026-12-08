@@ -1,10 +1,10 @@
-	db "LEAF@" ; species name
-	dw 211, 140 ; height, weight
+	db "HOJA@" ; species name
+	dw 9, 64 ; height, weight
 
-	db   "A sweet aroma"
-	next "gently wafts from"
-	next "the leaf on its"
+	db   "Le encanta"
+	next "disfrutar del sol."
+	next "Usa la hoja que"
 
-	page "head. It is docile"
-	next "and loves to soak"
-	next "up the sun's rays.@"
+	page "tiene en la cabeza"
+	next "para localizar"
+	next "sitios cálidos.@"

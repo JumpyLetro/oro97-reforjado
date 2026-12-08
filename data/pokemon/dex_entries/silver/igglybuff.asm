@@ -1,10 +1,10 @@
-	db "BALLOON@" ; species name
-	dw 100, 20 ; height, weight
+	db "GLOBO@" ; species name
+	dw 3, 10 ; height, weight
 
-	db   "Its extremely"
-	next "flexible and elas-"
-	next "tic body makes it"
+	db   "Para caminar, en"
+	next "lugar de usar los"
+	next "pies que tiene,"
 
-	page "bounce continuous-"
-	next "ly--anytime, any-"
-	next "where.@"
+	page "opta por dar botes"
+	next "con su cuerpo re-"
+	next "dondo y blandito.@"

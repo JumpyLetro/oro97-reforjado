@@ -1,10 +1,10 @@
-	db "DRAGON@" ; species name
-	dw 511, 3350 ; height, weight
+	db "DRAGÓN@" ; species name
+	dw 18, 1520 ; height, weight
 
-	db   "It is said that it"
-	next "usually hides in"
-	next "underwater caves."
+	db   "Almacena energía"
+	next "durmiendo en las"
+	next "profundidades"
 
-	page "It can create"
-	next "whirlpools by"
-	next "yawning.@"
+	page "submarinas, allá"
+	next "donde no llegan"
+	next "otros seres.@"

@@ -48,12 +48,13 @@ DayCareBookshelf:
 	jumpstd difficultbookshelf
 
 Text_GrampsLookingForYou:
-	text "Gramps was looking"
-	line "for you."
+	text "El abuelo te"
+	line "estaba buscando."
 	done
 
 DayCareText_ComeAgain:
-	text "Come again."
+	text "Vuelve cuando"
+	line "quieras."
 	done
 
 DayCare_MapEvents:

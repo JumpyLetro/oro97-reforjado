@@ -1,10 +1,10 @@
-	db "MOONLIGHT@" ; species name
-	dw 303, 600 ; height, weight
+	db "LUZ LUNAR@" ; species name
+	dw 10, 270 ; height, weight
 
-	db   "When agitated,"
-	next "this #MON pro-"
-	next "tects itself by"
+	db   "Cuando hay luna"
+	next "llena, o cuando"
+	next "se pone nervioso,"
 
-	page "spraying poisonous"
-	next "sweat from its"
-	next "pores.@"
+	page "le empiezan a bri-"
+	next "llar los anillos"
+	next "de color dorado.@"

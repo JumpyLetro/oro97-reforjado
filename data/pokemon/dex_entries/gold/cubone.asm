@@ -1,10 +1,10 @@
-	db "LONELY@" ; species name
-	dw 104, 140 ; height, weight
+	db "SOLITARIO@" ; species name
+	dw 4, 65 ; height, weight
 
-	db   "If it is sad or"
-	next "lonely, the skull"
-	next "it wears shakes,"
+	db   "Nada más nacer"
+	next "perdió a su madre."
+	next "Lleva puesto su"
 
-	page "and emits a plain-"
-	next "tive and mournful"
-	next "sound.@"
+	page "cráneo para no"
+	next "desvelar a nadie"
+	next "su identidad.@"

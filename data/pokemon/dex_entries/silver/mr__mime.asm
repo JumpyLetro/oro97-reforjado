@@ -1,10 +1,10 @@
-	db "BARRIER@" ; species name
-	dw 403, 1200 ; height, weight
+	db "BARRERA@" ; species name
+	dw 13, 545 ; height, weight
 
-	db   "Its fingertips"
-	next "emit a peculiar"
-	next "force field that"
+	db   "Tiene una rara"
+	next "habilidad: puede"
+	next "solidificar el"
 
-	page "hardens air to"
-	next "create an actual"
-	next "wall.@"
+	page "aire con los dedos"
+	next "y crear un muro"
+	next "invisible.@"

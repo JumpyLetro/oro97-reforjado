@@ -1,10 +1,10 @@
-	db "HUNTER@" ; species name
-	dw 203, 750 ; height, weight
-
-	db   "The fur that"
-	next "surrounds its body"
-	next "is an outer cover"
-
-	page "that conceals its"
-	next "true form, which"
-	next "is never seen.@"
+	db "MON. HIELO@" ; species name
+	dw 7, 340 ; height, weight
+	
+	db   "El pelaje que"
+	next "cubre su cuerpo"
+	next "es una capa"
+	
+	page "exterior que no"
+	next "deja ver su"
+	next "verdadera forma.@"

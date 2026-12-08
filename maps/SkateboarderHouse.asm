@@ -38,35 +38,34 @@ SkateboarderHouseBookshelf:
 	jumpstd magazinebookshelf
 
 SkateboarderHouseSkateboarderDudeText:
-	text "Woah dude!"
-	para "You still riding"
-	line "around on a bike?"
-	para "Get with the"
-	line "times!"
-	para "And it's time for"
-	line "you to shred!"
-	para "Here, take this!"
+	text "¡Pero bueno,"
+	line "colega!"
+	para "¿Sigues yendo por"
+	line "ahí en bici?"
+	para "¡Ponte a la moda!"
+	para "¡Va siendo hora de"
+	line "que patines!"
+	para "¡Anda, toma esto!"
 	done
 	
 SkateboarderHouseSkateboarderDudeText2:
-	text "Woah dude!"
-	para "With that board,"
-	line "you can get around"
-	para "quickly in even"
-	line "more places than"
-	cont "on a bike!"
+	text "¡Así sí, colega!"
+	para "¡Con este"
+	line "monopatín, puedes"
+	para "ir rápidamente por"
+	line "hasta más sitios"
+	cont "que con una bici!"
 	done
 	
 SkateboarderHouseSkateboarderDudeTextNoBike:
-	text "Woah dude!"
-	para "What are you doing"
-	line "walking around"
-	cont "on your feet?"
-	para "If you're not used"
-	line "to riding a bike,"
-	para "there's no way"
-	line "you're ready to"
-	cont "shred!"
+	text "¡Pero bueno,"
+	line "colega!"
+	para "¿Qué haces yendo"
+	line "a pata?"
+	para "¡Si no sueles ir"
+	line "en bici, menos"
+	cont "podrás ir en"
+	cont "monopatín!"
 	done
 	
 

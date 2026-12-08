@@ -1,10 +1,10 @@
-	db "SUN@" ; species name
-	dw 211, 580 ; height, weight
+	db "SOL@" ; species name
+	dw 9, 265 ; height, weight
 
-	db   "It uses the fine"
-	next "hair that covers"
-	next "its body to sense"
+	db   "Al predecir el si-"
+	next "guiente movimiento"
+	next "de su rival,"
 
-	page "air currents and"
-	next "predict its ene-"
-	next "my's actions.@"
+	page "chasquea el"
+	next "extremo de la cola"
+	next "bífida que tiene.@"

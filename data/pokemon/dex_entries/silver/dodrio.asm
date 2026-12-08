@@ -1,10 +1,10 @@
-	db "TRIPLEBIRD@" ; species name
-	dw 511, 1880 ; height, weight
+	db "AVE TRIPLE@" ; species name
+	dw 18, 852 ; height, weight
 
-	db   "If one of the"
-	next "heads gets to eat,"
-	next "the others will be"
+	db   "Más vale no perder"
+	next "de vista ninguna"
+	next "de las 3 cabezas."
 
-	page "satisfied, too,"
-	next "and they will stop"
-	next "squabbling.@"
+	page "De lo contrario,"
+	next "el número de pico-"
+	next "tazos será enorme.@"

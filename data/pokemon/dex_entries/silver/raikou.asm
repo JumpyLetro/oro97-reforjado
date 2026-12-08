@@ -1,10 +1,10 @@
-	db "THUNDER@" ; species name
-	dw 603, 3920 ; height, weight
+	db "TRUENO@" ; species name
+	dw 19, 1780 ; height, weight
 
-	db   "A #MON that"
-	next "races across the"
-	next "land while barking"
+	db   "Este duro #MON"
+	next "almacena energía"
+	next "en su cuerpo."
 
-	page "a cry that sounds"
-	next "like crashing"
-	next "thunder.@"
+	page "Después, cuando"
+	next "se desplaza por"
+	next "tierra, la suelta.@"

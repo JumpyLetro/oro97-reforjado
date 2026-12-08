@@ -1,10 +1,10 @@
-	db "FAIRY@" ; species name
-	dw 200, 170 ; height, weight
+	db "HADA@" ; species name
+	dw 6, 75 ; height, weight
 
-	db   "The moonlight that"
-	next "it stores in the"
-	next "wings on its back"
+	db   "Aunque no es muy"
+	next "común, se le puede"
+	next "ver por la noche."
 
-	page "apparently gives"
-	next "it the ability to"
-	next "float in midair.@"
+	page "Curiosamente,"
+	next "ocurre en noches"
+	next "de luna llena.@"

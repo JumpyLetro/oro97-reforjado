@@ -1,10 +1,10 @@
-	db "COTTONWEED@" ; species name
-	dw 200, 20 ; height, weight
+	db "ALGADÓN@" ; species name
+	dw 6, 10 ; height, weight
 
-	db   "It spreads its"
-	next "petals to absorb"
-	next "sunlight. It also"
+	db   "En cuanto caen las"
+	next "primeras gotas,"
+	next "cierra la flor y"
 
-	page "floats in the air"
-	next "to get closer to"
-	next "the sun.@"
+	page "se pone a cubierto"
+	next "bajo un árbol para"
+	next "no mojarse.@"

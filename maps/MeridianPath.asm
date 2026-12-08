@@ -9,6 +9,11 @@
 	const MERIDIAN_PATH_COOLTRAINER_M2
 	const MERIDIAN_PATH_POKE_BALL
 
+GetLanguage_MeridianPath:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 MeridianPath_MapScripts:
 	db 0 ; scene scripts
 
@@ -76,7 +81,22 @@ TrainerSupernerdPat:
 .Script:
 	endifjustbattled
 	opentext
-	writetext SupernerdPatAfterBattleText
+	callasm GetLanguage_MeridianPath
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext SupernerdPatAfterBattleText_ENG
+	jump .Continue
+.Spanish:
+	writetext SupernerdPatAfterBattleText_ESP
+	jump .Continue
+.Japanese:
+	writetext SupernerdPatAfterBattleText_JPN
+	jump .Continue
+.Continue:
 	waitbutton
 	closetext
 	end
@@ -103,140 +123,155 @@ MeridianPathSign:
 	jumptext MeridianPathSignText
 	
 MeridianPathSignText:
-	text "MERIDIAN PATH"
-	para "NAGO VILLAGE -"
-	line "RYUKYU CITY"
+	text "SENDA MERIDIONAL"
+	para "VILLA NAGO -"
+	line "CIUDAD RYUKYU"
 	done
 
 
 LassEllenSeenText:
-	text "You ever climbed"
-	line "the CHARRED"
-	cont "SUMMIT?"
+	text "¿Alguna vez has"
+	line "subido a la CUMBRE"
+	cont "CALCINADA?"
 	done
 
 LassEllenBeatenText:
-	text "How could I lose?"
+	text "¿Cómo pude perder?"
 	done
 
 LassEllenAfterBattleText:
-	text "The view is very"
-	line "pretty up there."
+	text "Las vistas son"
+	line "preciosas arriba."
 	done
 
 SchoolboyJoeSeenText:
-	text "You've traveled"
-	line "all of NIHON?"
-	para "That's cool."
-	para "But do you stand"
-	line "a chance against"
-	cont "a trainer like me?"
+	text "¿Has viajado por"
+	line "todo NIHON?"
+	para "Fascinante."
+	para "¿Pero tendrás"
+	line "alguna posibilidad"
+	para "contra un entrena-"
+	line "dor como yo?"
 	done
 
 SchoolboyJoeBeatenText:
-	text "Ow! Stomped flat!"
+	text "¡Au! ¡Se acabó!"
 	done
 
 SchoolboyJoeAfterBattleText:
-	text "Looks like you had"
-	line "plenty of time to"
-	para "raise your #MON"
-	line "while traveling."
+	text "Parece que tuviste"
+	line "tiempo de sobra"
+	para "para entrenar a"
+	line "tus #MON"
+	cont "mientras viajabas."
 	done
 
 LassLauraSeenText:
-	text "You look like"
-	line "you're far from"
-	cont "home."
+	text "Parece que vienes"
+	line "de muy lejos."
 	done
 
 LassLauraBeatenText:
-	text "I'm out!"
+	text "¡Estoy acabada!"
 	done
 
 LassLauraAfterBattleText:
-	text "Where are you"
-	line "from?"
-	para "SILENT TOWN?"
-	para "I've never been"
-	line "there."
+	text "¿De dónde eres?"
+	para "¿PUEBLO SILENTE?"
+	para "Nunca he estado"
+	line "allí."
 	done
 
 CamperLloydSeenText:
-	text "Going to CHARRED"
-	line "SUMMIT?"
+	text "¿Vas a la CUMBRE"
+	line "CALCINADA?"
 	done
 
 CamperLloydBeatenText:
-	text "Whoa! Too much."
+	text "¡Uau! Demasiado."
 	done
 
 CamperLloydAfterBattleText:
-	text "Legend says that a"
-	line "rare #MON"
-	cont "roosts here."
-	para "But I've climbed"
-	line "to the top and"
-	para "never seen any-"
-	line "thing."
+	text "Cuenta la leyenda"
+	line "que aquí vive un"
+	cont "#MON raro."
+	para "Pero subiendo a la"
+	line "cima nunca vi"
+	cont "nada."
 	done
 
 LassShannonSeenText:
-	text "Let me tell you,"
-	line "I'm a tough"
-	cont "trainer!"
+	text "¡Que sepas que soy"
+	line "una entrenadora"
+	cont "muy fuerte!"
 	done
 
 LassShannonBeatenText:
-	text "You're kidding."
+	text "¿Estás bromeando?"
 	done
 
 LassShannonAfterBattleText:
-	text "I did my best."
-	line "But you did"
-	cont "better, I guess."
+	text "Hice lo que pude."
+	line "Pero supongo que"
+	cont "tú eres mejor."
 	done
 
 SupernerdPatSeenText:
-	text "Mufufufu…"
-
-	para "Battle me."
+	text "¡Jujujuju…!"
+	para "Combate contra mí."
 	done
 
 SupernerdPatBeatenText:
-	text "You weren't"
-	line "supposed to win."
+	text "No deberías haber"
+	line "ganado."
 	done
 
-SupernerdPatAfterBattleText:
-	text "There's a lady"
-	line "in NAGO VILLAGE"
-	para "who has like a"
-	line "million CHARMANDER"
-	cont "in her house."
-	para "I worry that it'll"
-	line "catch fire."
+SupernerdPatAfterBattleText_ENG:
+	text "Hay una mujer en"
+	line "VILLA NAGO que"
+	para "tiene un montón de"
+	line "CHARMANDER en su"
+	cont "casa."
+	para "A este paso se va"
+	line "a incendiar."
+	done
+SupernerdPatAfterBattleText_ESP:
+	text "Hay una mujer en"
+	line "VILLA NAGO que"
+	para "tiene un montón de"
+	line "SALAMECHAS en su"
+	cont "casa."
+	para "A este paso se va"
+	line "a incendiar."
+	done
+SupernerdPatAfterBattleText_JPN:
+	text "Hay una mujer en"
+	line "VILLA NAGO que"
+	para "tiene un montón de"
+	line "HITOKAGE en su"
+	cont "casa."
+	para "A este paso se va"
+	line "a incendiar."
 	done
 
 
 CooltrainermKevinSeenText:
-	text "You want to"
-	line "battle, right?"
-	para "Right."
+	text "Quieres combatir,"
+	line "¿no?"
+	para "Pues vale."
 	done
 
 CooltrainermKevinBeatenText:
-	text "I've never had a"
-	line "battle this good!"
+	text "¡Nunca había"
+	line "visto nada igual!"
 	done
 
 CooltrainermKevinAfterBattleText:
-	text "That was a great"
-	line "battle!"
-
-	para "You and your #-"
-	line "MON are truly out-"
-	cont "standing!"
+	text "¡Ha sido"
+	line "fantástico!"
+	para "Tus #MON y tú"
+	line "sois realmente"
+	cont "buenos."
 	done
 
 

@@ -1,10 +1,10 @@
-	db "OWL@" ; species name
-	dw 503, 900 ; height, weight
+	db "BÚHO@" ; species name
+	dw 16, 408 ; height, weight
 
-	db   "When it needs to"
-	next "think, it rotates"
-	next "its head 180 de-"
+	db   "Tiene un plumaje"
+	next "tan suave que,"
+	next "cuando vuela, no"
 
-	page "grees to sharpen"
-	next "its intellectual"
-	next "power.@"
+	page "se le oye. Siempre"
+	next "coge a su víctima"
+	next "por sorpresa.@"

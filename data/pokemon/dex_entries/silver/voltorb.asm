@@ -1,10 +1,10 @@
-	db "BALL@" ; species name
-	dw 108, 230 ; height, weight
+	db "BOLA@" ; species name
+	dw 5, 104 ; height, weight
 
-	db   "It was discovered"
-	next "when # BALLS"
-	next "were introduced."
+	db   "Tras muchas inves-"
+	next "tigaciones, se vio"
+	next "que los elementos"
 
-	page "It is said that"
-	next "there is some"
-	next "connection.@"
+	page "que componen este"
+	next "#MON no están"
+	next "en la naturaleza.@"

@@ -32,31 +32,22 @@ AmpareCavern1FTMMegaphone:
 	itemball TM_MEGAPHONE
 
 AmpareCavern1FBlackGlassesGuyText1:
-	text "Whoa! You startled"
-	line "me there!"
-
-	para "I had my BLACK-"
-	line "GLASSES on, so I"
-
-	para "didn't notice you"
-	line "at all."
-
-	para "What am I doing"
-	line "here?"
-
-	para "Hey, don't you"
-	line "worry about it."
-
-	para "I'll give you a"
-	line "pair of BLACK-"
-	cont "GLASSES, so forget"
-	cont "you saw me, OK?"
+	text "¡Uau! ¡Vaya susto"
+	line "me has dado!"
+	para "Supongo que me"
+	line "tiene confuso"
+	cont "dónde estoy."
+	para "Si no quieres que"
+	line "tus #MON se"
+	para "confundan, dales"
+	line "una de estas."
 	done
 
 AmpareCavern1FBlackGlassesGuyText2:
-	text "BLACKGLASSES ups"
-	line "the power of dark-"
-	cont "type moves."
+	text "Las GAFAS DE SOL"
+	line "aumentan el poder"
+	cont "de los #MON de"
+	cont "tipo siniestro."
 	done
 
 AmpareCavern1F_MapEvents:

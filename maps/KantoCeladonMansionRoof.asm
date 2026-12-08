@@ -13,22 +13,20 @@ KantoCeladonMansionRoofGraffiti:
 	jumptext KantoCeladonMansionRoofGraffitiText
 
 KantoCeladonMansionRoofFisherText:
-	text "High places--I do"
-	line "love them so!"
-
-	para "I'd say the only"
-	line "thing that loves"
-
-	para "heights as much as"
-	line "me is smoke!"
+	text "Las alturas…"
+	line "¡me encantan!"
+	para "¡Me atrevería a"
+	line "decir que lo único"
+	para "que ama las"
+	line "alturas tanto como"
+	cont "yo es el humo!"
 	done
 
 KantoCeladonMansionRoofGraffitiText:
-	text "There's graffiti"
-	line "on the wall…"
-
-	para "<PLAYER> added a"
-	line "moustache!"
+	text "Hay un grafiti"
+	line "en la pared…"
+	para "¡<PLAYER> añadió"
+	line "un bigote!"
 	done
 
 KantoCeladonMansionRoof_MapEvents:

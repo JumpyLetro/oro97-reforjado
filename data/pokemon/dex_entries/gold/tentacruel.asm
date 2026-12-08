@@ -1,10 +1,10 @@
-	db "JELLYFISH@" ; species name
-	dw 503, 1210 ; height, weight
+	db "MEDUSA@" ; species name
+	dw 16, 550 ; height, weight
 
-	db   "Its 80 tentacles"
-	next "absorb water and"
-	next "stretch almost"
+	db   "Al chupar agua con"
+	next "sus 80 tentáculos,"
+	next "se estira formando"
 
-	page "endlessly to CON-"
-	next "STRICT its prey"
-	next "and enemies.@"
+	page "una red para"
+	next "atrapar a su"
+	next "víctima en ella.@"

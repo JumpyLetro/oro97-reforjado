@@ -109,122 +109,113 @@ BlueForestMartSign:
 	jumpstd martsign
 
 BlackBeltText_WeirdRadio:
-	text "PRYCE is the GYM"
-	line "LEADER here."
-	para "He puts on a cold"
-	line "as ice exterior,"
-	para "but he has a heart"
-	line "of gold."
+	text "FREDO es nuestro"
+	line "LÍDER de GIMNASIO."
+	para "Puede parecer frío"
+	line "por fuera, pero"
+	cont "tiene un corazón"
+	cont "de oro."
 	done
 
 BlueForestCooltrainerF1Text:
-	text "Are you going to"
-	line "make your #MON"
-	cont "forget some moves?"
-	para "The MOVE DELETER's"
-	line "house is just west"
-	cont "of here."
+	text "¿Vas a hacer que"
+	line "tus #MON"
+	para "olviden algunos"
+	line "movimientos?"
+	para "La casa del QUITA-"
+	line "MOVIMIENTOS está"
+	cont "al oeste de aquí."
 	done
 
 BlueForestYoungsterText:
-	text "There are lots of"
-	line "ICE type #MON"
-	para "in the DEEPWATER"
-	line "PASSAGE."
+	text "Hay muchos #MON"
+	line "de tipo hielo en"
+	cont "el PASAJE ABISAL."
 	done
 
 MeetSantosText:
-	text "SANTOS: …"
-
-	para "It's Saturday…"
-
-	para "I'm SANTOS of"
-	line "Saturday…"
+	text "SABINO: …"
+	para "Es sábado…"
+	para "Soy SABINO, por"
+	line "sábado…"
 	done
 
 SantosGivesGiftText:
-	text "You can have this…"
+	text "Toma esto…"
 	done
 
 SantosGaveGiftText:
-	text "SANTOS: …"
-
-	para "SPELL TAG…"
-
-	para "Ghost-type moves"
-	line "get stronger…"
-
-	para "It will frighten"
-	line "you…"
+	text "SABINO: …"
+	para "HECHIZO…"
+	para "Mejora los"
+	line "movimientos de"
+	cont "tipo fantasma."
+	para "Te voy a asustar…"
 	done
 
 SantosSaturdayText:
-	text "SANTOS: …"
-
-	para "See you again on"
-	line "another Saturday…"
-
-	para "I won't have any"
-	line "more gifts…"
+	text "SABINO: …"
+	para "Nos vemos otro"
+	line "sábado…"
+	para "Pero ya no tendré"
+	line "más regalos…"
 	done
 
 SantosNotSaturdayText:
-	text "SANTOS: Today's"
-	line "not Saturday…"
+	text "SABINO: Hoy no es"
+	line "sábado…"
 	done
 
 BlueForestCooltrainerF2Text:
-	text "Wow, you went"
-	line "through the"
-	cont "DEEPWATER PASSAGE?"
-	para "You must be a real"
-	line "hotshot trainer!"
+	text "¿En serio has"
+	line "cruzado el PASAJE"
+	cont "ABISAL?"
+	para "¡Se nota que has"
+	line "entrenado duro!"
 	done
 	
 BlueForestCooltrainerF2TextNotWow:
-	text "I've never gone to"
-	line "FROSTPOINT TOWN."
-	para "Traveling through"
-	line "the DEEPWATER"
-	para "PASSAGE is too"
-	line "intimidating."
+	text "Nunca he ido a"
+	line "PUEBLO ESCARCHA."
+
+	para "Atravesar el"
+	line "PASAJE ABISAL me"
+	cont "echa para atrás."
 	done
 
 BlueForestSignText:
-	text "BLUE FOREST"
-
-	para "A Quiet Snowy"
-	line "Retreat"
+	text "BOSQUE AZUL"
+	para "Un tranquilo"
+	line "retiro nevado"
 	done
 
 BlueForestGymSignText:
-	text "BLUE FOREST"
-	line "#MON GYM"
-	cont "LEADER: PRYCE"
-
-	para "The Icy Chill"
-	line "Elder"
+	text "LÍDER DEL GIMNASIO"
+	line "#MON DE BOSQUE"
+	cont "AZUL: FREDO"
+	para "El maestro del"
+	line "crudo invierno"
 	done
 
 MoveDeletersHouseSignText:
-	text "MOVE DELETER'S"
-	line "HOUSE"
+	text "CASA DEL"
+	line "QUITA-MOVIMIENTOS"
 	done
 
 DragonDensSignText:
-	text "DEEPWATER PASSAGE"
-	line "South Entrance"
+	text "ENTRADA SUR DEL"
+	line "PASAJE ABISAL"
 	done
 
 BlueForestTrainerTipsText:
-	text "TRAINER TIPS"
+	text "PISTAS ENTRENADOR"
 
-	para "A #MON holding"
-	line "a MIRACLEBERRY"
+	para "Un #MON con"
+	line "una BAYA MILAGRO"
 
-	para "will cure itself"
-	line "of any status"
-	cont "problem."
+	para "se curará solo"
+	line "de cualquier"
+	cont "estado."
 	done
 
 BlueForest_MapEvents:

@@ -7,6 +7,10 @@
 	const SLOWPOKEB2F_ROCKET3
 	const SLOWPOKEB2F_GYM_GUY
 	const SLOWPOKEB2F_ELDER
+GetLanguage_SlowpokeWellB2F:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 SlowpokeWellB2F_MapScripts:
 	db 2 ; scene scripts
@@ -32,7 +36,24 @@ RocketEncounterScript:
 	turnobject SLOWPOKEB2F_BLUE, UP
 	applymovement SLOWPOKEB2F_OAK, OakStepUpMovement
 	opentext
-	writetext OakStopThisText
+	callasm GetLanguage_SlowpokeWellB2F
+	ifequal GBPRINTER_NORMAL, .Spanish1_66
+	ifequal GBPRINTER_DARKER, .Spanish1_66
+	ifequal GBPRINTER_DARKEST, .Japanese1_66
+.English1_66:
+	writetext OakStopThisText_Part1_ENG
+	jump .Continue1_66
+.Spanish1_66:
+	writetext OakStopThisText_Part1_ESP
+	jump .Continue1_66
+.Japanese1_66:
+	writetext OakStopThisText_Part1_JPN
+.Continue1_66:
+	waitbutton
+	writetext OakStopThisText_Part2
+	jump .Continue3
+
+.Continue3:
 	waitbutton
 	closetext
 	applymovement SLOWPOKEB2F_OAK, OakStepBackMovement
@@ -77,7 +98,26 @@ RocketEncounterScript:
 	pause 30
 	applymovement SLOWPOKEB2F_OAK, OakReadyForSpeech
 	opentext
-	writetext OakSpeechText
+	writetext OakSpeechText_Part1
+	waitbutton
+	callasm GetLanguage_SlowpokeWellB2F
+	ifequal GBPRINTER_NORMAL, .Spanish2_65
+	ifequal GBPRINTER_DARKER, .Spanish2_65
+	ifequal GBPRINTER_DARKEST, .Japanese2_65
+.English2_65:
+	writetext OakSpeechText_Part2_ENG
+	jump .Continue2_65
+.Spanish2_65:
+	writetext OakSpeechText_Part2_ESP
+	jump .Continue2_65
+.Japanese2_65:
+	writetext OakSpeechText_Part2_JPN
+.Continue2_65:
+	waitbutton
+	writetext OakSpeechText_Part3
+	jump .Continue2
+
+.Continue2:
 	waitbutton
 	closetext
 	applymovement SLOWPOKEB2F_OAK, OakLeavesMovement
@@ -105,7 +145,42 @@ RocketEncounterScript:
 	applymovement SLOWPOKEB2F_ELDER, EldertoPlayerMovement
 	turnobject PLAYER, UP
 	opentext
-	writetext ElderThisSurfText
+	writetext ElderThisSurfText_Part1
+	waitbutton
+	callasm GetLanguage_SlowpokeWellB2F
+	ifequal GBPRINTER_NORMAL, .Spanish2_64
+	ifequal GBPRINTER_DARKER, .Spanish2_64
+	ifequal GBPRINTER_DARKEST, .Japanese2_64
+.English2_64:
+	writetext ElderThisSurfText_Part2_ENG
+	jump .Continue2_64
+.Spanish2_64:
+	writetext ElderThisSurfText_Part2_ESP
+	jump .Continue2_64
+.Japanese2_64:
+	writetext ElderThisSurfText_Part2_JPN
+.Continue2_64:
+	waitbutton
+	writetext ElderThisSurfText_Part3
+	waitbutton
+	callasm GetLanguage_SlowpokeWellB2F
+	ifequal GBPRINTER_NORMAL, .Spanish4_64
+	ifequal GBPRINTER_DARKER, .Spanish4_64
+	ifequal GBPRINTER_DARKEST, .Japanese4_64
+.English4_64:
+	writetext ElderThisSurfText_Part4_ENG
+	jump .Continue4_64
+.Spanish4_64:
+	writetext ElderThisSurfText_Part4_ESP
+	jump .Continue4_64
+.Japanese4_64:
+	writetext ElderThisSurfText_Part4_JPN
+.Continue4_64:
+	waitbutton
+	writetext ElderThisSurfText_Part5
+	jump .Continue
+
+.Continue:
 	waitbutton
 	verbosegiveitem HM_SURF
 	setevent EVENT_GOT_HM03_SURF
@@ -228,7 +303,40 @@ SlowpokeWellB2FGymGuyScript:
 	opentext
 	checkevent EVENT_GOT_KINGS_ROCK_IN_SLOWPOKE_WELL
 	iftrue .GotKingsRock
-	writetext SlowpokeWellB2FGymGuyText
+	callasm GetLanguage_SlowpokeWellB2F
+	ifequal GBPRINTER_NORMAL, .Spanish1_63
+	ifequal GBPRINTER_DARKER, .Spanish1_63
+	ifequal GBPRINTER_DARKEST, .Japanese1_63
+.English1_63:
+	writetext SlowpokeWellB2FGymGuyText_Part1_ENG
+	jump .Continue1_63
+.Spanish1_63:
+	writetext SlowpokeWellB2FGymGuyText_Part1_ESP
+	jump .Continue1_63
+.Japanese1_63:
+	writetext SlowpokeWellB2FGymGuyText_Part1_JPN
+.Continue1_63:
+	waitbutton
+	writetext SlowpokeWellB2FGymGuyText_Part2
+	waitbutton
+	callasm GetLanguage_SlowpokeWellB2F
+	ifequal GBPRINTER_NORMAL, .Spanish3_63
+	ifequal GBPRINTER_DARKER, .Spanish3_63
+	ifequal GBPRINTER_DARKEST, .Japanese3_63
+.English3_63:
+	writetext SlowpokeWellB2FGymGuyText_Part3_ENG
+	jump .Continue3_63
+.Spanish3_63:
+	writetext SlowpokeWellB2FGymGuyText_Part3_ESP
+	jump .Continue3_63
+.Japanese3_63:
+	writetext SlowpokeWellB2FGymGuyText_Part3_JPN
+.Continue3_63:
+	waitbutton
+	writetext SlowpokeWellB2FGymGuyText_Part4
+	jump .Continue2
+
+.Continue2:
 	buttonsound
 	verbosegiveitem KINGS_ROCK
 	iffalse .NoRoom
@@ -238,223 +346,345 @@ SlowpokeWellB2FGymGuyScript:
 	end
 
 .GotKingsRock:
-	writetext SlowpokeWellB2FGymGuyText_GotKingsRock
+	callasm GetLanguage_SlowpokeWellB2F
+	ifequal GBPRINTER_NORMAL, .Spanish1_62
+	ifequal GBPRINTER_DARKER, .Spanish1_62
+	ifequal GBPRINTER_DARKEST, .Japanese1_62
+.English1_62:
+	writetext SlowpokeWellB2FGymGuyText_GotKingsRock_Part1_ENG
+	jump .Continue1_62
+.Spanish1_62:
+	writetext SlowpokeWellB2FGymGuyText_GotKingsRock_Part1_ESP
+	jump .Continue1_62
+.Japanese1_62:
+	writetext SlowpokeWellB2FGymGuyText_GotKingsRock_Part1_JPN
+.Continue1_62:
+	waitbutton
+	writetext SlowpokeWellB2FGymGuyText_GotKingsRock_Part2
+	jump .Continue
+
+.Continue:
 	waitbutton
 	closetext
 	end
 
-SlowpokeWellB2FGymGuyText:
-	text "I'm waiting to see"
-	line "SLOWPOKE's moment"
-	cont "of evolution."
-
-	para "Through observa-"
-	line "tion, I made a new"
-	cont "discovery."
-
-	para "A SLOWPOKE with a"
-	line "KING'S ROCK often"
-
-	para "gets bitten by a"
-	line "TURBAN."
-
-	para "Here, I'll share a"
-	line "KING'S ROCK with"
-	cont "you."
+SlowpokeWellB2FGymGuyText_Part1_ENG:
+	text "Me gustaría ver"
+	line "cómo evolucionan"
+	cont "los SLOWPOKE."
 	done
 
-SlowpokeWellB2FGymGuyText_GotKingsRock:
-	text "I'm going to be"
-	line "like SLOWPOKE."
+SlowpokeWellB2FGymGuyText_Part1_ESP:
+	text "Me gustaría ver"
+	line "cómo evolucionan"
+	cont "los FLEMOSTRUOS."
+	done
 
-	para "I'll wait patient-"
-	line "ly, so I can see"
-	cont "one evolve."
+SlowpokeWellB2FGymGuyText_Part1_JPN:
+	text "Me gustaría ver"
+	line "cómo evolucionan"
+	cont "los YADON."
+	done
+
+SlowpokeWellB2FGymGuyText_Part2:
+	text "Observándolos he"
+	line "hecho un nuevo"
+	cont "descubrimiento."
+	done
+
+SlowpokeWellB2FGymGuyText_Part3_ENG:
+	text "Un SLOWPOKE con"
+	line "una ROCA DEL REY"
+	para "suele ser mordido"
+	line "por un TURBAN."
+	done
+
+SlowpokeWellB2FGymGuyText_Part3_ESP:
+	text "Un FLEMOSTRUO con"
+	line "una ROCA DEL REY"
+	para "suele ser mordido"
+	line "por un TURBÁN."
+	done
+
+SlowpokeWellB2FGymGuyText_Part3_JPN:
+	text "Un YADON con"
+	line "una ROCA DEL REY"
+	para "suele ser mordido"
+	line "por un TURBAN."
+	done
+
+SlowpokeWellB2FGymGuyText_Part4:
+	text "Toma, compartiré"
+	line "una ROCA DEL REY"
+	cont "contigo."
+	done
+
+SlowpokeWellB2FGymGuyText_GotKingsRock_Part1_ENG:
+	text "Voy a ser como"
+	line "SLOWPOKE."
+	done
+
+SlowpokeWellB2FGymGuyText_GotKingsRock_Part1_ESP:
+	text "Voy a ser como"
+	line "FLEMOSTRUO."
+	done
+
+SlowpokeWellB2FGymGuyText_GotKingsRock_Part1_JPN:
+	text "Voy a ser como"
+	line "YADON."
+	done
+
+SlowpokeWellB2FGymGuyText_GotKingsRock_Part2:
+	text "Tendré paciencia"
+	line "y a ver si"
+	cont "evoluciona alguno."
 	done
 	
-OakSpeechText:
-	text "OAK: Well…"
-	
-	para "This research trip"
-	line "didn't go as"
-	cont "planned…"
-	
-	para "Regardless…"
-	
-	para "We have rescued"
-	line "the SLOWPOKE."
-	
-	para "Now they can live"
-	line "without losing"
-	cont "their TAILS to"
-	cont "TEAM ROCKET."
-	
-	para "But TEAM ROCKET"
-	line "returning…"
-	
-	para "What could they"
-	line "be up to?"
-	
-	para "BLUE, we best re-"
-	line "turn to the lab"
-	cont "and investigate."
-	
-	para "<PLAY_G>, <RIVAL>!"
-	line "You two should go"	
-	cont "ahead and continue"
-	cont "your journey."
-	
-	para "If you need me,"
-	line "you know where"
-	cont "I'll be."
+OakSpeechText_Part1:
+	text "OAK: Bueno…"
+	para "El viaje de inves-"
+	line "tigación no ha ido"
+	cont "como planeamos…"
+	para "Pero de todos"
+	line "modos…"
+	done
+
+OakSpeechText_Part2_ENG:
+	text "Hemos rescatado a"
+	line "los SLOWPOKE."
+	done
+
+OakSpeechText_Part2_ESP:
+	text "Hemos rescatado a"
+	line "los FLEMOSTRUOS."
+	done
+
+OakSpeechText_Part2_JPN:
+	text "Hemos rescatado a"
+	line "los YADON."
+	done
+
+OakSpeechText_Part3:
+	text "Ahora pueden vivir"
+	line "sin que el TEAM"
+	para "ROCKET les corte"
+	line "sus COLAS."
+	para "Pero que el TEAM"
+	line "ROCKET haya"
+	cont "regresado…"
+	para "Son malas"
+	line "noticias."
+	para "AZUL, será mejor"
+	line "que regresemos al"
+	cont "laboratorio a"
+	cont "investigar."
+	para "¡<PLAYER>, <RIVAL>!"
+	line "Vosotros dos"
+	para "deberíais seguir"
+	line "con vuestro viaje."
+	para "Si me necesitáis,"
+	line "ya sabéis dónde"
+	cont "estoy."
 	done
 	
 BlueOutText:
-	text "BLUE: Thanks for"
-	line "your help today,"
-	cont "guys."
-	
-	para "Hopefully me and"
-	line "Gramps can find"
-	cont "out what these"
-	cont "guys are up to."	
+	text "AZUL: Gracias por"
+	line "vuestra ayuda hoy,"
+	cont "chicos."
+
+	para "Con suerte, el"
+	line "Abuelo y yo descu-"
+	cont "briremos qué tra-"
+	cont "man estos tipos."
 	done
 	
 SilverOutText:
-	text "<RIVAL>: See ya"
-	line "around, <PLAY_G>!"
-	
-	para "Don't fall too far"
-	line "behind!"
+	text "<RIVAL>: ¡Nos"
+	line "vemos, <PLAYER>!"
+	para "¡No te quedes muy"
+	line "atrás!"
 	done
 
 RocketsPlan:
-	text "Hmph!"
+	text "¡Hmmm!"
 	
-	para "This doesn't"
-	line "really matter."
-	
-	para "TEAM ROCKET is"
-	line "already so far"
-	cont "along with its"
-	cont "plan!"
-	
-	para "A small setback"
-	line "like this means"
-	cont "nothing!"
-	
-	para "You'll soon see"
-	line "the fruits of our"
-	cont "labor when all"
-	cont "#MON are under"
-	cont "our control!"
-	
-	para "Team, retreat!"
+	para "No importa."
+
+	para "¡El TEAM ROCKET ha"
+	line "avanzado tanto con"
+	para "su plan que no"
+	line "significan nada"
+	para "pequeños contra-"
+	line "tiempos como este!"
+
+	para "¡Pronto comproba-"
+	line "rás los frutos de"
+	para "nuestro trabajo"
+	line "cuando todos los"
+	cont "#MON estén bajo"
+	para "nuestro control!"
+
+	para "¡Equipo, retirada!"
 	done
 
 GruntM4SeenText:
-	text "ARGH! Beaten by"
-	line "children?"
+	text "¡Agh! ¿Derrotado"
+	line "por un niño?"
 	done
 
 GruntM4BeatenText:
-	text "Ha! Told ya!"
+	text "¡Ja! ¡Te lo dije!"
 	done
 
 WeDoWhatWeWantText:
-	text "TEAM ROCKET will"
-	line "do what it wants!"
-	para "You can't stop us!"
+	text "¡El TEAM ROCKET"
+	line "hará lo que"
+	cont "quiera!"
+	para "¡No puedes"
+	line "detenernos!"
 	done
 	
 WeAreAllTrainersText:
-	text "<RIVAL>: BLUE,"
-	line "<PLAY_G>, and I"
-	cont "are all trainers!"
-	
-	para "We can beat you"
-	line "easily!"
-	
-	para "My #MON are"
-	line "stronger than"
-	cont "anyone elses!"
+	text "<RIVAL>: ¡AZUL,"
+	line "<PLAYER> y yo somos"
+	cont "entrenadores!"
+	para "¡Claro que podemos"
+	line "deteneros!"
+	para "¡Mis #MON son"
+	line "más fuertes que"
+	cont "los de los demás!"
 	done
 	
 WellSeeText:
-	text "Ha!"
-	para "We'll see about"
-	line "that!"
+	text "¡Ja!"
+	para "¡Ya lo veremos!"
 	done
 
 BlueProblemText:
-	text "BLUE: <PLAY_G>!"
-	
-	para "It's a good thing"
-	line "you and <RIVAL>"
-	cont "showed up!"
-	
-	para "We've got a"
-	line "problem!"
+	text "AZUL: ¡<PLAYER>!"
+	line "¡Menos mal que"
+	para "habéis aparecido"
+	line "<RIVAL> y tú!"
+	para "¡Tenemos un"
+	line "problema!"
 	done
 
-OakStopThisText:
-	text "OAK: You people"
-	line "are hurting these"
-	cont "innocent SLOWPOKE!"
-	
-	para "It's not right to"
-	line "cut their TAILS"
-	cont "off to sell them"
-	cont "for profit!"
+OakStopThisText_Part1_ENG:
+	text "OAK: ¡Estáis"
+	line "haciendo daño a"
+	cont "estos inocentes"
+	cont "SLOWPOKE!"
+	done
+
+OakStopThisText_Part1_ESP:
+	text "OAK: ¡Estáis"
+	line "haciendo daño a"
+	cont "estos inocentes"
+	cont "FLEMOSTRUOS!"
+	done
+
+OakStopThisText_Part1_JPN:
+	text "OAK: ¡Estáis"
+	line "haciendo daño a"
+	cont "estos inocentes"
+	cont "YADON!"
+	done
+
+OakStopThisText_Part2:
+	text "¡No está bien"
+	line "cortar sus COLAS y"
+	para "venderlas en"
+	line "beneficio propio!"
 	done
 	
-ElderThisSurfText:
-	text "Ah!"
-	
-	para "Thank you for"
-	line "saving the"
+ElderThisSurfText_Part1:
+	text "¡Ah!"
+	done
+
+ElderThisSurfText_Part2_ENG:
+	text "¡Gracias por haber"
+	line "salvado a los"
 	cont "SLOWPOKE!"
-	
-	para "I am the village"
-	line "elder."
-	
-	para "I was paying"
-	line "a visit to the"
-	cont "SLOWPOKE when"
-	cont "those three thugs"
-	cont "appeared."
-	
-	para "They began cutting"
-	line "off the poor "
-	cont "SLOWPOKE's TAILS!"
-	
-	para "I was about to"
-	line "chase them off but"
-	cont "you saved me the"
-	cont "trouble."
-	
-	para "I must thank you"
-	line "somehow…"
-	
-	para "Please take this,"
-	line "don't be shy, now."
+	done
+
+ElderThisSurfText_Part2_ESP:
+	text "¡Gracias por haber"
+	line "salvado a los"
+	cont "FLEMOSTRUOS!"
+	done
+
+ElderThisSurfText_Part2_JPN:
+	text "¡Gracias por haber"
+	line "salvado a los"
+	cont "YADON!"
+	done
+
+ElderThisSurfText_Part3:
+	text "Soy el anciano"
+	line "del pueblo."
+	done
+
+ElderThisSurfText_Part4_ENG:
+	text "Estaba yendo a"
+	line "visitar a los"
+	cont "SLOWPOKE cuando"
+	cont "esos tres matones"
+	cont "aparecieron."
+	para "¡Empezar a cortar"
+	line "las COLAS de los"
+	cont "pobres SLOWPOKE!"
+	done
+
+ElderThisSurfText_Part4_ESP:
+	text "Estaba yendo a"
+	line "visitar a los"
+	cont "FLEMOSTRUOS cuando"
+	cont "esos tres matones"
+	cont "aparecieron."
+	para "¡Empezar a cortar"
+	line "las COLAS de los"
+	cont "pobres"
+	cont "FLEMOSTRUOS!"
+	done
+
+ElderThisSurfText_Part4_JPN:
+	text "Estaba yendo a"
+	line "visitar a los"
+	cont "YADON cuando"
+	cont "esos tres matones"
+	cont "aparecieron."
+	para "¡Empezar a cortar"
+	line "las COLAS de los"
+	cont "pobres YADON!"
+	done
+
+ElderThisSurfText_Part5:
+	text "Estaba a punto de"
+	line "ir a por ellos,"
+	cont "pero me has aho-"
+	cont "rrado la molestia."
+	para "Debo agradecértelo"
+	line "de algún modo…"
+	para "Por favor, acepta"
+	line "esto, que no te dé"
+	cont "vergüenza ahora."
 	done
 	
 ElderThisSurfText2:
-	text "That HM contains"
+	text "Esa MO contiene"
 	line "SURF."
 	
-	para "It will allow your"
-	line "you #MON to"
-	cont "sail across water."
+	para "Permitirá a tus"
+	line "#MON navegar"
+	cont "cualquier agua."
 	
-	para "May it serve you"
-	line "well."
+	para "Espero que te sea"
+	line "de mucha ayuda."
 	
-	para "I shall return to"
-	line "my house now."
+	para "Ahora he de regre-"
+	line "sar a mi casa."
 	
-	para "Goodbye."
+	para "Hasta más ver."
 	done
 
 SlowpokeWellB2F_MapEvents:

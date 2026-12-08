@@ -1,10 +1,10 @@
-	db "SUN@" ; species name
-	dw 211, 580 ; height, weight
+	db "SOL@" ; species name
+	dw 9, 265 ; height, weight
 
-	db   "By reading air"
-	next "currents, it can"
-	next "predict things"
+	db   "Al predecir el si-"
+	next "guiente movimiento"
+	next "de su rival,"
 
-	page "such as the weath-"
-	next "er or its foe's"
-	next "next move.@"
+	page "chasquea el"
+	next "extremo de la cola"
+	next "bífida que tiene.@"

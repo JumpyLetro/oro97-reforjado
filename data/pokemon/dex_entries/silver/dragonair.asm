@@ -1,10 +1,10 @@
-	db "DRAGON@" ; species name
-	dw 1301, 360 ; height, weight
+	db "DRAGÓN@" ; species name
+	dw 40, 165 ; height, weight
 
-	db   "Its crystalline"
-	next "orbs appear to"
-	next "give this #MON"
+	db   "Se refieren a él"
+	next "como el #MON"
+	next "divino. Cuando le"
 
-	page "the power to"
-	next "freely control the"
-	next "weather.@"
+	page "brilla el cuerpo,"
+	next "el tiempo cambia"
+	next "inmediatamente.@"

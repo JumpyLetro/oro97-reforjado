@@ -3,6 +3,10 @@
 	const GOLDENRODDEPTSTORE4F_COOLTRAINER_M
 	const GOLDENRODDEPTSTORE4F_BUG_CATCHER
 	const GOLDENRODDEPTSTORE4F_GAMEBOY_KID
+GetLanguage_WestportDeptStore4F:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 WestportDeptStore4F_MapScripts:
 	db 0 ; scene scripts
@@ -25,7 +29,22 @@ WestportDeptStore4FBugCatcherScript:
 WestportDeptStore4FGameboyKidScript:
 	faceplayer
 	opentext
-	writetext WestportDeptStore4FGameboyKidText
+	callasm GetLanguage_WestportDeptStore4F
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext WestportDeptStore4FGameboyKidText_ENG
+	jump .Continue
+.Spanish:
+	writetext WestportDeptStore4FGameboyKidText_ESP
+	jump .Continue
+.Japanese:
+	writetext WestportDeptStore4FGameboyKidText_JPN
+	jump .Continue
+.Continue:
 	waitbutton
 	closetext
 	turnobject GOLDENRODDEPTSTORE4F_GAMEBOY_KID, DOWN
@@ -40,41 +59,59 @@ WestportDeptStore4FElevatorButton:
 	jumpstd elevatorbutton
 
 WestportDeptStore4FCooltrainerMText:
-	text "Hey. I love strong"
-	line "#MON."
-
-	para "I feed them PRO-"
-	line "TEIN to crank up"
-	cont "their ATTACK."
+	text "Me encantan los"
+	line "#MON fuertes."
+	para "Les doy PROTEÍNAS"
+	line "para mejorar su"
+	cont "ATAQUE."
 	done
 
 WestportDeptStore4FBugCatcherText:
-	text "IRON adds to your"
-	line "#MON's DEFENSE."
+	text "El HIERRO mejora"
+	line "su DEFENSA."
 	done
 
-WestportDeptStore4FGameboyKidText:
-	text "Some #MON"
-	line "evolve only by"
-
-	para "being traded via a"
-	line "Game Link cable."
-
-	para "I know of four:"
+WestportDeptStore4FGameboyKidText_ENG:
+	text "Algunos #MON"
+	line "evolucionan al"
+	para "intercambiarlos"
+	line "con el Game Link."
+	para "Por ejemplo:"
 	line "MACHOKE, KADABRA,"
-
-	para "HAUNTER and, um,"
+	para "HAUNTER y, eh,"
 	line "GRAVELER."
-
-	para "I heard there are"
-	line "others too."
+	para "Dicen que hay"
+	line "otros también."
+	done
+WestportDeptStore4FGameboyKidText_ESP:
+	text "Algunos #MON"
+	line "evolucionan al"
+	para "intercambiarlos"
+	line "con el Game Link."
+	para "Por ejemplo:"
+	line "MACHOQUE, CADABRA,"
+	para "ESPÉCTRUM y, eh,"
+	line "GRAVERO."
+	para "Dicen que hay"
+	line "otros también."
+	done
+WestportDeptStore4FGameboyKidText_JPN:
+	text "Algunos #MON"
+	line "evolucionan al"
+	para "intercambiarlos"
+	line "con el Game Link."
+	para "Por ejemplo:"
+	line "GORIKY, YUNGERER,"
+	para "GHOST y, eh,"
+	line "GOLONE."
+	para "Dicen que hay"
+	line "otros también."
 	done
 
 WestportDeptStore4FDirectoryText:
-	text "Let Us Pump Up"
-	line "Your #MON!"
-
-	para "4F MEDICINE BOX"
+	text "¡Fortalecemos a"
+	line "tus #MON!"
+	para "P3 BOTIQUÍN"
 	done
 
 WestportDeptStore4F_MapEvents:
@@ -96,3 +133,4 @@ WestportDeptStore4F_MapEvents:
 	object_event  8,  6, SPRITE_COOLTRAINER_M, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, WestportDeptStore4FCooltrainerMScript, -1
 	object_event  7,  2, SPRITE_ROCKER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, WestportDeptStore4FBugCatcherScript, -1
 	object_event  5,  1, SPRITE_GAMEBOY_KID, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, WestportDeptStore4FGameboyKidScript, -1
+

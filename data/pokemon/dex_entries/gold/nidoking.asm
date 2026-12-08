@@ -1,10 +1,10 @@
-	db "DRILL@" ; species name
-	dw 407, 1370 ; height, weight
+	db "TALADRO@" ; species name
+	dw 14, 620 ; height, weight
 
-	db   "It swings its big"
-	next "tail around during"
-	next "battle. If its foe"
+	db   "Está dotado de"
+	next "fornidas extremi-"
+	next "dades y gruesa"
 
-	page "flinches, it will"
-	next "charge with its"
-	next "sturdy body.@"
+	page "cola. Fulmina a su"
+	next "enemigo arreme-"
+	next "tiendo contra él.@"

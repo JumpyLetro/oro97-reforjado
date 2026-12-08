@@ -1,10 +1,10 @@
-	db "HERMITCRAB@" ; species name
-	dw 503, 1730 ; height, weight
-
-	db   "If the tail-biting"
-	next "SHELLDER is thrown"
-	next "off in a harsh"
-
-	page "battle, it reverts"
-	next "to being an ordi-"
-	next "nary SLOWPOKE.@"
+	db "ERMITAÑO@" ; species name
+	dw 16, 785 ; height, weight
+	
+	db   "Al DISTURBAN que"
+	next "va enganchado a su"
+	next "cola se le hace"
+	
+	page "tan sabrosa que no"
+	next "se soltará por"
+	next "nada del mundo.@"

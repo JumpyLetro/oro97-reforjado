@@ -5,6 +5,11 @@
 	const CELADONDEPTSTORE5F_SAILOR
 	const CELADONDEPTSTORE5F_TEACHER
 
+GetLanguage_KantoDeptStore5F:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 KantoDeptStore5F_MapScripts:
 	db 0 ; scene scripts
 
@@ -33,7 +38,22 @@ KantoDeptStore5FSailorScript:
 KantoDeptStore5FTeacherScript:
 	faceplayer
 	opentext
-	writetext KantoDeptStore5FTeacherText
+	callasm GetLanguage_KantoDeptStore5F
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext KantoDeptStore5FTeacherText_ENG
+	jump .Continue
+.Spanish:
+	writetext KantoDeptStore5FTeacherText_ESP
+	jump .Continue
+.Japanese:
+	writetext KantoDeptStore5FTeacherText_JPN
+	jump .Continue
+.Continue:
 	cry SPEAROW
 	waitbutton
 	closetext
@@ -46,29 +66,34 @@ KantoDeptStore5FElevatorButton:
 	jumpstd elevatorbutton
 
 KantoDeptStore5FGentlemanText:
-	text "I want to buy some"
-	line "items that raise"
-
-	para "#MON stats, but"
-	line "I don't have"
-	cont "enough money…"
+	text "Quiero comprar"
+	line "objetos que"
+	para "aumenten las"
+	line "habilidades de"
+	para "mis #MON. ¡Pero"
+	line "no tengo dinero!"
 	done
 
 KantoDeptStore5FSailorText:
-	text "I want PP UP, so I"
-	line "can raise the PP"
-
-	para "of moves. But you"
-	line "can't buy it…"
+	text "Quiero MÁS PP,"
+	line "para aumentar los"
+	para "PP de los movi-"
+	line "mientos. ¡Pero no"
+	cont "se vende!"
 	done
 
-KantoDeptStore5FTeacherText:
-	text "SPEAROW:"
-	line "Kwaaa!"
+KantoDeptStore5FTeacherText_ENG:
+	text "SPEAROW: ¡Speaar!"
+	done
+KantoDeptStore5FTeacherText_ESP:
+	text "OGRIÓN: ¡Ogrii!"
+	done
+KantoDeptStore5FTeacherText_JPN:
+	text "ONISUZUME: ¡Onii!"
 	done
 
 KantoDeptStore5FDirectoryText:
-	text "5F: DRUG STORE"
+	text "P4: FARMACIA"
 	done
 
 KantoDeptStore5F_MapEvents:
@@ -91,3 +116,4 @@ KantoDeptStore5F_MapEvents:
 	object_event 13,  5, SPRITE_GENTLEMAN, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, KantoDeptStore5FGentlemanScript, -1
 	object_event  3,  4, SPRITE_SAILOR, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, KantoDeptStore5FSailorScript, -1
 	object_event  2,  5, SPRITE_BIRD, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, KantoDeptStore5FTeacherScript, -1
+

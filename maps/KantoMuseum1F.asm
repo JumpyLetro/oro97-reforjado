@@ -4,6 +4,10 @@
 	const MUSEUM_NPC_3
 	const MUSEUM_NPC_4
 	const MUSEUM_NPC_5
+GetLanguage_KantoMuseum1F:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 KantoMuseum1F_MapScripts:
 	db 0 ; scene scripts
@@ -19,111 +23,252 @@ MuseumCounterScientistBottom:
 	jumptext MuseumCounterScientistText
 	
 MuseumCounterScientistText:
-	text "Welcome to the"
-	line "PEWTER MUSEUM OF"
-	cont "SCIENCE! Enjoy"
-	cont "your visit!"
+	text "¡Bienvenidos al"
+	line "MUSEO DE LA"
+	cont "CIENCIA!"
+	
+	para "¡Disfrutad!"
 	done
 	
 MuseumCounterScientistBehind:
 	jumptextfaceplayer MuseumCounterScientistBehindText
 	
 MuseumCounterScientistBehindText:
-	text "Erm… I would much"
-	line "prefer if you"
-	cont "would come in the"
-	cont "front entrance."
+	text "Eh… Preferiría"
+	line "que entraras"
+	cont "por la puerta"
+	cont "principal."
 	done
-	
+
 MuseumGramps:
 	jumptextfaceplayer MuseumGrampsText
-	
+
 MuseumGrampsText:
-	text "I'm just the"
-	line "janitor here, but"
-	cont "I spend so much"
-	cont "time around bones"
-	cont "that I might as"
-	cont "well be a"
-	cont "paleontologist!"
+	text "Solo soy el"
+	line "conserje, pero"
+	cont "paso tanto tiempo"
+	cont "entre huesos que"
+	cont "casi podría"
+	cont "decir que soy"
+	cont "paleontólogo."
 	done
 
 MuseumScientistAmber:
+	callasm GetLanguage_KantoMuseum1F
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
 	checkevent EVENT_PICKED_UP_OLD_AMBER
-	iftrue .aftertext
-	jumptextfaceplayer MuseumScientistAmberText
-.aftertext
-	jumptextfaceplayer ScientistAfterAmberTakenText
-	
-MuseumScientistAmberText:
-	text "Hey! A #MON"
-	line "trainer!"
-	
-	para "You're in luck"
-	line "today kid!"
-	
-	para "I just got done"
-	line "researching this"
-	cont "OLD AMBER chunk"
-	cont "and it most"
-	cont "certainly holds"
-	cont "ancient #MON"
-	cont "DNA!"
-	
-	para "If you take this"
-	line "down to the boys"
-	cont "at CINNABAR LAB,"
-	cont "you'll get an"
+	iftrue .aftertext_ENG_16
+	jumptextfaceplayer MuseumScientistAmberText_ENG
+	jump .Continue
+.Spanish:
+	checkevent EVENT_PICKED_UP_OLD_AMBER
+	iftrue .aftertext_ESP_16
+	jumptextfaceplayer MuseumScientistAmberText_ESP
+	jump .Continue
+.Japanese:
+	checkevent EVENT_PICKED_UP_OLD_AMBER
+	iftrue .aftertext_JPN_16
+	jumptextfaceplayer MuseumScientistAmberText_JPN
+.aftertext_ENG_16
+	jumptextfaceplayer ScientistAfterAmberTakenText_ESP
+.aftertext_ESP_16
+	jumptextfaceplayer ScientistAfterAmberTakenText_ENG
+.aftertext_JPN_16
+	jumptextfaceplayer ScientistAfterAmberTakenText_JPN
+
+.Continue:
+MuseumScientistAmberText_ENG:
+	text "¡Eh! ¡Tienes pinta"
+	line "de entrenar"
+	cont "#MON!"
+
+	para "¡Hoy es tu día"
+	line "de suerte!"
+
+	para "Acabo de terminar"
+	line "de investigar"
+	cont "este ÁMBAR VIEJO"
+	cont "y no hay duda de"
+	cont "que contiene ADN"
+	cont "de un #MON"
+	cont "prehistórico."
+
+	para "¡Si lo llevas al"
+	line "LABORATORIO de"
+	cont "ISLA CANELA,"
+	cont "obtendrás un"
 	cont "AERODACTYL!"
-	
-	para "How do I know?"
-	line "I discovered it!"
+
+	para "¿Cómo lo sé?"
+	line "¡Yo lo descubrí!"
+	done
+MuseumScientistAmberText_ESP:
+	text "¡Eh! ¡Tienes pinta"
+	line "de entrenar"
+	cont "#MON!"
+
+	para "¡Hoy es tu día"
+	line "de suerte!"
+
+	para "Acabo de terminar"
+	line "de investigar"
+	cont "este ÁMBAR VIEJO"
+	cont "y no hay duda de"
+	cont "que contiene ADN"
+	cont "de un #MON"
+	cont "prehistórico."
+
+	para "¡Si lo llevas al"
+	line "LABORATORIO de"
+	cont "ISLA CANELA,"
+	cont "obtendrás un"
+	cont "PTERANO!"
+
+	para "¿Cómo lo sé?"
+	line "¡Yo lo descubrí!"
+	done
+MuseumScientistAmberText_JPN:
+	text "¡Eh! ¡Tienes pinta"
+	line "de entrenar"
+	cont "#MON!"
+
+	para "¡Hoy es tu día"
+	line "de suerte!"
+
+	para "Acabo de terminar"
+	line "de investigar"
+	cont "este ÁMBAR VIEJO"
+	cont "y no hay duda de"
+	cont "que contiene ADN"
+	cont "de un #MON"
+	cont "prehistórico."
+
+	para "¡Si lo llevas al"
+	line "LABORATORIO de"
+	cont "ISLA CANELA,"
+	cont "obtendrás un"
+	cont "PTERA!"
+
+	para "¿Cómo lo sé?"
+	line "¡Yo lo descubrí!"
 	done
 
-ScientistAfterAmberTakenText:
-	text "Taking it huh?"
-	
-	para "Well good luck,"
-	line "I hear raising"
-	cont "an AERODACTYL is"
-	cont "a handful!"
-	
-	para "They're quite"
-	line "ferocious!"
+ScientistAfterAmberTakenText_ENG:
+	text "¿Te lo llevas?"
+
+	para "Bueno, mucha"
+	line "suerte. He oído"
+	cont "que criar un"
+	cont "AERODACTYL no"
+	cont "es nada fácil."
+
+	para "¡Son muy"
+	line "feroces!"
+	done
+
+ScientistAfterAmberTakenText_ESP:
+	text "¿Te lo llevas?"
+
+	para "Bueno, mucha"
+	line "suerte. He oído"
+	cont "que criar un"
+	cont "PTERANO no"
+	cont "es nada fácil."
+
+	para "¡Son muy"
+	line "feroces!"
+	done
+
+ScientistAfterAmberTakenText_JPN:
+	text "¿Te lo llevas?"
+
+	para "Bueno, mucha"
+	line "suerte. He oído"
+	cont "que criar un"
+	cont "PTERA no"
+	cont "es nada fácil."
+
+	para "¡Son muy"
+	line "feroces!"
 	done
 
 MuseumOtherScientist:
 	jumptextfaceplayer MuseumOtherScientistText
 	
 MuseumOtherScientistText:
-	text "What is it with"
-	line "kids sneaking in"
-	cont "around here?"
-	
-	para "Fine! Just don't"
-	line "break or steal"
-	cont "anything, got it?"
+	text "¿Qué pasa con los"
+	line "críos que se"
+	cont "cuelan por aquí?"
+
+	para "¡Bah! Pero no"
+	line "rompas ni robes"
+	cont "nada, ¿entendido?"
 	done
 
 OldAmberItemSprite:
 	itemball OLD_AMBER
 
 KabutopsFossil:
-	jumptext KabutopsFossilText
-	
-KabutopsFossilText:
-	text "Woah! It's a full"
-	line "skeleton of a"
-	cont "KABUTOPS!"
+	callasm GetLanguage_KantoMuseum1F
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	jumptext KabutopsFossilText_ENG
+.Spanish:
+	jumptext KabutopsFossilText_ESP
+.Japanese:
+	jumptext KabutopsFossilText_ENG
+
+KabutopsFossilText_ENG:
+	text "¡Uau! ¡Es un"
+	line "esqueleto completo"
+	cont "de un KABUTOPS!"
 	done
-	
+
+KabutopsFossilText_ESP:
+	text "¡Uau! ¡Es un"
+	line "esqueleto completo"
+	cont "de un KABUTOPE!"
+	done
+
 AerodactylFossil:
-	jumptext AerodactylFossilText
-	
-AerodactylFossilText:
-	text "Wow! It's a full"
-	line "skeleton of an"
-	cont "AERODACTYL!"
+	callasm GetLanguage_KantoMuseum1F
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	jumptext AerodactylFossilText_ENG
+.Spanish:
+	jumptext AerodactylFossilText_ESP
+.Japanese:
+	jumptext AerodactylFossilText_JPN
+
+AerodactylFossilText_ENG:
+	text "¡Uau! ¡Es un"
+	line "esqueleto completo"
+	cont "de un AERODACTYL!"
+	done
+
+AerodactylFossilText_ESP:
+	text "¡Uau! ¡Es un"
+	line "esqueleto completo"
+	cont "de un PTERANO!"
+	done
+
+AerodactylFossilText_JPN:
+	text "¡Uau! ¡Es un"
+	line "esqueleto completo"
+	cont "de un PTERA!"
 	done
 
 

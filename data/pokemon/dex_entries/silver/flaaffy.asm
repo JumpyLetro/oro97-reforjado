@@ -1,10 +1,10 @@
-	db "WOOL@" ; species name
-	dw 207, 290 ; height, weight
+	db "LANA@" ; species name
+	dw 8, 133 ; height, weight
 
-	db   "Its fluffy fleece"
-	next "easily stores"
-	next "electricity. Its"
+	db   "Como tiene un pe-"
+	next "laje no conductor"
+	next "de electricidad,"
 
-	page "rubbery hide keeps"
-	next "it from being"
-	next "electrocuted.@"
+	page "puede almacenarla"
+	next "sin problema en"
+	next "su interior.@"

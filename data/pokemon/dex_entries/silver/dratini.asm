@@ -1,10 +1,10 @@
-	db "DRAGON@" ; species name
-	dw 511, 70 ; height, weight
+	db "DRAGÓN@" ; species name
+	dw 18, 33 ; height, weight
 
-	db   "This #MON is"
-	next "full of life ener-"
-	next "gy. It continually"
+	db   "Durante la etapa"
+	next "de crecimiento,"
+	next "muda muchas veces"
 
-	page "sheds its skin and"
-	next "grows steadily"
-	next "larger.@"
+	page "de piel y se"
+	next "protege mediante"
+	next "la CASCADA.@"

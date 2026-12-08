@@ -92,7 +92,6 @@ MeetMomScript:
 	waitbutton
 	closetext
 	special NameRival
-	opentext
 	writetext FinalMomText
 	waitbutton
 	closetext
@@ -200,161 +199,155 @@ MomWalksBackMovement:
 	step_end
 
 FinalMomText:
-	text "That's right,"
-	line "<RIVAL> is"
-	cont "his name!"
+	text "¡Eso era,"
+	line "se llama"
+	cont "<RIVAL>!"
 	
-	para "Well he's probably"
-	line "still close by."
-	
-	para "I'm sure you'll"
-	line "bump into him"
-	cont "soon."
+	para "Debería estar aún"
+	line "por aquí cerca."
+
+	para "Seguro que te"
+	line "lo acabas"
+	cont "encontrando."
 	done
 
 OaksLookingForYouText:
-	text "Oh, <PLAYER>…!"
-	line "Your #MON"
+	text "¡Ah, <PLAYER>…!"
+	line "Ya han"
 
-	para "GEAR is back from"
-	line "the repair shop."
+	para "traído tu #MON"
+	line "GEAR del taller."
 
-	para "Here you go!"
+	para "¡Aquí tienes!"
 	done
 
 MomGivesPokegearText:
-	text "#MON GEAR, or"
-	line "just #GEAR."
+	text "El #MON GEAR o"
+	line "sólo #GEAR."
 
-	para "It's essential if"
-	line "you want to be a"
-	cont "good trainer."
+	para "Es básico para"
+	line "ser un buen"
+	cont "entrenador."
 
-	para "Oh, the day of the"
-	line "week isn't set."
+	para "¡Ah! Falta el día"
+	line "de la semana."
 
-	para "You mustn't forget"
-	line "that!"
+	para "¡No olvides"
+	line "ponerlo!"
 	done
 
 IsItDSTText:
-	text "Is it Daylight"
-	line "Saving Time now?"
+	text "¿Es horario de"
+	line "verano?"
 	done
 
 ComeHomeForDSTText:
-	text "Come home to"
-	line "adjust your clock"
-
-	para "for Daylight"
-	line "Saving Time."
-
-	para "By the way, do you"
-	line "know how to use"
-	cont "the PHONE?"
+	text "Vuelve a casa"
+	line "para ajustar tu"
+	para "reloj al horario"
+	line "de verano."
+	para "Por cierto…"
+	line "¿Sabes cómo usar"
+	cont "el TELÉFONO?"
 	done
 
 KnowTheInstructionsText:
-	text "Oh, I see."
+	text "Ah, ya veo."
 	
-	para "Aren't you a"
-	line "clever one?"
+	para "¡Qué bien se te"
+	line "da la tecnología!"
 	done
 
 DontKnowTheInstructionsText:
-	text "I'll read the"
-	line "instructions."
-
-	para "Turn the #GEAR"
-	line "on and select the"
-	cont "PHONE icon."
+	text "Te leeré las"
+	line "instrucciones."
+	para "Enciende el"
+	line "#GEAR y elige"
+	cont "el TELÉFONO."
 	done
 
 InstructionsNextText:
-	text "Phone numbers are"
-	line "stored in memory."
+	text "Los números están"
+	line "en la memoria."
 
-	para "Just choose a name"
-	line "you want to call."
+	para "Elige el nombre"
+	line "que quieras."
 
-	para "Gee, isn't that"
-	line "convenient?"
+	para "¿No te parece"
+	line "estupendo?"
 	done
 	
 RivalNameText:
-	text "By the way, that"
-	line "friend of yours"
+	text "Por cierto, ese"
+	line "amigo tuyo se"
 	
-	para "stopped by looking"
-	line "for you."
+	para "pasó por aquí y"
+	line "preguntó por ti."
 	
-	para "I can't remember"
-	line "his name though…"
+	para "Ahora no recuerdo"
+	line "su nombre…"
 	done
 
 HurryUpOakIsWaitingText:
-	text "PROF.OAK told me"
-	line "he wanted to talk"
-	
-	para "to you. You should"
-	line "go see him when"
-	cont "you get a chance."
-
+	text "El PROF. OAK te"
+	line "está esperando."
+	para "¡Date prisa!"
 	done
 
 SoWhatWasProfOaksErrandText:
-	text "So, what was PROF."
-	line "OAK's request?"
-
+	text "¿Qué quería el"
+	line "PROF. OAK?"
 	para "…"
-
-	para "That does sound"
-	line "challenging."
-
-	para "But, you should be"
-	line "proud that people"
-	cont "rely on you."
+	para "Parece muy"
+	line "difícil."
+	para "Deberías llevar"
+	line "con orgullo el que"
+	cont "la gente confíe"
+	cont "en ti."
 	done
 
 ImBehindYouText:
-	text "<PLAYER>, do it!"
-
-	para "I'm behind you all"
-	line "the way!"
+	text "¡Adelante,"
+	line "<PLAYER>!"
+	para "¡Estoy contigo"
+	line "hasta el final!"
 	done
 
-
 StoveText:
-	text "Mom's specialty!"
+	text "¡La especialidad"
+	line "de mi madre!"
 
-	para "CINNABAR VOLCANO"
-	line "BURGER!"
+	para "¡HAMBURGUESA"
+	line "VOLCÁN CANELA!"
 	done
 
 SinkText:
-	text "The sink is spot-"
-	line "less. Mom likes it"
-	cont "clean."
+	text "El fregadero está"
+	line "impecable. A mamá"
+	cont "le gusta limpio."
 	done
 
 FridgeText:
-	text "Let's see what's"
-	line "in the fridge…"
+	text "Veamos qué hay en"
+	line "la nevera…"
 
-	para "FRESH WATER and"
-	line "tasty LEMONADE!"
+	para "¡AGUA FRESCA y una"
+	line "sabrosa LIMONADA!"
 	done
 
 TVText:
-	text "There's a movie on"
-	line "TV: Stars dot the"
+	text "Hay una película"
+	line "en TV: dos chicos"
 
-	para "sky as two boys"
-	line "ride on a train…"
+	para "montan en tren"
+	line "bajo el cielo"
+	cont "estrellado…"
 
-	para "I'd better get"
-	line "rolling too!"
+	para "¡Será mejor que yo"
+	line "me ponga en marcha"
+	cont "también!"
 	done
+
 
 PlayersHouse1F_MapEvents:
 	db 0, 0 ; filler

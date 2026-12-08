@@ -4,6 +4,11 @@
 	const SAFFRON_MAGNET_TRAIN_STATION_BULBASAUR
 	const SAFFRON_MAGNET_TRAIN_STATION_PARAS
 	const SAFFRON_MAGNET_TRAIN_STATION_YOUNGSTER
+GetLanguage_RyukyuArboretum:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 RyukyuArboretum_MapScripts:
 	db 0 ; scene scripts
 
@@ -15,12 +20,45 @@ SaffronMagnetTrainSpeechHouseCooltrainer:
 	opentext
 	checkevent EVENT_EXPLODING_TRAP_14
 	iftrue .AlreadyGotBulbasaur
-	writetext ILoveBulbasaurText
+	writetext ILoveBulbasaurText_Start
+	waitbutton
+	callasm GetLanguage_RyukyuArboretum
+	ifequal GBPRINTER_NORMAL, .Spanish2
+	ifequal GBPRINTER_DARKER, .Spanish2
+	ifequal GBPRINTER_DARKEST, .Japanese2
+.English2:
+	writetext ILoveBulbasaurText_ENG
+	jump .Continued_57
+.Spanish2:
+	writetext ILoveBulbasaurText_ESP
+	jump .Continued_57
+.Japanese2:
+	writetext ILoveBulbasaurText_JPN
+.Continued_57:
+	waitbutton
+	writetext ILoveBulbasaurText_End
+	jump .Continue2
+
+.Continue2:
 	yesorno
 	iffalse .DontTakeBulbasaur
 	checkcode VAR_PARTYCOUNT
 	ifequal PARTY_LENGTH, .PartyFullBulbasaur
-	writetext UnknownText_0x7e355ab
+	callasm GetLanguage_RyukyuArboretum
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext UnknownText_0x7e355ab_ENG
+	jump .Continue
+.Spanish:
+	writetext UnknownText_0x7e355ab_ESP
+	jump .Continue
+.Japanese:
+	writetext UnknownText_0x7e355ab_JPN
+	jump .Continue
+
+.Continue:
 	playsound SFX_CAUGHT_MON
 	waitsfx
 	givepoke BULBASAUR, 5
@@ -52,7 +90,21 @@ SaffronMagnetTrainSpeechHouseCooltrainer:
 SaffronMagnetTrainOddishScript:
 	faceplayer
 	opentext
-	writetext SaffronMagnetTrainOddishText
+	callasm GetLanguage_RyukyuArboretum
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext SaffronMagnetTrainOddishText_ENG
+	jump .Continue
+.Spanish:
+	writetext SaffronMagnetTrainOddishText_ESP
+	jump .Continue
+.Japanese:
+	writetext SaffronMagnetTrainOddishText_JPN
+	jump .Continue
+
+.Continue:
 	cry ODDISH
 	waitbutton
 	closetext
@@ -61,7 +113,22 @@ SaffronMagnetTrainOddishScript:
 SaffronMagnetTrainBulbasaurScript:
 	faceplayer
 	opentext
-	writetext SaffronMagnetTrainBulbasaurText
+	callasm GetLanguage_RyukyuArboretum
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext SaffronMagnetTrainBulbasaurText_ENG
+	jump .Continue
+.Spanish:
+	writetext SaffronMagnetTrainBulbasaurText_ESP
+	jump .Continue
+.Japanese:
+	writetext SaffronMagnetTrainBulbasaurText_JPN
+	jump .Continue
+.Continue:
 	cry BULBASAUR
 	waitbutton
 	closetext
@@ -80,81 +147,122 @@ SaffronMagnetTrainSpeechHouseYoungsterScript:
 	jumptextfaceplayer SaffronMagnetTrainSpeechHouseYoungsterText
 	
 SaffronMagnetTrainSpeechHouseYoungsterText:
-	text "This place is"
-	line "neat!"
-	para "GRASS #MON seem"
-	line "to love it here!"
+	text "¡Este lugar es"
+	line "genial!"
+	para "¡Parece que los"
+	line "#MON planta"
+	cont "adoran estar aquí!"
 	done
 	
 SaffronMagnetTrainParasText:
-	text "PARAS:"
-	line "Paraa…"
+	text "PARAS: Paraa…"
 	done
 	
-SaffronMagnetTrainBulbasaurText:
-	text "BULBASAUR:"
-	line "Bulba!"
+SaffronMagnetTrainBulbasaurText_ENG:
+	text "BULBASAUR: ¡Bulba!"
+	done
+SaffronMagnetTrainBulbasaurText_ESP:
+	text "BULBIZARRO: ¡Bul!"
+	done
+SaffronMagnetTrainBulbasaurText_JPN:
+	text "FUSIGIDANE: ¡Fusi!"
 	done
 	
-SaffronMagnetTrainOddishText:
-	text "ODDISH:"
-	line "Oddd?"
+SaffronMagnetTrainOddishText_ENG:
+	text "ODDISH: ¿Oodd?"
+	done
+
+SaffronMagnetTrainOddishText_ESP:
+	text "YERBARRARA: ¿Yeer?"
+	done
+
+SaffronMagnetTrainOddishText_JPN:
+	text "NAZONOKUSA: ¿Nazo?"
 	done
 	
-UnknownText_0x7e355ab:
-	text "<PLAYER> received"
+UnknownText_0x7e355ab_ENG:
+	text "<PLAYER> recibió a"
 	line "BULBASAUR."
+	done
+
+UnknownText_0x7e355ab_ESP:
+	text "<PLAYER> recibió a"
+	line "BULBIZARRO."
+	done
+
+UnknownText_0x7e355ab_JPN:
+	text "<PLAYER> recibió a"
+	line "FUSIGIDANE."
 	done
 	
 AlreadyGotBulbasaurText:
-	text "I have many tree"
-	line "species from"
-	cont "around NIHON!"
+	text "¡Tengo muchas"
+	line "especies arbóreas"
+	cont "de todo NIHON!"
 	done
 	
 PartyFullBulbasaurText:
-	text "You've already got"
-	line "too many #MON"
-	cont "with you!"
+	text "¡Ya llevas muchos"
+	line "#MON en tu"
+	cont "equipo!"
 	done
 	
 NoBulbasaurText:
-	text "I understand."
-	para "I'll be here if"
-	line "you change your"
-	cont "mind!"
+	text "Entiendo."
+	para "¡Estaré por aquí"
+	line "si cambias de"
+	cont "idea!"
 	done
 	
 
-ILoveBulbasaurText:
-	text "Hi there!"
-	para "I'm running an"
-	line "arboretum."
-	para "That means I take"
-	line "care of trees!"
-	para "This building is"
-	line "full of windows"
-	para "that let light in"
-	line "for the trees."
-	para "It's also full of"
-	line "GRASS #MON to"
-	cont "take care of them!"
-	para "I can only keep so"
-	line "many #MON here,"
-	cont "though."
-	para "I've got a"
-	line "BULBASAUR that I"
-	para "need to find a"
-	line "good home for."
-	para "Would you be"
-	line "willing to take"
-	cont "it?"
+ILoveBulbasaurText_Start:
+	text "¡Hola!"
+	para "Estoy al cargo de"
+	line "este arboreto."
+	para "¡Lo que significa"
+	line "que cuido árboles!"
+	para "Este recinto está"
+	line "lleno de ventanas"
+	cont "por las que pasa"
+	cont "la luz."
+	para "¡Y también hay"
+	line "muchos #MON"
+	cont "planta que cuidan"
+	cont "de ellos!"
+	para "Aunque yo no puedo"
+	line "cuidar de todos"
+	cont "ellos."
+	done
+
+ILoveBulbasaurText_ENG:
+	text "Tengo un BULBASAUR"
+	line "que me gustaría"
+	cont "dejar en mejores"
+	cont "manos."
+	done
+
+ILoveBulbasaurText_ESP:
+	text "Tengo un"
+	line "BULBIZARRO que me"
+	cont "gustaría dejar en"
+	cont "mejores manos."
+	done
+
+ILoveBulbasaurText_JPN:
+	text "Tengo un"
+	line "FUSIGIDANE que me"
+	cont "gustaría dejar en"
+	cont "mejores manos."
+	done
+
+ILoveBulbasaurText_End:
+	text "¿Te gustaría"
+	line "llevártelo?"
 	done
 	
 GiveBulbasaurText:
-	text "I'm sure you'll"
-	line "take great care"
-	cont "of it!"
+	text "¡No dudo de que lo"
+	line "cuidarás muy bien!"
 	done
 
 
@@ -175,3 +283,4 @@ RyukyuArboretum_MapEvents:
 	object_event 14,  8, SPRITE_BULBASAUR, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, SaffronMagnetTrainBulbasaurScript, EVENT_EXPLODING_TRAP_14
 	object_event  6,  7, SPRITE_PARAS, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, SaffronMagnetTrainParasScript, -1
 	object_event 12, 11, SPRITE_YOUNGSTER, SPRITEMOVEDATA_WALK_UP_DOWN, 1, 1, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, SaffronMagnetTrainSpeechHouseYoungsterScript, -1
+

@@ -1,10 +1,10 @@
-	db "FLYCATCHER@" ; species name
-	dw 403, 270 ; height, weight
-
-	db   "Fights by pitching"
-	next "toxic clumps that"
-	next "it spits out."
-
-	page "The faster they"
-	next "pitch, the more"
-	next "respect they earn.@"
+	db "MATAMOSCAS@" ; species name
+	dw 13, 122 ; height, weight
+	
+	db   "Una planta que es"
+	next "sorprendentemente"
+	next "veloz. Se mueve"
+	
+	page "por tierra mucho"
+	next "más rápido que sus"
+	next "preevoluciones.@"

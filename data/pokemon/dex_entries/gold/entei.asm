@@ -1,10 +1,10 @@
-	db "VOLCANO@" ; species name
-	dw 611, 4370 ; height, weight
+	db "VOLCÁN@" ; species name
+	dw 21, 1980 ; height, weight
 
-	db   "Volcanoes erupt"
-	next "when it barks. Un-"
-	next "able to restrain"
+	db   "Este musculoso"
+	next "#MON recorre el"
+	next "mundo expulsando"
 
-	page "its extreme power,"
-	next "it races headlong"
-	next "around the land.@"
+	page "llamas tan calien-"
+	next "tes como el magma"
+	next "de un volcán.@"

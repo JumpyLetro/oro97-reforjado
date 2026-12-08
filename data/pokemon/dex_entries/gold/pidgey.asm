@@ -1,10 +1,10 @@
-	db "TINY BIRD@" ; species name
-	dw 100, 40 ; height, weight
+	db "PAJARITO@" ; species name
+	dw 3, 18 ; height, weight
 
-	db   "It usually hides"
-	next "in tall grass. Be-"
-	next "cause it dislikes"
+	db   "Aletea rápidamente"
+	next "sobre la hierba"
+	next "para levantar una"
 
-	page "fighting, it pro-"
-	next "tects itself by"
-	next "kicking up sand.@"
+	page "nube de polvo que"
+	next "le permite cazar"
+	next "insectos.@"

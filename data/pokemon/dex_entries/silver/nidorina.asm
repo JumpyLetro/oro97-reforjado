@@ -1,10 +1,10 @@
-	db "POISON PIN@" ; species name
-	dw 207, 440 ; height, weight
+	db "PIN VENENO@" ; species name
+	dw 8, 200 ; height, weight
 
-	db   "It has a calm and"
-	next "caring nature."
-	next "Because its horn"
+	db   "Es dócil por natu-"
+	next "raleza. Pero,"
+	next "si le atacan,"
 
-	page "grows slowly, it"
-	next "prefers not to"
-	next "fight.@"
+	page "se le erizan las"
+	next "púas que le rodean"
+	next "el cuerpo.@"

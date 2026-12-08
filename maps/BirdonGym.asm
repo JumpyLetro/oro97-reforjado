@@ -137,35 +137,31 @@ postrematchscriptMorty:
 	end
 
 MortyRematchText:
-	text "Am I seeing a"
-	line "ghost, or have"
-	cont "you returned to"
-	cont "my GYM once more?"
-	
-	para "if it be true,"
-	line "then please"
-	cont "indulge me in a"
-	cont "battle once"
-	cont "again so I may"
-	cont "further my"
-	cont "training!"
+	text "¿Estoy viendo un"
+	line "fantasma o es que"
+	para "has vuelto a mi"
+	line "GIMNASIO?"
+	para "Si es así,"
+	line "¡concédeme un"
+	para "combate una vez"
+	line "más para avanzar"
+	para "con mi"
+	line "entrenamiento!"
 	done
 
 MortyRematchWinText:
-	text "Impeccable…"
+	text "Impecable…"
 	done
 
 MortyAfterRematchText:
-	text "That rainbow bird"
-	line "of legend… did"
-	cont "you ever witness"
-	cont "it during your"
-	cont "travels?"
-	
-	para "If it were to"
-	line "appear for anyone"
-	cont "I would think it"
-	cont "to be you."
+	text "El ave arcoíris"
+	line "de la leyenda…"
+	para "¿La has visto"
+	line "durante tu viaje?"
+	para "Si llegase a"
+	line "aparecer frente a"
+	para "alguien, creo que"
+	line "sería frente a ti."
 	done
 
 BirdonGymActivateRockets:
@@ -219,142 +215,121 @@ BirdonGymGrampsSlowStepDownMovement:
 	step_end
 
 MortyIntroText:
-	text "Good of you to"
-	line "have come."
-
-	para "Here in BIRDON,"
-	line "#MON have been"
-	cont "revered."
-
-	para "It's said that a"
-	line "rainbow-colored"
-
-	para "#MON of flame"
-	line "will come down"
-
-	para "before a truly"
-	line "powerful trainer."
-
-	para "I believed that"
-	line "tale, so I have"
-
-	para "secretly trained"
-	line "here all my life."
-
-	para "As a result, I can"
-	line "now see what"
-	cont "others cannot."
-
-	para "Just a bit more…"
-
-	para "With a little"
-	line "more, I could see"
-
-	para "a future in which"
-	line "I meet the #MON"
-	cont "of rainbow colors."
-
-	para "You're going to"
-	line "help me reach that"
-	cont "level!"
+	text "Me alegro de que"
+	line "hayas venido."
+	para "Aquí en ERIAL,"
+	line "los #MON son"
+	cont "venerados."
+	para "Se dice que un"
+	line "#MON de llamas"
+	para "del color del arco"
+	line "iris bajará ante"
+	para "un verdadero"
+	line "entrenador."
+	para "Yo creo en esa"
+	line "historia y, por"
+	para "eso, llevo entre-"
+	line "nándome aquí toda"
+	cont "mi vida."
+	para "Así que ahora"
+	line "puedo ver cosas"
+	cont "que otros no ven."
+	para "Sólo un poco más…"
+	para "Con un poco más,"
+	line "podría ser yo"
+	para "quien viera al"
+	line "#MON de los"
+	para "colores del arco"
+	line "iris."
+	para "¡Ayúdame a alcan-"
+	line "zar ese nivel!"
 	done
 
 MortyWinLossText:
-	text "I'm not good"
-	line "enough yet…"
-
-	para "All right. This"
-	line "BADGE is yours."
+	text "Aún no soy lo"
+	line "bastante bueno…"
+	para "De acuerdo. Esta"
+	line "MEDALLA es tuya."
 	done
 
 Text_ReceivedFogBadge:
-	text "<PLAYER> received"
-	line "FOGBADGE."
+	text "<PLAYER> recibió la"
+	line "MEDALLA NIEBLA."
 	done
 
 MortyText_FogBadgeSpeech:
-	text "By having FOG-"
-	line "BADGE, #MON up"
-
-	para "to L50 will obey"
-	line "you."
-
-	para "Also, #MON that"
-	line "know SURF will be"
-
-	para "able to use that"
-	line "move anytime."
-
-	para "I want you to have"
-	line "this too."
+	text "Con la MEDALLA"
+	line "NIEBLA, te obede-"
+	cont "cerán todos los"
+	cont "#MON hasta el"
+	cont "nivel 50."
+	para "Y los #MON que"
+	line "sepan SURF podrán"
+	para "usarlo en"
+	line "cualquier momento."
+	para "Quédate con esto"
+	line "también."
 	done
 
 MortyText_ShadowBallSpeech:
-	text "It's SHADOW BALL."
-	line "It causes damage"
-
-	para "and may reduce"
-	line "SPCL.DEF."
-
-	para "Use it if it"
-	line "appeals to you."
+	text "Es BOLA SOMBRA."
+	line "Causa daños y"
+	para "puede reducir la"
+	line "DEFENSA ESPECIAL."
+	para "Úsala si te gusta."
 	done
 
 MortyFightDoneText:
-	text "I see…"
-
-	para "Your journey has"
-	line "taken you to far-"
-	cont "away places."
-
-	para "And you have wit-"
-	line "nessed much more"
-	cont "than I."
-
-	para "I envy you for"
-	line "that…"
+	text "Entiendo…"
+	para "Tu viaje te ha"
+	line "llevado a tierras"
+	cont "lejanas."
+	para "Y has presenciado"
+	line "muchas más cosas"
+	cont "que yo."
+	para "¡Cómo te envidio…!"
 	done
 
 
 MediumRebeccaSeenText:
-	text "The power of all"
-	line "those you defeated"
-	cont "comes to me!"
+	text "¡El poder de todos"
+	line "a los que venciste"
+	cont "está en mí!"
 	done
 
 MediumRebeccaBeatenText:
-	text "Strong…"
-	line "Far too strong…"
+	text "Fuerte…"
+	line "Muy fuerte…"
 	done
 
 MediumRebeccaAfterBattleText:
-	text "What is the source"
-	line "of your power?"
+	text "¿De dónde proviene"
+	line "tu poder?"
 	done
 
 BirdonGymGuyText:
-	text "The GYM here is"
-	line "full of holes that"
-	para "will send you back"
-	line "to the entrance."
-	para "But some can be"
-	line "walked over to get"
-	cont "by."
-	para "Watch your step!"
+	text "Este GIMNASIO está"
+	line "repleto de"
+	para "agujeros que te"
+	line "enviarán de vuelta"
+	cont "a la entrada."
+	para "Pero hay algunos"
+	line "por los que puedes"
+	cont "caminar."
+	para "¡Vigila tus pasos!"
 	done
 
 BirdonGymGuyWinText:
-	text "Whew, <PLAYER>."
-	line "You did great!"
-
-	para "I was cowering in"
-	line "the corner out of"
-	cont "pure terror!"
+	text "¡Uauu, <PLAYER>!"
+	line "¡Genial!"
+	para "¡Me escondí en el"
+	line "rincón muerto de"
+	cont "miedo!"
 	done
 
 SageMasaSeenText:
-	text "I have little to"
-	line "say."
+	text "No tengo mucho que"
+	line "decir."
 	done
 
 SageMasaBeatenText:
@@ -362,44 +337,43 @@ SageMasaBeatenText:
 	done
 
 SageMasaAfterBattleText:
-	text "Complete the"
-	line "task."
+	text "Llega a la cima."
 	done
 
 MediumDorisSeenText:
-	text "Fufufufu…"
-	line "I see it clearly."
-
-	para "I can see into"
-	line "your soul!"
+	text "¡Fufufufu…!"
+	line "Lo veo claramente."
+	para "¡Puedo ver lo que"
+	line "encierra tu alma!"
 	done
 
 MediumDorisBeatenText:
-	text "Though I read you,"
-	line "I still lost…"
+	text "A pesar de leerte"
+	line "el pensamiento,"
+	cont "he perdido…"
 	done
 
 MediumDorisAfterBattleText:
-	text "Darn! I forgot"
-	line "that I predicted I"
-	cont "would lose to you."
+	text "¡Maldición! Olvidé"
+	line "que predije mi"
+	cont "derrota contra ti."
 	done
 	
 SageEdmondSeenText:
-	text "I sense that a"
-	line "long journey"
-	cont "awaits you."
+	text "Presiento que te"
+	line "depara un largo"
+	cont "viaje."
 	done
 
 SageEdmondBeatenText:
-	text "This was but a"
-	line "step."
+	text "Este ha sido"
+	line "apenas un paso."
 	done
 
 SageEdmondAfterBattleText:
-	text "Are you ready for"
-	line "what you will be"
-	cont "called to do?"
+	text "¿Estás preparado"
+	line "para aquello que"
+	cont "se te encomiende?"
 	done
 
 BirdonGym_MapEvents:

@@ -12,6 +12,10 @@
 	const PP_ITEM2
 	const PP_ITEM3
 	const PP_ITEM4
+GetLanguage_KantoPowerPlant:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 KantoPowerPlant_MapScripts:
 	db 0 ; scene scripts
@@ -37,7 +41,26 @@ Surge_afterbattle:
 	checkevent EVENT_TOOK_THE_PICHU
 	iftrue Surge_afterpichu
 	opentext
-	writetext SurgeTakeThisPichuText
+	callasm GetLanguage_KantoPowerPlant
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext SurgeTakeThisPichuText_ENG
+	jump .Continued_17
+.Spanish:
+	writetext SurgeTakeThisPichuText_ESP
+	jump .Continued_17
+.Japanese:
+	writetext SurgeTakeThisPichuText_JPN
+.Continued_17:
+	waitbutton
+	writetext SurgeTakeThisPichuText_Continued
+	jump .Continue
+
+.Continue:
 	waitbutton
 	checkcode VAR_PARTYCOUNT
 	ifequal PARTY_LENGTH, .PartyFullSurge
@@ -66,99 +89,126 @@ Surge_afterpichu:
 	end
 
 Surge_beforebattletext:
-	text "SURGE: Hey, you"
-	line "little tyke!"
+	text "SURGE: ¡Ey, tú,"
+	line "chispilla!"
 
-	para "What would make"
-	line "a kid like you"
-	cont "want to come out"
-	cont "to this abandoned"
-	cont "dump?"
+	para "¿Qué hace que"
+	line "alguien como tú"
+	cont "quiera venir a"
+	cont "este cuchitril"
+	cont "abandonado?"
 
-	para "This area is where"
-	line "I come to train"
-	cont "my powerful"
-	cont "ELECTRIC #MON!"
+	para "¡Aquí es donde"
+	line "entreno a mis"
+	cont "poderosos #MON"
+	cont "de tipo ELÉCTRICO!"
 
-	para "If you came here"
-	line "looking for a"
-	cont "challenge, then"
-	cont "you've got one!"
+	para "Si vienes buscan-"
+	line "do un desafío,"
+	cont "¡lo has"
+	cont "encontrado!"
 
-	para "I'll zap you just"
-	line "like I did my"
-	cont "enemies in war!"
+	para "¡Te achicharraré"
+	line "igual que hice"
+	cont "con mis enemigos"
+	cont "en la guerra!"
 	done
 
 Surge_beatentext:
-	text "SURGE: Arrrgh!"
-	line "You are strong!"
-
-	para "You're no normal"
-	line "kid, that's for"
-	cont "sure!"
+	text "SURGE: ¡Arrrgh!"
+	para "¡Está claro que"
+	line "te has curtido"
+	cont "en mil batallas!"
 	done
 
-SurgeTakeThisPichuText:
-	text "So what gives?"
+SurgeTakeThisPichuText_ENG:
+	text "¿Y bien?"
 
-	para "There's nothing"
-	line "to be found in"
-	cont "this old place"
-	cont "besides the"
-	cont "VOLTORB!"
+	para "En este viejo"
+	line "lugar no hay nada"
+	cont "que encontrar,"
+	cont "aparte de los"
+	cont "VOLTORB."
+	done
 
-	para "…"
+SurgeTakeThisPichuText_ESP:
+	text "¿Y bien?"
 
-	para "The gym challenge"
-	line "is what you're"
-	cont "here for?"
+	para "En este viejo"
+	line "lugar no hay nada"
+	cont "que encontrar,"
+	cont "aparte de los"
+	cont "VOLTIORBES."
+	done
 
-	para "Hah! Sorry kid"
-	line "but I'm off duty"
-	cont "since the LEAGUE"
-	cont "expanded to the"
-	cont "whole nation!"
+SurgeTakeThisPichuText_JPN:
+	text "¿Y bien?"
 
-	para "I might not have"
-	line "a THUNDERBADGE to"
-	cont "give, but maybe"
-	cont "you'd be a good"
-	cont "trainer for"
-	cont "this PICHU that"
-	cont "I hatched!"
+	para "En este viejo"
+	line "lugar no hay nada"
+	cont "que encontrar,"
+	cont "aparte de los"
+	cont "BIRIRIDAMA."
+	done
 
-	para "I'm no good with"
-	line "kids! So take"
-	cont "good care of it!"
+SurgeTakeThisPichuText_Continued:
+	text "…"
+
+	para "¿Has venido por"
+	line "el desafío de"
+	cont "los gimnasios?"
+
+	para "¡Ja! Lo siento,"
+	line "joven, pero me"
+	cont "retiré cuando la"
+	cont "LIGA se amplió"
+	cont "a toda la nación."
+
+	para "Me temo que no"
+	line "tengo ninguna"
+	cont "MEDALLA TRUENO"
+	cont "que darte."
+
+	para "Pero algo me dice"
+	line "que cuidarás bien"
+	cont "de este PICHU"
+	cont "que salió de un"
+	cont "HUEVO."
+
+	para "¡A mí no se me dan"
+	line "bien los bebés!"
+	cont "¡Cuídalo mucho!"
 	done
 
 SurgeExplainPichuMetronomeText:
-	text "That PICHU knows"
-	line "a special move!"
+	text "¡Ese PICHU conoce"
+	line "un movimiento"
+	cont "especial!"
 
-	para "EGG hatched"
-	line "#MON often do!"
+	para "¡A menudo los"
+	line "#MON nacidos"
+	cont "de un HUEVO los"
+	cont "aprenden!"
 	done
 
 
 SurgePlayerReceivedPichuText:
-	text "<PLAYER> received"
-	line "PICHU!"
+	text "¡<PLAYER> recibió"
+	line "a PICHU!"
 	done
 
 SurgePartyFullText:
-	text "Might want to go"
-	line "make room in your"
-	cont "party first!"
+	text "¡Será mejor que"
+	line "hagas sitio en"
+	cont "tu equipo!"
 	done
 
 SurgeFinalText:
-	text "Good luck with"
-	line "the INDIGO GYM!"
+	text "¡Buena suerte en"
+	line "el GIMNASIO AÑIL!"
 
-	para "You're gonna need"
-	line "it!"
+	para "¡La vas a"
+	line "necesitar!"
 	done
 
 ;----------------------------------------------------------------------------------------
@@ -276,7 +326,7 @@ Voltorb8:
 	end
 
 VoltorbText:
-	text "Bzzzt!"
+	text "¡Bzzzt!"
 	done
 
 PPItem1:

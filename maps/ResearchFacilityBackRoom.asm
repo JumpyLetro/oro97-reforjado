@@ -27,7 +27,7 @@ MewtwoScript:
 
 	
 MewtwoText:
-	text "Mew!"
+	text "¡Mew!"
 	done
 
 

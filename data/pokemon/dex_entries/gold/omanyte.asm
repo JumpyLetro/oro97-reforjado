@@ -1,10 +1,10 @@
-	db "SPIRAL@" ; species name
-	dw 104, 170 ; height, weight
+	db "ESPIRAL@" ; species name
+	dw 4, 75 ; height, weight
 
-	db   "Revived from an"
-	next "ancient fossil,"
-	next "this #MON uses"
+	db   "En tiempos prehis-"
+	next "tóricos, vivía en"
+	next "el fondo del mar y"
 
-	page "air stored in its"
-	next "shell to sink and"
-	next "rise in water.@"
+	page "se alimentaba de"
+	next "plancton. Aún se"
+	next "ven sus fósiles.@"

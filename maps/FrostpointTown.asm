@@ -42,48 +42,47 @@ FrostpointTownTeacherScript:
 	jumptextfaceplayer FrostpointTownTeacherText
 
 FrostpointTownTwinText:
-	text "I love the snow!"
-	para "I also love"
-	line "swimming, but it's"
-	para "too cold here to"
-	line "spend too long"
-	cont "in the water."
+	text "¡Me encanta la"
+	line "nieve!"
+	para "Y nadar también,"
+	line "pero aquí hace"
+	para "demasiado frío"
+	line "para eso."
 	done
 
 FrostpointTownRockerText:
-	text "The air is so"
-	line "crisp and clean"
-	cont "here."
-	para "I could never live"
-	line "in a smoggy city."
+	text "El aire de aquí es"
+	line "muy fresco y"
+	cont "limpio."
+	para "Nunca podría vivir"
+	line "en una ciudad"
+	cont "contaminada."
 	done
 
 FrostpointTownTeacherText:
-	text "Did you come"
-	line "through the"
-	cont "DEEPWATER PASSAGE?"
-	para "It's difficult to"
-	line "get here by water"
-	para "because of the"
-	line "whirlpools along"
-	cont "the way."
-	para "PRYCE's wife knows"
-	line "a secret technique"
-	para "that allows"
-	line "#MON to cross"
-	cont "whirlpools."
+	text "¿Has venido por el"
+	line "PASAJE ABISAL?"
+	para "Es difícil llegar"
+	line "así hasta aquí por"
+	para "los remolinos que"
+	line "hay en el agua."
+	para "La esposa de FREDO"
+	line "conoce una técnica"
+	para "secreta que le"
+	line "permite a los"
+	para "#MON"
+	line "atravesarlos."
 	done
 
 FrostpointTownGymSignText:
-	text "DEEPWATER PASSAGE"
-	line "North Entrance"
+	text "ENTRADA NORTE DEL"
+	line "PASAJE ABISAL"
 	done
 
 FrostpointTownSignText:
-	text "FROSTPOINT TOWN"
-
-	para "The frigid land"
-	line "of hardy people"
+	text "PUEBLO ESCARCHA"
+	para "La gélida tierra"
+	line "de la gente fuerte"
 	done
 
 FrostpointTown_MapEvents:

@@ -1,10 +1,10 @@
-	db "BIRD@" ; species name
-	dw 411, 870 ; height, weight
+	db "PÁJARO@" ; species name
+	dw 15, 395 ; height, weight
 
-	db   "Its well-developed"
-	next "chest muscles make"
-	next "it strong enough"
+	db   "Su excelente"
+	next "vista le permite"
+	next "ver MAGIKARP,"
 
-	page "to whip up a gusty"
-	next "windstorm with"
-	next "just a few flaps.@"
+	page "incluso cuando"
+	next "vuela a 1.000 m"
+	next "de altura.@"

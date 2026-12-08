@@ -1,10 +1,10 @@
-	db "PIG MONKEY@" ; species name
-	dw 303, 710 ; height, weight
+	db "MONO CERDO@" ; species name
+	dw 10, 320 ; height, weight
 
-	db   "If approached"
-	next "while asleep, it"
-	next "may awaken and"
+	db   "Ataca a todo aquel"
+	next "que le enfade."
+	next "No parará hasta"
 
-	page "angrily give chase"
-	next "in a groggy state"
-	next "of semi-sleep.@"
+	page "dar caza a quien"
+	next "le moleste, esté"
+	next "donde esté.@"

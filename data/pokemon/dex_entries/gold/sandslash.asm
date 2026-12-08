@@ -1,10 +1,10 @@
-	db "MOUSE@" ; species name
-	dw 303, 650 ; height, weight
+	db "RATÓN@" ; species name
+	dw 10, 295 ; height, weight
 
-	db   "In an attempt to"
-	next "hide itself, it"
-	next "will run around"
+	db   "Lo suyo es trepar"
+	next "árboles, hacerse"
+	next "una bola de púas"
 
-	page "at top speed to"
-	next "kick up a blinding"
-	next "dust storm.@"
+	page "y atacar desde"
+	next "arriba a sus"
+	next "enemigos.@"

@@ -1,59 +1,54 @@
 ArnieAskNumber1Text:
-	text "Do you get the"
-	line "feeling that there"
-
-	para "are more rare"
-	line "#MON around?"
-
-	para "I'm positive there"
-	line "are, so I look all"
-	cont "the time."
-
-	para "If I find one, I"
-	line "want to share the"
-
-	para "good news with"
-	line "everyone I know."
-
-	para "I know! Give me"
-	line "your phone number."
+	text "¿No sientes como"
+	line "si hubiera más"
+	para "#MON raros"
+	line "que antes?"
+	para "Sé positivamente"
+	line "que sí, así que"
+	para "los busco todo el"
+	line "tiempo."
+	para "Si encuentro uno,"
+	line "quiero contarle la"
+	para "buena nueva a todo"
+	line "el mundo."
+	para "¡Ya sé!"
+	line "Dame tu número de"
+	cont "teléfono."
 	done
 
 ArnieAskNumber2Text:
-	text "I want to let"
-	line "people know if I"
-	cont "see rare #MON."
-
-	para "Please give me"
-	line "your phone number!"
+	text "Quiero avisar a la"
+	line "gente cuando vea"
+	cont "#MON raros."
+	para "¡Por favor, dame"
+	line "tu número de"
+	cont "teléfono!"
 	done
 
 ArnieNumberAcceptedText:
-	text "If I spot any"
-	line "awesome #MON,"
-
-	para "I'll be sure to"
-	line "give you a call!"
+	text "Si descubro algún"
+	line "#MON curioso,"
+	para "¡ten por seguro"
+	line "que te llamaré!"
 	done
 
 ArnieNumberDeclinedText:
-	text "Aww! I want to"
-	line "tell someone about"
-	cont "my discoveries!"
+	text "¡Bua! ¡Quiero"
+	line "contar mis"
+	cont "descubrimientos!"
 	done
 
 ArniePhoneFullText:
-	text "There's no space"
-	line "for my number."
-
-	para "If you make room,"
-	line "register me!"
+	text "No hay espacio"
+	line "para mi número."
+	para "Si borras algún"
+	line "número, ¡registra"
+	cont "el mío!"
 	done
 
 ArnieRematchText:
-	text "It's my turn to"
-	line "win now!"
-
-	para "I've turned over a"
-	line "new leaf!"
+	text "¡Ahora me toca"
+	line "ganar!"
+	para "¡Es hora de pasar"
+	line "página!"
 	done

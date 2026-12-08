@@ -5,6 +5,11 @@
 	const KUMEPOKECENTER1F_BUG_CATCHER
 	const KUMEPOKECENTER1F_CHRIS
 
+GetLanguage_KumePokecenter1F:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 KumePokecenter1F_MapScripts:
 	db 0 ; scene scripts
 
@@ -18,14 +23,40 @@ KumePokecenter1FTeacherScript:
 
 KumeJigglypuff:
 	opentext
-	writetext KumeJigglypuffText
+	callasm GetLanguage_KumePokecenter1F
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext KumeJigglypuffText_ENG
+	jump .Continue
+.Spanish:
+	writetext KumeJigglypuffText_ESP
+	jump .Continue
+.Japanese:
+	writetext KumeJigglypuffText_JPN
+	jump .Continue
+.Continue:
 	cry JIGGLYPUFF
 	waitbutton
 	closetext
 	end
 
 KumePokecenter1FBugCatcherScript:
-	jumptextfaceplayer KumePokecenter1FBugCatcherText
+	callasm GetLanguage_KumePokecenter1F
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	jumptextfaceplayer KumePokecenter1FBugCatcherText_ENG
+.Spanish:
+	jumptextfaceplayer KumePokecenter1FBugCatcherText_ESP
+.Japanese:
+	jumptextfaceplayer KumePokecenter1FBugCatcherText_JPN
 
 Chris:
 	faceplayer
@@ -36,31 +67,60 @@ Chris:
 	end
 
 KumePokecenter1FTeacherText:
-	text "…Yeah, and he's"
-	line "not even a real"
-	cont "GYM LEADER!"
-
-	para "…Yes? I'm on the"
-	line "phone. Go away!"
+	text "Sí… ¡Y ni siquiera"
+	line "es un verdadero"
+	cont "LÍDER de GIMNASIO!"
+	para "¿Sí? Estoy al"
+	line "teléfono. ¡Fuera!"
 	done
 
-KumeJigglypuffText:
-	text "JIGGLYPUFF: Puu"
-	line "pupuu."
+KumeJigglypuffText_ENG:
+	text "JIGGLYPUFF: Puff,"
+	line "puff."
+	done
+KumeJigglypuffText_ESP:
+	text "BLANDUCHE: Duche,"
+	line "duche."
+	done
+KumeJigglypuffText_JPN:
+	text "PUDDING: Ding,"
+	line "ding."
 	done
 
-KumePokecenter1FBugCatcherText:
-	text "Most #MON get"
-	line "drowsy if they"
+KumePokecenter1FBugCatcherText_ENG:
+	text "Casi todos los"
+	line "#MON se duermen"
+	para "al oír cantar a"
+	line "JIGGLYPUFF."
+	para "Cuando un #MON"
+	line "está dormido sólo"
+	para "se pueden usar"
+	line "ciertos movi-"
+	cont "mientos."
+	done
 
-	para "hear a JIGGLYPUFF"
-	line "singing."
+KumePokecenter1FBugCatcherText_ESP:
+	text "Casi todos los"
+	line "#MON se duermen"
+	para "al oír cantar a"
+	line "BLANDUCHE."
+	para "Cuando un #MON"
+	line "está dormido sólo"
+	para "se pueden usar"
+	line "ciertos movi-"
+	cont "mientos."
+	done
 
-	para "There are several"
-	line "moves that can be"
-
-	para "used only while a"
-	line "#MON is asleep."
+KumePokecenter1FBugCatcherText_JPN:
+	text "Casi todos los"
+	line "#MON se duermen"
+	para "al oír cantar a"
+	line "PUDDING."
+	para "Cuando un #MON"
+	line "está dormido sólo"
+	para "se pueden usar"
+	line "ciertos movi-"
+	cont "mientos."
 	done
 
 KumePokecenter1F_MapEvents:
@@ -81,3 +141,4 @@ KumePokecenter1F_MapEvents:
 	object_event  2,  3, SPRITE_JIGGLYPUFF, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, KumeJigglypuff, -1
 	object_event  3,  3, SPRITE_BUG_CATCHER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, KumePokecenter1FBugCatcherScript, -1
 	object_event 10,  1, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, Chris, -1
+

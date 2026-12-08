@@ -18,23 +18,23 @@ KantoHotelRocker:
 	jumptextfaceplayer KantoHotelRockerText
 	
 KantoHotelJanineText:
-	text "Me and my boy-"
-	line "friend are on"
-	cont "vacation!"
+	text "¡Mi novio y yo"
+	line "estamos de"
+	cont "vacaciones!"
 	done
 	
 KantoHotelRockerText:
-	text "I've never been to"
-	line "KANTO before."
-	para "There's a lot to"
-	line "see here."
+	text "Nunca había estado"
+	line "en KANTO."
+	para "Hay mucho que ver"
+	line "por aquí."
 	done
 
 KantoHotelNurseText:
-	text "#MON? No, this"
-	line "is a hotel for"
-	cont "people."
-	para "We're full up."
+	text "¿#MON? No, este"
+	line "hotel es para"
+	cont "personas."
+	para "Estamos llenos."
 	done
 
 KantoHotel_MapEvents:

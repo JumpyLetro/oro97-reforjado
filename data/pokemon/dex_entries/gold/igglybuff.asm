@@ -1,10 +1,10 @@
-	db "BALLOON@" ; species name
-	dw 100, 20 ; height, weight
+	db "GLOBO@" ; species name
+	dw 3, 10 ; height, weight
 
-	db   "It has a very soft"
-	next "body. If it starts"
-	next "to roll, it will"
+	db   "Para caminar, en"
+	next "lugar de usar los"
+	next "pies que tiene,"
 
-	page "bounce all over"
-	next "and be impossible"
-	next "to stop.@"
+	page "opta por dar botes"
+	next "con su cuerpo re-"
+	next "dondo y blandito.@"

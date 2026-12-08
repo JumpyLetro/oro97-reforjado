@@ -1,10 +1,10 @@
-	db "COTTONWEED@" ; species name
-	dw 104, 10 ; height, weight
+	db "ALGADÓN@" ; species name
+	dw 4, 5 ; height, weight
 
-	db   "To keep from being"
-	next "blown away by the"
-	next "wind, they gather"
+	db   "Es tan ligero, que"
+	next "la brisa más leve"
+	next "se lo puede llevar"
 
-	page "in clusters. They"
-	next "do enjoy gentle"
-	next "breezes, though.@"
+	page "por delante. Puede"
+	next "ir flotando de una"
+	next "ciudad a otra.@"

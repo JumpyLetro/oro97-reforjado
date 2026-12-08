@@ -1,10 +1,10 @@
-	db "SHADOW@" ; species name
-	dw 411, 890 ; height, weight
+	db "SOMBRA@" ; species name
+	dw 15, 405 ; height, weight
 
-	db   "It steals heat"
-	next "from its surround-"
-	next "ings. If you feel"
+	db   "De noche, se ocul-"
+	next "ta en las sombras"
+	next "y absorbe el calor"
 
-	page "a sudden chill, it"
-	next "is certain that a"
-	next "GENGAR appeared.@"
+	page "de la gente. El"
+	next "frío que transmite"
+	next "es estremecedor.@"

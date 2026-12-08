@@ -1,10 +1,10 @@
-	db "DRAGON@" ; species name
-	dw 104, 180 ; height, weight
+	db "DRAGÓN@" ; species name
+	dw 4, 80 ; height, weight
 
-	db   "If attacked by a"
-	next "larger enemy, it"
-	next "quickly swims to"
+	db   "Cuando están en un"
+	next "lugar seguro, se"
+	next "ponen a juguetear"
 
-	page "safety by adeptly"
-	next "controlling its"
-	next "dorsal fin.@"
+	page "y a enroscarse"
+	next "entre ellos por"
+	next "las colas.@"

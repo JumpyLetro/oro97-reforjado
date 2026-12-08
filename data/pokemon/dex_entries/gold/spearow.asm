@@ -1,10 +1,10 @@
-	db "TINY BIRD@" ; species name
-	dw 100, 40 ; height, weight
+	db "PAJARITO@" ; species name
+	dw 3, 20 ; height, weight
 
-	db   "It flaps its short"
-	next "wings to flush out"
-	next "insects from tall"
+	db   "Para proteger"
+	next "su territorio,"
+	next "revolotea sin"
 
-	page "grass. It then"
-	next "plucks them with"
-	next "its stubby beak.@"
+	page "cesar, piando con"
+	next "chillidos bastante"
+	next "fuertes.@"

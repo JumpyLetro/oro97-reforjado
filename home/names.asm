@@ -129,7 +129,22 @@ GetPokemonName::
 	add hl, hl ; hl = hl * 4
 	add hl, de ; hl = (hl*4) + de
 	add hl, hl ; hl = (5*hl) + (5*hl)
+	ld a, [wGBPrinter]
+	cp GBPRINTER_NORMAL
+	jr z, .Spanish
+	cp GBPRINTER_DARKER
+	jr z, .Spanish
+	cp GBPRINTER_DARKEST
+	jr z, .Japanese
+.English:
 	ld de, PokemonNames
+	jr .GotNames
+.Spanish:
+	ld de, NombresPokemon
+	jr .GotNames
+.Japanese:
+	ld de, PokemonNamae
+.GotNames
 	add hl, de
 
 ; Terminator
@@ -242,12 +257,12 @@ GetTMHMName::
 	ret
 
 .TMText:
-	db "TM"
+	db "MT"
 .TMTextEnd:
 	db "@"
 
 .HMText:
-	db "HM"
+	db "MO"
 .HMTextEnd:
 	db "@"
 

@@ -36,22 +36,24 @@ TrainerGruntM31:
 	waitbutton
 	closetext
 	end
-	
+
+
 GruntM31SeenText:
-	text "Yeowch! I tripped"
-	line "while running out"
-	cont "of the dancing"
-	cont "hall!"
+	text "¡Ay! ¡Me tropecé"
+	line "mientras salía"
+	cont "corriendo del"
+	cont "salón de baile!"
 	done
-	
+
 GruntM31BeatenText:
-	text "Party's over…"
+	text "Se acabó la"
+	line "fiesta…"
 	done
-	
+
 GruntM31AfterBattleText:
-	text "Why'd you have"
-	line "to go and bust"
-	cont "in on our fun?"
+	text "¿Por qué tuviste"
+	line "que arruinarnos"
+	cont "la diversión?"
 	done
 
 
@@ -67,22 +69,23 @@ TrainerGruntF9:
 	end
 	
 GruntF9SeenText:
-	text "I'm so totally"
-	line "like, not letting"
-	cont "you get any"
-	cont "further in here."
+	text "O sea, no voy"
+	line "a dejar que"
+	cont "sigas avanzando"
+	cont "por aquí."
 	done
-	
+
 GruntF9BeatenText:
-	text "Like, dang!"
+	text "¡Qué fuerte, tío!"
 	done
-	
+
 GruntF9AfterBattleText:
-	text "Our commander will"
-	line "get you! If you"
-	cont "even make it to"
-	cont "the top of this"
-	cont "stinky old place!"
+	text "¡Nuestro jefe"
+	line "acabará contigo!"
+	cont "¡Si es que logras"
+	cont "llegar a lo más"
+	cont "alto de este"
+	cont "viejo cuchitril!"
 	done
 
 TrainerGruntM34:
@@ -97,23 +100,25 @@ TrainerGruntM34:
 	end
 	
 GruntM34SeenText:
-	text "Halt before the"
-	line "black knight of"
-	cont "CASTLE MOUNTAIN!"
+	text "¡Detente ante el"
+	line "caballero negro de"
+
+	para "la MONTAÑA"
+	line "CASTILLO!"
 	done
-	
+
 GruntM34BeatenText:
-	text "A knight keeps"
-	line "his honor!"
+	text "¡Un caballero man-"
+	line "tiene su honor!"
 	done
-	
+
 GruntM34AfterBattleText:
-	text "What do you mean"
-	line "TEAM ROCKET has"
-	cont "no honor?"
-	
-	para "Honor among"
-	line "thieves!"
+	text "¿Cómo que el TEAM"
+	line "ROCKET no tiene"
+	cont "honor?"
+
+	para "¡Honor entre"
+	line "ladrones!"
 	done
 
 HiddenDebris9:

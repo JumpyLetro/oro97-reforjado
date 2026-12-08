@@ -1,10 +1,10 @@
-	db "KISS@" ; species name
-	dw 104, 130 ; height, weight
+	db "BESO@" ; species name
+	dw 4, 60 ; height, weight
 
-	db   "Its lips are the"
-	next "most sensitive"
-	next "parts on its body."
+	db   "Sus labios son la"
+	next "parte más sensible"
+	next "de su cuerpo."
 
-	page "It always uses its"
-	next "lips first to"
-	next "examine things.@"
+	page "Los utiliza para"
+	next "tratar de identi-"
+	next "ficar objetos.@"

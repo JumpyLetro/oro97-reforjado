@@ -1,56 +1,56 @@
 ChadAskNumber1Text:
-	text "Huh? Is that thing"
-	line "a #DEX? Have"
-	cont "you met PROF.OAK?"
-
-	para "Huh? You have? "
-	line "That's way cool!"
-
-	para "I have a dream of"
-	line "becoming a #MON"
-
-	para "researcher like"
-	line "PROF.OAK."
-
-	para "May I please have"
-	line "your phone number?"
-
-	para "We should chat"
-	line "about PROF.OAK."
-
-	para "I'm sure it will"
-	line "be loads of fun!"
+	text "¿Eh? ¿Es eso una"
+	line "#DEX? ¿Has"
+	para "conocido al"
+	line "PROF. OAK?"
+	para "¿Eh? ¿De verdad? "
+	line "¡Es genial!"
+	para "He soñado que era"
+	line "un investigador"
+	para "#MON como el"
+	line "PROF. OAK."
+	para "Por favor, ¿me das"
+	line "tu número de"
+	cont "teléfono?"
+	para "Debemos hablar"
+	line "acerca del"
+	cont "PROF. OAK."
+	para "¡Seguro que va a"
+	line "ser divertidísimo!"
 	done
 
 ChadAskNumber2Text:
-	text "May I please have"
-	line "your phone number?"
-
-	para "We should chat"
-	line "about PROF.OAK."
-
-	para "I'm sure it will"
-	line "be loads of fun!"
+	text "Por favor, ¿me das"
+	line "tu número de"
+	cont "teléfono?"
+	para "Debemos hablar"
+	line "acerca del"
+	cont "PROF. OAK."
+	para "¡Seguro que va a"
+	line "ser divertidísimo!"
 	done
 
 ChadNumberAcceptedText:
-	text "You get your"
-	line "#DEX rated by"
-	cont "PROF.OAK, right?"
+	text "Debes escuchar la"
+	line "HORA #MON del"
+	cont "PROF. OAK, ¿vale?"
 	done
 
 ChadNumberDeclinedText:
-	text "Oh… I wish I had a"
-	line "chance to meet"
-	cont "PROF.OAK…"
+	text "Oh… Me gustaría"
+	line "tener la oportuni-"
+	cont "dad de conocer al"
+	cont "PROF. OAK…"
 	done
 
 ChadPhoneFullText:
-	text "Your phone list is"
-	line "completely full!"
+	text "¡Tu agenda de"
+	line "teléfonos está"
+	para "completamente"
+	line "llena!"
 	done
 
 ChadRematchText:
-	text "I've been waiting!"
-	line "Let's battle now!"
+	text "¡Te esperaba!"
+	line "¡Luchemos!"
 	done

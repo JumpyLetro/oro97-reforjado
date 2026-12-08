@@ -1,10 +1,10 @@
-	db "FAIRY@" ; species name
-	dw 200, 170 ; height, weight
+	db "HADA@" ; species name
+	dw 6, 78 ; height, weight
 
-	db   "Although it looks"
-	next "frightening, it is"
-	next "actually kind and"
+	db   "En realidad es muy"
+	next "cobarde. Cuando"
+	next "se enfrenta a un"
 
-	page "affectionate. It"
-	next "is very popular"
-	next "among women.@"
+	page "oponente, se enva-"
+	next "lentona para disi-"
+	next "mular el miedo.@"

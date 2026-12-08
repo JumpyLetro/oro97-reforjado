@@ -1,10 +1,10 @@
-	db "POISON PIN@" ; species name
-	dw 104, 150 ; height, weight
+	db "PIN VENENO@" ; species name
+	dw 4, 70 ; height, weight
 
-	db   "The poison hidden"
-	next "in its small horn"
-	next "is extremely po-"
+	db   "Pequeña y dócil,"
+	next "cuando la atacan,"
+	next "utiliza el cuerno"
 
-	page "tent. Even a tiny"
-	next "scratch can have"
-	next "fatal results.@"
+	page "venenoso que tiene"
+	next "encima de la"
+	next "cabeza.@"

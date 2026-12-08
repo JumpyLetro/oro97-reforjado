@@ -1,10 +1,10 @@
-	db "DARK@" ; species name
-	dw 200, 240 ; height, weight
+	db "SINIESTRO@" ; species name
+	dw 6, 108 ; height, weight
 
-	db   "To corner prey,"
-	next "they check each"
-	next "other's location"
+	db   "Al amanecer,"
+	next "resuena por la"
+	next "zona su inquietan-"
 
-	page "using barks that"
-	next "only they can"
-	next "understand.@"
+	page "te aullido para"
+	next "anunciar que es su"
+	next "territorio.@"

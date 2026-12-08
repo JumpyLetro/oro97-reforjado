@@ -1,10 +1,10 @@
-	db "MOUSE@" ; species name
-	dw 200, 260 ; height, weight
+	db "RATÓN@" ; species name
+	dw 6, 120 ; height, weight
 
-	db   "If it fell from a"
-	next "great height, this"
-	next "#MON could save"
+	db   "Habita zonas"
+	next "secas y arenosas."
+	next "Cuando se siente"
 
-	page "itself by rolling"
-	next "into a ball and"
-	next "bouncing.@"
+	page "amenazado utiliza"
+	next "la arena como"
+	next "camuflaje.@"

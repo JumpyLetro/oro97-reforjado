@@ -1,10 +1,10 @@
-	db "POISON PIN@" ; species name
-	dw 108, 200 ; height, weight
+	db "PIN VENENO@" ; species name
+	dw 5, 90 ; height, weight
 
-	db   "It is small, but"
-	next "its horn is filled"
-	next "with poison. It"
+	db   "Tiene unas orejas"
+	next "enormes que mueve"
+	next "sin parar para"
 
-	page "charges then stabs"
-	next "with the horn to"
-	next "inject poison.@"
+	page "detectar cualquier"
+	next "peligro que pueda"
+	next "presentarse.@"

@@ -1,10 +1,10 @@
 	db "GAS@" ; species name
-	dw 403, 2 ; height, weight
+	dw 13, 1 ; height, weight
 
-	db   "Its thin body is"
-	next "made of gas. It"
-	next "can envelop an"
+	db   "Su estrategia con-"
+	next "siste en envolver"
+	next "a su rival con su"
 
-	page "opponent of any"
-	next "size and cause"
-	next "suffocation.@"
+	page "gaseoso cuerpo"
+	next "envenenándole a"
+	next "través de la piel.@"

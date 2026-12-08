@@ -1,10 +1,10 @@
-	db "ELECTRIC@" ; species name
-	dw 307, 660 ; height, weight
+	db "ELÉCTRICO@" ; species name
+	dw 11, 300 ; height, weight
 
-	db   "Its body constant-"
-	next "ly discharges"
-	next "electricity. Get-"
+	db   "Al rozarse con"
+	next "otro ELECTABUZZ,"
+	next "controla las co-"
 
-	page "ting close to it"
-	next "will make your"
-	next "hair stand on end.@"
+	page "rrientes eléctri-"
+	next "cas que comunican"
+	next "sus sentimientos.@"

@@ -4,6 +4,10 @@
 	const KANTOGAMECORNERPRIZEROOM_CLERK1
 	const KANTOGAMECORNERPRIZEROOM_CLERK2
 	const KANTOGAMECORNERPRIZEROOM_CLERK3
+GetLanguage_KantoGameCornerPrizeRoom:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 KantoGameCornerPrizeRoom_MapScripts:
 	db 0 ; scene scripts
@@ -111,10 +115,10 @@ CeladonPrizeRoom_TMMenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "TM32    1500@"
-	db "TM29    3500@"
-	db "TM15    7500@"
-	db "CANCEL@"
+	db "MT32    1500@"
+	db "MT29    3500@"
+	db "MT15    7500@"
+	db "SALIR@"
 
 CeladonPrizeRoomPokemonVendor:
 	opentext
@@ -125,7 +129,18 @@ CeladonPrizeRoomPokemonVendor:
 .loop
 	writetext CeladonPrizeRoom_AskWhichPrizeText
 	special DisplayCoinCaseBalance
-	loadmenu .MenuHeader
+	callasm GetLanguage_KantoGameCornerPrizeRoom
+	ifequal GBPRINTER_NORMAL, .PokemonMenuSpanish
+	ifequal GBPRINTER_DARKER, .PokemonMenuSpanish
+	ifequal GBPRINTER_DARKEST, .PokemonMenuJapanese
+	loadmenu .MenuHeader_ENG
+	jump .PokemonMenuReady
+.PokemonMenuSpanish:
+	loadmenu .MenuHeader_ESP
+	jump .PokemonMenuReady
+.PokemonMenuJapanese:
+	loadmenu .MenuHeader_JPN
+.PokemonMenuReady:
 	verticalmenu
 	closewindow
 	ifequal 1, .pikachu
@@ -187,20 +202,48 @@ CeladonPrizeRoomPokemonVendor:
 	takecoins 8888
 	jump .loop
 
-.MenuHeader:
+.MenuHeader_ENG:
 	db MENU_BACKUP_TILES ; flags
 	menu_coords 0, 2, 17, TEXTBOX_Y - 1
-	dw .MenuData
+	dw .MenuData_ENG
 	db 1 ; default option
 
-.MenuData:
+.MenuData_ENG:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
 	db "PIKACHU    2222@"
 	db "DRATINI    5555@"
 	db "WOLFAN     8888@"
-	db "CANCEL@"
-	
+	db "SALIR@"
+
+.MenuHeader_ESP:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 17, TEXTBOX_Y - 1
+	dw .MenuData_ESP
+	db 1 ; default option
+
+.MenuData_ESP:
+	db STATICMENU_CURSOR ; flags
+	db 4 ; items
+	db "PIKACHU    2222@"
+	db "DRAQUÍN    5555@"
+	db "LOBIÑO     8888@"
+	db "SALIR@"
+
+.MenuHeader_JPN:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 17, TEXTBOX_Y - 1
+	dw .MenuData_JPN
+	db 1 ; default option
+
+.MenuData_JPN:
+	db STATICMENU_CURSOR ; flags
+	db 4 ; items
+	db "PIKACHU    2222@"
+	db "MINIRYU    5555@"
+	db "WOLFMAN    8888@"
+	db "SALIR@"
+
 DummyVendorScript:
 	end
 
@@ -223,7 +266,18 @@ KantoGameCornerDecorVendor_LoopScript:
 	
 .Poster
 	special DisplayCoinCaseBalance
-	loadmenu KantoGameCornerPostersVendorMenuHeader
+	callasm GetLanguage_KantoGameCornerPrizeRoom
+	ifequal GBPRINTER_NORMAL, .PostersMenuSpanish
+	ifequal GBPRINTER_DARKER, .PostersMenuSpanish
+	ifequal GBPRINTER_DARKEST, .PostersMenuJapanese
+	loadmenu KantoGameCornerPostersVendorMenuHeader_ENG
+	jump .PostersMenuReady
+.PostersMenuSpanish:
+	loadmenu KantoGameCornerPostersVendorMenuHeader_ESP
+	jump .PostersMenuReady
+.PostersMenuJapanese:
+	loadmenu KantoGameCornerPostersVendorMenuHeader_JPN
+.PostersMenuReady:
 	verticalmenu
 	closewindow
 	ifequal 1, .Pikachu
@@ -321,7 +375,18 @@ KantoGameCornerDecorVendor_LoopScript:
 
 .BigDolls; COME_BACK2
 	special DisplayCoinCaseBalance
-	loadmenu KantoGameCornerBigDollVendorMenuHeader
+	callasm GetLanguage_KantoGameCornerPrizeRoom
+	ifequal GBPRINTER_NORMAL, .BigDollMenuSpanish
+	ifequal GBPRINTER_DARKER, .BigDollMenuSpanish
+	ifequal GBPRINTER_DARKEST, .BigDollMenuJapanese
+	loadmenu KantoGameCornerBigDollVendorMenuHeader_ENG
+	jump .BigDollMenuReady
+.BigDollMenuSpanish:
+	loadmenu KantoGameCornerBigDollVendorMenuHeader_ESP
+	jump .BigDollMenuReady
+.BigDollMenuJapanese:
+	loadmenu KantoGameCornerBigDollVendorMenuHeader_JPN
+.BigDollMenuReady:
 	verticalmenu
 	closewindow
 	ifequal 1, .Onix
@@ -369,18 +434,44 @@ KantoGameCornerDecorVendor_FinishScript:
 	waitbutton
 	jump KantoGameCornerDecorVendor_LoopScript
 
-KantoGameCornerBigDollVendorMenuHeader:
+KantoGameCornerBigDollVendorMenuHeader_ENG:
 	db MENU_BACKUP_TILES ; flags
 	menu_coords 0, 2, 19, TEXTBOX_Y - 1
-	dw .MenuData
+	dw .MenuData_ENG
 	db 1 ; default option
 
-.MenuData:
+.MenuData_ENG:
 	db STATICMENU_CURSOR ; flags
 	db 3 ; items
-	db "BIG ONIX     2500@"
-	db "BIG LAPRAS   2500@"
-	db "CANCEL@"	
+	db "ONIX GIGANTE 2500@"
+	db "LAPRAS GIGA. 2500@"
+	db "SALIR@"
+
+KantoGameCornerBigDollVendorMenuHeader_ESP:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 19, TEXTBOX_Y - 1
+	dw .MenuData_ESP
+	db 1 ; default option
+
+.MenuData_ESP:
+	db STATICMENU_CURSOR ; flags
+	db 3 ; items
+	db "ÓNIX GIGANTE 2500@"
+	db "LAPLAS GIGA. 2500@"
+	db "SALIR@"
+
+KantoGameCornerBigDollVendorMenuHeader_JPN:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 19, TEXTBOX_Y - 1
+	dw .MenuData_JPN
+	db 1 ; default option
+
+.MenuData_JPN:
+	db STATICMENU_CURSOR ; flags
+	db 3 ; items
+	db "IWARK GIGA.  2500@"
+	db "LAPLACE GIGA.2500@"
+	db "SALIR@"
 
 KantoGameCornerConsoleVendorMenuHeader:
 	db MENU_BACKUP_TILES ; flags
@@ -394,22 +485,50 @@ KantoGameCornerConsoleVendorMenuHeader:
 	db "NES          1800@"
 	db "SUPER NES    1800@"
 	db "VIRTUAL BOY  1800@"
-	db "CANCEL@"	
+	db "SALIR@"	
 
-KantoGameCornerPostersVendorMenuHeader:
+KantoGameCornerPostersVendorMenuHeader_ENG:
 	db MENU_BACKUP_TILES ; flags
 	menu_coords 0, 2, 19, TEXTBOX_Y - 1
-	dw .MenuData
+	dw .MenuData_ENG
 	db 1 ; default option
 
-.MenuData:
+.MenuData_ENG:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
 	db "PIKACHU      1800@"
 	db "CLEFAIRY     1800@"
 	db "JIGGLYPUFF   1800@"
-	db "CANCEL@"	
-	
+	db "SALIR@"
+
+KantoGameCornerPostersVendorMenuHeader_ESP:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 19, TEXTBOX_Y - 1
+	dw .MenuData_ESP
+	db 1 ; default option
+
+.MenuData_ESP:
+	db STATICMENU_CURSOR ; flags
+	db 4 ; items
+	db "PIKACHU      1800@"
+	db "CLAVADA      1800@"
+	db "BLANDUCHE    1800@"
+	db "SALIR@"
+
+KantoGameCornerPostersVendorMenuHeader_JPN:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 19, TEXTBOX_Y - 1
+	dw .MenuData_JPN
+	db 1 ; default option
+
+.MenuData_JPN:
+	db STATICMENU_CURSOR ; flags
+	db 4 ; items
+	db "PIKACHU      1800@"
+	db "PIPPI        1800@"
+	db "PUDDING      1800@"
+	db "SALIR@"
+
 KantoGameCornerDecorVendorMenuHeader:
 	db MENU_BACKUP_TILES ; flags
 	menu_coords 0, 2, 19, TEXTBOX_Y - 1
@@ -419,82 +538,88 @@ KantoGameCornerDecorVendorMenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "POSTERS@"
-	db "CONSOLES@"
-	db "BIG DOLLS@"
-	db "CANCEL@"
+	db "PÓSTERS@"
+	db "CONSOLAS@"
+	db "MUÑECOS@"
+	db "SALIR@"
 
 ;----------------------------------
 
 AlreadyHaveDecorItemTextKanto:
-	text "You already have"
-	line "this item."
+	text "Ya tienes este"
+	line "objeto."
 	done
 
 SendItemToHomePCTextKanto:
-	text "Send this item to"
-	line "your bedroom PC?"
+	text "¿Quieres enviar"
+	line "este objeto al PC"
+	cont "de tu habitación?"
 	done
 
 CeladonPrizeRoomGentlemanText:
-	text "I wanted DRATINI,"
-	line "but I was short by"
-	cont "100 coins…"
+	text "Quería un DRATINI,"
+	line "pero sólo tenía"
+	cont "100 fichas…"
 	done
 
 CeladonPrizeRoomPharmacistText:
-	text "Whew…"
-
-	para "I've got to stay"
-	line "calm and cool…"
-
-	para "I can't lose my"
-	line "cool, or I'll lose"
-	cont "all my money…"
+	text "¡Uauu…!"
+	para "Debo permanecer"
+	line "tranquilo…"
+	para "No puedo perder la"
+	line "cabeza o lo echaré"
+	cont "todo a perder…"
 	done
 
 CeladonPrizeRoom_PrizeVendorIntroText:
-	text "Welcome!"
-
-	para "We exchange your"
-	line "coins for fabulous"
-	cont "prizes!"
+	text "¡Hola!"
+	line "¡Aquí te cambiamos"
+	para "tus fichas por"
+	line "premios fabulosos!"
 	done
 
 CeladonPrizeRoom_AskWhichPrizeText:
-	text "Which prize would"
-	line "you like?"
+	text "¿Qué premio"
+	line "quieres?"
 	done
 
 CeladonPrizeRoom_ConfirmPurchaseText:
-	text "OK, so you wanted"
-	line "a @"
+	text "De acuerdo,"
+	line "¿@"
 	text_ram wStringBuffer3
 	text "?"
 	done
 
 CeladonPrizeRoom_HereYouGoText:
-	text "Here you go!"
+	text "¡Aquí tienes!"
 	done
 
 CeladonPrizeRoom_NotEnoughCoinsText:
-	text "You don't have"
-	line "enough coins."
+	text "No tienes ocho"
+	line "MEDALLAS."
+	para "Lo siento, pero"
+	line "solo los entrena-"
+	para "dores que tengan"
+	line "ocho MEDALLAS"
+	para "pueden entrar a"
+	line "CIUDAD CORONA y"
+	cont "escalar el MT."
+	cont "FUJI."
 	done
 
 CeladonPrizeRoom_NotEnoughRoomText:
-	text "You have no room"
-	line "for it."
+	text "No tienes espacio"
+	line "suficiente."
 	done
 
 CeladonPrizeRoom_ComeAgainText:
-	text "Oh. Please come"
-	line "back with coins!"
+	text "¡Vuelve cuando"
+	line "tengas fichas!"
 	done
 
 CeladonPrizeRoom_NoCoinCaseText:
-	text "Oh? You don't have"
-	line "a COIN CASE."
+	text "¡Vaya! No tienes"
+	line "MONEDERO."
 	done
 
 KantoGameCornerPrizeRoom_MapEvents:

@@ -24,6 +24,11 @@ ENDC
 .DoneStairs:
 	return
 
+GetLanguage_BrassTower5F:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 BrassTower5FSageScript:
 	checkevent EVENT_FOUGHT_HO_OH
 	iftrue .AfterHoOh
@@ -107,107 +112,135 @@ PlayerWalksToHoOhGroup1:
 	step_end
 	
 KurtKnewIt:
-	text "KURT: I knew I was"
-	line "right when I"
-	para "sensed something"
-	line "about you."
+	text "CÉSAR: Sabía que"
+	line "tenía razón cuando"
+	cont "sentí algo en ti."
 	done
 	
 CaptainCantBelieve:
-	text "I can't believe"
-	line "it!"
-	para "The return of the"
-	line "bird!"
-	para "It's happening!"
+	text "¡No puedo creerlo!"
+	para "¡El regreso del"
+	line "ave!"
+	para "¡Se ha cumplido!"
 	done
 	
 SageTellsYouToSeeBird:
-	text "<PLAY_G>."
-	para "HO-OH roosts above"
-	line "our heads."
-	para "The bird has"
-	line "returned, as"
-	para "predicted in"
-	line "legend."
-	para "I sense that it"
-	line "wants to meet"
-	cont "you."
-	para "It has determined"
-	line "that actions you"
-	para "have taken have"
-	line "shown that you are"
-	para "worthy of"
-	line "approaching it."
-	para "Make your way to"
-	line "the roof."
+	text "<PLAYER>."
+	para "HO-OH reposa"
+	line "por encima de"
+	cont "nosotros."
+	para "El ave ha regre-"
+	line "sado, tal y como"
+	para "predijo la"
+	line "leyenda."
+	para "Siento que quiere"
+	line "conocerte."
+	para "Ha dictado que tus"
+	line "acciones y"
+	para "decisiones son"
+	line "dignas de que te"
+	cont "acerques."
+	para "Sube al tejado."
 	done
 	
 Text_5FSageDuringHoOh:
-	text "The bird awaits."
+	text "El ave aguarda"
+	line "por ti."
 	done
 
 Text_5FSageAfterHoOh:
-	text "Such an encounter"
-	line "with the bird is"
-	cont "a legendary event."
+	text "Un encuentro con"
+	line "el ave es un"
+	cont "suceso legendario."
 	done
 	
 Text_5FSage:
-	text "Welcome to the top"
-	line "of the BRASS"
-	cont "TOWER."
+	text "Has alcanzado la"
+	line "cima de la TORRE"
+	cont "LATÓN."
 	
-	para "This is a sacred"
-	line "place that should"
-	cont "only be visited by"
-	cont "those willing to"
-	cont "show proper re-"
-	cont "spect."
+	para "Este es un lugar"
+	line "sagrado que solo"
+	cont "debería visitarse"
+	cont "por aquellos"
+	cont "dispuestos a"
+	cont "mostrarle respeto."
+
+	para "Entiendo que"
+	line "PEGASO te pidió"
+	cont "que escalases"
+	cont "sus pisos."
 	
-	para "I understand that"
-	line "FALKNER has asked"
-	cont "you to scale its"
-	cont "floors."
+	para "Espero que puedas"
+	line "seguir adelante"
+	cont "con el saber y"
+	cont "comprensión de"
+	cont "cómo tratar bien"
+	cont "a los #MON."
 	
-	para "I hope you can go"
-	line "forward with the"
-	cont "knowledge and"
-	cont "understanding of"
-	cont "how to properly"
-	cont "treat #MON."
+	para "Ya puedes regresar"
+	line "con PEGASO."
 	
-	para "You may return to"
-	line "FALKNER."
-	
-	para "You have my"
-	line "blessing."
+	para "Tienes mi"
+	line "bendición."
 	done
 
 SproutTower5FSign:
-	jumptext SproutTower5FSignText
+	callasm GetLanguage_BrassTower5F
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .English
+	ifequal GBPRINTER_DARKER, .English
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	jumptext SproutTower5FSignText_ENG
+.Japanese:
+	jumptext SproutTower5FSignText_JPN
 
+
+SproutTower5FSignText_ENG:
+	text "Es una estatua de"
+	line "un ABRA."
+
+	para "ABRA se asusta"
+	line "con facilidad"
 	
-SproutTower5FSignText:
-	text "This is a statue"
-	line "of an ABRA."
-	para "ABRA are easily"
-	line "startled and quick"
-	para "to flee when"
-	line "encountered in the"
-	cont "wild."
-	para "Be sure to honor"
-	line "and respect all"
-	para "#MON in their"
-	line "natural habitats."
+	para "y huye cuando se"
+	line "encuentra en"
+	cont "estado salvaje."
+
+	para "Has de honrar y"
+	line "respetar a todos"
+	para "los #MON en"
+	line "sus hábitats"
+	cont "naturales."
+	done
+
+SproutTower5FSignText_JPN:
+	text "Es una estatua de"
+	line "un CASEY."
+	
+	para "Los CASEY se asus-"
+	line "tan con facilidad"
+	
+	para "y huyen cuando se"
+	line "encuentran en"
+	cont "estado salvaje."
+	
+	para "Has de honrar y"
+	line "respetar a todos"
+	para "los #MON en"
+	line "sus hábitats"
+	cont "naturales."
 	done
 	
 SproutTower5FIncense:
 	jumptext SproutTower5FIncenseText
 
 SproutTower5FIncenseText:
-	text "What is this?"
-	para "Oh, it's an"
-	line "incense burner!"
+	text "¿Qué es esto?"
+	para "¡Ah, es un quema-"
+	line "dor de incienso!"
 	done
 
 BrassTower5F_MapEvents:

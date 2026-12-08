@@ -1,10 +1,10 @@
-	db "MEGATON@" ; species name
-	dw 407, 6620 ; height, weight
+	db "MEGATÓN@" ; species name
+	dw 14, 3000 ; height, weight
 
-	db   "It is capable of"
-	next "blowing itself up."
-	next "It uses this"
+	db   "Tiene un cuerpo"
+	next "rocoso tan fuerte"
+	next "que ni siquiera"
 
-	page "explosive force to"
-	next "jump from mountain"
-	next "to mountain.@"
+	page "la dinamita más"
+	next "potente le haría"
+	next "ningún rasguño.@"

@@ -1,10 +1,10 @@
 	db "MANTIS@" ; species name
-	dw 411, 1230 ; height, weight
+	dw 15, 560 ; height, weight
 
-	db   "It slashes through"
-	next "grass with its"
-	next "sharp scythes,"
+	db   "Está orgulloso de"
+	next "la velocidad que"
+	next "alcanza. Sus"
 
-	page "moving too fast"
-	next "for the human eye"
-	next "to track.@"
+	page "ataques son tan"
+	next "rápidos que ni ves"
+	next "que te ha dado.@"

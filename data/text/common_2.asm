@@ -1,135 +1,136 @@
 UnknownText_0x1c0000::
-	text "Oh, no picture?"
-	line "Come again, OK?"
+	text "¿No quieres una"
+	line "fotografía? Vuelve"
+	cont "cuando quieras."
 	done
 
 UnknownText_0x1c0021::
-	text "An EGG? My talent"
-	line "is worth more…"
+	text "¿Un HUEVO? Mi ta-"
+	line "lento vale más"
+	cont "que eso…"
 	done
 
 UnknownText_0x1c0043::
-	text "Hello, hello! I'm"
-	line "the NAME RATER."
-
-	para "I rate the names"
-	line "of #MON."
-
-	para "Would you like me"
-	line "to rate names?"
+	text "¡Hola a todos!"
+	line "Soy el INSPECTOR"
+	para "de los motes."
+	line "Evalúo los nombres"
+	cont "de los #MON."
+	para "¿Quieres evaluar"
+	line "el nombre de"
+	cont "algún #MON?"
 	done
 
 UnknownText_0x1c00a0::
-	text "Which #MON's"
-	line "nickname should I"
-	cont "rate for you?"
+	text "¿Qué nombre de"
+	line "#MON debería"
+	cont "evaluar?"
 	prompt
 
 UnknownText_0x1c00cd::
-	text "Hm… @"
 	text_ram wStringBuffer1
 	text "…"
-	line "That's a fairly"
-	cont "decent name."
-
-	para "But, how about a"
-	line "slightly better"
-	cont "nickname?"
-
-	para "Want me to give it"
-	line "a better name?"
+	line "Es un nombre"
+	cont "bastante bueno."
+	para "Pero, ¿qué te"
+	line "parece mejorarlo"
+	cont "un poco?"
+	para "¿Quieres que le dé"
+	line "otro nombre?"
 	done
 
 UnknownText_0x1c0142::
-	text "All right. What"
-	line "name should we"
-	cont "give it, then?"
+	text "Muy bien."
+	line "¿Cómo podríamos"
+	cont "llamarlo?"
 	prompt
 
 UnknownText_0x1c0171::
-	text "That's a better"
-	line "name than before!"
-
-	para "Well done!"
+	text "¡Ese nombre es"
+	line "mejor que el"
+	cont "anterior!"
+	para "¡Bien hecho!"
 	done
 
 UnknownText_0x1c019e::
-	text "OK, then. Come"
-	line "again sometime."
+	text "Muy bien. Vuelve"
+	line "cuando quieras."
 	done
 
 UnknownText_0x1c01be::
-	text "Hm… @"
+	text "¿@"
 	text_ram wStringBuffer1
 	text "?"
-	line "What a great name!"
-	cont "It's perfect."
-
-	para "Treat @"
+	line "¡Qué buen nombre!"
+	cont "Es perfecto."
+	para "Trata a"
+	line "@"
 	text_ram wStringBuffer1
 	text_start
-	line "with loving care."
+	cont "con mucho cariño."
 	done
 
 UnknownText_0x1c0208::
-	text "Whoa… That's just"
-	line "an EGG."
+	text "¡Uauu…! Eso es"
+	line "un HUEVO."
 	done
 
 UnknownText_0x1c0222::
-	text "It might look the"
-	line "same as before,"
-
-	para "but this new name"
-	line "is much better!"
-
-	para "Well done!"
+	text "¡Se parece al"
+	line "anterior, pero"
+	para "este nombre es"
+	line "mucho mejor!"
+	para "¡Bien hecho!"
 	done
 
 UnknownText_0x1c0272::
-	text "All right. This"
-	line "#MON is now"
-	cont "named @"
+	text "Muy bien. Ahora"
+	line "este #MON se"
+	cont "llama @"
 	text_ram wStringBuffer1
 	text "."
 	prompt
 
 Text_Gained::
+	text "¡@"
 	text_ram wStringBuffer1
-	text " gained@"
+	text " ganó@"
 	text_end
 
 Text_ABoostedStringBuffer2ExpPoints::
 	text_start
-	line "a boosted"
+	line "un total de"
 	cont "@"
 	text_decimal wStringBuffer2, 2, 5 ; fixed
-	text " EXP. Points!"
+	text " Puntos EXP.!"
 	prompt
 
 Text_StringBuffer2ExpPoints::
 	text_start
 	line "@"
 	text_decimal wStringBuffer2, 2, 5
-	text " EXP. Points!"
+	text " Puntos EXP.!"
 	prompt
 
 Text_GoMon::
-	text "Go! @"
+	text "¡Adelante,"
+	line "@"
 	text_end
 
 Text_DoItMon::
-	text "Do it! @"
+	text "¡Hazlo,"
+	line "@"
 	text_end
 
 Text_GoForItMon::
-	text "Go for it,"
+	text "¡Adelante,"
 	line "@"
 	text_end
 
 Text_YourFoesWeakGetmMon::
-	text "Your foe's weak!"
-	line "Get'm, @"
+	text "¡Tu enemigo está"
+	line "débil! ¡A por él,"
+	cont "@"
 	text_end
 
 Text_BattleMonNick01::
@@ -138,537 +139,551 @@ Text_BattleMonNick01::
 	done
 
 Text_BattleMonNickComma::
+	text "¡@"
 	text_ram wBattleMonNick
 	text ",@"
 	text_end
 
 Text_ThatsEnoughComeBack::
-	text " that's"
-	line "enough! Come back!@"
+	text " bien"
+	line "hecho! ¡Vuelve!@"
 	text_end
 
 Text_OKComeBack::
-	text " OK!"
-	line "Come back!@"
+	text " bien!"
+	line "¡Vuelve!@"
 	text_end
 
 Text_GoodComeBack::
-	text " good!"
-	line "Come back!@"
+	text " bien!"
+	line "¡Vuelve!@"
 	text_end
 
 Text_ComeBack::
-	text " come"
-	line "back!"
+	text_start
+	line "vuelve!"
 	done
 
 UnknownText_0x1c0373::
-	text "Booted up a TM."
+	text "Elegida una MT."
 	prompt
 
 UnknownText_0x1c0384::
-	text "Booted up an HM."
+	text "Elegida una MO."
 	prompt
 
 UnknownText_0x1c0396::
-	text "It contained"
+	text "Ésta contiene"
 	line "@"
 	text_ram wStringBuffer2
 	text "."
-
-	para "Teach @"
+	para "¿Enseñas"
+	line "@"
 	text_ram wStringBuffer2
 	text_start
-	line "to a #MON?"
+	cont "a un #MON?"
 	done
 
 UnknownText_0x1c03c2::
 	text_ram wStringBuffer2
-	text " is"
-	line "not compatible"
-	cont "with @"
+	text_start
+	line "no es compatible"
+	cont "con @"
 	text_ram wStringBuffer1
 	text "."
 
-	para "It can't learn"
+	para "No puede aprender"
 	line "@"
 	text_ram wStringBuffer2
 	text "."
 	prompt
 
 UnknownText_0x1c03fa::
-	text "You have no room"
-	line "for any more"
+	text "No tienes sitio"
+	line "para más"
 	cont "@"
 	text_ram wStringBuffer1
-	text "S."
+	text "."
 	prompt
 
 UnknownText_0x1c0421::
-	text "You received"
+	text "¡Recibiste"
 	line "@"
 	text_ram wStringBuffer1
 	text "!"
 	prompt
 
 UnknownText_0x1c0436::
-	text "The link has been"
-	line "cancelled."
+	text "La conexión ha"
+	line "sido cancelada."
 	prompt
 
 UnknownText_0x1c0454::
-	text "Communication"
-	line "error."
+	text "Error de"
+	line "comunicación."
 	prompt
 
 UnknownText_0x1c046a::
-	text "Must retrieve GIFT"
-	line "at #MON CENTER."
+	text "Debes recoger el"
+	line "REGALO en el"
+	cont "CENTRO #MON."
 	prompt
 
 UnknownText_0x1c048e::
-	text "Your friend isn't"
-	line "ready."
+	text "Tu amigo/a no está"
+	line "preparado/a."
 	prompt
 
 UnknownText_0x1c04a7::
-	text "Sorry--only five"
-	line "GIFTS a day."
+	text "Lo siento. Sólo"
+	line "5 REGALOS al día."
 	prompt
 
 UnknownText_0x1c04c6::
-	text "Sorry. One GIFT"
-	line "a day per person."
+	text "Lo siento. Sólo un"
+	line "REGALO al día por"
+	cont "persona."
 	prompt
 
 UnknownText_0x1c04e9::
 	text_ram wMysteryGiftPartnerName
-	text " sent"
-	line "@"
+	text_start
+	line "envió"
+	cont "@"
 	text_ram wStringBuffer1
 	text "."
 	prompt
 
 UnknownText_0x1c04fa::
 	text_ram wMysteryGiftPartnerName
-	text " sent"
-	line "@"
+	text_start
+	line "envió"
+
+	para "@"
 	text_ram wStringBuffer1
 	text_start
-	cont "to @"
+	line "a casa de"
+	cont "@"
 	text_ram wMysteryGiftPlayerName
-	text "'s home."
+	text "."
 	prompt
 
 UnknownText_0x1c051a::
-	text "Received"
-	line "@"
+	text "Recibida TARJETA"
+	line "de @"
 	text_ram wc850
-	text "'s CARD."
+	text "."
 	prompt
 
 UnknownText_0x1c0531::
+	text "La tarjeta de"
+	line "@"
 	text_ram wc850
-	text "'s CARD was"
-	line "listed as no.@"
+	text " fue"
+	cont "la n.° @"
 	text_decimal wDeciramBuffer, 1, 2
 	text "."
 	prompt
 
 UnknownText_0x1c0555::
-	text "The CARD was not"
-	line "registered."
+	text "La TARJETA no fue"
+	line "registrada."
 	prompt
 
 UnknownText_0x1c0573::
-	text "The link has been"
-	line "cancelled."
+	text "La conexión ha"
+	line "sido cancelada."
 	prompt
 
 UnknownText_0x1c0591::
-	text "Communication"
-	line "error."
+	text "Error de"
+	line "comunicación."
 	prompt
 
 _BadgeRequiredText::
-	text "Sorry! A new BADGE"
-	line "is required."
+	text "Necesitas una"
+	line "nueva MEDALLA."
 	prompt
 
 UnknownText_0x1c05c8::
-	text "Can't use that"
-	line "here."
+	text "Aquí no puedes"
+	line "usar eso."
 	prompt
 
 UnknownText_0x1c05dd::
+	text "¡@"
 	text_ram wStringBuffer2
-	text " used"
-	line "CUT!"
+	text_start
+	line "usó CORTE!"
 	prompt
 
 UnknownText_0x1c05ec::
-	text "There's nothing to"
-	line "CUT here."
+	text "Aquí no hay nada"
+	line "que CORTAR."
 	prompt
 
 UnknownText_0x1c0609::
-	text "A blinding FLASH"
-	line "lights the area!@"
+	text "¡Un DESTELLO"
+	line "ilumina la zona!@"
 	text_waitbutton
 	text_end
 
 	text_end ; unused
 
 _UsedSurfText::
+	text "¡@"
 	text_ram wStringBuffer2
-	text " used"
-	line "SURF!"
+	text_start
+	line "usó SURF!"
 	done
 
 _CantSurfText::
-	text "You can't SURF"
-	line "here."
+	text "Aquí no puedes"
+	line "hacer SURF."
 	prompt
 
 _AlreadySurfingText::
-	text "You're already"
-	line "SURFING."
+	text "Ya estás"
+	line "haciendo SURF."
 	prompt
 
 _AskSurfText::
-	text "The water is calm."
-	line "Want to SURF?"
+	text "El agua está en"
+	line "calma. ¿Quieres"
+	cont "hacer SURF?"
 	done
 
 UnknownText_0x1c068e::
+	text "¡@"
 	text_ram wStringBuffer2
-	text " used"
-	line "WATERFALL!"
+	text_start
+	line "usó CASCADA!"
 	done
 
 UnknownText_0x1c06a3::
-	text "Wow, it's a huge"
-	line "waterfall."
+	text "¡Uauu! Es una"
+	line "enorme cascada."
 	done
 
 UnknownText_0x1c06bf::
-	text "Do you want to use"
-	line "WATERFALL?"
+	text "¿Quieres usar"
+	line "CASCADA?"
 	done
 
 UnknownText_0x1c06de::
+	text "¡@"
 	text_ram wStringBuffer2
-	text " used"
-	line "DIG!"
+	text_start
+	line "usó EXCAVAR!"
 	done
 
 UnknownText_0x1c06ed::
-	text "<PLAYER> used an"
-	line "ESCAPE ROPE."
+	text "<PLAYER>"
+	line "usó CUERDA HUIDA."
 	done
 
 UnknownText_0x1c0705::
-	text "Can't use that"
-	line "here."
+	text "Aquí no puedes"
+	line "usar eso."
 	done
 
 UnknownText_0x1c071a::
-	text "Return to the last"
-	line "#MON CENTER."
+	text "Vuelta al último"
+	line "CENTRO #MON."
 	done
 
 UnknownText_0x1c073b::
-	text "Can't use that"
-	line "here."
-
-	para ""
+	text "Aquí no puedes"
+	line "usar eso."
 	done
 
 UnknownText_0x1c0751::
-	text "A #MON is using"
-	line "STRENGTH already."
+	text "Ya hay un #MON"
+	line "usando FUERZA."
 	prompt
 
 UnknownText_0x1c0774::
+	text "¡@"
 	text_ram wStringBuffer2
-	text " used"
-	line "STRENGTH!"
+    text_start
+	line "usó FUERZA!"
 	done
 
 UnknownText_0x1c0788::
 	text_ram wStringBuffer1
-	text " can"
-	line "move heavy"
-	cont "objects."
+	text_start
+	line "puede mover las"
+	cont "piedras."
 	prompt
 
 UnknownText_0x1c07a0::
-	text "A #MON may be"
-	line "able to move this."
-
-	para "Want to use"
-	line "STRENGTH?"
+	text "Un #MON podría"
+	line "moverla."
+	para "¿Quieres usar"
+	line "FUERZA?"
 	done
 
 UnknownText_0x1c07d8::
-	text "Heavy objects may"
-	line "now be moved!"
+	text "¡Ahora pueden"
+	line "moverse cosas"
+	cont "pesadas!"
 	done
 
 UnknownText_0x1c07f4::
-	text "A #MON may be"
-	line "able to move this."
+	text "Un #MON podría"
+	line "moverla."
 	done
 
 UnknownText_0x1c0816::
+	text "¡@"
 	text_ram wStringBuffer2
-	text " used"
-	line "WHIRLPOOL!"
+	text_start
+	line "usó TORBELLINO!"
 	prompt
 
 UnknownText_0x1c082b::
-	text "It's a vicious"
-	line "whirlpool!"
-
-	para "A #MON may be"
-	line "able to pass it."
+	text "¡Un horrible"
+	line "torbellino!"
+	para "Un #MON"
+	line "podría cruzarlo."
 	done
 
 UnknownText_0x1c0864::
-	text "A whirlpool is in"
-	line "the way."
-
-	para "Want to use"
-	line "WHIRLPOOL?"
+	text "Hay un torbellino"
+	line "en el camino."
+	para "¿Quieres usar"
+	line "TORBELLINO?"
 	done
 
 UnknownText_0x1c0897::
+	text "¡@"
 	text_ram wStringBuffer2
-	text " did a"
-	line "HEADBUTT!"
+	text_start
+	line "usó GOLPE CABEZA!"
 	prompt
 
 UnknownText_0x1c08ac::
-	text "Nope. Nothing…"
+	text "No. Nada…"
 	done
 
 UnknownText_0x1c08bc::
-	text "A #MON could be"
-	line "in this tree."
-
-	para "Want to HEADBUTT"
-	line "it?"
+	text "En este árbol"
+	line "podría haber un"
+	cont "#MON."
+	para "¿Quieres usar"
+	line "GOLPE CABEZA?"
 	done
 
 UnknownText_0x1c08f0::
+	text "¡@"
 	text_ram wStringBuffer2
-	text " used"
-	line "ROCK SMASH!"
+	text_start
+	line "usó GOLPE ROCA!"
 	prompt
 
 UnknownText_0x1c0906::
-	text "Maybe a #MON"
-	line "can break this."
+	text "Un #MON"
+	line "podría romperla."
 	done
 
 UnknownText_0x1c0924::
-	text "This rock looks"
-	line "breakable."
-
-	para "Want to use ROCK"
-	line "SMASH?"
+	text "Esta roca se puede"
+	line "romper."
+	para "¿Quieres usar el"
+	line "GOLPE ROCA?"
 	done
 
 UnknownText_0x1c0958::
-	text "Oh!"
-	line "A bite!"
+	text "¡Oh!"
+	line "¡Han picado!"
 	prompt
 
 UnknownText_0x1c0965::
-	text "Not even a nibble!"
+	text "¡No pican!"
 	prompt
 
 UnknownText_0x1c0979::
-	text "Looks like there's"
-	line "nothing here."
+	text "Parece que aquí no"
+	line "hay nada."
 	prompt
 
 UnknownText_0x1c099a::
-	text "You can't get off"
-	line "here!"
+	text "¡Aquí no puedes"
+	line "bajarte!"
 	done
 
 UnknownText_0x1c09b2::
-	text "<PLAYER> got on the"
-	line "@"
+	text "<PLAYER>"
+	line "se montó en la"
+	cont "@"
 	text_ram wStringBuffer2
 	text "."
 	done
 
 UnknownText_0x1c09c7::
-	text "<PLAYER> got off"
-	line "the @"
+	text "<PLAYER>"
+	line "se bajó de la"
+	cont "@"
 	text_ram wStringBuffer2
 	text "."
 	done
 
 _CantGetOffBoardText::
-	text "You can't get off"
-	line "here!"
+	text "¡Aquí no puedes"
+	line "bajarte!"
 	done
 
 _GotOnBoardText::
-	text "<PLAYER> got on the"
-	line "@"
+	text "<PLAYER>"
+	line "se montó en el"
+	cont "@"
 	text_ram wStringBuffer2
 	text "."
 	done
 
 _GotOffBoardText::
-	text "<PLAYER> got off"
-	line "the @"
+	text "<PLAYER>"
+	line "se bajó del"
+	cont "@"
 	text_ram wStringBuffer2
 	text "."
 	done
 
 UnknownText_0x1c09dd::
-	text "This tree can be"
-	line "CUT!"
-
-	para "Want to use CUT?"
+	text "¡Este árbol se"
+	line "puede CORTAR!"
+	para "¿Utilizas CORTE?"
 	done
 
 UnknownText_0x1c0a05::
-	text "This tree can be"
-	line "CUT!"
+	text "¡Este árbol se"
+	line "puede CORTAR!"
 	done
 
 UnknownText_0x1c0a1c::
-	text "<PLAYER> found"
+	text "¡<PLAYER> encontró"
 	line "@"
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 UnknownText_0x1c0a2c::
-	text "But <PLAYER> can't"
-	line "carry any more"
-	cont "items."
+	text "¡Pero <PLAYER> no"
+	line "puede llevar más"
+	cont "objetos!"
 	done
 
 UnknownText_0x1c0a4e::
-	text "<PLAYER> is out of"
-	line "useable #MON!"
-
-	para "<PLAYER> whited"
-	line "out!"
+	text "¡A <PLAYER> no le"
+	line "quedan #MON!"
+	para "¡<PLAYER> perdió"
+	line "el conocimiento!"
 	done
 
 UnknownText_0x1c0a77::
-	text "Yes! ITEMFINDER"
-	line "indicates there's"
-	cont "an item nearby."
+	text "El BUSCAOBJETOS"
+	line "indica que hay un"
+	cont "objeto cerca."
 	prompt
 
 UnknownText_0x1c0aa9::
-	text "Nope! ITEMFINDER"
-	line "isn't responding."
+	text "El BUSCAOBJETOS"
+	line "no responde."
 	prompt
 
 UnknownText_0x1c0acc::
+	text "¡@"
 	text_ram wStringBuffer3
 	text_start
-	line "fainted!"
+	line "debilitado!"
 	prompt
 
 UnknownText_0x1c0ada::
-	text "<PLAYER> is out of"
-	line "useable #MON!"
-
-	para "<PLAYER> whited"
-	line "out!"
+	text "¡A <PLAYER> no le"
+	line "quedan #MON!"
+	para "¡<PLAYER> perdió"
+	line "el conocimiento!"
 	prompt
 
 UnknownText_0x1c0b03::
+	text "¡@"
 	text_ram wStringBuffer3
-	text " used"
-	line "SWEET SCENT!"
+	text_start
+	line "usó DULCE AROMA!"
 	done
 
 UnknownText_0x1c0b1a::
-	text "Looks like there's"
-	line "nothing here…"
+	text "Parece que aquí no"
+	line "hay nada…"
 	done
 
 UnknownText_0x1c0b3b::
-	text "<PLAYER> sprinkled"
-	line "water."
-
-	para "But nothing"
-	line "happened…"
+	text "<PLAYER> lo regó."
+	para "Pero no pasó nada…"
 	done
 
 UnknownText_0x1c0b65::
-	text "<PLAYER>'s #MON"
-	line "were all healed!"
+	text "¡Todos los #MON"
+	line "de <PLAYER> fueron"
+	cont "curados!"
 	done
 
 Text_AnEGGCantHoldAnItem::
-	text "An EGG can't hold"
-	line "an item."
+	text "Un HUEVO no puede"
+	line "llevar un objeto."
 	prompt
 
 UnknownText_0x1c0b9a::
-	text "No items."
+	text "No hay objetos."
 	done
 
 UnknownText_0x1c0ba5::
-	text "Throw away how"
-	line "many?"
+	text "¿Cuántos quieres"
+	line "tirar?"
 	done
 
 UnknownText_0x1c0bbb::
-	text "Throw away @"
+	text "¿Tirar @"
 	text_decimal wItemQuantityChangeBuffer, 1, 2
 	text_start
-	line "@"
+	line "unidad/es de"
+	cont "@"
 	text_ram wStringBuffer2
-	text "(S)?"
+	text "?"
 	done
 
 UnknownText_0x1c0bd8::
-	text "Threw away"
-	line "@"
-	text_ram wStringBuffer2
-	text "(S)."
-	prompt
-
-UnknownText_0x1c0bee::
-	text "OAK: <PLAYER>!"
-	line "This isn't the"
-	cont "time to use that!"
-	prompt
-
-Text_YouDontHaveAMon::
-	text "You don't have a"
-	line "#MON!"
-	prompt
-
-UnknownText_0x1c0c2e::
-	text "Registered the"
+	text "Tiró"
 	line "@"
 	text_ram wStringBuffer2
 	text "."
 	prompt
 
+UnknownText_0x1c0bee::
+	text "OAK: ¡<PLAYER>!"
+	line "¡Éste no es el"
+	cont "momento de usarlo!"
+	prompt
+
+Text_YouDontHaveAMon::
+	text "¡No tienes"
+	line "ningún #MON!"
+	prompt
+
+UnknownText_0x1c0c2e::
+	text_ram wStringBuffer2
+	text_start
+	line "asig. a SELECT."
+	prompt
+
 UnknownText_0x1c0c45::
-	text "You can't register"
-	line "that item."
+	text "Ese objeto no se"
+	line "puede registrar."
 	prompt
 
 UnknownText_0x1c0c63::
-	text "Where should this"
-	line "be moved to?"
+	text "¿Adónde quieres"
+	line "moverlo?"
 	done
 
 UnknownText_0x1c0c83::
@@ -676,47 +691,47 @@ UnknownText_0x1c0c83::
 	done
 
 Text_YouCantUseItInABattle::
-	text "You can't use it"
-	line "in a battle."
+	text "No puedes usarlo"
+	line "en un combate."
 	prompt
 
 Text_AreYouABoyOrAreYouAGirl::
-	text "Are you a boy?"
-	line "Or are you a girl?"
+	text "¿Eres un chico?"
+	line "¿O eres una chica?"
 	done
 
 UnknownText_0x1c0cc6::
-	text "<USER>'s"
-	line "@"
+	text "¡@"
 	text_ram wStringBuffer2
+	text " de"
+	line "<USER>@"
 	text_end
-
-	text_end ; unused
 
 UnknownText_0x1c0cd0::
 	text_pause
-	text "<SCROLL>went way up!"
+	text "<SCROLL>subió mucho!"
 	prompt
 
 UnknownText_0x1c0ce0::
-	text " went up!"
+	text_start
+	cont "subió!"
 	prompt
 
 UnknownText_0x1c0ceb::
-	text "<TARGET>'s"
-	line "@"
+	text "¡@"
 	text_ram wStringBuffer2
+	text " de"
+	line "<TARGET>@"
 	text_end
-
-	text_end ; unused
 
 UnknownText_0x1c0cf5::
 	text_pause
-	text "<SCROLL>sharply fell!"
+	text "<SCROLL>bajó mucho!"
 	prompt
 
 UnknownText_0x1c0d06::
-	text " fell!"
+	text_start
+	cont "bajó!"
 	prompt
 
 UnknownText_0x1c0d0e::
@@ -725,50 +740,50 @@ UnknownText_0x1c0d0e::
 
 UnknownText_0x1c0d12::
 	text_start
-	line "made a whirlwind!"
+	line "hizo un remolino."
 	prompt
 
 UnknownText_0x1c0d26::
 	text_start
-	line "took in sunlight!"
+	line "tomó luz solar."
 	prompt
 
 UnknownText_0x1c0d3a::
 	text_start
-	line "lowered its head!"
+	line "bajó su cabeza."
 	prompt
 
 UnknownText_0x1c0d4e::
 	text_start
-	line "is glowing!"
+	line "está brillando."
 	prompt
 
 UnknownText_0x1c0d5c::
 	text_start
-	line "flew up high!"
+	line "voló muy alto."
 	prompt
 
 UnknownText_0x1c0d6c::
 	text_start
-	line "dug a hole!"
+	line "excavó un agujero."
 	prompt
 
 _ActorNameText::
-	text "<USER>@"
+	text "¡<USER>@"
 	text_end
 
 _UsedMove1Text::
 	text_start
-	line "used @"
+	line "usó @"
 	text_end
 
 _UsedMove2Text::
 	text_start
-	line "used @"
+	line "usó @"
 	text_end
 
 _UsedInsteadText::
-	text "instead,"
+	text "otro ataque,"
 	cont "@"
 	text_end
 
@@ -799,7 +814,7 @@ _EndUsedMove5Text::
 	done
 
 UnknownText_0x1c0db0::
-	text "Huh?"
+	text "¿Qué?"
 
 	para "@"
 	text_end
@@ -809,9 +824,11 @@ UnknownText_0x1c0db8::
 	done
 
 UnknownText_0x1c0dba::
+	text "¡@"
 	text_ram wStringBuffer1
-	text " came"
-	line "out of its EGG!@"
+	text_start
+	line "salió del"
+	cont "HUEVO!@"
 	sound_caught_mon
 	text_waitbutton
 	text_end
@@ -819,97 +836,101 @@ UnknownText_0x1c0dba::
 	text_end ; unused
 
 UnknownText_0x1c0dd8::
-	text "Give a nickname to"
-	line "@"
+	text "¿Quieres darle"
+	line "un mote a"
+	cont "@"
 	text_ram wStringBuffer1
 	text "?"
 	done
 
 UnknownText_0x1c0df3::
-	text "It's @"
+	text "Es el @"
 	text_ram wBreedMon2Nick
 	text_start
-	line "that was left with"
-	cont "the DAY-CARE LADY."
+	line "que dejé con la"
+	para "ENCARGADA de la"
+	line "GUARDERÍA."
 	done
 
 UnknownText_0x1c0e24::
-	text "It's @"
+	text "Es el @"
 	text_ram wBreedMon1
 	text_start
-	line "that was left with"
-	cont "the DAY-CARE MAN."
+	line "que dejé con el"
+	para "ENCARGADO de la"
+	line "GUARDERÍA."
 	done
 
 UnknownText_0x1c0e54::
-	text "It's brimming with"
-	line "energy."
+	text "Está rebosante"
+	line "de energía."
 	prompt
 
 UnknownText_0x1c0e6f::
-	text "It has no interest"
-	line "in @"
+	text "No está interesado"
+	line "en @"
 	text_ram wStringBuffer1
 	text "."
 	prompt
 
 UnknownText_0x1c0e8d::
-	text "It appears to care"
-	line "for @"
+	text "Está interesado"
+	line "en @"
 	text_ram wStringBuffer1
 	text "."
 	prompt
 
 UnknownText_0x1c0eac::
-	text "It's friendly with"
+	text "Es agradable con"
 	line "@"
 	text_ram wStringBuffer1
 	text "."
 	prompt
 
 UnknownText_0x1c0ec6::
-	text "It shows interest"
-	line "in @"
+	text "Muestra interés"
+	line "por @"
 	text_ram wStringBuffer1
 	text "."
 	prompt
 
 _EmptyMailboxText::
-	text "There's no MAIL"
-	line "here."
+	text "Aquí no hay"
+	line "ninguna CARTA."
 	prompt
 
 ClearedMailPutAwayText::
-	text "The cleared MAIL"
-	line "was put away."
+	text "La CARTA fue"
+	line "enviada."
 	prompt
 
 MailPackFullText::
-	text "The PACK is full."
+	text "¡MOCHILA llena!"
 	prompt
 
 MailMessageLostText::
-	text "The MAIL's message"
-	line "will be lost. OK?"
+	text "Perderás el"
+	line "mensaje de la"
+	cont "CARTA. ¿Vale?"
 	done
 
 MailAlreadyHoldingItemText::
-	text "It's already hold-"
-	line "ing an item."
+	text "Ya lleva un"
+	line "objeto."
 	prompt
 
 MailEggText::
-	text "An EGG can't hold"
-	line "any MAIL."
+	text "Un HUEVO no puede"
+	line "llevar CARTAS."
 	prompt
 
 MailMovedFromBoxText::
-	text "The MAIL was moved"
-	line "from the MAILBOX."
+	text "La CARTA fue"
+	line "sacada del BUZÓN."
 	prompt
 
 UnknownText_0x1c0fb3::
-	text "Yes"
+	text "Sí"
 	prompt
 
 UnknownText_0x1c0fb8::
@@ -921,81 +942,85 @@ UnknownText_0x1c0fbc::
 	text " @"
 	text_ram wStringBuffer1
 	text_start
-	line "Animation type @"
+	line "Tipo animación @"
 	text_ram wStringBuffer2
 	text_end
 
 	text_end ; unused
 
 UnknownText_0x1c0fdd::
-	text "#MON number?"
+	text "¿N.° de #MON?"
 	done
 
 Text_WasSentToBillsPC::
 	text_ram wStringBuffer1
-	text " was"
-	line "sent to BILL's PC."
+	text_start
+	line "fue enviado al"
+	cont "PC de BILL."
 	prompt
 
 UnknownText_0x1c1006::
-	text "You gotta have"
-	line "#MON to call!"
+	text "¡Necesitas #MON"
+	line "a los que llamar!"
 	prompt
 
 UnknownText_0x1c1024::
-	text "What?"
+	text "¿Qué quieres"
+	line "hacer?"
 	done
 
 UnknownText_0x1c102b::
-	text "There is a #MON"
-	line "holding MAIL."
-
-	para "Please remove the"
-	line "MAIL."
+	text "Hay un #MON que"
+	line "lleva una CARTA."
+	para "Por favor, quita"
+	line "la CARTA."
 	prompt
 
 UnknownText_0x1c1062::
-	text "You don't have a"
-	line "single #MON!"
+	text "¡No tienes ni un"
+	line "solo #MON!"
 	prompt
 
 UnknownText_0x1c1080::
-	text "You can't deposit"
-	line "your last #MON!"
+	text "¡No puedes dejar"
+	line "tu último #MON!"
 	prompt
 
 UnknownText_0x1c10a2::
-	text "You can't take any"
-	line "more #MON."
+	text "No puedes recoger"
+	line "más #MON."
 	prompt
 
 UnknownText_0x1c10c0::
-	text "Caught @"
+	text "¡@"
 	text_ram wStringBuffer1
-	text "!"
+	line "atrapado!"
 	prompt
 
 UnknownText_0x1c10cf::
-	text "Switch #MON?"
+	text "¿Cambiar #MON?"
 	done
 
 UnknownText_0x1c10dd::
-	text "You already caught"
-	line "a @"
+	text "Ya tienes un"
+	line "@"
 	text_ram wStringBuffer1
 	text "."
 	prompt
 
 ContestJudging_FirstPlaceText::
-	text "This Bug-Catching"
-	line "Contest winner is@"
+	text "El ganador de este"
+	line "Concurso de"
+
+	para "Captura de Bichos"
+	line "es@"
 	text_pause
 	text "…"
 
-	para "@"
+	para "¡@"
 	text_ram wBugContestWinnerName
 	text ","
-	line "who caught a"
+	line "que atrapó un"
 	cont "@"
 	text_ram wStringBuffer1
 	text "!@"
@@ -1003,564 +1028,572 @@ ContestJudging_FirstPlaceText::
 
 ContestJudging_FirstPlaceScoreText::
 	text_start
-
-	para "The winning score"
-	line "was @"
+	para "¡La puntuación"
+	line "ganadora fue de"
+	cont "@"
 	text_decimal wBugContestFirstPlaceScore, 2, 3
-	text " points!"
+	text " puntos!"
 	prompt
 
 ContestJudging_SecondPlaceText::
-	text "Placing second was"
-	line "@"
+	text "¡El segundo lugar"
+	line "fue para"
+
+	para "@"
 	text_ram wBugContestWinnerName
 	text ","
-
-	para "who caught a"
-	line "@"
+	line "que atrapó un"
+	cont "@"
 	text_ram wStringBuffer1
 	text "!@"
 	text_end
 
+
 ContestJudging_SecondPlaceScoreText::
 	text_start
-
-	para "The score was"
-	line "@"
+	para "¡La puntuación"
+	line "fue de"
+	cont "@"
 	text_decimal wBugContestSecondPlaceScore, 2, 3
-	text " points!"
+	text " puntos!"
 	prompt
 
 ContestJudging_ThirdPlaceText::
-	text "Placing third was"
-	line "@"
+	text "¡El tercer lugar"
+	line "fue para"
+
+	para "@"
 	text_ram wBugContestWinnerName
 	text ","
-
-	para "who caught a"
-	line "@"
+	line "que atrapó un"
+	cont "@"
 	text_ram wStringBuffer1
 	text "!@"
 	text_end
 
 ContestJudging_ThirdPlaceScoreText::
 	text_start
-
-	para "The score was"
-	line "@"
+	para "¡La puntuación"
+	line "fue de"
+	cont "@"
 	text_decimal wBugContestThirdPlaceScore, 2, 3
-	text " points!"
+	text " puntos!"
 	prompt
 
-UnknownText_0x1c1203::
-	text "Let me measure"
-	line "that MAGIKARP."
-
-	para "…Hm, it measures"
+UnknownText_0x1c1203_ENG::
+	text "Déjame que mida a"
+	line "ese MAGIKARP."		;
+	para "¡Mmmmm…! Mide"
 	line "@"
 	text_ram wStringBuffer1
-	text "."
+	text " cm."
+	prompt
+
+UnknownText_0x1c1203_ESP::
+	text "Déjame que mida a"
+	line "esa MAGICARPA."		;
+	para "¡Mmmmm…! Mide"
+	line "@"
+	text_ram wStringBuffer1
+	text " cm."
+	prompt
+
+UnknownText_0x1c1203_JPN::
+	text "Déjame que mida a"
+	line "ese KOIKING."		;
+	para "¡Mmmmm…! Mide"
+	line "@"
+	text_ram wStringBuffer1
+	text " cm."
 	prompt
 
 UnknownText_0x1c123a::
-	text "CURRENT RECORD"
+	text "RÉCORD ACTUAL"
 
 	para "@"
 	text_ram wStringBuffer1
-	text " caught by"
-	line "@"
+	text " cm,"
+	line "fue atrapado por"
+	cont "@"
 	text_ram wMagikarpRecordHoldersName
-	text_waitbutton
+	text_linkwaitbutton
 	text_end
 
 	text_end ; unused
 
 UnknownText_0x1c1261::
-	text "Congratulations!"
-
-	para "We have a match"
-	line "with the ID number"
-
-	para "of @"
+	text "¡Enhorabuena!"
+	para "Coincide con el"
+	line "número ID de"
+	para "@"
 	text_ram wStringBuffer1
-	text " in"
-	line "your party."
+	line "de tu equipo."
 	prompt
 
 UnknownText_0x1c12ae::
-	text "Congratulations!"
-
-	para "We have a match"
-	line "with the ID number"
-
-	para "of @"
+	text "¡Enhorabuena!"
+	para "Coincide con el"
+	line "número ID de"
+	para "@"
 	text_ram wStringBuffer1
-	text " in"
-	line "your PC BOX."
+	line "de tu CAJA del PC."
 	prompt
 
 UnknownText_0x1c12fc::
-	text "Give a nickname to"
-	line "the @"
+	text "¿Le das un mote al"
+	line "@"
 	text_ram wStringBuffer1
-	text " you"
-	cont "received?"
+	text " que"
+	cont "has recibido?"
 	done
 
 UnknownText_0x1c1328::
-	text "Bzzzzt! You must"
-	line "have a #MON to"
-	cont "use this!"
+	text "En proceso de"
+	line "ajuste."
 	prompt
 
 UnknownText_0x1c1353::
-	text "<PLAYER> turned on"
-	line "the PC."
+	text "<PLAYER> encendió"
+	line "el PC."
 	prompt
 
 UnknownText_0x1c1368::
-	text "What do you want"
-	line "to do?"
+	text "¿Qué quieres"
+	line "hacer?"
 	done
 
 _PlayersPCHowManyWithdrawText::
-	text "How many do you"
-	line "want to withdraw?"
+	text "¿Cuántos quieres"
+	line "sacar?"
 	done
 
 _PlayersPCWithdrewItemsText::
-	text "Withdrew @"
+	text "Sacaste @"
 	text_decimal wItemQuantityChangeBuffer, 1, 2
 	text_start
-	line "@"
+	line "unidad/es de"
+	cont "@"
 	text_ram wStringBuffer2
-	text "(S)."
+	text "."
 	prompt
 
 _PlayersPCNoRoomWithdrawText::
-	text "There's no room"
-	line "for more items."
+	text "No hay sitio para"
+	line "más objetos."
 	prompt
 
 UnknownText_0x1c13df::
-	text "No items here!"
+	text "¡No tienes"
+	line "objetos!"
 	prompt
 
 _PlayersPCHowManyDepositText::
-	text "How many do you"
-	line "want to deposit?"
+	text "¿Cuántos quieres"
+	line "dejar?"
 	done
 
 _PlayersPCDepositItemsText::
-	text "Deposited @"
+	text "Dejaste @"
 	text_decimal wItemQuantityChangeBuffer, 1, 2
 	text_start
-	line "@"
+	line "unidad/es de"
+	cont "@"
 	text_ram wStringBuffer2
-	text "(S)."
+	text "."
 	prompt
 
 _PlayersPCNoRoomDepositText::
-	text "There's no room to"
-	line "store items."
+	text "No hay sitio donde"
+	line "guardar objetos."
 	prompt
 
 UnknownText_0x1c144d::
-	text "<PLAYER> turned on"
-	line "the PC."
+	text "<PLAYER> encendió"
+	line "el PC."
 	prompt
 
 UnknownText_0x1c1462::
-	text "Access whose PC?"
+	text "¿Acceder a qué PC?"
 	done
 
 UnknownText_0x1c1474::
-	text "BILL's PC"
-	line "accessed."
-
-	para "#MON Storage"
-	line "System opened."
+	text "Accedes al PC de"
+	line "BILL."
+	para "Accedes al Sistema"
+	line "de Almacenamiento"
+	cont "de los #MON."
 	prompt
 
 UnknownText_0x1c14a4::
-	text "Accessed own PC."
-
-	para "Item Storage"
-	line "System opened."
+	text "Accedes a tu PC."
+	para "Accedes al Sistema"
+	line "de Almacenamiento"
+	cont "de Objetos."
 	prompt
 
 UnknownText_0x1c14d2::
-	text "PROF.OAK's PC"
-	line "accessed."
-
-	para "#DEX Rating"
-	line "System opened."
+	text "Accedes al PC del"
+	line "PROF. OAK."
+	para "Accedes al Sistema"
+	line "de Evaluación de"
+	cont "la #DEX."
 	prompt
 
 UnknownText_0x1c1505::
-	text "…"
-	line "Link closed…"
+	text "Conexión cerrada."
 	done
 
 _OakPCText1::
-	text "Want to get your"
-	line "#DEX rated?"
+	text "¿Quieres evaluar"
+	line "tu #DEX?"
 	done
 
 _OakPCText2::
-	text "Current #DEX"
-	line "completion level:"
+	text "Nivel actual de"
+	line "la #DEX:"
 	prompt
 
 _OakPCText3::
+	text "Viste: @"
 	text_ram wStringBuffer3
-	text " #MON seen"
-	line "@"
+	text " #MON"
+	line "Tuyos: @"
 	text_ram wStringBuffer4
-	text " #MON owned"
-
-	para "PROF.OAK's"
-	line "Rating:"
+	text " #MON"
+	para "Evaluación del"
+	line "PROF. OAK:"
 	done
 
 _OakRating01::
-	text "Look for #MON"
-	line "in grassy areas!"
+	text "¡Busca #MON en"
+	line "zonas de hierba!"
 	done
 
 _OakRating02::
-	text "Good. I see you"
-	line "understand how to"
-	cont "use # BALLS."
+	text "Bien. Ya veo que"
+	line "sabes cómo usar"
+	cont "las # BALL."
 	done
 
 _OakRating03::
-	text "You're getting"
-	line "good at this."
-
-	para "But you have a"
-	line "long way to go."
+	text "Lo estás haciendo"
+	line "bien, pero tienes"
+	para "un largo camino"
+	line "por recorrer."
 	done
 
 _OakRating04::
-	text "You need to fill"
-	line "up the #DEX."
-
-	para "Catch different"
-	line "kinds of #MON!"
+	text "Debes completar la"
+	line "#DEX. Atrapa"
+	para "diferentes tipos"
+	line "de #MON."
 	done
 
 _OakRating05::
-	text "You're trying--I"
-	line "can see that."
-
-	para "Your #DEX is"
-	line "coming together."
+	text "Ya veo que te"
+	line "estás esforzando."
+	para "Tu #DEX empieza"
+	line "a llenarse."
 	done
 
 _OakRating06::
-	text "To evolve, some"
-	line "#MON grow,"
-
-	para "others use the"
-	line "effects of STONES."
+	text "Para evolucionar,"
+	line "algunos #MON"
+	para "crecen y otros"
+	line "usan las PIEDRAS."
 	done
 
 _OakRating07::
-	text "Have you gotten a"
-	line "fishing ROD? You"
-
-	para "can catch #MON"
-	line "by fishing."
+	text "¿Tienes una CAÑA?"
+	line "Puedes atrapar"
+	para "algunos #MON"
+	line "pescando."
 	done
 
 _OakRating08::
-	text "Excellent! You"
-	line "seem to like col-"
-	cont "lecting things!"
+	text "¡Excelente!"
+	line "¡Parece que te"
+	para "gusta coleccionar"
+	line "cosas!"
 	done
 
 _OakRating09::
-	text "Some #MON only"
-	line "appear during"
-
-	para "certain times of"
-	line "the day."
+	text "Algunos #MON"
+	line "sólo aparecen a"
+	para "ciertas horas del"
+	line "día."
 	done
 
 _OakRating10::
-	text "Your #DEX is"
-	line "filling up. Keep"
-	cont "up the good work!"
+	text "Tu #DEX se"
+	line "está llenando."
+	cont "¡Sigue así!"
 	done
 
 _OakRating11::
-	text "I'm impressed."
-	line "You're evolving"
-
-	para "#MON, not just"
-	line "catching them."
+	text "¡Impresionante!"
+	line "No sólo atrapas"
+	para "#MON, también"
+	line "evolucionan."
 	done
 
 _OakRating12::
-	text "Have you met KURT?"
-	line "His custom BALLS"
-	cont "should help."
+	text "¿Conoces a CÉSAR?"
+	line "Sus # BALL"
+
+	para "personalizadas son"
+	line "de gran ayuda."
 	done
 
 _OakRating13::
-	text "Wow. You've found"
-	line "more #MON than"
-
-	para "the last #DEX"
-	line "research project."
+	text "¡Uauu! Tienes más"
+	line "#MON que en"
+	para "la #DEX"
+	line "anterior."
 	done
 
 _OakRating14::
-	text "Are you trading"
-	line "your #MON?"
-
-	para "It's tough to do"
-	line "this alone!"
+	text "¿Estás cambiando"
+	line "tus #MON?"
+	para "¡Es duro hacerlo"
+	line "en solitario!"
 	done
 
 _OakRating15::
-	text "Wow! You've hit"
-	line "200! Your #DEX"
-	cont "is looking great!"
+	text "¡Uau! ¡Tienes 200!"
+	line "¡Tu #DEX es"
+	cont "estupenda!"
 	done
 
 _OakRating16::
-	text "You've found so"
-	line "many #MON!"
-
-	para "You've really"
-	line "helped my studies!"
+	text "¡Tienes tantos"
+	line "#MON! ¡Me"
+	para "has ayudado mucho"
+	line "en mis estudios!"
 	done
 
 _OakRating17::
-	text "Magnificent! You"
-	line "could become a"
-
-	para "#MON professor"
-	line "right now!"
+	text "¡Genial! ¡Podrías"
+	line "convertirte en un"
+	para "profesor #MON"
+	line "ahora mismo!"
 	done
 
 _OakRating18::
-	text "Your #DEX is"
-	line "amazing! You're"
-
-	para "ready to turn"
-	line "professional!"
+	text "¡Tu #DEX es"
+	line "increíble!"
+	para "¡Eres muy"
+	line "profesional!"
 	done
 
 _OakRating19::
-	text "Whoa! A perfect"
-	line "#DEX! I've"
-
-	para "dreamt about this!"
-	line "Congratulations!"
+	text "¡Uau! ¡Una #DEX"
+	line "perfecta! ¡Mi"
+	para "sueño cumplido!"
+	line "¡Enhorabuena!"
 	done
 
 _OakPCText4::
-	text "The link to PROF."
-	line "OAK's PC closed."
+	text "Cerrado enlace al"
+	line "PC del PROF. OAK."
 	done
 
 UnknownText_0x1c19cd::
-	text "Triple-theme"
-	line "trainer ranking!"
+	text "¡Ranking triple de"
+	line "entrenadores!"
 
-	para "The SAVE file you"
-	line "just sent might"
-	cont "make the rankings!"
+	para "¡El fichero que"
+	line "acabas de enviar"
+
+	para "generará las"
+	line "posiciones!"
 
 	para ""
 	done
 
 UnknownText_0x1c1a22::
-	text "There is no"
-	line "ranking data."
+	text "No hay datos de"
+	line "posiciones."
 
-	para "Link to obtain"
-	line "ranking data."
+	para "Conectando para"
+	line "obtener datos."
 
 	para ""
 	done
 
 UnknownText_0x1c1a5b::
-	text " , yeah!"
+	text ", ¡sí!"
 	done
 
 UnknownText_0x1c1a65::
-	text "Darn…"
+	text "Maldición…"
 	done
 
 UnknownText_0x1c1a6c::
-	text "Would you like to"
-	line "end the Contest?"
+	text "¿Salir del"
+	line "Concurso?"
 	done
 
 UnknownText_0x1c1a90::
-	text "Toss out how many"
-	line "@"
+	text "¿Cuántas unidades"
+	line "de @"
 	text_ram wStringBuffer2
-	text "(S)?"
+	cont "quieres tirar?"
 	done
 
 UnknownText_0x1c1aad::
-	text "Throw away @"
+	text "¿Tirar @"
 	text_decimal wItemQuantityChangeBuffer, 1, 2
 	text_start
-	line "@"
+	line "unidad/es de"
+	cont "@"
 	text_ram wStringBuffer2
-	text "(S)?"
+	text "?"
 	done
 
 UnknownText_0x1c1aca::
-	text "Discarded"
+	text "Tiraste"
 	line "@"
 	text_ram wStringBuffer1
-	text "(S)."
+	text "."
 	prompt
 
 UnknownText_0x1c1adf::
-	text "That's too impor-"
-	line "tant to toss out!"
+	text "¡Es demasiado"
+	line "importante para"
+	cont "tirarlo!"
 	prompt
 
 UnknownText_0x1c1b03::
-	text "OAK: <PLAYER>!"
-	line "This isn't the"
-	cont "time to use that!"
+	text "OAK: ¡<PLAYER>!"
+	line "¡Éste no es el"
+	cont "momento de usarlo!"
 	done
 
 UnknownText_0x1c1b2c::
-	text "Took @"
-	text_ram wMonOrItemNameBuffer
-	text "'s"
+	text "Quitaste"
 	line "@"
+	text_ram wMonOrItemNameBuffer
+	cont "de @"
 	text_ram wStringBuffer1
-	text " and"
-
-	para "made it hold"
+	para "y le diste"
 	line "@"
 	text_ram wStringBuffer2
 	text "."
 	prompt
 
 UnknownText_0x1c1b57::
-	text "Made @"
+	text_ram wStringBuffer2
+	line "lleva ahora"
+	cont "@"
 	text_ram wMonOrItemNameBuffer
 	text_start
-	line "hold @"
-	text_ram wStringBuffer2
 	text "."
 	prompt
 
 UnknownText_0x1c1b6f::
-	text "Please remove the"
-	line "MAIL first."
+	text "Primero quita"
+	line "la CARTA."
 	prompt
 
 UnknownText_0x1c1b8e::
 	text_ram wMonOrItemNameBuffer
-	text " isn't"
-	line "holding anything."
+	text_start
+	line "no lleva nada."
 	prompt
 
 UnknownText_0x1c1baa::
-	text "Item storage space"
-	line "full."
+	text "Caja de objetos"
+	line "llena."
 	prompt
 
 UnknownText_0x1c1bc4::
-	text "Took @"
+	text "Quitaste"
+	line "@"
 	text_ram wStringBuffer1
 	text_start
-	line "from @"
+	cont "de @"
 	text_ram wMonOrItemNameBuffer
 	text "."
 	prompt
 
 UnknownText_0x1c1bdc::
 	text_ram wMonOrItemNameBuffer
-	text " is"
-	line "already holding"
+	text_start
+	line "ya va equipado con"
 
 	para "@"
 	text_ram wStringBuffer1
 	text "."
-	line "Switch items?"
+	line "¿Cambiar objetos?"
 	done
 
 UnknownText_0x1c1c09::
-	text "This item can't be"
-	line "held."
+	text "Este objeto no"
+	line "puede ser llevado."
 	prompt
 
 UnknownText_0x1c1c22::
-	text "The MAIL will lose"
-	line "its message. OK?"
+	text "¿O prefieres"
+	line "borrar el mensaje?"
 	done
 
 UnknownText_0x1c1c47::
-	text "MAIL detached from"
+	text "Quitada CARTA de"
 	line "@"
 	text_ram wStringBuffer1
 	text "."
 	prompt
 
 UnknownText_0x1c1c62::
-	text "There's no space"
-	line "for removing MAIL."
+	text "No hay bastante"
+	line "espacio para"
+	cont "quitar la CARTA."
 	prompt
 
 UnknownText_0x1c1c86::
-	text "Send the removed"
-	line "MAIL to your PC?"
+	text "¿Enviar la"
+	line "CARTA a tu PC?"
 	done
 
 UnknownText_0x1c1ca9::
-	text "Your PC's MAILBOX"
-	line "is full."
+	text "El BUZÓN de tu"
+	line "PC está lleno."
 	prompt
 
 UnknownText_0x1c1cc4::
-	text "The MAIL was sent"
-	line "to your PC."
+	text "La CARTA fue"
+	line "enviada a tu PC."
 	prompt
 
 UnknownText_0x1c1ce3::
-	text "Not enough HP!"
+	text "¡PS insuficientes!"
 	prompt
 
 UnknownText_0x1c1cf3::
-	text "An item in your"
-	line "PACK may be"
-
-	para "registered for use"
-	line "on SELECT Button."
+	text "Puedes asignar un"
+	line "objeto de tu"
+	para "MOCHILA al botón"
+	line "SELECT."
 	done
 
 _OakText1::
-	text "Hello! Sorry to"
-	line "keep you waiting!"
-
-	para "Welcome to the"
-	line "world of #MON!"
-
-	para "My name is OAK."
-
-	para "People call me the"
-	line "#MON PROF."
+	text "¡Hola! ¡Perdona"
+	line "por la espera!"
+	para "¡Bienvenido"
+	line "al mundo de"
+	cont "los #MON!"
+	para "Me llamo OAK."
+	para "Pero me llaman"
+	line "PROFESOR #MON."
 	prompt
 
 _OakText2::
-	text "This world is in-"
-	line "habited by crea-"
-	cont "tures that we call"
-	cont "#MON.@"
+	text "Este mundo está"
+	line "habitado por unas"
+
+	para "criaturas llamadas"
+	line "#MON.@"
 	text_end
 
 _OakText3::
@@ -1570,26 +1603,26 @@ _OakText3::
 	text_end ; unused
 
 _OakText4::
-	text "People and #MON"
-	line "live together by"
+	text "La gente y los"
+	line "#MON conviven"
 
-	para "supporting each"
-	line "other."
+	para "ayudándose unos"
+	line "a otros."
 
-	para "Some people play"
-	line "with #MON, some"
-	cont "battle with them."
+	para "Algunos juegan con"
+	line "los #MON, otros"
+	cont "luchan con ellos."
 	prompt
 
 _OakText5::
-	text "But we don't know"
-	line "everything about"
-	cont "#MON yet."
+	text "Pero aún hay"
+	line "muchas cosas que"
+	cont "no sabemos."
 
-	para "There are still"
-	line "many mysteries to"
-	cont "solve."
+	para "Quedan muchos"
+	line "misterios por"
+	cont "resolver. Por eso"
 
-	para "That's why I study"
-	line "#MON every day."
+	para "estudio a diario"
+	line "a los #MON."
 	prompt

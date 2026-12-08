@@ -14,6 +14,11 @@
 	const GOLDENRODCITY_FAIRY
 	const GOLDENRODCITY_SILVER
 
+GetLanguage_WestportCity:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 WestportCity_MapScripts:
 	db 0 ; scene scripts
 
@@ -33,14 +38,7 @@ WestportCityCooltrainerF1Script:
 	faceplayer
 	opentext
 	checkevent EVENT_CLEARED_RADIO_TOWER
-	iftrue .ClearedRadioTower
 	writetext WestportCityCooltrainerF1Text
-	waitbutton
-	closetext
-	end
-
-.ClearedRadioTower:
-	writetext WestportCityCooltrainerF1Text_ClearedRadioTower
 	waitbutton
 	closetext
 	end
@@ -65,7 +63,18 @@ WestportCityYoungster2Script:
 	jumptextfaceplayer WestportCityYoungster2Text
 
 WestportCityLassScript:
-	jumptextfaceplayer WestportCityLassText
+	callasm GetLanguage_WestportCity
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	jumptextfaceplayer WestportCityLassText_ENG
+.Spanish:
+	jumptextfaceplayer WestportCityLassText_ESP
+.Japanese:
+	jumptextfaceplayer WestportCityLassText_JPN
+
+
 
 WestportCityGrampsScript:
 	jumptextfaceplayer WestportCityGrampsText
@@ -133,7 +142,22 @@ GoldenrodUndergroundSign:
 WestportCityMonScript:
 	faceplayer
 	opentext
-	writetext WestportCityMonText
+	callasm GetLanguage_WestportCity
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext WestportCityMonText_ENG
+	jump .Continue
+.Spanish:
+	writetext WestportCityMonText_ESP
+	jump .Continue
+.Japanese:
+	writetext WestportCityMonText_JPN
+	jump .Continue
+.Continue:
 	cry BLISSEY
 	waitbutton
 	closetext
@@ -215,245 +239,256 @@ MovementData_0x198a63:
 	step_end
 	
 SilverHasItFiguredOut:
-	text "<RIVAL>:<PLAY_G>!"
-	para "I think I have it"
-	line "figured out!"
-	para "TEAM ROCKET is"
-	line "going to use the"
-	para "RADIO TOWER as a"
-	line "replacement for"
-	para "the antenna we had"
-	line "destroyed!"
+	text "<RIVAL>: ¡<PLAYER>!"
+	
+	para "¡Creo que ya sé lo"
+	line "que pasa!"
+	
+	para "¡El TEAM ROCKET"
+	line "va a usar la"
+	para "TORRE RADIO como"
+	line "reemplazo de la"
+	para "antena que"
+	line "destruimos!"
 	done
 	
 SilverHasItFiguredOut2:
-	text "What?"
+	text "¿Pero qué?"
 	
-	para "I was right!"
+	para "¡Tenía razón!"
 	
-	para "But you already"
-	line "got rid of them?"
+	para "¿Ya les has dado"
+	line "su merecido?"
 	
-	para "Man, I missed out"
-	line "on all the fun!"
+	para "¡Me he perdido la"
+	line "mejor parte!"
 	
-	para "Well, I guess I"
-	line "had better get"
-	cont "back to training!"
+	para "¡Bueno, mejor me"
+	line "voy a seguir"
+	cont "entrenando!"
 	
-	para "I only need one"
-	line "more GYM BADGE"
-	cont "before I can climb"
-	cont "MT.FUJI and take"
-	cont "on the LEAGUE!"
-	
-	para "Bet I can beat you"
-	line "to it!"
-	
-	para "One more thing…"
-	
-	para "There is an old"
-	line "sea captain in"
-	cont "ALLOY CITY."
-	
-	para "He's got some"
-	line "very interesting"
-	cont "stories!"
-	
-	para "Maybe you should"
-	line "hear one of them."
-	
-	para "Well, see you"
-	line "around!"
+	para "¡Solo necesito una"
+	line "MEDALLA más antes"
+	para "de subir el"
+	line "MT. FUJI y ganar"
+	cont "la LIGA!"
+
+	para "¡Apuesto a que"
+	line "puedo ganarte!"
+
+	para "Una cosa más…"
+
+	para "Hay un viejo"
+	line "capitán de mar"
+	cont "en CIUDAD ALEAR."
+
+	para "Cuenta unas"
+	line "historias muy"
+	cont "interesantes."
+
+	para "Quizá deberías"
+	line "escuchar alguna."
+
+	para "¡Bueno, hasta"
+	line "luego!"
 	done
 	
-WestportCityMonText:
-	text "BLISSEY: BIBI!"
+WestportCityMonText_ENG:
+	text "BLISSEY: ¡Bibi!"
+	done
+WestportCityMonText_ESP:
+	text "EUFADA: ¡Dada!"
+	done
+WestportCityMonText_JPN:
+	text "HAPPINAS: ¡Hapi!"
 	done
 	
 WestportCityDocksSignText:
-	text "WESTPORT DOCKS"
-	para "Ferries to TEKNOS"
-	line "CITY daily."
+	text "PUERTO PONIENTE"
+
+	para "FERRIS DIARIOS"
+	line "A CIUDAD PUNTERA"
 	done
 
 
 WestportCityYoungster1Text:
-	text "I know there's a"
-	line "new BIKE SHOP, but"
-
-	para "I can't find it"
-	line "anywhere."
+	text "Sé que hay una"
+	line "nueva TIENDA DE"
+	para "BICIS, pero no la"
+	line "encuentro."
 	done
 
 WestportCityCooltrainerF1Text:
-	text "The man in this"
-	line "house here will"
-	para "rate the nicknames"
-	line "of your #MON!"
-	para "He'll even let you"
-	line "rename them."
-	para "But know that you"
-	line "cannot rename any"
-	para "#MON you got"
-	line "in trades."
-	done
-
-WestportCityCooltrainerF1Text_ClearedRadioTower:
-	text "The man in this"
-	line "house here will"
-	para "rate the nicknames"
-	line "of your #MON!"
-	para "He'll even let you"
-	line "rename them."
-	para "But know that you"
-	line "cannot rename any"
-	para "#MON you got"
-	line "in trades."
+	text "¡El hombre que"
+	line "vive en esta casa"
+	para "evaluará los motes"
+	line "de tus #MON!"
+	para "Incluso podrá"
+	line "ponerles un nuevo"
+	cont "mote."
+	para "Pero no puedes"
+	line "cambiar el mote de"
+	para "un #MON que"
+	line "hayas obtenido por"
+	cont "intercambio."
 	done
 
 WestportCityCooltrainerF2Text:
-	text "The RADIO TOWER in"
-	line "WESTPORT CITY is"
-	cont "a landmark."
-
-	para "They're running a"
-	line "promotional cam- "
-	cont "paign right now."
-
-	para "They'll modify"
-	line "your #GEAR,"
-
-	para "so it can also"
-	line "serve as a radio."
+	text "La TORRE RADIO de"
+	line "CIUDAD PONIENTE es"
+	cont "muy importante."
+	para "Ahora están en"
+	line "una campaña"
+	cont "promocional."
+	para "Modificarán tu"
+	line "#GEAR para"
+	para "que te sirva"
+	line "también de radio."
 	done
 
 WestportCityCooltrainerF2Text_GotRadioCard:
-	text "Oh, your #GEAR"
-	line "works as a radio!"
+	text "¡Oh, tu #GEAR"
+	line "sirve de radio!"
 	done
 
 WestportCityYoungster2Text:
-	text "E-he-he-he…"
-
-	para "I got in trouble"
-	line "for playing in the"
-
-	para "basement of the"
-	line "DEPT.STORE."
+	text "Je, je…"
+	para "Me he metido en"
+	line "líos por jugar en"
+	para "el sótano del"
+	line "CENTRO COMERCIAL."
 	done
 
-WestportCityLassText:
-	text "My BLISSEY is able"
-	line "to heal #MON"
-	cont "using a move!"
-	para "Some #MON have"
-	line "special moves they"
-	para "can use outside of"
-	line "battle."
+WestportCityLassText_ENG:
+	text "¡Mi BLISSEY puede"
+	line "curar #MON"
+	cont "usando un"
+	cont "movimiento!"
+	para "Algunos #MON"
+	line "tienen movimientos"
+	para "especiales que"
+	line "pueden usar fuera"
+	cont "de combate."
+	done
+
+WestportCityLassText_ESP:
+	text "¡Mi EUFADA puede"
+	line "curar #MON"
+	cont "usando un"
+	cont "movimiento!"
+	para "Algunos #MON"
+	line "tienen movimientos"
+	para "especiales que"
+	line "pueden usar fuera"
+	cont "de combate."
+	done
+
+WestportCityLassText_JPN:
+	text "¡Mi HAPPINAS puede"
+	line "curar #MON"
+	cont "usando un"
+	cont "movimiento!"
+	para "Algunos #MON"
+	line "tienen movimientos"
+	para "especiales que"
+	line "pueden usar fuera"
+	cont "de combate."
 	done
 
 WestportCityGrampsText:
-	text "Whew! This is one"
-	line "big town. I don't"
-
-	para "know where any-"
-	line "thing is."
+	text "¡Uau! Esta ciudad"
+	line "es muy grande."
+	para "No sé dónde están"
+	line "las cosas."
 	done
 
 WestportCityRocketScoutText1:
-	text "So this is the"
-	line "RADIO TOWER…"
+	text "Así que ésta es la"
+	line "TORRE RADIO…"
 	done
 
 WestportCityRocketScoutText2:
-	text "What do you want,"
-	line "you pest? Scram!"
+	text "¿Qué quieres, eh?"
+	line "¡Fuera!"
 	done
 
 WestportCityRocket1Text:
-	text "Stay out of the"
-	line "way! Beat it!"
+	text "¡Fuera de mi"
+	line "camino! ¡Vete!"
 	done
 
 WestportCityRocket2Text:
-	text "Take over the"
-	line "RADIO TOWER…"
-
-	para "What? It's none of"
-	line "your business!"
+	text "Asaltemos la TORRE"
+	line "RADIO…"
+	para "¿Qué? ¡Y a ti qué"
+	line "te importa!"
 	done
 
 WestportCityRocket3Text:
-	text "#MON? They're"
-	line "nothing more than"
-
-	para "tools for making"
-	line "money!"
+	text "¿Los #MON?"
+	line "¡Sólo son"
+	para "herramientas para"
+	line "ganar dinero!"
 	done
 
 WestportCityRocket4Text:
-	text "Our dream will"
-	line "soon come true…"
-
-	para "It was such a long"
-	line "struggle…"
+	text "Nuestro sueño se"
+	line "cumplirá pronto…"
+	para "Ha sido una lucha"
+	line "tan larga…"
 	done
 
 WestportCityRocket5Text:
-	text "Hey, brat! You"
-	line "don't belong here!"
-	cont "Get lost!"
+	text "¡Eh, tú! ¡No"
+	line "recuerdo tu cara!"
+	cont "¡Lárgate!"
 	done
 
 WestportCityRocket6Text:
-	text "Come taste the"
-	line "true terror of"
-	cont "TEAM ROCKET!"
+	text "¡Prueba el"
+	line "verdadero terror"
+	cont "del TEAM ROCKET!"
 	done
 
 
 WestportCityRadioTowerSignText:
-	text "WESTPORT CITY"
-	line "RADIO TOWER"
-	para "JOPM HQ"
+	text "TORRE RADIO DE"
+	line "CIUDAD PONIENTE"
+	para "SEDE DE JOPM"
 	done
 
 GoldenrodDeptStoreSignText:
-	text "Full Selection of"
-	line "#MON Goods!"
-
-	para "WESTPORT CITY"
-	line "DEPT.STORE"
+	text "CENTRO COMERCIAL"
+	line "DE CIUDAD PONIENTE"
+	para "¡Gran selección de"
+	line "artículos #MON!"
 	done
 
 GoldenrodGymSignText:
-	text "WESTPORT CITY"
-	line "#MON GYM"
-	cont "LEADER: BUGSY"
-
-	para "The high-class"
-	line "master of insects!"
+	text "LÍDER DEL GIMNASIO"
+	line "#MON DE CIUDAD"
+	cont "PONIENTE: ANTÓN"
+	para "La enciclopedia"
+	line "andante de los"
+	cont "#MON bicho"
 	done
 
 WestportCitySignText:
-	text "WESTPORT CITY"
-
-	para "NIHON's shining"
-	line "coastal metropolis"
+	text "CIUDAD PONIENTE"
+	para "La radiante ciudad"
+	line "costera de NIHON"
 	done
 
 
 WestportCityNameRaterSignText:
-	text "NAME RATER"
-
-	para "Get Your #MON"
-	line "Nicknames Rated"
+	text "INSPECTOR DE MOTES"
+	para "Evalúa los motes"
+	line "de tus #MON"
 	done
 
 GoldenrodUndergroundSignText:
-	text "WESTPORT"
-	line "UNDERGROUND ENTRY"
+	text "ENTRADA"
+	line "SUBTERRÁNEA"
 	done
 
 WestportCity_MapEvents:
@@ -507,3 +542,4 @@ WestportCity_MapEvents:
 	object_event 29, 18, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, WestportCityRocket6Script, EVENT_RADIO_TOWER_ROCKET_TAKEOVER
 	object_event 28, 14, SPRITE_FAIRY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, WestportCityMonScript, EVENT_GOLDENROD_CITY_CIVILIANS
 	object_event -5, -5, SPRITE_SILVER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, -1
+

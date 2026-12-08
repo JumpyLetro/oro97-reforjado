@@ -1,10 +1,10 @@
-	db "POISONMOTH@" ; species name
-	dw 411, 280 ; height, weight
+	db "POLILLA V.@" ; species name
+	dw 15, 125 ; height, weight
 
-	db   "The powder on its"
-	next "wings is poisonous"
-	next "if it is dark in"
+	db   "Lanza unas escamas"
+	next "que paralizan a"
+	next "cualquiera."
 
-	page "color. If it is"
-	next "light, it causes"
-	next "paralysis.@"
+	page "Quien las toque,"
+	next "no podrá ni"
+	next "ponerse de pie.@"

@@ -1680,10 +1680,9 @@ HandleScreens:
 	jp CopyName2
 
 .Your:
-	db "Your@"
+	db "tu@"
 .Enemy:
-	db "Enemy@"
-
+	db "enemigo@"
 .LightScreenTick:
 	ld a, [de]
 	dec a
@@ -3088,7 +3087,6 @@ MonFaintedAnimation:
 
 .Spaces:
 	db "       @"
-
 SlideBattlePicOut:
 	ldh [hMapObjectIndexBuffer], a
 	ld c, a
@@ -5713,10 +5711,9 @@ MoveInfoBox:
 	ret
 
 .Disabled:
-	db "Disabled!@"
+	db "¡Desact.!@"
 .Type:
-	db "TYPE/@"
-
+	db "TIPO/@"
 .PrintPP:
 	hlcoord 5, 11
 	ld a, [wLinkMode] ; What's the point of this check?
@@ -8456,11 +8453,11 @@ DisplayLinkBattleResult:
 	ret
 
 .Win:
-	db "YOU WIN@"
+	db "    GANAS     @"
 .Lose:
-	db "YOU LOSE@"
+	db "   PIERDES    @"
 .Draw:
-	db "  DRAW@"
+	db "    EMPATE    @"
 
 .Mobile_InvalidBattle:
 	hlcoord 6, 8
@@ -8472,7 +8469,7 @@ DisplayLinkBattleResult:
 	ret
 
 .Invalid:
-	db "INVALID BATTLE@"
+	db "BATALLA INVÁLIDA@"
 
 IsMobileBattle2:
 	ld a, [wLinkMode]
@@ -8624,12 +8621,11 @@ ReadAndPrintLinkBattleRecord:
 	db "  ---  <LF>"
 	db "         -    -    -@"
 .Record:
-	db "<PLAYER>'s RECORD@"
+	db "RÉCORD de <PLAYER>@"
 .Result:
-	db "RESULT WIN LOSE DRAW@"
+	db "RESULT  GAN PERD EMP@"
 .Total:
-	db "TOTAL  WIN LOSE DRAW@"
-
+	db "TOTAL   GAN PERD EMP@"
 BattleEnd_HandleRoamMons:
 	ld a, [wBattleType]
 	cp BATTLETYPE_ROAMING

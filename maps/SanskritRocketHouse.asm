@@ -6,6 +6,11 @@
 	const LAVRADIOTOWER1F_SUPER_NERD2
 	const HONDO_ROCKETBASE_POKEBALL
 
+GetLanguage_SanskritRocketHouse:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 SanskritRocketHouse_MapScripts:
 	db 0 ; scene scripts
 
@@ -77,7 +82,22 @@ HondoBaseKey:
 SanskritRocketHouseOfficerScript:
 	faceplayer
 	opentext
-	writetext SanskritRocketHouseOfficerText
+	callasm GetLanguage_SanskritRocketHouse
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext SanskritRocketHouseOfficerText_ENG
+	jump .Continue
+.Spanish:
+	writetext SanskritRocketHouseOfficerText_ESP
+	jump .Continue
+.Japanese:
+	writetext SanskritRocketHouseOfficerText_JPN
+	jump .Continue
+.Continue:
 	cry MURKROW
 	waitbutton
 	closetext
@@ -104,7 +124,19 @@ SanskritRocketHouseGentlemanScript:
 	opentext
 	checkevent EVENT_ROCKET_KEY_DIALOGUE
 	iftrue .GMKeyScript
-	writetext SanskritRocketHouseGentlemanText
+	callasm GetLanguage_SanskritRocketHouse
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext SanskritRocketHouseGentlemanText_ENG
+	jump .Done
+.Spanish:
+	writetext SanskritRocketHouseGentlemanText_ESP
+	jump .Done
+.Japanese:
+	writetext SanskritRocketHouseGentlemanText_JPN
+.Done:
 	waitbutton
 	closetext
 	end
@@ -144,145 +176,180 @@ SanskritRocketHouseReferenceLibrary:
 	jumptext SanskritRocketHouseReferenceLibraryText
 
 SanskritRocketHouseReceptionistText:
-	text "Ha!"
-	para "Supplies are"
-	line "rolling in fast"
-	para "over at the"
-	line "SUNPOINT DOCKS!"
-	para "We've almost got"
-	line "everything we need"
-	para "to begin the next"
-	line "phase of our plan!"
-	para "The crew over in"
-	line "STAND CITY will be"
-	para "so impressed with"
-	line "our work here!"
+	text "¡Ja!"
+	para "¡Los suministros"
+	line "no están tardando"
+	para "en llegar al"
+	line "MUELLE CALORINA!"
+	para "¡Ya tenemos casi"
+	line "todo lo que"
+	para "necesitamos para"
+	line "la siguiente fase"
+	cont "de nuestro plan!"
+	para "¡La banda de"
+	line "CIUDAD ENHIESTA va"
+	para "a quedar encantada"
+	line "con nuestro"
+	cont "trabajo!"
 	done
 
-SanskritRocketHouseOfficerText:
-	text "MURKROW: KRAWW!"
+SanskritRocketHouseOfficerText_ENG:
+	text "MURKROW: ¡Kroow!"
+	done
+SanskritRocketHouseOfficerText_ESP:
+	text "OSCUERVO: ¡Cuer!"
+	done
+SanskritRocketHouseOfficerText_JPN:
+	text "YAMIKARASU: ¡Rasu!"
 	done
 
 SanskritRocketHouseSuperNerd1Text:
-	text "GAME CORNERS are"
-	line "always reliable"
-	cont "sources of income!"
-	para "Remember that!"
+	text "¡Los CASINOS"
+	line "siempre son"
+	cont "fuentes fiables"
+	cont "de ingresos!"
+	para "¡Recuérdalo!"
 	done
 	
 SanskritRocketHouseSuperNerd1TextKey:
-	text "Hm? A key?"
-	para "Nah, I don't have"
-	line "that."
-	para "But why would you"
-	line "want it?"
-	para "Stay out of TEAM"
-	line "ROCKET's way, kid!"
+	text "¿Yo? ¿Una llave?"
+	para "Qué va, no tengo"
+	line "ninguna."
+	para "¿Para qué querrías"
+	line "una?"
+	para "¡No te metas en el"
+	line "camino del TEAM"
+	cont "ROCKET, microbio!"
 	done
 
-SanskritRocketHouseGentlemanText:
-	text "Some kid has been"
-	line "messing with our"
-	cont "plans."
-	para "First the AQUARIUM"
-	line "heist, then the"
-	cont "SLOWPOKE WELL…"
-	para "But it doesn't"
-	line "matter!"
-	para "Minor setbacks,"
-	line "those were!"
-	para "HA!"
+SanskritRocketHouseGentlemanText_ENG:
+	text "Un niño o niña ha"
+	line "estado estorbando"
+	cont "nuestros planes."
+	para "Primero en el"
+	line "ACUARIO, luego en"
+	cont "el POZO SLOWPOKE…"
+	para "¡Pero da igual!"
+	para "¡Solo fueron"
+	line "pequeños"
+	cont "contratiempos!"
+	para "¡JA!"
+	done
+
+SanskritRocketHouseGentlemanText_ESP:
+	text "Un niño o niña ha"
+	line "estado estorbando"
+	cont "nuestros planes."
+	para "Primero lo del"
+	line "ACUARIO, luego el"
+	cont "POZO FLEMOSTRUO…"
+	para "¡Pero da igual!"
+	para "¡Solo fueron"
+	line "pequeños"
+	cont "contratiempos!"
+	para "¡JA!"
+	done
+
+SanskritRocketHouseGentlemanText_JPN:
+	text "Un niño o niña ha"
+	line "estado estorbando"
+	cont "nuestros planes."
+	para "Primero en el"
+	line "ACUARIO, luego en"
+	cont "el POZO YADON…"
+	para "¡Pero da igual!"
+	para "¡Solo fueron"
+	line "pequeños"
+	cont "contratiempos!"
+	para "¡JA!"
 	done
 
 SanskritRocketHouseGentlemanTextKey:
-	text "What key?"
-	line "I don't have any"
-	cont "keys."
-	para "Hey!"
-	para "I hope you're not"
-	line "that kid that's"
-	para "been messing with"
-	line "our plans!"
-	para "Cut it out, if"
-	line "you know what's"
-	cont "good for you!"
+	text "¿Qué llave? No"
+	line "tengo ninguna"
+	cont "llave."
+	para "¡Oye!"
+	para "¡Espero que no"
+	line "seas la pulga que"
+	para "ha estado frus-"
+	line "trando nuestros"
+	cont "planes!"
+	para "¡Lárgate o sabrás"
+	line "lo que es bueno!"
 	done
 
 
 SanskritRocketHouseSuperNerd2Text:
-	text "Just a bit longer"
-	line "until we can show"
-	para "the world what"
-	line "TEAM ROCKET is"
-	cont "truly capable of!"
-	done
-
-SanskritRocketHouseSuperNerd2TextKey:
-	text "Nah, I don't have"
-	line "any keys."
-	para "The CAPTAIN"
-	line "doesn't trust me"
-	cont "with any of those."
-	done
-
-SanskritRocketHouseSuperNerd2Text_GotExpnCard:
-	text "Hey there!"
-
-	para "I am the super"
-	line "MUSIC DIRECTOR!"
-
-	para "I'm responsible"
-	line "for the gorgeous"
-
-	para "melodies that go"
-	line "out over the air."
-
-	para "Don't be square."
-	line "Grab your music"
-	cont "off the air!"
-	done
-
-SanskritRocketHouseDirectoryText:
-	text "All #MON exist"
-	line "for the glory of"
+	text "¡No queda mucho"
+	line "para demostrar al"
+	para "mundo de lo que es"
+	line "realmente capaz el"
 	cont "TEAM ROCKET!"
 	done
 
+SanskritRocketHouseSuperNerd2TextKey:
+	text "Qué va, no tengo"
+	line "ninguna llave."
+	para "El CAPITÁN no"
+	line "confía en mí para"
+	cont "esas cosas."
+	done
+
+SanskritRocketHouseSuperNerd2Text_GotExpnCard:
+	text "¡Hola!"
+	para "¡Soy el súper"
+	line "DIRECTOR MUSICAL!"
+	para "Todas las maravi-"
+	line "llosas melodías"
+	para "que escuchas son"
+	line "cosa mía."
+	para "No te cortes."
+	line "¡Siente la música!"
+	done
+
+SanskritRocketHouseDirectoryText:
+	text "¡Todos los #MON"
+	line "existen para la"
+	cont "gloria del TEAM"
+	cont "ROCKET!"
+	done
+
 SanskritRocketHousePokeFluteSignText:
-	text "It's a rerun…"
+	text "Está en bucle…"
 	done
 
 SanskritRocketHouseReferenceLibraryText:
-	text "Wow! A full rack"
-	line "of #MON CDs and"
-	cont "videos."
-
-	para "This must be the"
-	line "reference library."
+	text "¡Uau! Un estante"
+	line "lleno de CD y"
+	cont "vídeos de #MON."
+	para "Debe de ser una"
+	line "biblioteca."
 	done
 	
 SanskritRocketHouseReceptionistTextKeyTime:
-	text "A SHIP KEY?"
-	para "Maybe I have it."
-	line "What's it to you?"
+	text "¿La LLAVE del"
+	line "BARCO?"
+	para "A lo mejor la"
+	line "tengo. ¿Para qué"
+	cont "la quieres?"
 	done
 
 RocketKey_WinText:
-	text "What!?"
+	text "¡¿Qué?!"
 	done
 	
 RocketKey_LossText:
-	text "Ha!"
+	text "¡Ja!"
 	done
 	
 RocketKey_AfterText:
-	text "Oh no, the CAPTAIN"
-	line "will have my head"
-	cont "for this!"
+	text "¡Oh, no, el"
+	line "CAPITÁN me va a"
+	cont "matar!"
 	done
 	
 RocketKey_Afterwards:
-	text "Don't talk to me!"
+	text "¡No me hables!"
 	done
 
 SanskritRocketHouse_MapEvents:
@@ -305,3 +372,4 @@ SanskritRocketHouse_MapEvents:
 	object_event 19,  4, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, SanskritRocketHouseGentlemanScript, EVENT_ROUTE_5_6_POKEFAN_M_BLOCKS_UNDERGROUND_PATH
 	object_event 15,  4, SPRITE_ROCKET_GIRL, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, SanskritRocketHouseSuperNerd2Script,EVENT_ROUTE_5_6_POKEFAN_M_BLOCKS_UNDERGROUND_PATH
 	object_event  9, 4, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, HondoBaseKey, EVENT_HONDO_ROCKET_SHIP_KEY
+

@@ -6,6 +6,11 @@
 	const ROUTE21_SWIMMER_GUY2
 	const ROUTE21_SWIMMER_GIRL2
 
+GetLanguage_Route107:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 Route107_MapScripts:
 	db 0 ; scene scripts
 
@@ -61,7 +66,22 @@ TrainerSwimmerfSusie:
 .Script:
 	endifjustbattled
 	opentext
-	writetext SwimmerfSusieAfterBattleText
+	callasm GetLanguage_Route107
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext SwimmerfSusieAfterBattleText_ENG
+	jump .Continue
+.Spanish:
+	writetext SwimmerfSusieAfterBattleText_ESP
+	jump .Continue
+.Japanese:
+	writetext SwimmerfSusieAfterBattleText_JPN
+	jump .Continue
+.Continue:
 	waitbutton
 	closetext
 	end
@@ -78,108 +98,122 @@ TrainerFisherArnold:
 	end
 
 SwimmermSethSeenText:
-	text "Land ho! Gotta"
-	line "keep going!"
+	text "Tierra a la vista."
+	line "¡Sigamos adelante!"
 	done
 
 SwimmermSethBeatenText:
-	text "Glug…"
+	text "¡Glup…!"
 	done
 
 SwimmermSethAfterBattleText:
-	text "One day I'd like"
-	line "to train with the"
-	para "DRAGON MASTER at"
-	line "KOBAN ISLAND."
+	text "Un día me gustaría"
+	line "entrenar con la"
+	para "maestra dragón de"
+	line "ISLA KOBAN."
 	done
 
 SwimmerfNikkiSeenText:
-	text "If I win, you have"
-	line "to help me with my"
-	cont "suntan lotion!"
+	text "¡Si gano, tienes"
+	line "que ayudarme con"
+	cont "la loción solar!"
 	done
 
 SwimmerfNikkiBeatenText:
-	text "I'm worried about"
-	line "sunburn…"
+	text "No quiero"
+	line "quemarme…"
 	done
 
 SwimmerfNikkiAfterBattleText:
-	text "I have to watch"
-	line "out for blemishes"
-	cont "caused by the sun."
+	text "Debería tener"
+	line "cuidado con las"
+	para "manchas causadas"
+	line "por el sol."
 	done
 
 FisherArnoldSeenText:
-	text "I'm bored of"
-	line "fishing."
+	text "Estoy aburrido de"
+	line "pescar."
 	
-	para "Let's battle!"
+	para "¡Luchemos!"
 	done
 
 FisherArnoldBeatenText:
-	text "Utter failure…"
+	text "Qué fracaso…"
 	done
 
 FisherArnoldAfterBattleText:
-	text "I'll just go back"
-	line "to fishing…"
+	text "Voy a volver a"
+	line "pescar…"
 	done
 	
 SwimmermBerkeSeenText:
-	text "C-cold?…"
-	line "M-me?"
+	text "¿Fri, frío?…"
+	line "¿Yo, yo?"
 
-	para "N-not a chance!"
+	para "¡Ni, ni hablar!"
 	done
 
 SwimmermBerkeBeatenText:
-	text "N-nope…"
-	line "N-not c-cold!"
+	text "¡Qué, qué va!"
+	line "¡No ha, hace frío!"
 	done
 
 SwimmermBerkeAfterBattleText:
 	text "…"
 
 	para "…"
-
-	para "…"
 	
-	para "O-ok, s-so I'm a"
-	line "bit ch-chilly…"
+	para "Va, vale. Te, ten-"
+	line "go un pe, pelín"
+	cont "de frío…"
 	done
 	
 FisherHenrySeenText:
-	text "My #MON?"
-	line "Freshly caught!"
+	text "¿Mis #MON?"
+	line "¡Recién cazados!"
 	done
 
 FisherHenryBeatenText:
-	text "SPLASH?"
+	text "¿SALPICADURA?"
 	done
 
 FisherHenryAfterText:
-	text "Freshly caught"
-	line "#MON are no"
+	text "Los #MON recién"
+	line "capturados no"
 
-	para "match for properly"
-	line "raised ones."
+	para "pueden competir"
+	line "con los que han"
+	cont "sido bien criados."
 	done
 	
 SwimmerfSusieSeenText:
-	text "You look so ele-"
-	line "gant, riding your"
-	cont "#MON."
+	text "Te ves muy"
+	line "elegante montando"
+	cont "sobre tu #MON."
 	done
 
 SwimmerfSusieBeatenText:
-	text "I'm crushed…"
+	text "Me has aplastado…"
 	done
 
-SwimmerfSusieAfterBattleText:
-	text "Wasn't there a hit"
-	line "song about a boy"
-	cont "riding a LAPRAS?"
+SwimmerfSusieAfterBattleText_ENG:
+	text "¿No había una can-"
+	line "ción famosa sobre"
+	cont "un chico montado"
+	cont "en un LAPRAS?"
+	done
+SwimmerfSusieAfterBattleText_ESP:
+	text "¿No había una can-"
+	line "ción famosa sobre"
+	cont "un chico montado"
+	cont "en un LAPLAS?"
+	done
+SwimmerfSusieAfterBattleText_JPN:
+	text "¿No había una can-"
+	line "ción famosa sobre"
+	cont "un chico montado"
+	cont "en un LAPLACE?"
 	done
 
 Route107_MapEvents:
@@ -200,3 +234,4 @@ Route107_MapEvents:
 	object_event  6,  9, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 1, TrainerFisherHenry, -1
 	object_event  5, 13, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_SPINCOUNTERCLOCKWISE, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerSwimmermBerke, -1
 	object_event 11,  5, SPRITE_SWIMMER_GIRL, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, TrainerSwimmerfSusie, -1
+

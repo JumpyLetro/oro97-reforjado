@@ -9,6 +9,11 @@
 	const BOARDWALK_POKEFAN_M
 	const BOARDWALK_ITEMBALL
 
+GetLanguage_Boardwalk:
+	ld a, [wGBPrinter]
+	ld [wScriptVar], a
+	ret
+
 Boardwalk_MapScripts:
 	db 0 ; scene scripts
 
@@ -78,10 +83,10 @@ MoveTutorScript:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "FLAMETHROWER@"
-	db "THUNDERBOLT@"
-	db "ICE BEAM@"
-	db "CANCEL@"
+	db "LANZALLAMAS@"
+	db "RAYO@"
+	db "RAYO HIELO@"
+	db "SALIR@"
 
 .Refused:
 	writetext UnknownText_0x1990b4
@@ -216,7 +221,15 @@ BoardwalkRinringGuyScript:
 
 BoardwalkRinringScript:
 	opentext
-	writetext BoardwalkRinringText
+	callasm GetLanguage_Boardwalk
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+.English:
+	writetext BoardwalkRinringText_ENG
+	jump .Done
+.Spanish:
+	writetext BoardwalkRinringText_ESP
+.Done:
 	cry RINRING
 	waitbutton
 	closetext
@@ -235,292 +248,277 @@ BoardwalkAmuletCoin:
 	itemball AMULET_COIN
 
 FledglingHidalgoSeenText:
-	text "Can I try battling"
-	line "against you?"
+	text "¿Puedo combatir"
+	line "contigo?"
 	done
 	
 FledglingHidalgoBeatenText:
-	text "This is tough!"
+	text "¡Qué difícil!"
 	done
 	
 FledglingHidalgoAfterBattleText:
-	text "I'll work hard to"
-	line "keep getting"
-	cont "better at this!"
+	text "¡Me esforzaré para"
+	line "seguir mejorando!"
 	done
 	
 
 InstructorCliffSeenText:
-	text "This new GAME"
-	line "CORNER is great!"
-	para "It's a fun way to"
-	line "take a break from"
-	cont "marking papers."
+	text "¡Este nuevo CASINO"
+	line "es genial!"
+
+	para "Es una buena forma"
+	line "de descansar de"
+	cont "corregir exámenes."
 	done
 
 InstructorCliffBeatenText:
-	text "Losing at #MON"
-	line "is less fun than"
-	cont "the slots…"
+	text "Perder en #MON"
+	line "es peor que en"
+	cont "las tragaperras…"
 	done
 
 InstructorCliffAfterBattleText:
-	text "There's never"
-	line "enough time left"
-	para "in the day once"
-	line "grading is done."
+	text "Siempre tengo que"
+	line "hacer horas extras"
+
+	para "cuando tengo que"
+	line "corregir exámenes."
 	done
 
 PokemaniacBrentSeenText:
-	text "Hey! Do you have"
-	line "any rare #MON?"
+	text "¡Eh! ¿Tienes algún"
+	line "#MON raro?"
 	done
 
 PokemaniacBrentBeatenText:
-	text "Oh, my poor #-"
-	line "MON! Darlings!"
+	text "¡Oh, mis pobres"
+	line "#MON!"
 	done
 
 PokemaniacBrentAfterBattleText:
-	text "I'd be happy just"
-	line "to own a single"
-	cont "rare #MON."
+	text "Sería feliz con"
+	line "sólo tener un"
+	cont "#MON raro."
 	done
 
 PokemaniacRonSeenText:
-	text "Would you get"
-	line "this?"
-
-	para "Some <RIVAL> guy"
-	line "beat my team!"
-
-	para "Darn it! My #-"
-	line "MON are great!"
-	
-	para "Surely I can win"
-	line "against you!"
+	text "¿Te lo puedes"
+	line "creer?"
+	para "¡<RIVAL> ha"
+	line "arrasado con mi"
+	cont "equipo!"
+	para "¡Maldición! ¡Mis"
+	line "#MON son"
+	cont "geniales!"
+	para "¡Seguro que a ti"
+	line "te puedo ganar!"
 	done
 
 PokemaniacRonBeatenText:
-	text "My team did"
-	line "pretty right on!"
+	text "¡Mi equipo lo"
+	line "hizo muy bien!"
 	done
 
 PokemaniacRonAfterBattleText:
-	text "It's okay for"
-	line "people to like"
-
-	para "different types"
-	line "of #MON."
-
-	para "#MON isn't just"
-	line "about having the"
-	cont "most powerful one."
+	text "Es bueno que a la"
+	line "gente le gusten"
+	para "distintos tipos de"
+	line "#MON."
+	para "No sólo se trata"
+	line "de tener el más"
+	cont "fuerte."
 	done
 
 FisherMarvinSeenText:
-	text "I'm in a slump."
-
-	para "Maybe it's the"
-	line "gear I'm using."
-
-	para "Let's battle for a"
-	line "change of pace!"
+	text "No estoy en racha."
+	para "Quizá sea por el"
+	line "equipo que uso."
+	para "Luchemos. A ver si"
+	line "cambia mi suerte."
 	done
 
 FisherMarvinBeatenText:
-	text "I lost, but I feel"
-	line "better anyway."
+	text "He perdido, pero"
+	line "me siento mejor."
 	done
 
 FisherMarvinAfterBattleText:
-	text "KURT's LURE BALL"
-	line "is the best for"
-
-	para "catching hooked"
-	line "#MON."
-
-	para "It's much more"
-	line "effective than a"
+	text "Las CEBO BALL de"
+	line "CÉSAR son las"
+	para "mejores para"
+	line "pescar #MON."
+	para "Son mucho más"
+	line "efectivas que las"
 	cont "ULTRA BALL."
 	done
 
 CamperSpencerSeenText:
-	text "I can do so much"
-	line "with my #MON--"
-	cont "it's super-fun!"
+	text "Puedo hacer muchas"
+	line "cosas con mis"
+	para "#MON."
+	line "¡Es muy divertido!"
 	done
 
 CamperSpencerBeatenText:
-	text "Losing isn't fun"
-	line "at all…"
+	text "Perder no es nada"
+	line "divertido…"
 	done
 
 CamperSpencerAfterBattleText:
-	text "Have you ever been"
-	line "to JADE FOREST?"
-
-	para "We were planning"
-	line "to camp there."
+	text "¿Has estado alguna"
+	line "vez en el BOSQUE"
+	cont "JADE?"
+	para "Teníamos pensado"
+	line "acampar aquí."
 	done
 
 PicnickerTiffanySeenText:
-	text "Are you going to"
-	line "the GAME CORNER?"
-
-	para "Let's play for a "
-	line "little while!"
+	text "¿Vas a ir al"
+	line "CASINO?"
+	para "¡Juguemos un"
+	line "ratito!"
 	done
 
 PicnickerTiffanyBeatenText:
-	text "I played too much!"
+	text "¡He jugado mucho!"
 	done
 
 PicnickerTiffanyWantsPicnicText:
-	text "I'm having a pic-"
-	line "nic with #MON."
-
-	para "Won't you join us?"
-	done
-
-PicnickerTiffanyClefairyText:
-	text "Isn't my CLEFAIRY"
-	line "just the most"
-	cont "adorable thing?"
+	text "Voy a ir de pícnic"
+	line "con mis #MON."
+	para "¿No te vienes?"
 	done
 
 BoardwalkSign1Text:
-	text "BOARDWALK"
-
-	para "SANSKRIT TOWN -"
-	line "TEKNOS CITY"
+	text "PASARELA"
+	para "PUEBLO SÁNSCRITO -"
+	line "CIUDAD PUNTERA"
 	done
 
 BoardwalkSign2Text:
-	text "BOARDWALK GAME"
-	line "CORNER"
-	para "Your source for"
-	line "fun!"
+	text "CASINO MARÍTIMO"
+	para "¡Tu fuente de"
+	line "diversión!"
 	done
 
 BoardwalkTrainerTipsText:
-	text "TRAINER TIPS"
-
-	para "All #MON have"
-	line "pros and cons"
-
-	para "depending on their"
-	line "types."
-
-	para "If their types"
-	line "differ, a higher-"
-
-	para "level #MON may"
-	line "lose in battle."
-
-	para "Learn which types"
-	line "are strong and"
-
-	para "weak against your"
-	line "#MON's type."
+	text "PISTAS ENTRENADOR"
+	para "Todos los #MON"
+	line "tienen ventajas y"
+	para "desventajas según"
+	line "el tipo."
+	para "Entre dos #MON"
+	line "de distinto tipo,"
+	para "puede perder el"
+	line "de nivel superior."
+	para "Aprende qué tipos"
+	line "son fuertes o"
+	para "débiles contra tu"
+	line "tipo de #MON."
 	done
 	
 	
 UnknownText_0x199042:
-	text "I can teach your"
-	line "#MON amazing"
+	text "Puedo enseñar a tu"
+	line "#MON movimien-"
 
-	para "moves if you'd"
-	line "like."
+	para "tos increíbles"
+	line "si quieres."
 
-	para "Should I teach a"
-	line "new move?"
+	para "¿Quierse que les"
+	line "enseñe algún"
+	cont "movimiento nuevo?"
 	done
 
 UnknownText_0x199090:
-	text "It will cost you"
-	line "4000 coins. Okay?"
+	text "Te costará 4000"
+	line "fichas. ¿Vale?"
 	done
 
 UnknownText_0x1990b4:
-	text "Aww… But they're"
-	line "amazing…"
+	text "Auu… Pero"
+	line "son increíbles…"
 	done
 
 UnknownText_0x1990ce:
-	text "Wahahah! You won't"
-	line "regret it!"
+	text "¡Juajuajuá! ¡No"
+	line "te arrepentirás!"
 
-	para "Which move should"
-	line "I teach?"
+	para "¿Qué movimiento"
+	line "quieres que"
+	cont "te enseñe?"
 	done
 
 UnknownText_0x199107:
-	text "Hm, too bad. I'll"
-	line "have to get some"
-	cont "cash from home…"
+	text "Mm, qué pena."
+	line "Tendré que ir"
+	cont "a casa por más"
+	cont "dinero…"
 	done
 
 UnknownText_0x19913a:
-	text "If you understand"
-	line "what's so amazing"
+	text "Si entiendes qué"
+	line "tiene de especial"
 
-	para "about this move,"
-	line "you've made it as"
-	cont "a trainer."
+	para "este movimiento,"
+	line "es que dominas"
+	cont "los combates."
 	done
 
 UnknownText_0x19918b:
-	text "Wahahah!"
-	line "Thanks, kid!"
+	text "¡Juajuajuá!"
+	line "¡Gracias, joven!"
 	done
 
 UnknownText_0x1991a4:
-	text "B-but…"
+	text "Pe… Pero…"
 	done
 
 UnknownText_0x1991ac:
-	text "…You don't have"
-	line "enough coins here…"
+	text "…No tienes sufi-"
+	line "cientes fichas…"
 	done
+
 
 UnknownText_0x1991cf:
 	text_start
 	done
 
 BoardwalkRinringGuyText:
-	text "I never have a"
-	line "dull moment at the"
-	cont "GAME CORNER."
-	
-	para "Any loss I get,"
-	line "can become a gain"
-	cont "in the long run…"
-	
-	para "Here, I'll share"
-	line "my secret with"
-	cont "with you!"
-	
-	para "…Don't tell!"
+	text "Nunca me aburro"
+	line "en el CASINO."
+
+	para "Cualquier pérdida"
+	line "puede ser luego"
+	cont "una ganancia…"
+
+	para "Toma, te comparti-"
+	line "ré mi secreto."
+
+	para "…¡No se lo"
+	line "digas a nadie!"
 	done
 
 BoardwalkRinringGuyPaydayText:
-	text "That's PAY DAY."
-	
-	para "You can use it to"
-	line "rack in cash when"
-	cont "you need it."
-	
-	para "But keep it a"
-	line "secret between us."
-	
-	para "You might run the"
-	line "GAME CORNER out of"
-	cont "business!"
+	text "Es DÍA DE PAGO."
+
+	para "Puedes usarlo para"
+	line "ganar dinero cuan-"
+	cont "do te haga falta."
+
+	para "Pero que quede"
+	line "entre nosotros."
+
+	para "¡Podrías hacer"
+	line "quebrar el CASINO!"
 	done
 
-BoardwalkRinringText:
-	text "RINRING: Riririri!"
+BoardwalkRinringText_ENG:
+	text "RINRING: ¡Ririrí!"
+	done
+
+BoardwalkRinringText_ESP:
+	text "GATABEL: ¡Belbel!"
 	done
 
 Boardwalk_MapEvents:

@@ -13,57 +13,77 @@ FuelLineGuruScript:
 	iftrue .SSAquaDoingGreat
 	checkevent EVENT_RECEIVED_NEW_FUELINE_FOR_SHIP
 	iffalse .GiveCard
+
+.CheckGender
+	checkflag ENGINE_PLAYER_IS_FEMALE
+	iftrue .Female
 	writetext AlreadyGotFuelLineText
+	jump .Done
+
+.Female
+	writetext AlreadyGotFuelLineTextF
+
+.Done
 	waitbutton
 	closetext
 	end
-	
+
 .SSAquaDoingGreat
 	writetext SSAquaDoingGreatText
 	waitbutton
 	closetext
 	end
-	
+
 .GiveCard
 	writetext YouNeedAFuelLine
 	waitbutton
 	verbosegiveitem CARD_KEY
-	writetext AlreadyGotFuelLineText
-	waitbutton
-	closetext
 	setevent EVENT_RECEIVED_NEW_FUELINE_FOR_SHIP
-	end
+	jump .CheckGender
 	
 SSAquaDoingGreatText:
-	text "Hey, kid!"
-	para "I hear the S.S."
-	line "AQUA is sailing"
-	para "the seas as smooth"
-	line "as ever!"
+	text "¡Hola joven!"
+	para "¡He oído que el"
+	line "S.S.AQUA está"
+	para "surcando los mares"
+	line "como nunca!"
 	done
 	
 YouNeedAFuelLine:
-	text "Well, hello!"
-	para "You need parts for"
-	line "seafaring vessels?"
-	para "I'm your guy!"
+	text "¡Anda, hola!"
+	para "¿Necesitas piezas"
+	line "para embarcaciones"
+	cont "marítimas?"
+	para "¡Yo soy tu hombre!"
 	para "…"
-	para "Oh, dear!"
-	para "The S.S.AQUA needs"
-	line "a new FUEL LINE?"
-	para "Why, that ship is"
-	line "a modern marvel!"
-	para "I'll give you the"
-	line "part you need,"
-	cont "free of charge!"
+	para "¡Oh, vaya!"
+	para "¿El S.S.AQUA"
+	line "necesita un nuevo"
+	cont "TUBO COMBUSTIBLE?"
+	para "Claro, ¡ese barco"
+	line "es una maravilla"
+	cont "moderna!"
+	para "Te daré la pieza"
+	line "que necesitas,"
+	cont "¡y gratis!"
 	done
 	
 AlreadyGotFuelLineText:
-	text "Alright, kid. That"
-	line "should be what"
-	cont "they need!"
-	para "You'll be a hero"
-	line "to the whole crew!"
+	text "Muy bien, chico."
+	line "¡Esto debe de ser"
+	cont "lo que necesitan!"
+	para "¡Serás un héroe"
+	line "para toda la"
+	cont "tripulación!"
+	done
+
+AlreadyGotFuelLineTextF:
+	text "Muy bien, chica."
+	line "¡Esto debe de ser"
+	cont "lo que necesitan!"
+	para "¡Serás una heroína"
+	line "para toda la"
+	cont "tripulación!"
 	done
 
 KumePartsShop_MapEvents:

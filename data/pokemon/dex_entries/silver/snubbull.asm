@@ -1,10 +1,10 @@
-	db "FAIRY@" ; species name
-	dw 200, 170 ; height, weight
+	db "HADA@" ; species name
+	dw 6, 78 ; height, weight
 
-	db   "It has an active,"
-	next "playful nature."
-	next "Many women like"
+	db   "En realidad es muy"
+	next "cobarde. Cuando"
+	next "se enfrenta a un"
 
-	page "to frolic with it"
-	next "because of its af-"
-	next "fectionate ways.@"
+	page "oponente, se enva-"
+	next "lentona para disi-"
+	next "mular el miedo.@"

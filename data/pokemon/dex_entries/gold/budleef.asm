@@ -1,10 +1,10 @@
-	db "BUD@" ; species name
-	dw 311, 350 ; height, weight
-
-	db   "A spicy aroma ema-"
-	next "nates from around"
-	next "its neck. The"
-
-	page "aroma acts as a"
-	next "stimulant to re-"
-	next "store health.@"
+	db "BROTE@" ; species name
+	dw 12, 159 ; height, weight
+	
+	db   "Los pétalos que le"
+	next "adornan el cuello"
+	next "emiten un aroma"
+	
+	page "que resulta"
+	next "vigorizante para"
+	next "quien lo perciba.@"

@@ -52,92 +52,90 @@ Route108FruitTree:
 	fruittree FRUITTREE_ROUTE_108
 
 BirdKeeperTobySeenText:
-	text "Fly high into the"
-	line "sky, my beloved"
-	cont "bird #MON!"
+	text "¡Vuela alto hacia"
+	line "el cielo, querido"
+	cont "pájaro #MON!"
 	done
 
 BirdKeeperTobyBeatenText:
-	text "I feel like just"
-	line "flying away now."
+	text "¡Me apetece salir"
+	line "volando ahora!"
 	done
 
 BirdKeeperTobyAfterBattleText:
-	text "I plan to train in"
-	line "ALLOY CITY at"
-	cont "the FIGHTING DOJO."
-	para "FLYING #MON are"
-	line "strong against"
-	cont "FIGHTING TYPE."
-	para "…Is that an"
-	line "unfair advantage?"
+	text "Estoy pensando en"
+	line "entrenar en el"
+	para "DOJO KARATE de"
+	line "CIUDAD ALEAR."
+	para "Los #MON vola-"
+	line "dores son fuertes"
+	para "contra los del"
+	line "tipo lucha…"
+	para "¿No es una ventaja"
+	line "injusta?"
 	done
 
 LassDana1SeenText:
-	text "You seem to be"
-	line "good at #MON."
-
-	para "If you are, how"
-	line "about giving me"
-	cont "some advice?"
+	text "Parece que sabes"
+	line "de #MON."
+	para "Si es así, ¿por"
+	line "qué no me das"
+	cont "algún consejo?"
 	done
 
 LassDana1BeatenText:
-	text "I see. So you can"
-	line "battle that way."
+	text "Ya veo. De modo"
+	line "que luchas así."
 	done
 
 UnknownText_0x1a20ec:
-	text "I know something"
-	line "good!"
-
-	para "MOOMOO MILK is"
-	line "a nutritious drink"
-	cont "for #MON!"
-	para "You can buy it"
-	line "over in STAND"
-	cont "CITY."
+	text "¡Tengo una buena"
+	line "noticia!"
+	para "¡La LECHE MU-MU es"
+	line "una bebida nutri-"
+	cont "tiva para los"
+	cont "#MON!"
+	para "Puedes comprarla"
+	line "en CIUDAD"
+	cont "ENHIESTA."
 	done
 
 BeautyOliviaSeenText:
-	text "Don't you think my"
-	line "#MON and I are"
-	cont "beautiful?"
+	text "¿No crees que mis"
+	line "#MON y yo"
+	cont "somos bonitos?"
 	done
 
 BeautyOliviaBeatenText:
-	text "I keep my #MON"
-	line "prim and proper."
+	text "Mantengo a mis"
+	line "#MON como es"
+	cont "debido."
 	done
 
 BeautyOliviaAfterBattleText:
-	text "Have you ever had"
-	line "your #MON's"
-	para "hair cut in"
-	line "WESTPORT CITY?"
+	text "¿Alguna vez has"
+	line "estado en la pelu-"
+	cont "quería #MON de"
+	cont "CIUDAD PONIENTE?"
 	done
 
 Route108SignText:
-	text "ROUTE 108"
-
-	para "ALLOY CITY -"
-	line "BLUE FOREST"
+	text "RUTA 108"
+	para "CIUDAD ALEAR -"
+	line "BOSQUE AZUL"
 	done
 
 Route108TrainerTipsText:
-	text "TRAINER TIPS"
-
-	para "If a #MON is"
-	line "trying to evolve,"
-	cont "you can stop it."
-
-	para "Press the B But-"
-	line "ton during evolu-"
-	cont "tion."
-
-	para "That startles the"
-	line "#MON and stops"
-	cont "its evolution."
+	text "PISTAS ENTRENADOR"
+	para "Si un #MON"
+	line "va a evolucionar,"
+	cont "puedes pararlo."
+	para "Pulsa el Botón B"
+	line "mientras intenta"
+	cont "evolucionar."
+	para "Esto asusta al"
+	line "#MON y detiene"
+	cont "su evolución."
 	done
 
 Route108_MapEvents:

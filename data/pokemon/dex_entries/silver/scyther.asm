@@ -1,10 +1,10 @@
 	db "MANTIS@" ; species name
-	dw 411, 1230 ; height, weight
+	dw 15, 560 ; height, weight
 
-	db   "When it moves, it"
-	next "leaves only a"
-	next "blur. If it hides"
+	db   "Está orgulloso de"
+	next "la velocidad que"
+	next "alcanza. Sus"
 
-	page "in grass, its pro-"
-	next "tective colors"
-	next "make it invisible.@"
+	page "ataques son tan"
+	next "rápidos que ni ves"
+	next "que te ha dado.@"

@@ -11,11 +11,11 @@ SafariGateMan:
 	jumptextfaceplayer SafariGateManText
 	
 SafariGateManText:
-	text "Welcome to the"
-	line "SAFARI ZONE!"
+	text "¡Bienvenidos a"
+	line "la ZONA SAFARI!"
 	
-	para "Catch as much"
-	line "as you please!"
+	para "¡Capturad hasta"
+	line "hartaros!"
 	done
 
 

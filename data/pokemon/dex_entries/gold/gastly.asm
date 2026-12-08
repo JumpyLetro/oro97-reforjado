@@ -1,10 +1,10 @@
 	db "GAS@" ; species name
-	dw 403, 2 ; height, weight
+	dw 13, 1 ; height, weight
 
-	db   "With its gas-like"
-	next "body, it can sneak"
-	next "into any place it"
+	db   "Su estrategia con-"
+	next "siste en envolver"
+	next "a su rival con su"
 
-	page "desires. However,"
-	next "it can be blown"
-	next "away by wind.@"
+	page "gaseoso cuerpo"
+	next "envenenándole a"
+	next "través de la piel.@"

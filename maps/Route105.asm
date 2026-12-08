@@ -60,26 +60,24 @@ Route105HiddenHyperPotion:
 
 
 YoungsterMikeySeenText:
-	text "You're a #MON"
-	line "trainer, right?"
-
-	para "Then you have to"
-	line "battle!"
+	text "Entrenas #MON,"
+	line "¿verdad?"
+	para "¡Pues entonces"
+	line "luchemos!"
 	done
 
 YoungsterMikeyBeatenText:
-	text "That's strange."
-	line "I won before."
+	text "¡Qué extraño!"
+	line "¡Creí que ganaría!"
 	done
 
 YoungsterMikeyAfterText:
-	text "Becoming a good"
-	line "trainer is really"
-	cont "tough."
-
-	para "I'm going to bat-"
-	line "tle other people"
-	cont "to get better."
+	text "Es muy duro llegar"
+	line "a ser un buen"
+	cont "entrenador."
+	para "Tengo que luchar"
+	line "contra más gente"
+	cont "para mejorar."
 	done
 
 
@@ -87,49 +85,49 @@ YoungsterMikeyAfterText:
 
 
 Route105YoungsterText_DirectionsToMrPokemonsHouse:
-	text "I'm tired."
-	para "I don't want to"
-	line "walk anymore."
-	para "I wish my #MON"
-	line "could FLY me to"
-	cont "another town."
+	text "Estoy agotado."
+	para "No quiero caminar"
+	line "más."
+	para "Ojalá mi #MON"
+	line "pudiera usar VUELO"
+	cont "para llevarme a"
+	cont "algún pueblo."
 	done
 
 Route105CooltrainerFText:
-	text "I'm looking for"
-	line "ELECTRIC-TYPE"
-	cont "#MON."
-	para "I know there's a"
-	line "few different"
-	para "species that live"
-	line "in this grass."
+	text "Estoy buscando"
+	line "#MON de tipo"
+	cont "eléctrico."
+	para "Sé que hay varias"
+	line "especies que viven"
+	cont "en esta hierba"
+	cont "alta."
 	done
 
 Route105SignText:
-	text "ROUTE 105"
-
-	para "JADE FOREST"
-	line "just up ahead!"
+	text "RUTA 105"
+	para "TRAS EL ACCESO"
+	line "BOSQUE JADE"
 	done
 
 MrPokemonsHouseDirectionsSignText:
-	text "MR.#MON'S HOUSE"
-	line "STRAIGHT AHEAD!"
+	text "CASA SR. #MON"
+	line "¡Todo recto!"
 	done
 
 MrPokemonsHouseSignText:
-	text "MR.#MON'S HOUSE"
+	text "CASA SR. #MON"
 	done
 
 Route105TrainerTipsText:
-	text "TRAINER TIPS"
+	text "PISTAS ENTRENADOR"
 
-	para "No stealing other"
-	line "people's #MON!"
+	para "¡No robes los"
+	line "#MON de otros!"
 
-	para "# BALLS are to"
-	line "be thrown only at"
-	cont "wild #MON!"
+	para "¡Las # BALL"
+	line "sólo se lanzan a"
+	cont "#MON salvajes!"
 	done
 
 

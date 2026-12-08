@@ -1,10 +1,10 @@
-	db "FOSSIL@" ; species name
-	dw 511, 1300 ; height, weight
+	db "FÓSIL@" ; species name
+	dw 18, 590 ; height, weight
 
-	db   "This vicious #-"
-	next "MON is said to"
-	next "have flown in an-"
+	db   "Al parecer, en"
+	next "tiempos prehistó-"
+	next "ricos, volaba por"
 
-	page "cient skies while"
-	next "shrieking high-"
-	next "pitched cries.@"
+	page "los cielos libre"
+	next "sin temer a nada"
+	next "ni a nadie.@"

@@ -29,7 +29,6 @@ SilentHills_MapScripts:
 
 TrainerBeautyVictoria:
 	trainer LASS, VICTORIA, EVENT_BEAT_BEAUTY_VICTORIA, BeautyVictoriaSeenText, BeautyVictoriaBeatenText, 0, .Script
-
 .Script:
 	endifjustbattled
 	opentext
@@ -139,166 +138,161 @@ SilentHillsRockerScript:
 	jumptextfaceplayer SilentHillsRockerText
 	
 SilentHillsRockerText:
-	text "I'm not a trainer,"
-	line "but there are a"
-	cont "lot up ahead!"
-	para "If they see you,"
-	line "you'll have to"
-	cont "battle."
-	para "Make sure you're"
-	line "ready!"
+	text "¡Yo no soy"
+	line "entrenador, pero"
+	cont "hay unos cuantos"
+	cont "más adelante!"
+	para "Si te ven, tendrás"
+	line "que combatir."
+	para "¡Asegúrate de"
+	line "prepararte bien!"
 	done
 
 BugCatcherDonSeenText:
-	text "These hills seem"
-	line "like a good place"
-	cont "to find more bugs!"
+	text "¡Estas colinas"
+	line "parecen un buen"
+	para "lugar para"
+	line "encontrar más"
+	cont "bichos!"
 	done
 
 BugCatcherDonBeatenText:
-	text "I lost. That's"
-	line "no good…"
+	text "Perdí. Qué mal…"
 	done
 
 BugCatcherDonAfterBattleText:
-	text "I ran out of #"
-	line "BALLS while I was"
-	cont "catching #MON."
-
-	para "I should've bought"
-	line "some more…"
+	text "Me quedé sin #"
+	line "BALLS mientras"
+	cont "capturaba #MON."
+	para "Tendría que haber"
+	line "comprado más…"
 	done
 	
 YoungsterAlbertSeenText:
-	text "I haven't seen you"
-	line "around before."
-
-	para "So you think you"
-	line "are pretty tough?"
+	text "No te he visto"
+	line "antes por aquí."
+	para "¿Crees que eres"
+	line "fuerte?"
 	done
 
 YoungsterAlbertBeatenText:
-	text "You're strong!"
+	text "¡Sí eres fuerte!"
 	done
 
 YoungsterAlbertAfterBattleText:
-	text "I'm going to try"
-	line "to be the best"
-	cont "with my favorites."
-
-	para "I'm not using the"
-	line "same tough #MON"
-	cont "as everyone else."
+	text "Quiero intentar"
+	line "ser el mejor con"
+	cont "mis #MON"
+	cont "favoritos."
+	para "No pienso usar los"
+	line "mismos que todos"
+	cont "los demás."
 	done
 	
 FledglingClaytonSeenText:
-	text "I'm… I'm pretty"
-	line "new at this."
-	para "Oh, are you too?"
+	text "Soy nuevo en esto…"
+	line "Ah, ¿tú también?"
 	done
 
 FledglingClaytonBeatenText:
-	text "You're tough!"
+	text "¡Qué fuerte!"
 	done
 
 FledglingClaytonAfterBattleText:
-	text "I like to think"
-	line "that even losing"
-	para "can help me grow"
-	line "as a trainer."
+	text "Me gusta pensar"
+	line "que incluso perder"
+	para "me ayuda a crecer"
+	line "como entrenador."
 	done
 	
 BeautyVictoriaSeenText:
-	text "Oh, you are a cute"
-	line "little trainer! "
-
-	para "I like you, but I"
-	line "won't hold back!"
+	text "¡Oh, eres una"
+	line "monada, ya"
+	cont "entrenando!"
+	
+	para "Me caes bien,"
+	line "¡pero no me"
+	cont "contendré!"
 	done
 
 BeautyVictoriaBeatenText:
-	text "Let's see… Oops,"
-	line "it's over?"
+	text "Veamos… Ups,"
+	line "¿se acabó?"
 	done
 
 BeautyVictoriaAfterBattleText:
-	text "Wow, you must be"
-	line "good to beat me!"
-	cont "Keep it up!"
+	text "¡Guau! Hay que"
+	line "ser muy bueno"
+	cont "para vencerme."
+	
+	para "¡Sigue así!"
 	done
 
 MeetSunnyText:
-	text "SUNNY: Hi!"
-
-	para "I'm SUNNY of Sun-"
-	line "day, meaning it's"
-	cont "Sunday today!"
+	text "DOMINGO: ¡Hola!"
+	para "Soy DOMINGO, por"
+	line "el día. Es decir,"
+	cont "¡hoy es domingo!"
 	done
 
 SunnyGivesGiftText1:
-	text "I was told to give"
-	line "you this if I saw"
-	cont "you!"
+	text "¡Me dijeron que te"
+	line "diera esto si te"
+	cont "veía!"
 	done
 
 SunnyGivesGiftText2:
-	text "I was told to give"
-	line "you this if I saw"
-	cont "you!"
+	text "¡Me dijeron que te"
+	line "diera esto si te"
+	cont "veía!"
 	done
 
 SunnyGaveGiftText:
-	text "SUNNY: That thing…"
-
-	para "Um…"
-
-	para "… What was it now…"
-
+	text "DOMINGO: Eso…"
+	para "¡Um…!"
+	para "¿Qué era…?"
 	para "…"
-
-	para "Oh! I remember"
-	line "now!"
-
-	para "A #MON that"
-	line "knows electric"
-
-	para "moves should hold"
-	line "it."
-
-	para "My sis MONICA said"
-	line "it powers up"
-	cont "electric moves!"
+	para "¡Ah! ¡Ahora lo"
+	line "recuerdo!"
+	para "Debería llevarlo"
+	line "un #MON con"
+	cont "habilidades"
+	cont "eléctricas."
+	para "¡Mi hermana LUNA"
+	line "dice que mejora"
+	cont "las habilidades"
+	cont "eléctricas!"
 	done
 
 SunnySundayText:
-	text "SUNNY: My sisters"
-	line "and brothers are"
-	cont "MONICA, TUSCANY,"
-	cont "WESLEY, ARTHUR,"
-	cont "FRIEDA and SANTOS."
-
-	para "They're all older"
-	line "than me!"
+	text "DOMINGO: Mis"
+	line "hermanos son"
+	para "LUNA, MARTA,"
+	line "MIGUEL, JOSUÉ,"
+	cont "VICKI y SABINO."
+	para "¡Son todos"
+	line "mayores que yo!"
 	done
 
 SunnyNotSundayText:
-	text "SUNNY: Isn't today"
-	line "Sunday?"
-	cont "Um… I forgot!"
+	text "DOMINGO: ¿Hoy no"
+	line "es domingo?"
+	cont "¡Um…! ¡Lo olvidé!"
 	done
 
 SilentHillsSignText:
-	text "SILENT HILLS"
-	para "A gathering spot"
-	line "for rising"
-	cont "trainers!"
+	text "COLINAS SILENTES"
+
+	para "¡El punto de"
+	line "encuentro de los"
+	cont "entrenadores en"
+	cont "boga!"
+
 	done
 
 SilentHillsSign2Text:
-	text "SILENT HILLS"
-	para "North to exit."
-	para "Continue north to"
-	line "PAGOTA CITY."
+	text "Hacia el norte"
+	line "CIUDAD PAGOTA"
 	done
 
 SilentHills_MapEvents:

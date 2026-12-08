@@ -1,10 +1,10 @@
-	db "TINYTURTLE@" ; species name
-	dw 108, 200 ; height, weight
+	db "TORTUGUITA@" ; species name
+	dw 5, 90 ; height, weight
 
-	db   "The shell, which"
-	next "hardens soon after"
-	next "it is born, is"
+	db   "Cuando se siente"
+	next "amenazado, esconde"
+	next "las patas dentro"
 
-	page "resilient. If you"
-	next "poke it, it will"
-	next "bounce back out.@"
+	page "de la concha y"
+	next "expele agua por"
+	next "la boca.@"

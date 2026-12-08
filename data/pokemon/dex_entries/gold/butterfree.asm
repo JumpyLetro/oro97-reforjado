@@ -1,10 +1,10 @@
-	db "BUTTERFLY@" ; species name
-	dw 307, 710 ; height, weight
+	db "MARIPOSA@" ; species name
+	dw 11, 320 ; height, weight
 
-	db   "It collects honey"
-	next "every day. It rubs"
-	next "honey onto the"
+	db   "Revolotea de flor"
+	next "en flor,"
+	next "recolectando miel."
 
-	page "hairs on its legs"
-	next "to carry it back"
-	next "to its nest.@"
+	page "Incluso puede"
+	next "localizar capullos"
+	next "lejanos en flor.@"

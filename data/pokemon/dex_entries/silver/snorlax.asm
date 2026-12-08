@@ -1,10 +1,10 @@
-	db "SLEEPING@" ; species name
-	dw 611, 10140 ; height, weight
+	db "DORMILÓN@" ; species name
+	dw 21, 4600 ; height, weight
 
-	db   "Its stomach's di-"
-	next "gestive juices can"
-	next "dissolve any kind"
+	db   "Este #MON tiene"
+	next "un estómago a"
+	next "prueba de bomba."
 
-	page "of poison. It can"
-	next "even eat things"
-	next "off the ground.@"
+	page "Aunque coma algo"
+	next "en mal estado, no"
+	next "le afectará.@"

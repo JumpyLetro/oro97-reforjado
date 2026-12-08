@@ -1,10 +1,10 @@
-	db "WATER FISH@" ; species name
-	dw 407, 1650 ; height, weight
+	db "PEZ AGUA@" ; species name
+	dw 14, 750 ; height, weight
 
-	db   "Due to its relaxed"
-	next "and carefree atti-"
-	next "tude, it often"
+	db   "Es resbaladizo."
+	next "Suele chocarse"
+	next "contra el suelo al"
 
-	page "bumps its head on"
-	next "boulders and boat"
-	next "hulls as it swims.@"
+	page "tirarse al río de"
+	next "cabeza, pero no le"
+	next "importa demasiado.@"

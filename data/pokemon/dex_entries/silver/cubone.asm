@@ -1,10 +1,10 @@
-	db "LONELY@" ; species name
-	dw 104, 140 ; height, weight
+	db "SOLITARIO@" ; species name
+	dw 4, 65 ; height, weight
 
-	db   "It always wears"
-	next "the skull of its"
-	next "dead mother, so no"
+	db   "Nada más nacer"
+	next "perdió a su madre."
+	next "Lleva puesto su"
 
-	page "one has any idea"
-	next "what its hidden"
-	next "face looks like.@"
+	page "cráneo para no"
+	next "desvelar a nadie"
+	next "su identidad.@"

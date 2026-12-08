@@ -1,10 +1,10 @@
-	db "FIVE STAR@" ; species name
-	dw 303, 240 ; height, weight
+	db "5ESTRELLAS@" ; species name
+	dw 10, 108 ; height, weight
 
-	db   "When the weather"
-	next "turns cold, lots"
-	next "of LEDYBA gather"
+	db   "Es muy tímido y"
+	next "se refugia con los"
+	next "de su especie."
 
-	page "from everywhere to"
-	next "cluster and keep"
-	next "each other warm.@"
+	page "Al caminar, deja"
+	next "una estela que"
+	next "indica dónde está.@"

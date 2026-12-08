@@ -1,10 +1,10 @@
-	db "ROYAL@" ; species name
-	dw 607, 1750 ; height, weight
-
-	db   "It has incredible"
-	next "intellect and in-"
-	next "tuition. Whatever"
-
-	page "the situation, it"
-	next "remains calm and"
-	next "collected.@"
+	db "REGIO@" ; species name
+	dw 20, 794 ; height, weight
+	
+	db   "Cada vez que"
+	next "bosteza, DISTURBAN"
+	next "se aferra más."
+	
+	page "Así, se vuelve"
+	next "cada vez más"
+	next "inteligente.@"

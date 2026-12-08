@@ -1,10 +1,10 @@
-	db "FIRE BEAR@" ; species name
-	dw 305, 720 ; height, weight
-
-	db   "When threatened"
-	next "severely, rather"
-	next "than fighting with"
-
-	page "its claws, it will"
-	next "turn around and"
-	next "blast a heat wave.@"
+	db "OSO FUEGO@" ; species name
+	dw 6, 100 ; height, weight
+	
+	db   "Cuando se enfada,"
+	next "dispara un fuego"
+	next "infernal por sus"
+	
+	page "orejas. Intimida a"
+	next "sus rivales con"
+	next "las llamaradas.@"

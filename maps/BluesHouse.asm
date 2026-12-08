@@ -10,33 +10,38 @@ DaisysLetter:
 	jumptext DaisysLetterText
 	
 DaisysLetterText:
-	text "It's a note left"
-	line "by DAISY."
+	text "Hay una nota"
+	line "de DAISY."
 	
-	para "Please stop by the"
-	line "house every now"
-	cont "and again while"
-	cont "we're out at"
-	cont "SILENT's LAB."
+	para "Por favor, pásese"
+	line "por la casa de vez"
+	cont "en cuando mientras"
+	cont "estemos en el"
+
+	para "LABORATORIO de"
+	line "PUEBLO SILENTE."
+
+	para "Puede que pase una"
+	line "temporada hasta"
+	cont "que volvamos, pero"
+
+	para "el Abuelo está muy"
+	line "emocionado con el"
+
+	para "nuevo proyecto de"
+	line "los chicos del"
+	cont "pueblo."
+
+	para "Si ROJO necesita"
+	line "cualquier cosa,"
+	cont "siempre hay comida"
+	cont "en la nevera."
 	
-	para "It may be a while"
-	line "before we're back"
-	cont "but grandpa is"
-	cont "very excited about"
-	cont "his new project"
-	cont "with the kids from"
-	cont "town."
+	para "¡Gracias por"
+	line "ser una buena"
+	cont "vecina!"
 	
-	para "If RED needs any-"
-	line "thing, there's"
-	cont "always food in"
-	cont "the fridge."
-	
-	para "Thank you for"
-	line "being a good"
-	cont "neighbor!"
-	
-	para "-DAISY OAK"
+	para "DAISY OAK"
 	done
 
 

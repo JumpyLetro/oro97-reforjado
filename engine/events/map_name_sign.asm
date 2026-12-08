@@ -1,4 +1,4 @@
-MAP_NAME_SIGN_START EQU $c0
+MAP_NAME_SIGN_START EQU $60
 
 ReturnFromMapSetupScript::
 	xor a
@@ -48,6 +48,7 @@ ReturnFromMapSetupScript::
 ; Display for 60 frames
 	ld a, 60
 	ld [wLandmarkSignTimer], a
+	call LoadMapNameSignGFX
 	call InitMapNameFrame
 	farcall HDMATransfer_OnlyTopFourRows
 	ret
@@ -250,4 +251,11 @@ PlaceMapNameFrame:
 	dec a
 	dec c
 	jr nz, .continueloop
+	ret
+
+LoadMapNameSignGFX:
+	ld de, MapEntryFrameGFX
+	ld hl, vTiles2 tile MAP_NAME_SIGN_START
+	lb bc, BANK(MapEntryFrameGFX), 14
+	call Get2bpp
 	ret

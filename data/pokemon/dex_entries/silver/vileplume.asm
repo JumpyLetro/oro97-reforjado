@@ -1,10 +1,10 @@
-	db "FLOWER@" ; species name
-	dw 311, 410 ; height, weight
+	db "FLOR@" ; species name
+	dw 12, 186 ; height, weight
 
-	db   "The bud bursts"
-	next "into bloom with a"
-	next "bang. It then"
+	db   "Al sacudir los"
+	next "enormes pétalos"
+	next "que tiene, libera"
 
-	page "starts scattering"
-	next "allergenic, poi-"
-	next "sonous pollen.@"
+	page "nubes de polen"
+	next "tóxico de color"
+	next "amarillo.@"

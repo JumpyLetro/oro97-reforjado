@@ -1,10 +1,10 @@
-	db "SLUDGE@" ; species name
-	dw 311, 660 ; height, weight
+	db "LODO@" ; species name
+	dw 12, 300 ; height, weight
 
-	db   "Its body is made"
-	next "of a powerful poi-"
-	next "son. Touching it"
+	db   "A medida que se"
+	next "mueve, va goteando"
+	next "un veneno letal"
 
-	page "accidentally will"
-	next "cause a fever that"
-	next "requires bed rest.@"
+	page "que deja estéril"
+	next "el terreno"
+	next "durante tres años.@"

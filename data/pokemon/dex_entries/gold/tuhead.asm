@@ -1,10 +1,10 @@
-	db "LONG LEG@" ; species name
-	dw 307, 740 ; height, weight
+	db "PATA LARGA@" ; species name
+	dw 11, 335 ; height, weight
 
-	db   "It spins string"
-	next "not only from its"
-	next "rear but also from"
+	db   "Por las noches, en"
+	next "lugar de hacer el"
+	next "nido en un sitio"
 
-	page "its mouth. It is"
-	next "hard to tell which"
-	next "end is which.@"
+	page "determinado, va de"
+	next "un lado para otro"
+	next "buscando comida.@"

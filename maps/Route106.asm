@@ -163,118 +163,106 @@ Route34MovementData_DayCareManWalksBackInside_WalkAroundPlayer:
 
 
 FledglingPaulsonSeenText:
-	text "I battle right"
-	line "by the #MON"
-	cont "CENTER."
-	para "That way it's easy"
-	line "to heal after I"
-	cont "lose."
+	text "Suelo combatir al"
+	line "lado del CENTRO"
+	cont "#MON."
+	para "Así es más fácil"
+	line "curar a mis"
+	cont "#MON cuando"
+	cont "pierdo."
 	done
 
 FledglingPaulsonBeatenText:
-	text "Not again!"
+	text "¡Otra vez no!"
 	done
 
 FledglingPaulsonAfterText:
-	text "My #MON are"
-	line "getting stronger,"
-	cont "slowly but surely."
+	text "Mis #MON se"
+	line "están fortalecien-"
+	cont "do, poco a poco."
 	done
 	
 
 
 Route106CooltrainerMText:
-	text "Have you ever used"
-	line "a #MON DAYCARE?"
-	para "The friendly old"
-	line "couple in that"
-	para "house will raise"
-	line "your #MON."
+	text "¿Has usado alguna"
+	line "vez una GUARDERÍA"
+	cont "#MON?"
+	para "La agradable"
+	line "pareja de ancianos"
+	para "de esa casa criará"
+	line "a tus #MON."
 	done
 
 BugCatcherWade1SeenText:
-	text "I caught a bunch"
-	line "of #MON. Let me"
-	cont "battle with you!"
+	text "He atrapado un"
+	line "montón de #MON."
+	cont "¡Luchemos!"
 	done
 
 BugCatcherWade1BeatenText:
-	text "Awwwww…"
+	text "¡Auuuu…!"
 	done
 
 BugCatcherWade1AfterText:
-	text "You can catch"
-	line "#MON even if"
-
-	para "you have six with"
-	line "you."
-
-	para "If you catch one,"
-	line "it'll go to your"
-	cont "BOX automatically."
+	text "Puedes atrapar"
+	line "#MON aunque"
+	para "ya lleves seis"
+	line "contigo."
+	para "Si atrapas alguno"
+	line "más, será enviado"
+	cont "a la CAJA."
 	done
 
 
 Route106YoungsterText:
-	text "I found a good"
-	line "#MON in JADE"
-	cont "FOREST."
-
-	para "I'm going to raise"
-	line "it to take on"
-	cont "JASMINE."
-
-	para "She's the leader"
-	line "of ALLOY CITY's"
-	cont "GYM."
+	text "He encontrado un"
+	line "buen #MON en"
+	cont "el BOSQUE JADE."
+	para "Voy a criarlo"
+	line "para enfrentarme"
+	cont "a YASMINA."
+	para "Es la LÍDER del"
+	line "GIMNASIO de CIUDAD"
+	cont "ALEAR."
 	done
 
 Route106SignText:
-	text "ROUTE 106"
-
-	para "ALLOY CITY -"
-	line "BIRDON TOWN"
+	text "RUTA 106"
+	para "CIUDAD ALEAR -"
+	line "PUEBLO ERIAL"
 	done
 
 DarkCaveSignText:
-	text "#MON DAYCARE"
-	para "Let us raise your"
-	line "#MON!"
+	text "GUARDERÍA #MON"
+	para "¡Déjanos criar a"
+	line "tus #MON!"
 	done
 
 IlexSignText:
-	text "JADE FOREST"
-	para "Entrance to the"
-	line "right."
+	text "BOSQUE JADE"
+	para "Entrada a la"
+	line "derecha"
 	done
 
 HikerAnthony2SeenText:
-	text "I came through the"
-	line "forest, but I"
-
-	para "still have plenty"
-	line "of energy left."
+	text "Crucé el bosque y"
+	line "todavía me queda"
+	cont "mucha energía."
 	done
 
 HikerAnthony2BeatenText:
-	text "Whoa! You've got"
-	line "more zip than me!"
+	text "¡Guau! ¡Tienes más"
+	line "fuerza que yo!"
 	done
 
 HikerAnthony2AfterText:
-	text "We HIKERS are at"
-	line "our best when"
-	para "we're free to"
-	line "explore endlessly."
-	done
-
-HikerAnthonyParaText:
-	text "Hey, did you get"
-	line "an EEVEE?"
-
-	para "I caught one too."
-
-	para "They're so fluffy!"
+	text "Los MONTAÑEROS"
+	line "somos felices"
+	para "cuando tenemos"
+	line "la libertad de"
+	cont "explorar sin"
+	cont "parar."
 	done
 
 Route106_MapEvents:

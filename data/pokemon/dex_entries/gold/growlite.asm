@@ -1,10 +1,10 @@
-	db "PUPPY@" ; species name
-	dw 111, 300 ; height, weight
-
-	db   "A popular family"
-	next "pet, known for"
-	next "growing alongside"
-
-	page "children into"
-	next "adulthood as an"
-	next "ARCANINE.@"
+	db "PERRITO@" ; species name
+	dw 5, 136 ; height, weight
+	
+	db   "Aunque es"
+	next "territorial, aún"
+	next "no tiene fuerza"
+	
+	page "para defenderse"
+	next "por su cuenta. Es"
+	next "cariñoso.@"

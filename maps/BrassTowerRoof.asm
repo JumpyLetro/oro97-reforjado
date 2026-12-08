@@ -42,7 +42,7 @@ ENDC
 
 
 HoOhText:
-	text "Shaoooh!"
+	text "¡Shaoooh!"
 	done
 
 BrassTowerRoof_MapEvents:

@@ -1,10 +1,10 @@
-	db "COCONUT@" ; species name
-	dw 607, 2650 ; height, weight
+	db "COCO@" ; species name
+	dw 20, 1200 ; height, weight
 
-	db   "If a head drops"
-	next "off, it emits a"
-	next "telepathic call in"
+	db   "Deben estar en un"
+	next "buen entorno para"
+	next "que le crezcan"
 
-	page "search of others"
-	next "to form an"
-	next "EXEGGCUTE cluster.@"
+	page "cabezas. Si una se"
+	next "desprende, vivirá"
+	next "como EXEGGCUTE.@"

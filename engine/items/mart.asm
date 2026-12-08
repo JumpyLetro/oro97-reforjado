@@ -165,6 +165,9 @@ StandardMart:
 	ret
 
 .TopMenu:
+	ldh a, [rLCDC]
+	res 1, a
+	ldh [rLCDC], a
 	ld hl, MenuHeader_BuySell
 	call CopyMenuHeader
 	call VerticalMenu
@@ -200,6 +203,9 @@ StandardMart:
 
 .Quit:
 	call ExitMenu
+	ldh a, [rLCDC]
+	set 1, a
+	ldh [rLCDC], a
 	ld hl, Text_Mart_ComeAgain
 	call MartTextBox
 	ld a, -1
@@ -618,8 +624,10 @@ MenuHeader_Buy:
 	pop hl
 	ld bc, SCREEN_WIDTH
 	add hl, bc
-	ld c, PRINTNUM_LEADINGZEROS | PRINTNUM_MONEY | 3
+	ld c, PRINTNUM_LEADINGZEROS | 3
 	call PrintBCDNumber
+	ld a, "¥"
+	ld [hl], a
 	ret
 
 Text_HerbShop_Intro:
@@ -838,16 +846,16 @@ Text_Mart_HowMayIHelpYou:
 
 MenuHeader_BuySell:
 	db MENU_BACKUP_TILES ; flags
-	menu_coords 0, 0, 7, 8
+	menu_coords 0, 0, 14, 8
 	dw .MenuData
 	db 1 ; default option
 
 .MenuData
 	db STATICMENU_CURSOR ; strings
 	db 3 ; items
-	db "BUY@"
-	db "SELL@"
-	db "QUIT@"
+	db "COMPRAR@"
+	db "VENDER@"
+	db "¡NOS VEMOS!@"
 
 Text_Mart_HereYouGo:
 	; Here you are. Thank you!

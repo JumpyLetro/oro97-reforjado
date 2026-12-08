@@ -1,10 +1,10 @@
-	db "HUMANSHAPE@" ; species name
-	dw 407, 900 ; height, weight
+	db "F. HUMANA@" ; species name
+	dw 14, 406 ; height, weight
 
-	db   "It rocks its body"
-	next "rhythmically. It"
-	next "appears to alter"
+	db   "Uno de sus rasgos"
+	next "es el amplio aba-"
+	next "nico de alaridos"
 
-	page "the rhythm depend-"
-	next "ing on how it is"
-	next "feeling.@"
+	page "que tiene. Según"
+	next "parece, cada uno"
+	next "significa algo.@"

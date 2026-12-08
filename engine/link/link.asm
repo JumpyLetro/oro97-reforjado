@@ -544,7 +544,7 @@ ExchangeBytes:
 	ret
 
 String_PleaseWait:
-	db "PLEASE WAIT!@"
+	db "¡ESPERA.…!@"
 
 ClearLinkData:
 	ld hl, wLinkData
@@ -1493,7 +1493,7 @@ Function28926:
 	text_end
 
 .String_Stats_Trade:
-	db "STATS     TRADE@"
+	db "ESTAD.    TRATO@"
 
 .Text_Abnormal:
 	; Your friend's @  appears to be abnormal!
@@ -1578,7 +1578,7 @@ Unreferenced_Function28b42:
 	jp PlaceString
 
 .Cancel:
-	db "CANCEL@"
+	db "CANCELAR@"
 
 Function28b68:
 	ld a, [wOtherPlayerLinkMode]
@@ -1945,8 +1945,8 @@ Function28ea3:
 	jp InitTradeMenuDisplay
 
 String28eab:
-	db   "TRADE"
-	next "CANCEL@"
+	db   "TRATO"
+	next "CANCELAR@"
 
 UnknownText_0x28eb8:
 	; Trade @ for @ ?
@@ -1954,11 +1954,11 @@ UnknownText_0x28eb8:
 	text_end
 
 String28ebd:
-	db   "Trade completed!@"
+	db   "TRATO COMPLETADO@"
 
 String_TooBadTheTradeWasCanceled:
-	db   "Too bad! The trade"
-	next "was canceled!@"
+	db   "¡Mal! ¡El trato"
+	next "está cancelado!@"
 
 LinkTextboxAtHL:
 	ld d, h

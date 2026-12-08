@@ -4,6 +4,10 @@
 	const TRAINERHOUSE1F_COOLTRAINER_F
 	const TRAINERHOUSE1F_YOUNGSTER
 	const TRAINERHOUSE1F_GENTLEMAN
+GetLanguage_TrainerHouse1F:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 TrainerHouse1F_MapScripts:
 	db 0 ; scene scripts
@@ -32,101 +36,124 @@ TrainerHouseSign2:
 	jumptext TrainerHouseSign2Text
 
 TrainerHouseIllegibleBook:
-	jumptext TrainerHouseIllegibleText
+	opentext
+	callasm GetLanguage_TrainerHouse1F
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext TrainerHouseIllegibleText_ENG
+	jump .Continue
+.Spanish:
+	writetext TrainerHouseIllegibleText_ESP
+	jump .Continue
+.Japanese:
+	writetext TrainerHouseIllegibleText_JPN
+	jump .Continue
+.Continue:
+	waitbutton
+	closetext
+	end
 
 TrainerHouse1FReceptionistText:
-	text "Welcome to TRAINER"
-	line "HOUSE, the newest"
+	text "Estás en la CASA"
+	line "DEL ENTRENADOR, el"
 
-	para "and most happening"
-	line "place in VIRIDIAN."
+	para "lugar más popular"
+	line "de CIUDAD VERDE."
 
-	para "We're open to"
-	line "trainers only."
+	para "Es sólo para"
+	line "entrenadores."
 
-	para "You can battle"
-	line "against the best"
+	para "Podrás luchar"
+	line "contra los mejores"
 
-	para "of the best right"
-	line "downstairs."
+	para "entrenadores en el"
+	line "piso de abajo."
 	done
 
 TrainerHouse1FCooltrainerMText:
-	text "VIRIDIAN is the"
-	line "town closest to"
-	cont "INDIGO PLATEAU."
-
-	para "They built this"
-	line "place because so"
-
-	para "many trainers pass"
-	line "through on their"
-
-	para "way up to INDIGO"
-	line "PLATEAU's GYM."
+	text "La CIUDAD VERDE"
+	line "es la más cercana"
+	cont "a la MESETA AÑIL."
+	para "Construyeron este"
+	line "lugar debido al"
+	para "gran número de"
+	line "entrenadores que"
+	para "pasaban de camino"
+	line "al GIMNASIO."
 	done
 
 TrainerHouse1FCooltrainerFText:
-	text "They hold practice"
-	line "battles downstairs"
-	cont "here."
+	text "Aquí abajo tienen"
+	line "lugar combates"
+	cont "de entrenamiento."
 	done
 
 TrainerHouse1FYoungsterText:
-	text "I guess you can't"
-	line "become the CHAMP"
+	text "No podrás ganar al"
+	line "CAMPEÓN si no"
+	para "luchas con toda la"
+	line "gente que encuen-"
+	cont "tres por ahí."
 
-	para "unless you go all"
-	line "over the place and"
-
-	para "battle all kinds"
-	line "of people."
-
-	para "The CHAMPION from"
-	line "PALLET traveled to"
-
-	para "all the cities and"
-	line "towns in KANTO."
+	para "El CAMPEÓN de"
+	line "PUEBLO PALETA"
+	cont "viajó por todas"
+	cont "las ciudades y"
+	cont "pueblos de KANTO."
 	done
 
 TrainerHouse1FGentlemanText:
-	text "Whew… I'm taking a"
-	line "rest from #MON"
-	cont "battles."
+	text "¡Ah…! Estoy"
+	line "descansando de los"
+	cont "combates #MON."
 	done
 
 TrainerHouseSign1Text:
-	text "Practice battles"
-	line "are held in the"
-
-	para "TRAINING HALL"
-	line "downstairs."
-
-	para "Skilled trainers"
-	line "are invited to"
-	cont "participate."
+	text "Los combates de"
+	line "entrenamiento se"
+	para "celebran en HALL"
+	line "DE ENTRENAMIENTO."
+	para "Los entrenadores"
+	line "más hábiles están"
+	cont "invitados."
 	done
 
 TrainerHouseSign2Text:
-	text "There are no rules"
-	line "or regulations for"
-
-	para "practice matches."
-	line "Just like in field"
-
-	para "battles, anything"
-	line "goes!"
+	text "No existen reglas"
+	line "sobre los combates"
+	para "de prueba. Al"
+	line "igual que en los"
+	para "combates reales,"
+	line "aquí vale todo."
 	done
 
-TrainerHouseIllegibleText:
-	text "…What's this?"
-	line "A strategy memo?"
-
-	para "This writing looks"
-	line "like ONIX tracks…"
-
-	para "It's completely"
-	line "illegible…"
+TrainerHouseIllegibleText_ENG:
+	text "¿Qué es esto?"
+	line "¿Una estrategia?"
+	para "Esta letra se"
+	line "parece a las"
+	para "huellas de ONIX…"
+	line "¡Es ilegible…!"
+	done
+TrainerHouseIllegibleText_ESP:
+	text "¿Qué es esto?"
+	line "¿Una estrategia?"
+	para "Esta letra se"
+	line "parece a las"
+	para "huellas de ÓNIX."
+	line "¡Es ilegible…!"
+	done
+TrainerHouseIllegibleText_JPN:
+	text "¿Qué es esto?"
+	line "¿Una estrategia?"
+	para "Esta letra se"
+	line "parece a las"
+	para "huellas de IWARK…"
+	line "¡Es ilegible…!"
 	done
 
 TrainerHouse1F_MapEvents:

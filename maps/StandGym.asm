@@ -77,36 +77,31 @@ postrematchscriptOkera:
 	end
 
 OkeraRematchText:
-	text "What do you want?"
-	
-	para "Aren't you the"
-	line "CHAMPION now?"
-	
-	para "You want a second"
-	line "BADGE from me or"
-	cont "something?"
-	
-	para "Don't think I'll"
-	line "back down from"
-	cont "a challenge like"
-	cont "this!"
+	text "¿Qué quieres?"
+	para "¿No venciste ya"
+	line "a la LIGA?"
+	para "¿Quieres una"
+	line "segunda MEDALLA o"
+	cont "qué?"
+	para "¡No creas que me"
+	line "echaré para atrás"
+	para "contra un desafío"
+	line "como este!"
 	done
 
 OkeraRematchWinText:
-	text "Heh."
+	text "Bah…"
 	done
 
 OkeraAfterRematchText:
-	text "I wasn't really"
-	line "expecting to win,"
-	cont "but I'd never"
-	cont "back out of a"
-	cont "fight. Even if"
-	cont "all bets are"
-	cont "against me."
-	
-	para "You're the same"
-	line "way, aren't you?"
+	text "No esperaba poder"
+	line "ganar, pero nunca"
+	para "me echo atrás en"
+	line "un combate."
+	para "Incluso si todo"
+	line "está en mi contra."
+	para "Tú eres igual,"
+	line "¿no?"
 	done
 
 .GoldenrodRockets:
@@ -226,219 +221,213 @@ LightSwitch:
 
 
 CooltrainerfKellySeenText:
-	text "What do you see"
-	line "when you open"
-	para "your eyes in the"
-	line "dark?"
+	text "¿Qué ves cuando"
+	line "abres los ojos en"
+	cont "la oscuridad?"
 	done
 
 CooltrainerfKellyBeatenText:
-	text "Fine. I lost."
+	text "Vale. He perdido."
 	done
 
 CooltrainerfKellyAfterBattleText:
-	text "Where is the GYM"
-	line "LEADER?"
-	para "He lives in the"
-	line "shadows, beyond"
-	cont "what can be seen."
+	text "¿Dónde está"
+	line "el LÍDER del"
+	cont "GIMNASIO?"
+	para "Vive en las"
+	line "sombras, más allá"
+	cont "de lo que puedas"
+	cont "ver."
 	done
 
 CooltrainermAaronSeenText:
-	text "Are you afraid"
-	line "of the dark?"
+	text "¿Te da miedo la"
+	line "oscuridad?"
 	done
 
 CooltrainermAaronBeatenText:
-	text "Whew…"
-	line "Good battle."
+	text "¡Uauu…!"
+	line "Buen combate."
 	done
 
 CooltrainermAaronAfterBattleText:
-	text "This GYM isn't"
-	line "really that scary."
-	para "The lights are"
-	line "just turned off."
+	text "El GIMNASIO no da"
+	line "tanto miedo."
+	para "Es solo que las"
+	line "luces están"
+	cont "apagadas."
 	done
 
 StandGymGuyText2:
-	text "Hey, champ-in-the-"
-	line "making!"
-	para "It sure is dark in"
-	line "here!"
-	para "OKERA can be kind"
-	line "of moody, and he"
-	cont "likes it dark."
-	para "But don't let his"
-	line "age and behavior"
-	cont "fool you."
-	para "He's one tough"
-	line "trainer!"
+	text "¡Hola, joven"
+	line "promesa!"
+	para "¡Esto está muy"
+	line "oscuro!"
+	para "VELASCO suele"
+	line "estar de mal"
+	para "humor, y le gusta"
+	line "la oscuridad."
+	para "Pero no dejes que"
+	line "su edad y su"
+	cont "temperamento te"
+	cont "engañen."
+	para "¡Es un entrenador"
+	line "duro!"
 	done
 	
 StandGymGuyWinText2:
-	text "I knew you weren't"
-	line "afraid of the"
-	cont "dark!"
+	text "¡Sabía que no"
+	line "tendrías miedo de"
+	cont "la oscuridad!"
 	done
 
 OkeraIntroText1:
 	text "Tch…"
 	
-	para "Another trainer"
-	line "wants some pain?"
+	para "¿Tienes ganas de"
+	line "sufrir un rato?"
 
-	para "Fine!"
+	para "¡Por mí bien!"
 
-	para "I only became GYM"
-	line "LEADER because my"
-	cont "old man retired."
+	para "Solo me convertí"
+	line "en LÍDER DE GIM-"
+	cont "NASIO porque mi"
+	cont "viejo se retiró."
 	
-	para "DARK type #MON"
-	line "got a bad rep that"
-	cont "I can resonate"
-	cont "with, ya know?"
+	para "Los #MON si-"
+	line "niestro tienen una"
+	cont "mala fama con la"
+	cont "que me identifico,"
+	cont "¿sabes?"
 	
 
-	para "Still want some,"
-	line "punk?"
+	para "¿Aún quieres"
+	line "pelea, piltrafa?"
 	
-	para "Then put em' up!"
+	para "¡Pues prepárate!"
 	done
 
 
 OkeraLossText:
-	text "Tch!"
-	para "I lost."
-
-	para "You ain't no push-"
-	line "over."
-	
-	para "I guess you get"
-	line "the DUSKBADGE."
+	text "Pues he perdido."
+	para "No me lo esperaba."
+	para "Pero esto"
+	line "demuestra que"
+	para "mereces tener la"
+	line "MEDALLA OCASO."
 	done
 
 GetStormBadgeText:
-	text "<PLAYER> received"
-	line "DUSKBADGE."
+	text "<PLAYER> recibió"
+	line "la MEDALLA OCASO."
 	done
 
 OkeraExplainBadgeText:
-	text "The DUSKBADGE"
-	line "makes all #MON"
-	cont "up to Level 70"
-	cont "obey…"
-	
-	para "Or else…"
+	text "Con la MEDALLA"
+	line "OCASO, te obedece-"
+	cont "rán los #MON"
+	cont "hasta el nivel 70."
 
-	para "Your #MON can"
-	line "use ROCK SMASH"
-	cont "when you're not in"
-	cont "a battle too!"
+	para "Tus #MON podrán"
+	line "usar GOLPE ROCA"
+	cont "cuando no estén"
+	cont "combatiendo."
 
-	para "I guess I'm in a"
-	line "good mood."
-	
-	para "Take this as well."
+	para "Me pillas de buen"
+	line "humor, así que"
+	cont "toma esto."
 	done
 
 OkeraExplainTMText:
-	text "That move is"
-	line "THIEF."
-
-	para "It causes damage,"
-	line "and also can steal"
-	cont "an opponent's held"
-	cont "item."
-	
-	para "Take what is"
-	line "rightfully yours."
-	
-	para "That's what I say."
+	text "Se trata de"
+	line "LADRÓN."
+	para "Además de provocar"
+	line "daño, puede robar"
+	para "el objeto que"
+	line "tenga equipado el"
+	cont "oponente."
 	done
 
 OkeraAfterText:
-	text "That was a good"
-	line "battle."
-	
-	para "Your challenge was"
-	line "worth my time."
+	text "Ha sido un buen"
+	line "combate."
+	para "Tu desafío no me"
+	line "ha hecho perder el"
+	cont "tiempo."
 	done
 	
 CooltrainerfIreneSeenText:
-	text "Kyaaah!"
-	line "Someone found me!"
+	text "¡Kiaaa! ¡Nos han"
+	line "encontrado!"
 	done
 
 CooltrainerfIreneBeatenText:
-	text "Ohhh!"
-	line "Too strong!"
+	text "¡Ohhh!"
+	line "¡Demasiado fuerte!"
 	done
 
 CooltrainerfIreneAfterText:
-	text "The dark can be"
-	line "scary."
-
-	para "But it can be"
-	line "safe too."
+	text "La oscuridad puede"
+	line "dar miedo."
+	para "Pero también puede"
+	line "dar seguridad."
 	done
 	
 CooltrainerfJuliaSeenText:
-	text "Do you believe in"
-	line "bad luck?"
+	text "¿Crees en la mala"
+	line "suerte?"
 	done
 
 CooltrainerfJuliaBeatenText:
-	text "I certainly have"
-	line "bad luck!"
+	text "¡Yo desde luego"
+	line "tengo mala suerte!"
 	done
 
 CooltrainerfJuliaAfterText:
-	text "I wonder if these"
-	line "switches even"
-	cont "work?"
+	text "Esos interruptores"
+	line "nunca han"
+	cont "funcionado bien."
 	done
 	
 CooltrainermBenSeenText:
-	text "You need to master"
-	line "the dark to get"
-	cont "past this GYM!"
+	text "¡Tienes que domi-"
+	line "nar la oscuridad"
+	cont "para superar este"
+	cont "GIMNASIO!"
 	done
 
 CooltrainermBenBeatenText:
-	text "Too bright!"
+	text "¡Muy brillante!"
 	done
 
 CooltrainermBenAfterBattleText:
-	text "Would be nice if"
-	line "lights were"
-	cont "working…"
+	text "Estaría bien si"
+	line "las luces de"
+	cont "aquí funcionasen…"
 	done
 	
 CooltrainermRobSeenText:
-	text "Did you know"	
-	line "Light and Dark"
-	cont "are parallels?"
+	text "¿Sabías que la luz"
+	line "y la oscuridad son"
+	cont "son paralelas?"
 	done
 
 CooltrainermRobBeatenText:
-	text "Can't see…"
+	text "No veo…"
 	done
 
 CooltrainermRobAfterBattleText:
-	text "Which do you"
-	line "prefer?"
-	
-	para "Light or Dark?"
+	text "¿Qué prefieres?"
+	line "¿Luz u oscuridad?"
 	done
 	
 ItsASwitch:
-	text "Looks like a"
-	line "LIGHT SWITCH…"
+	text "Parece un"
+	line "INTERRUPTOR…"
 	
-	para "It says 'FAULTY'."
-	
-	para "Push it anyway?"
+	para "Pone “DEFECTUOSO”."
+
+	para "¿Lo pulsas?"
 	done
 
 StandGym_MapEvents:

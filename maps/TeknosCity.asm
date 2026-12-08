@@ -203,216 +203,213 @@ TeknosCityRocketTrainer2Script:
 	end
 	
 TeknosCityRocket1SeenText:
-	text "Hey kid!"
-	
-	para "What do you think"
-	line "you're doing?"
-	
-	para "This place is off"
-	line "limits!"
+	text "¡Eh, tú!"
+
+	para "¿Qué te crees"
+	line "que haces?"
+
+	para "¡El paso está"
+	line "prohibido!"
 	done
 
 TeknosCityRocket1BeatenText:
-	text "What happened?"
+	text "¿Qué ha pasado?"
 	done
 
 TeknosCityRocket1AfterBattleText:
-	text "Don't bother going"
-	line "inside."
+	text "Ni te molestes"
+	line "en entrar."
 
-	para "There's nothing a"
-	line "kid like you can"
-	cont "do."
+	para "Alguien como"
+	line "tú no puede"
+	cont "hacer nada."
 	done
 	
 TeknosCityRocket2SeenText:
-	text "Hold it!"
-	
-	para "Kids shouldn't"
-	line "get in our way!"
+	text "¡Alto!"
+
+	para "¡Los críos no"
+	line "deben meterse"
+	cont "en nuestro"
+	cont "camino!"
 	done
 
 TeknosCityRocket2BeatenText:
-	text "W-who are you?"
+	text "¿Qui… quién eres?"
 	done
 
 TeknosCityRocket2AfterBattleText:
-	text "The AQUARIUM"
-	line "should have a lot"
-	cont "#MON for us to"
-	cont "sell off!"
+	text "¡En el ACUARIO"
+	line "debe de haber"
+	cont "muchos #MON"
+	cont "para vender!"
 	done
 
 TeknosCityRocket1Text:
-	text "Move aside?"
-	
-	para "Sorry kid, we"
-	line "grown-ups have"
-	cont "business here!"
+	text "¡Aléjate del"
+	line "ACUARIO si sabes"
+	para "lo que te"
+	line "conviene!"
 	done
 	
 TeknosCityRocket2Text:
-	text "What do you want?"
-	
-	para "Go play in the"
-	line "MINES or"	
-	cont "something…"
+	text "¿Qué quieres?"
+
+	para "Vete a jugar"
+	line "a la MINA"
+	cont "o algo…"
 	done
 
 TeknosCityGramps1Text:
-	text "I've lived here"
-	line "my whole life."
-	para "This city is a"
-	line "whole lot busier"
-	para "than when I was"
-	line "young."
+	text "He vivido aquí"
+	line "toda mi vida."
+
+	para "La ciudad es mucho"
+	line "más bulliciosa que"
+	cont "cuando era joven."
 	done
 
 TeknosCityGramps2Text:
-	text "We're not getting"
-	line "as many tourists"
-	cont "with the road to"
-	cont "the BOARDWALK"
-	cont "damaged…"
+	text "Ya no vienen"
+	line "tantos turistas"
+	cont "desde que el"
+	cont "camino al"
+	cont "PASEO MARÍTIMO"
+	cont "está cortado…"
 	done
 	
 TeknosCityGramps2Text2:
-	text "I have to admit,"
-	line "I'm a big fan of"
-	para "the new GAME"
-	line "CORNER that just"
-	para "opened north of"
-	line "here."
+	text "Debo admitirlo, me"
+	line "encanta el CASINO"
+	para "que acaba de abrir"
+	line "al norte de aquí."
 	done
 
 TeknosCityLass1Text:
-	text "TEKNOS used to be"
-	line "a quiet town."
-	para "But it's grown"
-	line "quickly, and I"
-	para "don't think"
-	line "everyone has"
-	para "adjusted to it"
-	line "yet."
+	text "PUNTERA solía ser"
+	line "tranquila."
+	para "Pero ha crecido"
+	line "rápido, y creo que"
+	para "no todo el mundo"
+	line "se ha acostumbrado"
+	cont "todavía."
 	done
 
 TeknosCityLass2Text:
-	text "WHITNEY is our GYM"
-	line "LEADER here!"
-	para "She's always been"
-	line "a huge help to"
-	cont "the town!"
-	para "Sometimes it's"
-	line "hard to catch her"
-	para "at her GYM, since"
-	line "she'll always be"
-	para "out if there's"
-	line "some issue that"
-	para "she feels she can"
-	line "help with."
+	text "¡BLANCA es nuestra"
+	line "LÍDER de GIMNASIO!"
+	para "¡Siempre ha sido"
+	line "de gran ayuda para"
+	cont "la ciudad!"
+	para "A veces es difícil"
+	line "encontrarla en el"
+	para "GIMNASIO, porque"
+	line "suele estar fuera"
+	para "comprobando si"
+	line "puede ayudar en"
+	cont "algo."
 	done
 
 TeknosCityLass2Text_ReleasedBeasts:
-	text "Three big #MON"
-	line "ran off in differ-"
-	cont "ent directions."
-	cont "What were they?"
+	text "Tres #MON"
+	line "huyeron en tres"
+	para "direcciones."
+	line "¿Qué eran?"
 	done
 
 TeknosCityFisherText:
-	text "The AQUARIUM isn't"
-	line "too interesting to"
-	cont "SAILORs like me."
-	para "We see all these"
-	line "#MON out on the"
-	cont "sea! Ohoho!"
+	text "A los MARINEROS"
+	line "como yo no nos"
+	cont "interesa mucho el"
+	cont "ACUARIO."
+	para "¡Ya vemos a todos"
+	line "estos #MON en"
+	cont "el mar! ¡Jojojo!"
 	done
 
 TeknosCityFisherText_TheresRockets:
-	text "These guys sure do"
-	line "look like TEAM"
-	cont "ROCKET members."
-	para "I thought they"
-	line "weren't around"
-	cont "anymore?"
+	text "Esos tipos parecen"
+	line "miembros del TEAM"
+	cont "ROCKET."
+	para "¿No se habían"
+	line "esfumado?"
 	done
 
 TeknosCityYoungsterText:
-	text "I've tried many"
-	line "times, but I've"
-	para "never been able to"
-	line "defeat WHITNEY…"
+	text "Lo he intentado"
+	line "muchas veces, pero"
+	para "nunca he podido"
+	line "derrotar a BLANCA…"
 	done
 
 TeknosCityGramps3Text:
-	text "TEKNOS is starting"
-	line "to grow as another"
-	cont "port town."
-	para "It's always been"
-	line "a favorite of mine"
-	cont "to visit."
-	para "I hope it doesn't"
-	line "get too crowded"
-	cont "here!"
+	text "PUNTERA empieza a"
+	line "ser otra ciudad"
+	cont "portuaria más."
+	para "Siempre me ha"
+	line "gustado visitarla."
+	para "¡Espero que no"
+	line "llegue a llenarse"
+	cont "de gente!"
 	done
 
 TeknosCitySignText:
-	text "TEKNOS CITY"
-	line "A City that"
-	para "embraces the"
-	line "future."
+	text "CIUDAD PUNTERA"
+	para "Una ciudad que"
+	line "abraza el futuro"
 	done
 
 TinTowerSignText:
-	text "North to BOARDWALK"
-	line "and BOARDWALK"
-	cont "GAME CORNER!"
-	para "Games, prizes, and"
-	line "fun!"
+	text "¡PASARELA y CASINO"
+	line "MARÍTIMO al norte!"
+	para "¡Juegos, premios y"
+	line "diversión!"
 	done
 
 EcruteakGymSignText:
-	text "TEKNOS CITY"
-	line "#MON GYM"
-	cont "LEADER: WHITNEY"
-
-	para "The energetic"
-	line "go-getter!"
+	text "LÍDER DEL GIMNASIO"
+	line "#MON DE CIUDAD"
+	cont "PUNTERA: BLANCA"
+	para "¡Enérgica y"
+	line "ambiciosa!"
 	done
 
 EcruteakDanceTheaterSignText:
-	text "TEKNOS CITY"
-	line "AQUARIUM"
+	text "ACUARIO DE"
+	line "CIUDAD PUNTERA"
 	done
 
 BurnedTowerSignText:
-	text "FISHING GURU"
-	line "ARNOLD'S HOUSE"
+	text "CASA DEL GURÚ"
+	line "PESCADOR ARNOLDO"
 	done
 	
 TekuCityDocksText:
-	text "TEKNOS CITY DOCKS"
+	text "MUELLE PUNTERA"
 	done
 	
 RocketsAreCommin:
-	text "…Eeek!"
+	text "…¡Aaaah!"
 	done
 	
 RocketsAreCommin2:
-	text "Help!"
+	text "¡Socorro!"
 	
-	para "TEAM ROCKET is"
-	line "trying to take"
-	cont "over the AQUARIUM!"
+	para "¡El TEAM ROCKET"
+	line "está intentando"
+	cont "apoderarse del"
+	cont "ACUARIO!"
 	done
 	
 WorkerText:
-	text "Those ROCKET thugs"
-	line "damaged the bridge"
-	cont "to the GATE…"
-	
-	para "We need some time"
-	line "to repair it."
+	text "Esos matones del"
+	line "TEAM ROCKET han"
+	cont "dañado el puente"
+	cont "hasta el PASO…"
+
+	para "Necesitaremos un"
+	line "tiempo para"
+	cont "repararlo."
 	done
 	
 WalkToCenter:

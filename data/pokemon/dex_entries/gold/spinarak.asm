@@ -1,10 +1,10 @@
-	db "STRINGSPIT@" ; species name
-	dw 108, 190 ; height, weight
+	db "ESCUPEHILO@" ; species name
+	dw 5, 85 ; height, weight
 
-	db   "It lies still in"
-	next "the same pose for"
-	next "days in its web,"
+	db   "Atrapa a su presa"
+	next "en su telaraña."
+	next "Deja que caiga en"
 
-	page "waiting for its"
-	next "unsuspecting prey"
-	next "to wander close.@"
+	page "ella y espera"
+	next "inmóvil a que"
+	next "se haga de noche.@"

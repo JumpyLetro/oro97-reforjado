@@ -6,6 +6,10 @@
 	const MEW_SPOT_7
 	const MEW_SPOT_8
 	const TI_SLOWKING
+GetLanguage_TropicalIsland:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 TropicalIsland_MapScripts:
 	db 0 ; scene scripts
@@ -13,7 +17,7 @@ TropicalIsland_MapScripts:
 	db 0 ; callbacks
 
 MewTextCommon2:
-	text "MEW!"
+	text "Miu…"
 	done
 
 MewSpot2Script:
@@ -106,7 +110,7 @@ MewSpot7Script:
 	end
 
 MewTextPrebattle:
-	text "MEEEWW!"
+	text "Miuu…"
 	done
 
 MewSpot8Script:
@@ -145,30 +149,195 @@ SlowkingScript:
 	iftrue .Hint3
 	checkevent EVENT_SLOWKING_HINT_2
 	iftrue .Hint2
+	callasm GetLanguage_TropicalIsland
+	ifequal GBPRINTER_NORMAL, .Spanish10
+	ifequal GBPRINTER_DARKER, .Spanish10
+	ifequal GBPRINTER_DARKEST, .Japanese10
+.English10:
+	writetext SlowkingHint1IntroText_ENG
+	jump .Continue10
+.Spanish10:
+	writetext SlowkingHint1IntroText_ESP
+	jump .Continue10
+.Japanese10:
+	writetext SlowkingHint1IntroText_JPN
+	jump .Continue10
+
+.Continue10:
+	waitbutton
+	callasm GetLanguage_TropicalIsland
+	ifequal GBPRINTER_NORMAL, .Spanish9
+	ifequal GBPRINTER_DARKER, .Spanish9
+	ifequal GBPRINTER_DARKEST, .Japanese9
+.English9:
+	writetext SlowkingPointsText_ENG
+	jump .Continue9
+.Spanish9:
+	writetext SlowkingPointsText_ESP
+	jump .Continue9
+.Japanese9:
+	writetext SlowkingPointsText_JPN
+	jump .Continue9
+
+.Continue9:
+	waitbutton
 	writetext SlowkingHint1Text
 	jump .finish
 .Hint8
+	callasm GetLanguage_TropicalIsland
+	ifequal GBPRINTER_NORMAL, .Spanish8
+	ifequal GBPRINTER_DARKER, .Spanish8
+	ifequal GBPRINTER_DARKEST, .Japanese8
+.English8:
+	writetext SlowkingPointsText_ENG
+	jump .Continue8
+.Spanish8:
+	writetext SlowkingPointsText_ESP
+	jump .Continue8
+.Japanese8:
+	writetext SlowkingPointsText_JPN
+	jump .Continue8
+
+.Continue8:
+	waitbutton
 	writetext SlowkingHint8Text
 	jump .finish
 .Hint7
+	callasm GetLanguage_TropicalIsland
+	ifequal GBPRINTER_NORMAL, .Spanish7
+	ifequal GBPRINTER_DARKER, .Spanish7
+	ifequal GBPRINTER_DARKEST, .Japanese7
+.English7:
+	writetext SlowkingPointsText_ENG
+	jump .Continue7
+.Spanish7:
+	writetext SlowkingPointsText_ESP
+	jump .Continue7
+.Japanese7:
+	writetext SlowkingPointsText_JPN
+	jump .Continue7
+
+.Continue7:
+	waitbutton
 	writetext SlowkingHint7Text
 	jump .finish
 .Hint6
+	callasm GetLanguage_TropicalIsland
+	ifequal GBPRINTER_NORMAL, .Spanish6
+	ifequal GBPRINTER_DARKER, .Spanish6
+	ifequal GBPRINTER_DARKEST, .Japanese6
+.English6:
+	writetext SlowkingPointsText_ENG
+	jump .Continue6
+.Spanish6:
+	writetext SlowkingPointsText_ESP
+	jump .Continue6
+.Japanese6:
+	writetext SlowkingPointsText_JPN
+	jump .Continue6
+
+.Continue6:
+	waitbutton
 	writetext SlowkingHint6Text
 	jump .finish
 .Hint5
-	writetext SlowkingHint5Text
+	callasm GetLanguage_TropicalIsland
+	ifequal GBPRINTER_NORMAL, .Spanish5
+	ifequal GBPRINTER_DARKER, .Spanish5
+	ifequal GBPRINTER_DARKEST, .Japanese5
+.English5:
+	writetext SlowkingHint5Text_ENG
+	jump .Continued_79
+.Spanish5:
+	writetext SlowkingHint5Text_ESP
+	jump .Continued_79
+.Japanese5:
+	writetext SlowkingHint5Text_JPN
+	jump .Continued_79
+
+.Continued_79:
+	waitbutton
+	writetext SlowkingHint5EndText
+	jump .Continue5
+
+.Continue5:
 	jump .finish
 .Hint4
+	callasm GetLanguage_TropicalIsland
+	ifequal GBPRINTER_NORMAL, .Spanish4
+	ifequal GBPRINTER_DARKER, .Spanish4
+	ifequal GBPRINTER_DARKEST, .Japanese4
+.English4:
+	writetext SlowkingPointsText_ENG
+	jump .Continue4
+.Spanish4:
+	writetext SlowkingPointsText_ESP
+	jump .Continue4
+.Japanese4:
+	writetext SlowkingPointsText_JPN
+	jump .Continue4
+
+.Continue4:
+	waitbutton
 	writetext SlowkingHint4Text
 	jump .finish
 .Hint3
+	callasm GetLanguage_TropicalIsland
+	ifequal GBPRINTER_NORMAL, .Spanish3
+	ifequal GBPRINTER_DARKER, .Spanish3
+	ifequal GBPRINTER_DARKEST, .Japanese3
+.English3:
+	writetext SlowkingPointsText_ENG
+	jump .Continue3
+.Spanish3:
+	writetext SlowkingPointsText_ESP
+	jump .Continue3
+.Japanese3:
+	writetext SlowkingPointsText_JPN
+	jump .Continue3
+
+.Continue3:
+	waitbutton
 	writetext SlowkingHint3Text
 	jump .finish
 .Hint2
+	callasm GetLanguage_TropicalIsland
+	ifequal GBPRINTER_NORMAL, .Spanish2
+	ifequal GBPRINTER_DARKER, .Spanish2
+	ifequal GBPRINTER_DARKEST, .Japanese2
+.English2:
+	writetext SlowkingPointsText_ENG
+	jump .Continue2
+.Spanish2:
+	writetext SlowkingPointsText_ESP
+	jump .Continue2
+.Japanese2:
+	writetext SlowkingPointsText_JPN
+	jump .Continue2
+
+.Continue2:
+	waitbutton
 	writetext SlowkingHint2Text
 	jump .finish
 .SlowkingFinal
+	writetext SlowkingFinalIntroText
+	waitbutton
+	callasm GetLanguage_TropicalIsland
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext SlowkingFinalText_ENG
+	jump .Continue
+.Spanish:
+	writetext SlowkingFinalText_ESP
+	jump .Continue
+.Japanese:
+	writetext SlowkingFinalText_JPN
+	jump .Continue
+
+.Continue:
+	waitbutton
 	writetext SlowkingFinalText
 .finish
 	waitbutton
@@ -176,65 +345,114 @@ SlowkingScript:
 	end
 	
 	
-SlowkingHint1Text:
+SlowkingPointsText_ENG:
+	text "SLOWKING"
+	line "señala…"
+	done
+
+SlowkingPointsText_ESP:
+	text "FLEMONARCA"
+	line "señala…"
+	done
+
+SlowkingPointsText_JPN:
+	text "YADOKING"
+	line "señala…"
+	done
+
+SlowkingHint5Text_ENG:
+	text "SLOWKING"
+	line "vuelve a señalar"
+	done
+
+SlowkingHint5Text_ESP:
+	text "FLEMONARCA"
+	line "vuelve a señalar"
+	done
+
+SlowkingHint5Text_JPN:
+	text "YADOKING"
+	line "vuelve a señalar"
+	done
+
+SlowkingFinalText_ENG:
+	text "SLOWKING"
+	line "asiente…"
+	done
+
+SlowkingFinalText_ESP:
+	text "FLEMONARCA"
+	line "asiente…"
+	done
+
+SlowkingFinalText_JPN:
+	text "YADOKING"
+	line "asiente…"
+	done
+
+SlowkingHint1IntroText_ENG:
 	text "…"
 	line "Slow…"
-	
-	para "SLOWKING gestures"
-	line "toward the jungle"
-	cont "as if to tell you"
-	cont "something…"
+	done
+
+SlowkingHint1IntroText_ESP:
+	text "…"
+	line "Flemo…"
+	done
+
+SlowkingHint1IntroText_JPN:
+	text "…"
+	line "Yado…"
+	done
+
+SlowkingHint1Text:
+	text "la selva, como si"
+	line "intentase decirte"
+	cont "algo…"
 	done
 
 SlowkingHint2Text:
-	text "SLOWKING gestures"
-	line "toward the far"
-	cont "northeast of the"
-	cont "island…"
+	text "un punto lejano"
+	line "del noreste de la"
+	cont "isla…"
 	done
 
 SlowkingHint3Text:
-	text "SLOWKING gestures"
-	line "to the upper-"
-	cont "middle of the"
-	cont "island…"
+	text "la parte superior"
+	line "de la isla…"
 	done
 
 SlowkingHint4Text:
-	text "SLOWKING gestures"
-	line "to the far west"
-	cont "of the island…"
-	done
-
-SlowkingHint5Text:
-	text "SLOWKING gestures"
-	line "into the jungle"
-	cont "again…"
+	text "un punto lejano al"
+	line "oeste de la isla…"
 	done
 
 SlowkingHint6Text:
-	text "SLOWKING gestures"
-	line "along the beach…"
+	text "a lo largo de la"
+	line "playa…"
 	done
 
 SlowkingHint7Text:
-	text "SLOWKING gestures"
-	line "to the far north"
-	cont "of the island…"
+	text "un punto lejano al"
+	line "norte de la isla…"
 	done
-	
+
 SlowkingHint8Text:
-	text "SLOWKING gestures"
-	line "to the highest"
-	cont "point of the"
-	cont "whole island…"
+	text "el punto más alto"
+	line "de toda la isla…"
+	done
+
+SlowkingFinalIntroText:
+	text "<……> <……>"
 	done
 
 SlowkingFinalText:
-	text "… … …"
-	
-	para "SLOWKING nods"
-	line "in approval…"
+	text "en señal de"
+	line "aprobación…"
+	done
+
+SlowkingHint5EndText:
+	text "la selva…"
 	done
 
 TropicalIsland_MapEvents:

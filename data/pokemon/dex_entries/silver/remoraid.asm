@@ -1,10 +1,10 @@
-	db "JET@" ; species name
-	dw 200, 260 ; height, weight
+	db "REACTOR@" ; species name
+	dw 6, 120 ; height, weight
 
-	db   "Using its dorsal"
-	next "fin as a suction"
-	next "pad, it clings to"
+	db   "Para escapar de su"
+	next "oponente, puede"
+	next "echar agua por la"
 
-	page "a RAYLEEP's under-"
-	next "side to scavenge"
-	next "for leftovers.@"
+	page "boca. Además,"
+	next "usa el impulso"
+	next "para retroceder.@"

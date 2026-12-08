@@ -1,10 +1,10 @@
-	db "KISS@" ; species name
-	dw 104, 130 ; height, weight
+	db "BESO@" ; species name
+	dw 4, 60 ; height, weight
 
-	db   "It always rocks"
-	next "its head slowly"
-	next "backwards and for-"
+	db   "Sus labios son la"
+	next "parte más sensible"
+	next "de su cuerpo."
 
-	page "wards as if it is"
-	next "trying to kiss"
-	next "someone.@"
+	page "Los utiliza para"
+	next "tratar de identi-"
+	next "ficar objetos.@"

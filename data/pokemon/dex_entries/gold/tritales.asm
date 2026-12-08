@@ -1,10 +1,10 @@
-	db "FOX@" ; species name
-	dw 170, 170 ; height, weight
-
-	db   "It hides in the"
-	next "care of its mother"
-	next "while it begins"
-
-	page "to kindle the"
-	next "fire energy in"
-	next "its small tails.@"
+	db "ZORRO@" ; species name
+	dw 6, 77 ; height, weight
+	
+	db   "Sus tres colas son"
+	next "su principal"
+	next "fuente de calor."
+	
+	page "La mayor parte de"
+	next "su calor corporal"
+	next "se concentra ahí.@"

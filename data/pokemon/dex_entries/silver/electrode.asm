@@ -1,10 +1,10 @@
-	db "BALL@" ; species name
-	dw 311, 1470 ; height, weight
+	db "BOLA@" ; species name
+	dw 12, 666 ; height, weight
 
-	db   "It stores an over-"
-	next "flowing amount of"
-	next "electric energy"
+	db   "Cuanta más energía"
+	next "almacena, mayor"
+	next "velocidad alcanza."
 
-	page "inside its body."
-	next "Even a small shock"
-	next "makes it explode.@"
+	page "Aunque, el riesgo"
+	next "de que explote es"
+	next "también mayor.@"

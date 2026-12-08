@@ -5,6 +5,12 @@
 	const RADIOTOWER2F_ROCKER
 	const RADIOTOWER2F_GRUNTM24
 	const RADIOTOWER2F_GRUNTM26
+
+GetLanguage_RadioTower2F:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 ;	const RADIOTOWER2F_LILY
 
 RadioTower2F_MapScripts:
@@ -19,7 +25,22 @@ RadioTower2FUnusedDummyScene:
 
 RadioTowerJigglypuff:
 	opentext
-	writetext RadioTowerJigglypuffText
+	callasm GetLanguage_RadioTower2F
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext RadioTowerJigglypuffText_ENG
+	jump .Continue
+.Spanish:
+	writetext RadioTowerJigglypuffText_ESP
+	jump .Continue
+.Japanese:
+	writetext RadioTowerJigglypuffText_JPN
+	jump .Continue
+.Continue:
 	cry JIGGLYPUFF
 	waitbutton
 	closetext
@@ -298,96 +319,69 @@ TrainerGruntM26:
 	waitbutton
 	closetext
 	end
-	
-;RadioTower2fLily:
-;	faceplayer
-;	opentext
-;	checkflag ENGINE_ROCKETS_IN_RADIO_TOWER
-;	iftrue .MidRocketTakeover2fLily
-;	writetext RadioTower2fLilyText
-;	waitbutton
-;	closetext
-;	end
-;.MidRocketTakeover2fLily
-;	writetext RadioTower2fLilyTextTakeover
-;	waitbutton
-;;	closetext
-;	end
-	
-;RadioTower2fLilyText:
-;	text "LILY: Be sure to"
-;	line "tune in to hear me"
-;	para "talk about all of"
-;	line "my favorite people"
-;	cont "and locations!"
-;	done
-;	
-;RadioTower2fLilyTextTakeover:
-;	text "LILY: TEAM ROCKET"
-;	line "members are my"
-;	cont "least favorite!"
-;	done
-	
+
 GruntM24SeenText:
-	text "TEAM ROCKET can"
-	line "conduct operations"
-	cont "in secret bases."
-	para "But we also have"
-	line "no problem barging"
-	para "in and taking what"
-	line "we need if it's"
-	cont "necessary!"
+	text "El TEAM ROCKET"
+	line "puede operar en"
+	cont "bases secretas."
+	para "¡Pero no tenemos"
+	line "inconveniente en"
+	para "irrumpir y llevar-"
+	line "nos lo que haga"
+	cont "falta si es"
+	cont "necesario!"
 	done
 	
 GruntM24BeatenText:
-	text "And you had no"
-	line "problem defeating"
-	cont "me!"
+	text "¡Tú no has tenido"
+	line "inconveniente en"
+	cont "derrotarme!"
 	done
 	
 GruntM24AfterBattleText:
-	text "Have you met our"
-	line "leader?"
-	para "I have a feeling"
-	line "you two wouldn't"
-	cont "get along."
+	text "¿Conoces a nuestro"
+	line "líder?"
+	para "Me da a mí que no"
+	line "os llevaríais"
+	cont "bien."
 	done
 
 GruntM26SeenText:
-	text "Why are we here?"
-	para "Because you and"
-	line "your friend"
-	para "destroyed our"
-	line "antenna!"
-	para "Why build another"
-	line "when we could just"
-	cont "take this one?"
+	text "¿Que por qué"
+	line "estamos aquí?"
+	para "¡Porque tu amigo y"
+	line "tú destruisteis"
+	cont "nuestra antena!"
+	para "¿Por qué crear"
+	line "otra cuando pode-"
+	cont "mos robar esta?"
 	done
 	
 GruntM26BeatenText:
-	text "Yeowch!"
+	text "¡Auch!"
 	done
 	
 GruntM26AfterBattleText:
-	text "I blame you for"
-	line "all the problems"
-	cont "we've had!"
+	text "¡Hemos tenido"
+	line "muchos problemas"
+	cont "por vuestra culpa!"
 	done
 
 	
 RadioTower2fRockerTextTakeover:
-	text "Every radio"
-	line "station is talking"
-	cont "about TEAM ROCKET!"
+	text "¡Todas las"
+	line "estaciones de"
+	para "radio están"
+	line "hablando sobre el"
+	cont "TEAM ROCKET!"
 	done
 
 RadioTower2fRockerText:
-	text "Have you listened"
-	line "to the #MON"
-	cont "March?"
-	para "It makes wild"
-	line "#MON appear"
-	cont "more frequently."
+	text "¿Has escuchado la"
+	line "Marcha #MON?"
+	para "Hace que aparezcan"
+	line "más #MON"
+	cont "salvajes."
 	done
 
 MovementData_0x5d921:
@@ -396,250 +390,262 @@ MovementData_0x5d921:
 	step_end
 
 
-RadioTowerJigglypuffText:
+RadioTowerJigglypuffText_ENG:
 	text "JIGGLYPUFF:"
 	line "Jiggly…"
 	done
+RadioTowerJigglypuffText_ESP:
+	text "BLANDUCHE:"
+	line "Duche…"
+	done
+RadioTowerJigglypuffText_JPN:
+	text "PUDDING:"
+	line "Puddi…"
+	done
 
 UnknownText_0x5dcf4:
-	text "BUENA: Hi! I'm"
-	line "BUENA!"
+	text "BUENA: ¡Hola!"
+	line "¡Soy BUENA!"
 
-	para "Do you know about"
-	line "a radio program"
-	cont "called PASSWORD?"
+	para "¿Conoces un"
+	line "programa de radio"
+	cont "llamado CÓDIGO?"
 
-	para "If you can tell me"
-	line "the password from"
+	para "Si puedes decirme"
+	line "el código del"
 
-	para "the program, you"
-	line "will earn points."
+	para "programa, ganarás"
+	line "puntos."
 
-	para "Save up those"
-	line "points and trade"
+	para "¡Acumula puntos y"
+	line "cámbiaselos a esa"
 
-	para "them to that sweet"
-	line "young lady over"
+	para "dulce jovencita de"
+	line "ahí para recibir"
+	cont "regalos!"
 
-	para "there for some"
-	line "choice prizes!"
+	para "¡Allá vamos!"
 
-	para "Here you go!"
-
-	para "It's your very own"
-	line "point card!"
+	para "¡Es tu propia"
+	line "tarjeta de puntos!"
 	done
 
 UnknownText_0x5de10:
-	text "BUENA: Tune in to"
-	line "my PASSWORD SHOW!"
+	text "BUENA: ¡Sintoniza"
+	line "mi SHOW CÓDIGO!"
 	done
 
 UnknownText_0x5de35:
-	text "BUENA: Hi!"
-	line "Did you tune in to"
-	cont "my radio show?"
+	text "BUENA: ¡Hola!"
+	line "¿Sintonizaste mi"
+	cont "programa de radio?"
 
-	para "Do you remember"
-	line "today's password?"
+	para "¿Recuerdas el"
+	line "código de hoy?"
 	done
 
 UnknownText_0x5de84:
-	text "BUENA: Oh, wow!"
-	line "Thank you!"
+	text "BUENA: ¡Oh, guau!"
+	line "¡Gracias!"
 
-	para "What was your name"
-	line "again?"
+	para "¿Cómo decías que"
+	line "te llamabas?"
 
-	para "…<PLAY_G>, OK!"
+	para "…"
+	line "¡<PLAYER>, vale!"
 
-	para "Come on, <PLAY_G>."
-	line "Join the show."
+	para "Venga, <PLAYER>."
+	line "Únete al show."
 	done
 
 UnknownText_0x5dedd:
-	text "BUENA: Everyone"
-	line "ready?"
+	text "BUENA: ¿Todos"
+	line "preparados?"
 
-	para "I want to hear you"
-	line "shout out today's"
+	para "¡Quiero oírte"
+	line "decir el código"
 
-	para "password for"
-	line "<PLAY_G>!"
+	para "de hoy, <PLAY_G>!"
 	done
 
 UnknownText_0x5df29:
-	text "BUENA: Come back"
-	line "after you listen"
+	text "BUENA: Vuelve"
+	line "tras escuchar mi"
 
-	para "to my show, OK?"
-	line "Catch ya later!"
+	para "show, ¿vale?"
+	line "¡Hasta luego!"
 	done
 
 UnknownText_0x5df6c:
-	text "BUENA: Sorry…"
+	text "BUENA: Lo siento…"
 
-	para "You get just one"
-	line "chance each day."
+	para "Sólo tienes una"
+	line "oportunidad por"
+	cont "día."
 
-	para "Come back tomorrow"
-	line "for another try!"
+	para "¡Vuelve mañana"
+	line "para otro intento!"
 	done
 
 UnknownText_0x5dfc1:
-	text "BUENA: YIPPEE!"
-	line "That's right!"
+	text "BUENA: ¡YUUUUPI!"
+	line "¡Correcto!"
 
-	para "You did tune in!"
-	line "I'm so happy!"
+	para "¡Me habías oído!"
+	line "¡Estoy muy feliz!"
 
-	para "You earned one"
-	line "point! Congrats!"
+	para "¡Ganaste un punto!"
+	line "¡Felicidades!"
 	done
 
 UnknownText_0x5e01c:
-	text "BUENA: Aww…"
-	line "That's not it…"
+	text "BUENA: Ooooh…"
+	line "Incorrecto…"
 
-	para "Did you forget the"
-	line "password?"
+	para "¿Has olvidado el"
+	line "código?"
 	done
 
 UnknownText_0x5e054:
-	text "BUENA: Yup! Our"
-	line "contestant was"
+	text "BUENA: Hemos"
+	line "concursado con"
 
-	para "<PLAY_G>."
-	line "Thanks for coming!"
+	para "<PLAY_G>. ¡Gracias"
+	line "por venir!"
 
-	para "I hope all you"
-	line "listeners will"
+	para "¡Espero que todos"
+	line "los oyentes vengan"
 
-	para "come too!"
-	line "I'll be waiting!"
+	para "también!"
+	line "¡Estaré esperando!"
 	done
 
 UnknownText_0x5e0c2:
-	text "BUENA: Huh?"
-	line "Today's password?"
+	text "BUENA: ¿Eh?"
+	line "¿El código de hoy?"
 
-	para "HELP, of course!"
+	para "¡AYUDA,"
+	line "por supuesto!"
 	done
 
 UnknownText_0x5e0f1:
-	text "BUENA: Your BLUE"
-	line "CARD's full."
+	text "BUENA: Tu TARJETA"
+	line "AZUL está llena."
 
-	para "Trade it in for a"
-	line "fabulous prize!"
+	para "¡Consigue algún"
+	line "premio fabuloso!"
 	done
 
 UnknownText_0x5e131:
-	text "BUENA: Tune in to"
-	line "PASSWORD every"
+	text "BUENA: ¡Sintoniza"
+	line "con CÓDIGO todos"
 
-	para "night from six to"
-	line "midnight!"
+	para "los días desde las"
+	line "seis de la tarde"
+	cont "hasta medianoche!"
 
-	para "Tune in, then drop"
-	line "in for a visit!"
+	para "¡Sintoniza y luego"
+	line "ven a visitarnos!"
 	done
 
 UnknownText_0x5e192:
-	text "BUENA: Oh? You"
-	line "forgot to bring"
-	cont "your BLUE CARD?"
+	text "BUENA: ¿Eh?"
+	line "¿Olvidaste traer"
+	cont "tu TARJETA AZUL?"
 
-	para "I can't give you"
-	line "points if you"
-	cont "don't have it."
+	para "No puedo darte"
+	line "puntos si no la"
+	cont "tienes."
 	done
 
 UnknownText_0x5e1ee:
-	text "BUENA: Oh! Your"
-	line "BLUE CARD reached"
+	text "BUENA: ¡Oh! ¡Tu"
+	line "TARJETA AZUL ha"
 
-	para "30 points today!"
-	line "That's so wild!"
+	para "llegado hoy hasta"
+	line "los 30 puntos!"
+	cont "¡Increíble!"
 
-	para "Hmm… There isn't a"
-	line "prize for hitting"
-	cont "30 points, but…"
+	para "Mmm… No hay ningún"
+	line "premio por llegar"
 
-	para "You came by so"
-	line "often, <PLAY_G>."
+	para "a los 30 puntos,"
+	line "pero…"
 
-	para "I'll make you a"
-	line "special deal!"
+	para "Has venido muy a"
+	line "menudo, <PLAY_G>."
 
-	para "How would you like"
-	line "my phone number?"
+	para "¡Te ofreceré algo"
+	line "especial!"
+
+	para "¿Quieres mi número"
+	line "de teléfono?"
 	done
 
 UnknownText_0x5e2bf:
 	text "BUENA: <PLAY_G>,"
-	line "do you want to"
+	line "¿quieres registrar"
 
-	para "register my phone"
-	line "number?"
+	para "mi número de"
+	line "teléfono?"
 	done
 
 UnknownText_0x5e2f3:
-	text "<PLAYER> registered"
-	line "BUENA's number."
+	text "<PLAYER> registró"
+	line "el número de"
+	cont "teléfono de BUENA."
 	done
 
 UnknownText_0x5e310:
-	text "BUENA: I look"
-	line "forward to hearing"
-	cont "from you!"
+	text "BUENA: ¡Llámame"
+	line "cuando quieras!"
 	done
 
 UnknownText_0x5e33c:
-	text "BUENA: Aww… It's a"
-	line "special prize…"
+	text "BUENA: Ooh… Es un"
+	line "premio especial…"
 	done
 
 UnknownText_0x5e35e:
-	text "BUENA: <PLAY_G>,"
-	line "your phone list"
+	text "BUENA: <PLAY_G>, no"
+	line "queda espacio en"
 
-	para "has no room left"
-	line "for me…"
+	para "tu agenda para mi"
+	line "número…"
 	done
 
 UnknownText_0x5e392:
-	text "You can cash in"
-	line "your saved points"
-
-	para "for a lovely prize"
-	line "of your choice!"
+	text "¡Puedes cambiar"
+	line "los puntos guarda-"
+	cont "dos por el premio"
+	cont "de tu elección!"
 	done
 
 UnknownText_0x5e3d8:
-	text "You can't trade in"
-	line "points without"
-	cont "your BLUE CARD."
+	text "No puedes cambiar"
+	line "puntos sin tu"
+	cont "TARJETA AZUL."
 
-	para "Don't forget your"
-	line "BLUE CARD!"
+	para "¡No olvides tu"
+	line "TARJETA AZUL!"
 	done
 
 RadioTower2FSalesSignText:
-	text "2F STUDIO 1"
+	text "P1 ESTUDIO 1"
 	done
 
 RadioTower2FOaksPKMNTalkSignText:
-	text "PROF.OAK'S #MON"
-	line "TALK"
+	text "La HORA #MON"
+	line "del PROF. OAK."
 
-	para "The Hottest Show"
-	line "on the Air!"
+	para "¡El mejor programa"
+	line "de la radio!"
 	done
 
 RadioTower2FPokemonRadioSignText:
-	text "Anywhere, Anytime"
-	line "#MON Radio"
+	text "RADIO #MON"
+	para "A cualquier hora"
+	line "y en todas partes."
 	done
 
 RadioTower2F_MapEvents:
@@ -666,3 +672,4 @@ RadioTower2F_MapEvents:
 	object_event  2,  1, SPRITE_ROCKET_GIRL, SPRITEMOVEDATA_STANDING_DOWN, 1, 1, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 1, TrainerGruntM24, EVENT_RADIO_TOWER_ROCKET_TAKEOVER
 	object_event  6,  1, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_DOWN, 1, 1, -1, -1, PAL_NPC_BROWN, OBJECTTYPE_TRAINER, 4, TrainerGruntM26, EVENT_RADIO_TOWER_ROCKET_TAKEOVER
 ;	object_event  6,  5, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_STANDING_RIGHT, 1, 1, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, RadioTower2fLily, -1
+

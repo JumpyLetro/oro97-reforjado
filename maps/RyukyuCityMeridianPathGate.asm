@@ -11,11 +11,11 @@ RyukyuCityMeridianPathGateOfficerScript:
 
 
 RyukyuCityMeridianPathGateOfficerText:
-	text "RYUKYU CITY is"
-	line "probably the most"
-	para "popular tourist"
-	line "attraction on the"
-	cont "ISLANDS."
+	text "CIUDAD RYUKYU debe"
+	line "ser la atracción"
+	para "turística más"
+	line "popular de las"
+	cont "ISLAS."
 	done
 
 RyukyuCityMeridianPathGate_MapEvents:

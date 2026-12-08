@@ -1,175 +1,164 @@
 MomPhoneGreetingText:
-	text "Hello?"
-
-	para "Oh, hi, <PLAYER>!"
-	line "Working hard?"
+	text "¿Dígame?"
+	para "¡Hola, <PLAYER>!"
+	line "¿Trabajando mucho?"
 	done
 
 MomPhoneLandmarkText:
-	text "Oh, so you're in"
+	text "Oh, estás en"
 	line "@"
 	text_ram wStringBuffer3
 	text "…"
-
-	para "Isn't that where"
+	para "¿Ahí no está"
 	line "@"
 	text_ram wStringBuffer4
-	text_start
-	para "is? Did you go"
-	line "take a look?"
+	text "?"
+	para "¿Has ido a echar"
+	line "un vistazo?"
 	done
 
 MomPhoneGenericAreaText:
-	text "Really, you're in"
+	text "¿Sí? ¿Estás en"
 	line "@"
 	text_ram wStringBuffer3
 	text "?"
-
-	para "I've never gone"
-	line "there. That's kind"
-	cont "of neat, <PLAYER>."
+	para "Nunca he estado"
+	line "allí. ¡Genial,"
+	cont "<PLAYER>!"
 	done
 
 MomPhoneNewBarkText:
-	text "What? You're in"
+	text "¿Qué? ¿Estás en"
 	line "@"
 	text_ram wStringBuffer3
 	text "?"
 
-	para "Come see your"
-	line "<MOM> soon!"
+	para "¡Ven a verme"
+	line "cuando quieras!"
 	done
 
 MomPhoneIndigoText:
-	text "You're up on"
+	text "¡Anda! ¿Estás en"
 	line "@"
 	text_ram wStringBuffer3
 	text "?"
 
-	para "I'm so proud of"
-	line "you, dear!"
+	para "¡Estoy muy"
+	line "orgullosa de ti!"
 	done
 
 MomPhoneCherrygroveText:
-	text "You're up in"
+	text "Anda! ¿Estás en"
 	line "@"
 	text_ram wStringBuffer3
 	text "?"
 
-	para "I'm so proud of"
-	line "you, dear!"
+	para "¡Estoy muy"
+	line "orgullosa de ti!"
 	done
 	
 MomPhoneSilentHillsText:
-	text "You're over in"
+	text "¿Estás visitando a"
 	line "@"
 	text_ram wStringBuffer3
 	text "?"
 
-	para "How about coming"
-	line "home for a bit?"
+	para "¿Por qué no vienes"
+	line "un rato a casa?"
 	done
 
 MomOtherAreaText:
-	text "Wow, you're in"
+	text "¡Uau! ¿Estás en"
 	line "@"
 	text_ram wStringBuffer3
 	text "?"
-
-	para "Good luck on your"
-	line "#MON quest!"
+	para "¡Suerte en tu"
+	line "aventura #MON!"
 	done
 
 MomDeterminedText:
-	text "That sounds really"
-	line "tough."
-
-	para "But, <PLAYER>, I"
-	line "know you're really"
-
-	para "determined. You'll"
-	line "be OK, right?"
+	text "Eso parece"
+	line "bastante duro."
+	para "Pero, <PLAYER>, sé"
+	line "que puedes hacerlo"
+	para "y que te irá bien,"
+	line "¿de acuerdo?"
 	done
 
 MomCheckBalanceText:
-	text "By the way, you've"
-	line "saved up ¥@"
+	text "Por cierto, has"
+	line "ahorrado @"
 	text_ram wStringBuffer3
-	text "."
-
-	para "Do you want to"
-	line "keep on saving?"
+	text "¥."
+	para "¿Quieres seguir"
+	line "ahorrando dinero?"
 	done
 
 MomImportantToSaveText:
-	text "It's important to"
-	line "save your money."
+	text "Es importante que"
+	line "ahorres dinero."
 	done
 
 MomYoureNotSavingText:
-	text "Oh, <PLAYER>,"
-	line "you're not saving"
-
-	para "any money. Would"
-	line "you like to save?"
+	text "¡Oh, <PLAYER>!"
+	line "No estás ahorrando"
+	para "dinero. ¿Quieres"
+	line "ahorrar?"
 	done
 
 MomYouveSavedText:
-	text "By the way, you've"
-	line "saved up ¥@"
+	text "Por cierto, has"
+	line "ahorrado @"
 	text_ram wStringBuffer3
-	text "."
-
-	para "Want to start"
-	line "saving again?"
+	text "¥."
+	para "¿Quieres seguir"
+	line "ahorrando?"
 	done
 
 MomOKIllSaveText:
-	text "OK. I'll save your"
-	line "money."
+	text "Vale. Te guardaré"
+	line "el dinero."
 	done
 
 MomPhoneWontSaveMoneyText:
-	text "OK. I won't save"
-	line "your money."
+	text "Vale. Dejaré de"
+	line "guardarte dinero."
 	done
 
 MomPhoneHangUpText:
-	text "<PLAYER>, keep it"
-	line "up! I'm rooting"
-	cont "for you, baby!"
+	text "¡Sigue así,"
+	line "<PLAYER>!"
+	cont "¡Estoy contigo!"
 	done
 
 MomPhoneNoPokemonText:
-	text "Hello?"
-
-	para "Oh, hi, <PLAYER>!"
-	line "Wasn't PROF.OAK"
-	cont "waiting for you?"
+	text "¿Diga?"
+	para "Oh, hola, <PLAYER>."
+	para "¿No te estaba"
+	line "esperando el"
+	cont "PROF. OAK?"
 	done
 
 MomPhoneNoPokedexText:
-	text "Hello?"
-
-	para "Oh, hi, <PLAYER>!"
-	line "You're on a big"
-
-	para "mission for PROF."
-	line "OAK? Be good!"
+	text "¿Diga?"
+	para "Oh, hola, <PLAYER>."
+	para "¿Estás en una gran"
+	line "misión para el"
+	cont "PROF. OAK?"
+	para "¡Pórtate bien!"
 	done
 
 MomPhoneLectureText:
-	text "Hello?"
-
-	para "…… <PLAYER>?"
-	line "I heard from PROF."
-
-	para "OAK that you went"
-	line "on a long trip."
-
-	para "I wish you would"
-	line "have told me…"
-
-	para "What about money?"
-	line "Should I save it?"
+	text "¿Diga?"
+	para "…"
+	line "¿<PLAYER>…?"
+	para "Me ha dicho el"
+	line "PROF. OAK que te"
+	para "has ido para hacer"
+	line "un largo viaje."
+	para "Me hubiera gustado"
+	line "que me lo dijeras…"
+	para "Tu dinero…"
+	line "¿Quieres que te lo"
+	cont "guarde?"
 	done

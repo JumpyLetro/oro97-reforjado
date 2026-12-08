@@ -1,10 +1,10 @@
-	db "BIRD@" ; species name
-	dw 411, 870 ; height, weight
+	db "PÁJARO@" ; species name
+	dw 15, 395 ; height, weight
 
-	db   "It spreads its"
-	next "beautiful wings"
-	next "wide to frighten"
+	db   "Su excelente"
+	next "vista le permite"
+	next "ver MAGIKARP,"
 
-	page "its enemies. It"
-	next "can fly at Mach 2"
-	next "speed.@"
+	page "incluso cuando"
+	next "vuela a 1.000 m"
+	next "de altura.@"

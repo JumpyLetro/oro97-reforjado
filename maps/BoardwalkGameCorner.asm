@@ -38,6 +38,11 @@ BoardwalkGameCorner_MapScripts:
 .finish
 	return
 
+GetLanguage_BoardwalkGame:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 MoveTutorInsideScript:
 	faceplayer
 	opentext
@@ -247,9 +252,9 @@ BoardwalkGameCornerSpecialVendorMenuHeader:
 .MenuDataSpecial:
 	db STATICMENU_CURSOR ; flags
 	db 3 ; items
-	db "EVOLUTION STONES@"
-	db "EVOLUTION ITEMS@"
-	db "CANCEL@"
+	db "PIEDRAS EVOL.@"
+	db "OBJETOS EVOL.@"
+	db "SALIR@"
 
 BoardwalkGameCornerStoneVendorMenuHeader:
 	db MENU_BACKUP_TILES ; flags
@@ -260,11 +265,11 @@ BoardwalkGameCornerStoneVendorMenuHeader:
 .MenuDataStone:
 	db STATICMENU_CURSOR ; flags
 	db 5 ; items
-	db "FIRE STONE   1000@"
-	db "THUNDERSTONE 1000@"
-	db "WATER STONE  1000@"
-	db "LEAF STONE   1000@"
-	db "NEXT@"
+	db "PIEDRA FUEGO 1000@"
+	db "PIEDRATRUENO 1000@"
+	db "PIEDRA AGUA  1000@"
+	db "PIEDRA HOJA  1000@"
+	db "SIGUIENTE@"
 	
 BoardwalkGameCornerStoneVendorMenu2Header:
 	db MENU_BACKUP_TILES ; flags
@@ -275,10 +280,10 @@ BoardwalkGameCornerStoneVendorMenu2Header:
 .MenuDataStone2:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "POISON STONE 1000@"
-	db "HEART STONE  1000@"
-	db "MOON STONE   1000@"
-	db "CANCEL@"
+	db "PIEDRAVENENO 1000@"
+	db "PIEDRA ALMA  1000@"
+	db "PIEDRA LUNAR 1000@"
+	db "SALIR@"
 	
 BoardwalkGameCornerItemVendorMenuHeader:
 	db MENU_BACKUP_TILES ; flags
@@ -289,9 +294,9 @@ BoardwalkGameCornerItemVendorMenuHeader:
 .MenuDataItems:
 	db STATICMENU_CURSOR ; flags
 	db 3 ; items
-	db "KING'S ROCK  2000@"
-	db "METAL COAT   2000@"
-	db "NEXT@"
+	db "ROCA DEL REY 2000@"
+	db "REV.METÁLICO 2000@"
+	db "SIGUIENTE@"
 	
 BoardwalkGameCornerItemVendorMenu2Header:
 	db MENU_BACKUP_TILES ; flags
@@ -302,10 +307,10 @@ BoardwalkGameCornerItemVendorMenu2Header:
 .MenuDataItems2:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "DRAGON SCALE 2000@"
-	db "UP-GRADE     2000@"
-	db "LINKING CORD 3000@"
-	db "CANCEL@"
+	db "ESCAMADRAGÓN 2000@"
+	db "MEJORA       2000@"
+	db "CORDÓN UNIÓN 3000@"
+	db "SALIR@"
 	
 BoardwalkGameCornerStoneVendor_FinishScript:
 	waitsfx
@@ -360,7 +365,21 @@ BoardwalkGameCornerPrizeMonVendorScript:
 .loop
 	writetext BoardwalkGameCornerPrizeVendorWhichPrizeText
 	special DisplayCoinCaseBalance
-	loadmenu .MenuHeader
+	callasm GetLanguage_BoardwalkGame
+	ifequal GBPRINTER_LIGHTEST, .EnglishPrizeMenu
+	ifequal GBPRINTER_LIGHTER, .EnglishPrizeMenu
+	ifequal GBPRINTER_NORMAL, .SpanishPrizeMenu
+	ifequal GBPRINTER_DARKER, .SpanishPrizeMenu
+	ifequal GBPRINTER_DARKEST, .JapanesePrizeMenu
+.EnglishPrizeMenu:
+	loadmenu BoardwalkGameCornerMenu_ENG
+	jump .PrizeMenuLoaded
+.SpanishPrizeMenu:
+	loadmenu BoardwalkGameCornerMenu_ESP
+	jump .PrizeMenuLoaded
+.JapanesePrizeMenu:
+	loadmenu BoardwalkGameCornerMenu_JPN
+.PrizeMenuLoaded:
 	verticalmenu
 	closewindow
 	ifequal 1, .abra
@@ -422,19 +441,45 @@ BoardwalkGameCornerPrizeMonVendorScript:
 	takecoins 2500
 	jump .loop
 
-.MenuHeader:
-	db MENU_BACKUP_TILES ; flags
+
+BoardwalkGameCornerMenu_ENG:
+	db MENU_BACKUP_TILES
 	menu_coords 0, 2, 17, TEXTBOX_Y - 1
 	dw .MenuData
-	db 1 ; default option
-
+	db 1
 .MenuData:
-	db STATICMENU_CURSOR ; flags
-	db 4 ; items
+	db STATICMENU_CURSOR
+	db 4
 	db "ABRA        100@"
 	db "CUBONE      800@"
 	db "PORYGON    2500@"
-	db "CANCEL@"
+	db "SALIR@"
+
+BoardwalkGameCornerMenu_ESP:
+	db MENU_BACKUP_TILES
+	menu_coords 0, 2, 17, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1
+.MenuData:
+	db STATICMENU_CURSOR
+	db 4
+	db "ABRA        100@"
+	db "LACTÓSEO    800@"
+	db "PORÍGONO   2500@"
+	db "SALIR@"
+
+BoardwalkGameCornerMenu_JPN:
+	db MENU_BACKUP_TILES
+	menu_coords 0, 2, 17, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1
+.MenuData:
+	db STATICMENU_CURSOR
+	db 4
+	db "CASEY       100@"
+	db "KARAKARA    800@"
+	db "PORYGON    2500@"
+	db "SALIR@"
 
 BoardwalkGameCornerPharmacistScript:
 	faceplayer
@@ -701,10 +746,10 @@ BoardwalkGameCornerPlantVendorMenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "MAGNAPLANT   1800@"
-	db "TROPICPLANT  1800@"
-	db "JUMBOPLANT   1800@"
-	db "CANCEL@"	
+	db "MEGAPLANTA   1800@"
+	db "PLA.TROPICAL 1800@"
+	db "PLA. COLOSAL 1800@"
+	db "SALIR@"	
 
 BoardwalkGameCornerCarpetVendorMenuHeader:
 	db MENU_BACKUP_TILES ; flags
@@ -715,10 +760,10 @@ BoardwalkGameCornerCarpetVendorMenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "BLUE CARPET  1800@"
-	db "YELLOW CARPET1800@"
-	db "GREEN CARPET 1800@"
-	db "CANCEL@"	
+	db "ALF. AZUL    1800@"
+	db "ALF.AMARILLA 1800@"
+	db "ALF. VERDE   1800@"
+	db "SALIR@"	
 
 BoardwalkGameCornerBedsVendorMenuHeader:
 	db MENU_BACKUP_TILES ; flags
@@ -729,10 +774,10 @@ BoardwalkGameCornerBedsVendorMenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "PINK BED     1800@"
-	db "POLKADOT BED 1800@"
-	db "PIKACHU BED  1800@"
-	db "CANCEL@"	
+	db "EDREDÓN ROSA 1800@"
+	db "EDRE.LUNARES 1800@"
+	db "EDRE.PIKACHU 1800@"
+	db "SALIR@"	
 	
 BoardwalkGameCornerDecorVendorMenuHeader:
 	db MENU_BACKUP_TILES ; flags
@@ -743,143 +788,131 @@ BoardwalkGameCornerDecorVendorMenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "BEDS@"
-	db "CARPETS@"
-	db "PLANTS@"
-	db "CANCEL@"
+	db "EDREDONES@"
+	db "ALFOMBRAS@"
+	db "PLANTAS@"
+	db "SALIR@"
 
 ;--------------------------------------
 
 AlreadyHaveDecorItemText:
-	text "You already have"
-	line "this item."
+	text "Ya tienes este"
+	line "objeto."
 	done
 	
 SendItemToHomePCText:
-	text "Send this item to"
-	line "your bedroom PC?"
+	text "¿Quieres enviar"
+	line "este objeto al PC"
+	cont "de tu habitación?"
 	done
 
 
 BoardwalkGameCornerPrizeVendorIntroText:
-	text "Welcome!"
-
-	para "We exchange your"
-	line "game coins for"
-	cont "fabulous prizes!"
+	text "¡Hola!"
+	line "¡Aquí cambiamos"
+	para "tus fichas por"
+	line "premios fabulosos!"
 	done
 
 BoardwalkGameCornerPrizeVendorWhichPrizeText:
-	text "Which prize would"
-	line "you like?"
+	text "¿Qué premio"
+	line "quieres?"
 	done
 
 BoardwalkGameCornerPrizeVendorConfirmPrizeText:
-	text_ram wStringBuffer3
 	text "."
-	line "Is that right?"
+	line "¿De acuerdo?"
 	done
 
 BoardwalkGameCornerPrizeVendorHereYouGoText:
-	text "Here you go!"
+	text "¡Aquí tienes!"
 	done
 
 BoardwalkGameCornerPrizeVendorNeedMoreCoinsText:
-	text "Sorry! You need"
-	line "more coins."
+	text "¡Vaya! ¡Necesitas"
+	line "más fichas!"
 	done
 
 BoardwalkGameCornerPrizeVendorNoMoreRoomText:
-	text "Sorry. You can't"
-	line "carry any more."
+	text "Lo siento. No"
+	line "tienes más sitio."
 	done
 
 BoardwalkGameCornerPrizeVendorQuitText:
-	text "OK. Please save"
-	line "your coins and"
-	cont "come again!"
+	text "Vale. ¡Guarda tus"
+	line "fichas y vuelve"
+	cont "cuando quieras!"
 	done
 
 BoardwalkGameCornerPrizeVendorNoCoinCaseText:
-	text "Oh? You don't have"
-	line "a COIN CASE."
+	text "¡Vaya! No tienes"
+	line "MONEDERO."
 	done
 
 BoardwalkGameCornerPharmacistText:
-	text "I always play this"
-	line "slot machine. It"
-
-	para "pays out more than"
-	line "others, I think."
+	text "Yo siempre juego"
+	line "en esta máquina."
+	para "Gano más fichas"
+	line "que en otras."
 	done
 
 BoardwalkGameCornerPokefanM1Text:
-	text "I just love this"
-	line "new slot machine."
-
-	para "It's just the"
-	line "right level of"
-	cont "challenge."
+	text "Me encanta esta"
+	line "nueva tragaperras."
+	para "Es desafiante en"
+	line "su justa medida."
 	done
 
 BoardwalkGameCornerCooltrainerMText:
-	text "Life is a gamble."
-	line "I'm going to flip"
-	cont "cards till I drop!"
+	text "Vivir es un juego"
+	line "y yo jugaré hasta"
+	cont "el final."
 	done
 
 BoardwalkGameCornerPokefanFText:
-	text "Card flip…"
-
-	para "I prefer it over"
-	line "the slots because"
-
-	para "it's easier to"
-	line "figure the odds."
-
-	para "But the payout is"
-	line "much lower."
+	text "Las cartas…"
+	line "Las prefiero a las"
+	para "tragaperras porque"
+	line "son más fáciles de"
+	cont "acertar."
+	para "Pero se gana mucho"
+	line "menos."
 	done
 
 BoardwalkGameCornerCooltrainerFText:
-	text "I won't quit until"
-	line "I win!"
+	text "¡No pararé hasta"
+	line "que gane!"
 	done
 
 BoardwalkGameCornerGentlemanText:
-	text "I evolved my #-"
-	line "MON with a POISON"
-	cont "STONE."
-
-	para "It was hard to get"
-	line "enough coins for"
-
-	para "it, but it was"
-	line "worth it."
+	text "Evolucioné a mi"
+	line "#MON con una"
+	cont "PIEDRAVENENO."
+	para "Ha sido difícil"
+	line "ganar bastantes"
+	para "fichas, pero ha"
+	line "merecido la pena."
 	done
 
 BoardwalkGameCornerPokefanM2Text:
-	text "I couldn't win at"
-	line "the slots, and I"
-
-	para "blew it on card"
-	line "flipping…"
-
-	para "I took too many"
-	line "risks, and they"
-	cont "weren't worth it."
+	text "No gané en las"
+	line "tragaperras y lo"
+	para "perdí todo en las"
+	line "cartas…"
+	para "Me arriesgué"
+	line "mucho, y fue para"
+	cont "nada."
 	done
 
 MoveTutorInsideText:
-	text "Wahahah! The coins"
-	line "keep rolling in!"
+	text "¡Je, je! ¡Más fi-"
+	line "chas, más fichas!"
 	done
 
 BoardwalkGameCornerLeftTheirDrinkText:
-	text "Someone left their"
-	line "drink."
-
-	para "It smells sweet."
+	text "Alguien se dejó la"
+	line "bebida."
+	para "Huele dulce."
 	done
 
 BoardwalkGameCorner_MapEvents:

@@ -1,10 +1,10 @@
-	db "TADPOLE@" ; species name
-	dw 303, 440 ; height, weight
+	db "RENACUAJO@" ; species name
+	dw 10, 200 ; height, weight
 
-	db   "The swirl on its"
-	next "belly subtly un-"
-	next "dulates. Staring"
+	db   "Aunque es hábil en"
+	next "tierra, prefiere"
+	next "vivir bajo el"
 
-	page "at it may gradual-"
-	next "ly cause drowsi-"
-	next "ness.@"
+	page "agua, pues hay"
+	next "menos peligros al"
+	next "acecho.@"

@@ -4,6 +4,11 @@
 	const HONTO_YOUNGSTER
 	const HONTO_LASS
 
+GetLanguage_SanskritTown:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 SanskritTown_MapScripts:
 	db 2 ; scene scripts
 	scene_script .DummyScene0 ; SCENE_DEFAULT
@@ -26,7 +31,16 @@ SanskritTown_MapScripts:
 HontoTownCooltrainermScript:
 	faceplayer
 	opentext
-	writetext HontoTownCooltrainermText
+	callasm GetLanguage_SanskritTown
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+.English:
+	writetext HontoTownCooltrainermText_ENG
+	jump .Done
+.Spanish:
+	writetext HontoTownCooltrainermText_ESP
+	jump .Done
+.Done:
 	waitbutton
 	closetext
 	turnobject HONTO_COOLTRAINER, DOWN
@@ -38,7 +52,22 @@ HontoTownLassScript:
 HontoTownMonsterScript:
 	faceplayer
 	opentext
-	writetext HontoTownMonsterText
+	callasm GetLanguage_SanskritTown
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext HontoTownMonsterText_ENG
+	jump .Continue
+.Spanish:
+	writetext HontoTownMonsterText_ESP
+	jump .Continue
+.Japanese:
+	writetext HontoTownMonsterText_ENG
+	jump .Continue
+.Continue:
 	cry DONPHAN
 	waitbutton
 	closetext
@@ -61,58 +90,74 @@ SanskritTownPokecenterSign:
 	jumpstd pokecentersign
 	
 HontoTownLassText:
-	text "I love the"
-	line "atmosphere of this"
-	cont "town."
-	para "It almost makes me"
-	line "feel as though"
-	para "I've traveled back"
-	line "in time."
+	text "Me encanta el"
+	line "ambiente de este"
+	cont "pueblo."
+	para "Casi me hace"
+	line "sentir como si"
+	para "hubiera viajado"
+	line "atrás en el"
+	cont "tiempo."
 	done
 	
 HontoTownYoungsterText:
-	text "This fountain is"
-	line "so mysterious."
-	para "No one knows who"
-	line "built it."
-	para "But it's clear"
-	line "that it's from the"
-	para "same era as the"
-	line "RUINS just north"
-	cont "of town."
+	text "Esta fuente es de"
+	line "lo más misteriosa."
+	para "Nadie sabe quién"
+	line "la construyó."
+	para "Pero está claro"
+	line "que es de la misma"
+	para "época que las"
+	line "RUINAS al norte"
+	cont "del pueblo."
 	done
 
-HontoTownMonsterText:
-	text "DONPHAN: PHYUUU!"
+HontoTownMonsterText_ENG:
+	text "DONPHAN: ¡Phaaan!"
+	done
+HontoTownMonsterText_ESP:
+	text "DONFANTE: ¡Faaan!"
 	done
 
-HontoTownCooltrainermText:
-	text "My DONPHAN doesn't"
-	line "listen to me."
-	para "I got him in a"
-	line "trade from a pal,"
-	para "but I don't have"
-	line "enough BADGES for"
-	cont "him to obey me."
+HontoTownCooltrainermText_ENG:
+	text "Mi DONPHAN no me"
+	line "hace caso."
+	para "Lo obtuve por"
+	line "intercambio con un"
+	para "amigo, pero no"
+	line "tengo suficientes"
+	para "MEDALLAS para que"
+	line "me obedezca."
+	done
+
+HontoTownCooltrainermText_ESP:
+	text "Mi DONFANTE no me"
+	line "hace caso."
+	para "Lo obtuve por"
+	line "intercambio con un"
+	para "amigo, pero no"
+	line "tengo suficientes"
+	para "MEDALLAS para que"
+	line "me obedezca."
 	done
 
 SanskritTownSignText:
-	text "SANSKRIT TOWN"
-
-	para "A link to NIHON's"
-	line "past."
+	text "PUEBLO SÁNSCRITO"
+	para "Un vínculo a los"
+	line "albores de NIHON"
 	done
 
 SanskritTownRagecandybarSignText:
-	text "While visiting"
-	line "MAHOGANY TOWN, try"
-	cont "a RAGECANDYBAR!"
+	text "¡Mientras estás de"
+	line "visita en PUEBLO"
+	para "SÁNSCRITO, prueba"
+	line "un CARAM. FURIA!"
 	done
 
 MahoganyGymSignText:
-	text "SANSKRIT TOWN"
-	line "RUINS RESEARCH"
-	cont "CENTER"
+	text "CENTRO DE"
+	line "INVESTIGACIÓN DE"
+	cont "LAS RUINAS ALFA"
 	done
 	
 SanskritWaterfall:
@@ -142,16 +187,16 @@ CimbWaterfallMove:
 	step_end
 	
 ItsAWaterfallText:
-	text "It's a mysterious"
-	line "waterfall…"
+	text "Es una cascada"
+	line "misteriosa…"
 	done
 	
 AttemptToClimbText:
-	text "A strange power is"
-	line "emanating from it."
+	text "Un extraño poder"
+	line "emanada de ella."
 	
-	para "Will you try to"
-	line "climb it?"
+	para "¿Intentarás"
+	line "ascenderla?"
 	done
 
 SanskritTown_MapEvents:
@@ -178,3 +223,4 @@ SanskritTown_MapEvents:
 	object_event  2,  5, SPRITE_MONSTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, HontoTownMonsterScript, -1
 	object_event 11, 11, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, HontoTownYoungsterScript, -1
 	object_event 14,  8, SPRITE_LASS, SPRITEMOVEDATA_WALK_UP_DOWN, 2, 2, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, HontoTownLassScript, -1
+

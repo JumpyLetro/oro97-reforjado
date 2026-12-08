@@ -1,10 +1,10 @@
-	db "HYPNOSIS@" ; species name
-	dw 303, 710 ; height, weight
+	db "HIPNOSIS@" ; species name
+	dw 10, 324 ; height, weight
 
-	db   "It remembers every"
-	next "dream it eats. It"
-	next "rarely eats the"
+	db   "Cuando tuerce el"
+	next "hocico, nota si"
+	next "hay alguien"
 
-	page "dreams of adults"
-	next "because children's"
-	next "are much tastier.@"
+	page "dormido y con qué"
+	next "está soñando en"
+	next "ese momento.@"

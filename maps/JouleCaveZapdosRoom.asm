@@ -39,7 +39,7 @@ ZapdosScript:
 	end
 	
 ZapdosText:
-	text "Zyah!"
+	text "¡Dooos!"
 	done
 	
 

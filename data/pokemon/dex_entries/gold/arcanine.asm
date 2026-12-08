@@ -1,10 +1,10 @@
-	db "LEGENDARY@" ; species name
-	dw 603, 3420 ; height, weight
+	db "LEYENDA@" ; species name
+	dw 19, 1550 ; height, weight
 
-	db   "This legendary"
-	next "Chinese POKEMON is"
-	next "considered magnif-"
+	db   "Cuenta un antiguo"
+	next "pergamino que la"
+	next "gente se sentía"
 
-	page "icent. Many people"
-	next "are enchanted by"
-	next "its grand mane.@"
+	page "atraída por cómo"
+	next "corría por las"
+	next "praderas.@"

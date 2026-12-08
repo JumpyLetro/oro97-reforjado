@@ -131,6 +131,9 @@ CreditsStrings:
 	dw .ActuallyTC
 	dw .Scarlax
 	dw .Zumi
+	dw .Jumpus
+	dw .Erosunica
+	dw .Maligheri
 
 .SatoshiTajiri:       db "   SATOSHI TAJIRI@"         ; "たじり　さとし@"
 .JunichiMasuda:       db "   JUNICHI MASUDA@"         ; "ますだ　じゅんいち@"
@@ -193,7 +196,7 @@ CreditsStrings:
 .HideyukiHashimoto:   db " HIDEYUKI HASHIMOTO@"       ; "はしもと　ひでゆき@"
 .SatoshiYamato:       db "   SATOSHI YAMATO@"         ; "やまと　さとし@"
 .ShigeruMiyamoto:     db "  SHIGERU MIYAMOTO@"        ; "みやもと　しげる@"
-.End:                 db "        END@"               ; "おしまい@"
+.End:                 db "        FIN@"               ; "おしまい@"
 .Unknown:             db "      ????????@"            ; "？？？？？？？？@"
 .GailTilden:          db "    GAIL TILDEN@"
 .NobOgasawara:        db "   NOB OGASAWARA@"
@@ -207,10 +210,10 @@ CreditsStrings:
 .KazuyoshiOsawa:      db "  KAZUYOSHI OSAWA@"
 .KimikoNakamichi:     db "  KIMIKO NAKAMICHI@"
 .Staff:               db "      #MON"                 ; "ポケットモンスター"
-                    next "   SW'97 REFORGED@"          ; "　　クりスタル　バージョン"
+                    next " ORO/PLATA REFORJADO@"      ; "　　クりスタル　バージョン"
                     next "       STAFF@"              ; "　　　　スタッフ@"
 .Director:            db "      DIRECTOR@"            ; "エグゼクティブ　ディレクター@"
-.CoDirector:          db "    CO-DIRECTORS@"           ; "ディレクター@"
+.CoDirector:          db "    CO-DIRECTORS@"          ; "ディレクター@"
 .Programmers:         db "    PROGRAMMERS@"           ; "プログラム@"
 .GraphicsDirector:    db " GRAPHICS DIRECTOR@"        ; "グラフィック　ディレクター@"
 .MonsterDesign:       db "   MONSTER DESIGN@"         ; "#　デザイン@"
@@ -236,7 +239,7 @@ CreditsStrings:
 .Coordination:        db "    COORDINATION@"          ; "コーディネーター@"
 .UsVersionStaff:      db "  US VERSION STAFF@"
 .UsCoordination:      db "  US COORDINATION@"
-.TextTranslation:     db "  TEXT TRANSLATION@"
+.TextTranslation:     db "     TRADUCCIÓN@"
 .PaadTesting:         db "    PAAD TESTING@"
 .BugTesters:		  db "     BUG TESTERS@"
 .SourApple:           db "     SOUR APPLE@"
@@ -266,6 +269,9 @@ CreditsStrings:
 .ActuallyTC:          db "         TC@"
 .Scarlax:             db "      SCARLAX@"
 .Zumi:                db "        ZUMI@"
+.Jumpus:              db "       JUMPUS@"
+.Erosunica:           db "     EROSUNICA@"
+.Maligheri:           db "    M ALIGHIERI@"
 
 .Copyright:
 	;    (C) 1  9  9  5 - 2  0  0  1     N  i  n  t  e  n  d  o

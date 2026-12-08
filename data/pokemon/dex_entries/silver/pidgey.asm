@@ -1,10 +1,10 @@
-	db "TINY BIRD@" ; species name
-	dw 100, 40 ; height, weight
+	db "PAJARITO@" ; species name
+	dw 3, 18 ; height, weight
 
-	db   "Common in grassy"
-	next "areas and forests,"
-	next "it is very docile"
+	db   "Aletea rápidamente"
+	next "sobre la hierba"
+	next "para levantar una"
 
-	page "and will chase off"
-	next "enemies by flap-"
-	next "ping up sand.@"
+	page "nube de polvo que"
+	next "le permite cazar"
+	next "insectos.@"

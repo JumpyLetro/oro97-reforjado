@@ -1,10 +1,10 @@
-	db "MOONLIGHT@" ; species name
-	dw 303, 600 ; height, weight
+	db "LUZ LUNAR@" ; species name
+	dw 10, 270 ; height, weight
 
-	db   "When darkness"
-	next "falls, the rings"
-	next "on the body begin"
+	db   "Cuando hay luna"
+	next "llena, o cuando"
+	next "se pone nervioso,"
 
-	page "to glow, striking"
-	next "fear in the hearts"
-	next "of anyone nearby.@"
+	page "le empiezan a bri-"
+	next "llar los anillos"
+	next "de color dorado.@"

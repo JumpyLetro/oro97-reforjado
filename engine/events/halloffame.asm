@@ -127,7 +127,7 @@ AnimateHallOfFame:
 	ret
 
 .String_NewHallOfFamer:
-	db "New Hall of Famer!@"
+	db "¡Nuevo Hall Fama!@"
 
 GetHallOfFameParty:
 	ld hl, wHallOfFamePokemonList
@@ -392,10 +392,10 @@ _HallOfFamePC:
 	db "@"
 
 .HOFMaster:
-	db "    HOF Master!@"
+	db "¡Maestro HdF!@"
 
 .TimeFamer:
-	db "    -Time Famer@"
+	db "    vez/veces HdF@"
 
 LoadHOFTeam:
 	ld a, [wJumptableIndex]
@@ -498,9 +498,9 @@ DisplayHOFMon:
 
 .print_id_no
 	hlcoord 7, 16
-	ld a, "<ID>"
-	ld [hli], a
 	ld a, "№"
+	ld [hli], a
+	ld a, "<ID>"
 	ld [hli], a
 	ld [hl], "/"
 	hlcoord 10, 16
@@ -564,9 +564,9 @@ HOF_AnimatePlayerPic:
 	ld de, wPlayerName
 	call PlaceString
 	hlcoord 1, 6
-	ld a, "<ID>"
-	ld [hli], a
 	ld a, "№"
+	ld [hli], a
+	ld a, "<ID>"
 	ld [hli], a
 	ld [hl], "/"
 	hlcoord 4, 6
@@ -580,7 +580,7 @@ HOF_AnimatePlayerPic:
 	ld de, wGameTimeHours
 	lb bc, 2, 3
 	call PrintNum
-	ld [hl], "<COLON>"
+	ld [hl], ":"
 	inc hl
 	ld de, wGameTimeMinutes
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
@@ -590,7 +590,7 @@ HOF_AnimatePlayerPic:
 	ret
 
 .PlayTime:
-	db "PLAY TIME@"
+	db "TIEMPO J.@"
 	
 HOF_PlayCry:
 	ld a, [wCurPartySpecies]

@@ -22,27 +22,30 @@ KantoPokecenterYoungsterScript:
 	jumptextfaceplayer KantoPokecenterYoungsterText
 	
 KantoPokecenterCooltrainerMText:
-	text "There's a lot to"
-	line "see and do around"
-	cont "here."
-	para "Have you gone to"
-	line "the GYM to battle"
-	cont "RED?"
+	text "Hay mucho que ver"
+	line "y hacer por aquí."
+	para "¿Ya has estado en"
+	line "el GIMNASIO?"
 	done
 	
 KantoPokecenterGrannyText:
-	text "There are a lot of"
-	line "tough trainers"
-	para "that come through"
-	line "the region looking"
-	cont "to battle RED."
+	text "Hay muchos entre-"
+	line "nadores fuertes"
+	para "que vienen hasta"
+	line "aquí para probar"
+	para "sus habilidades en"
+	line "nuestro GIMNASIO."
+	para "El LÍDER del"
+	line "GIMNASIO es un"
+	para "entrenador con"
+	line "mucho talento."
 	done
 	
 KantoPokecenterYoungsterText:
-	text "I heard there's a"
-	line "#MON daycare"
-	para "over near ALLOY"
-	line "CITY."
+	text "He oído que hay"
+	line "una guardería"
+	para "#MON cerca de"
+	line "CIUDAD ALEAR."
 	done
 
 KantoPokecenter1F_MapEvents:

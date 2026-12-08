@@ -1,518 +1,429 @@
 UnknownText_0xa0c28:
-	text "Hi, this is BUENA…"
-
-	para "Oh! Good morning,"
+	text "Hola, soy BUENA…"
+	para "¡Oh! ¡Buenos días,"
 	line "<PLAY_G>!"
-
-	para "I'm kind of foggy"
-	line "in the morning…"
+	para "Estoy un poco"
+	line "apagada por la"
+	cont "mañana…"
 	done
 
 UnknownText_0xa0c72:
-	text "Hi, this is BUENA…"
-	line "Oh! Hi, <PLAY_G>!"
-
-	para "Do you tune into"
-	line "BUENA's show?"
+	text "Hola, soy BUENA…"
+	line "¡Hola, <PLAY_G>!"
+	para "¿Sintonizas mi"
+	line "programa?"
 	done
 
 UnknownText_0xa0caf:
-	text "This is BUENA."
-	line "I can't come to"
-
-	para "the phone right"
-	line "now."
-
-	para "If you want to"
-	line "chat, tune into"
-
-	para "BUENA's PASSWORD"
-	line "on the radio and"
-
-	para "give me a call"
-	line "after midnight!"
+	text "Soy BUENA."
+	line "No puedo coger el"
+	para "teléfono en estos"
+	line "momentos."
+	para "¡Si quieres hablar"
+	line "conmigo, sintoniza"
+	para "CÓDIGO DE BUENA en"
+	line "la radio y llámame"
+	para "después de"
+	line "medianoche!"
 	done
 
 UnknownText_0xa0d42:
-	text "Hi, this is BUENA…"
-	line "Oh! Hi, <PLAY_G>!"
-
-	para "I just got off"
-	line "work. "
-
-	para "Let me tell you,"
-	line "I'm exhausted!"
+	text "Hola, soy BUENA…"
+	line "¡Hola, <PLAY_G>!"
+	para "Acabo de salir de"
+	line "trabajar."
+	para "Como te lo diría…"
+	line "¡Estoy exhausta!"
 	done
 
 UnknownText_0xa0d96:
-	text "<PLAY_G>!"
-	line "Hi, it's BUENA!"
-
-	para "I got up early, so"
-	line "I decided to call!"
+	text "¡<PLAY_G>!"
+	line "¡Hola, soy BUENA!"
+	para "¡Me he levantado"
+	line "temprano, así que"
+	cont "pensé en llamarte!"
 	done
 
 UnknownText_0xa0dcf:
-	text "<PLAY_G>!"
-	line "Hi, it's BUENA!"
-
-	para "I needed someone"
-	line "to chat with!"
+	text "¡<PLAY_G>!"
+	line "¡Hola, soy BUENA!"
+	para "¡Necesitaba hablar"
+	line "con alguien!"
 	done
 
 UnknownText_0xa0e01:
-	text "<PLAY_G>!"
-	line "Hi, it's BUENA!"
-
-	para "I'm just on my"
-	line "break."
+	text "¡<PLAY_G>!"
+	line "¡Hola, soy BUENA!"
+	para "Estaba en mi"
+	line "descanso."
 	done
 
 UnknownText_0xa0e29:
-	text "<PLAY_G>!"
-	line "Hi, it's BUENA!"
-
-	para "I couldn't sleep,"
-	line "so I called you."
+	text "¡<PLAY_G>!"
+	line "¡Hola, soy BUENA!"
+	para "No podía dormir,"
+	line "por eso te llamo."
 	done
 
 UnknownText_0xa0e5e:
-	text "Oh. Hi, <PLAY_G>!"
-
-	para "You are how?"
-
-	para "Aiyee! This isn't"
-	line "the time for me to"
-
-	para "be cracking silly"
-	line "gag greetings!"
-
-	para "The RADIO TOWER is"
-	line "in deep trouble!"
-
-	para "<PLAY_G>, you'd"
-	line "better be careful!"
+	text "¡Hola, <PLAY_G>!"
+	para "¿Cómo estás?"
+	para "¡Ayyyy! ¡No es el"
+	line "momento de"
+	para "intentar hacer"
+	line "una gracia!"
+	para "¡La TORRE RADIO"
+	line "tiene problemas!"
+	para "¡<PLAY_G>, será"
+	line "mejor que tengas"
+	cont "cuidado!"
 	done
 
 UnknownText_0xa0efb:
-	text "The other day, I"
-	line "went out to eat"
-
-	para "with DJ BEN!"
-	line "Isn't it great?"
-
-	para "Not only that, he"
-	line "said the music on"
-
-	para "my program is"
-	line "cool!"
-
-	para "Oh, wow! Like,"
-	line "what should I do?"
-
-	para "…Oops, I have to"
-	line "get ready for my"
-
-	para "show! I'll catch"
-	line "you later!"
+	text "¡El otro día"
+	line "estuve comiendo"
+	para "con DJ NARDO!"
+	line "¿No es genial?"
+	para "No sólo eso…"
+	line "¡Dijo que la"
+	para "música de mi pro-"
+	line "grama es guay!"
+	para "¡Oh, uau!"
+	line "¿Qué debo hacer?"
+	para "Ups… ¡Debo"
+	line "prepararme para"
+	para "mi programa!"
+	line "¡Luego te llamo!"
 	done
 
 UnknownText_0xa0fcf:
-	text "You know the"
-	line "receptionist at"
-	cont "the RADIO TOWER?"
-
-	para "'Welcome,' is all"
-	line "she ever says."
-
-	para "But she's really"
-	line "the chattiest"
-
-	para "person at the"
-	line "RADIO TOWER."
-
-	para "So she must be"
-	line "holding back."
-
-	para "Isn't that fun to"
-	line "know?"
-
-	para "Catch you later!"
+	text "¿Conoces a la"
+	line "recepcionista de"
+	cont "la TORRE RADIO?"
+	para "Siempre dice lo"
+	line "mismo."
+	para "Pero sin embargo"
+	line "es la persona más"
+	para "habladora de la"
+	line "TORRE RADIO."
+	para "Debe de estar"
+	line "conteniéndose."
+	para "¿No es divertido?"
+	para "¡Luego te llamo!"
 	done
 
 UnknownText_0xa109d:
-	text "Tell me, <PLAY_G>."
-	line "Have you ever won"
-
-	para "a prize on the"
-	line "LUCKY NUMBER SHOW?"
-
-	para "REED moans that"
-	line "he's never won, so"
-
-	para "he vows to keep"
-	line "the show on the"
-	cont "air till he does."
-
-	para "Let's chat again!"
+	text "Dime, <PLAY_G>."
+	line "¿Has ganado alguna"
+	para "vez el premio del"
+	line "CONCURSO DEL"
+	para "NÚMERO DE LA"
+	line "SUERTE?"
+	para "SALVA se queja de"
+	line "que nunca ha ga-"
+	cont "nado, pero piensa"
+	cont "el programa hasta"
+	cont "lograrlo."
+	para "¡Hablemos luego!"
 	done
 
 UnknownText_0xa1143:
-	text "You know, last"
-	line "night…"
-
-	para "I was so stressed"
-	line "out from work, I"
-
-	para "ate a ton of junk"
-	line "food!"
-
-	para "MARY and I have"
-	line "this deal about"
-	cont "losing weight…"
-
-	para "This won't do…"
-
-	para "Huh? What's the"
-	line "weight?"
-
-	para "This has to be a"
-	line "total secret!"
-
-	para "MARY weighs…"
-
-	para "Aiyee! M-MARY!"
-
-	para "Uh… Um… I… Sorry,"
-	line "wrong number!"
+	text "Ya sabes, la noche"
+	line "pasada…"
+	para "¡Estaba tan harta"
+	line "del trabajo, que"
+	para "me comí una"
+	line "tonelada de comida"
+	cont "basura!"
+	para "ROSA y yo hemos"
+	line "decidido perder"
+	cont "peso…"
+	para "Pero así no lo"
+	line "conseguiré…"
+	para "¿Eh? ¿Que cuánto"
+	line "pesa?"
+	para "¡Eso es un"
+	line "secreto!"
+	para "ROSA pesa…"
+	para "¡Ayyyy! ¡ROSA!"
+	para "Uh… Mm… Eh…"
+	line "¡Lo siento, se ha"
+	para "equivocado de"
+	line "número!"
 	done
 
 UnknownText_0xa1244:
-	text "Yesterday, PROF."
-	line "OAK was in the"
-
-	para "studio to tape his"
-	line "show."
-
-	para "So I went over and"
-	line "introduced myself."
-
-	para "Get this--he tunes"
-	line "in to my program!"
-
-	para "Oh! Here comes"
-	line "PROF.OAK again!"
-
-	para "I'm going to chat"
-	line "him up again!"
-
-	para "Catch you later!"
+	text "Ayer, el PROF. OAK"
+	line "estuvo en el"
+	para "estudio para"
+	line "grabar su"
+	cont "programa."
+	para "Así que fui a"
+	line "verle y me"
+	cont "presenté."
+	para "¿Sabes qué? ¡Escu-"
+	line "cha mi programa!"
+	para "¡Oh! ¡Aquí viene"
+	line "el PROF. OAK de"
+	cont "nuevo!"
+	para "¡Me voy a hablar"
+	line "con él!"
+	para "¡Luego te llamo!"
 	done
 
 UnknownText_0xa1318:
-	text "…Cough, cough!"
-
-	para "Uhm sorry uh got"
-	line "uh code dite now."
-
+	text "¡Cof, cof…!"
+	para "Mmm siento uh que"
+	line "código dit ahora."
 	para "Buh uma pro so uh"
-	line "hav to cover id ub"
-
-	para "so no un notice"
-	line "while uhm on air."
-
-	para "Uh fidz muh voice"
-	line "now."
-
-	para "I'll catch you on"
-	line "the fly. This has"
-	cont "been BUENA!"
+	line "tienes que id ub"
+	para "so no un puede que"
+	line "mie uhm en l aire."
+	para "Uh fidz muh voz"
+	line "ahora."
+	para "Nos vemos en las"
+	line "ondas. ¡Al habla"
+	cont "BUENA!"
 	done
 
 UnknownText_0xa13d8:
-	text "Hey, <PLAY_G>."
-	line "You won that RADIO"
-
-	para "CARD by beating"
-	line "the quiz at the"
-
-	para "reception desk,"
-	line "didn't you?"
-
-	para "Guess what? I made"
-	line "up the questions!"
-
-	para "…Were they too"
-	line "easy for you?"
-
-	para "Well, let's chat"
-	line "again!"
+	text "Hola, <PLAY_G>."
+	line "Ganaste esa"
+	para "TARJETA RADIO"
+	line "acertando el"
+	para "concurso de la"
+	line "recepción,"
+	cont "¿verdad?"
+	para "¿Sabes qué? ¡Yo"
+	line "preparé las"
+	cont "preguntas!"
+	para "¿Fueron demasiado"
+	line "fáciles para ti…?"
+	para "¡Bueno, ya"
+	line "hablaremos!"
 	done
 
 UnknownText_0xa1488:
-	text "I'm elated that"
-	line "more people are"
-
-	para "taking part in my"
-	line "PASSWORD show."
-
-	para "But when PIKACHU"
-	line "was the password,"
-
-	para "it was uh… whew…"
-	line "overwhelming."
-
-	para "FAN CLUB people"
-	line "came in out in"
-
-	para "droves, shouting"
-	line "'PIKACHU!' over"
-
-	para "and over. I mean,"
-	line "they were loud."
-
-	para "Anyone tuning in"
-	line "around then must"
-
-	para "have been shocked"
-	line "by the racket!"
-
-	para "Anyway, back to"
-	line "work for me!"
-
-	para "Let's chat again!"
+	text "Estoy eufórica"
+	line "porque cada vez"
+	para "hay más gente que"
+	line "participa en mi"
+	cont "programa CÓDIGO."
+	para "Pero cuando el có-"
+	line "digo fue PIKACHU,"
+	para "fue… uh… ejem…"
+	line "abrumador."
+	para "La gente del CLUB"
+	line "de FANS gritaba"
+	para "'¡PIKACHU!' una y"
+	line "otra vez. Vamos,"
+	para "que eran muy"
+	line "ruidosos."
+	para "¡Los oyentes"
+	line "estaban aturdidos"
+	cont "por el jaleo!"
+	para "¡De todas formas,"
+	line "debo volver al"
+	cont "trabajo!"
+	para "¡Ya hablaremos!"
 	done
 
 UnknownText_0xa15de:
-	text "Guess what?"
-	line "The RADIO TOWER's"
-
-	para "DIRECTOR is a big"
-	line "fan of TV!"
-
-	para "A while ago, a"
-	line "fashion show on TV"
-
-	para "said that black"
-	line "suits were in."
-
-	para "Now all he wears"
-	line "are black suits."
-
-	para "But it's a secret"
-	line "that our DIRECTOR"
-
-	para "is a TV fan, so if"
-	line "you see him, don't"
-
-	para "you dare mention"
-	line "it!"
-
-	para "Oh! The DIRECTOR"
-	line "will be here soon!"
-
-	para "Later! Tune into"
-	line "my show!"
+	text "¿Sabes qué?"
+	line "¡El DIRECTOR de la"
+	para "TORRE RADIO es"
+	line "un gran fan de la"
+	cont "televisión!"
+	para "Hace nada, en un"
+	line "programa de TV de"
+	para "moda, se decía que"
+	line "los trajes negros"
+	cont "estaban de moda."
+	para "Ahora siempre"
+	line "viste de negro."
+	para "Pero es un secreto"
+	line "lo de que nuestro"
+	para "DIRECTOR es un fan"
+	line "de la TV, así que"
+	para "si le ves, ¡no se"
+	line "lo menciones!"
+	para "¡Oh! ¡El DIRECTOR"
+	line "llegará pronto!"
+	para "¡Hasta luego!"
+	line "¡Sintoniza mi"
+	cont "programa!"
 	done
 
 UnknownText_0xa1717:
-	text "<PLAY_G>, tell me."
-
-	para "When do you relax"
-	line "the most?"
-
-	para "For me, it has to"
-	line "be in the studio"
-
-	para "right after my"
-	line "show, enjoying a"
-
-	para "nice cup of tea."
-	line "It's so pleasant"
-
-	para "that it gradually"
-	line "makes me drowsy…"
-
+	text "<PLAY_G>, dime."
+	para "¿Cuándo te relajas"
+	line "más?"
+	para "Yo me relajo"
+	line "en el mismo"
+	para "estudio, justo"
+	line "después del"
+	para "programa, sabo-"
+	line "reando una taza"
+	para "de té."
+	line "Es tan agradable,"
+	para "que hace que me"
+	line "amodorre poco a…"
 	para "<……> <……> <……>"
-
-	para "<……> <……> <……>Zzz"
-
-	para "Oops, I drifted"
-	line "off just thinking"
-
-	para "about it! How, uh…"
-	line "embarrassing!"
-
-	para "Please forget this"
-	line "happened! Later!"
+	para "<……> <……> <……> Zzz"
+	para "Ups. ¡Me he"
+	line "quedado dormida"
+	cont "sólo de pensarlo!"
+	para "Uh…"
+	line "¡Qué vergüenza!"
+	para "¡Por favor, olvida"
+	line "que esto ha"
+	para "pasado!"
+	line "¡Hasta luego!"
 	done
 
 UnknownText_0xa183d:
-	text "<PLAY_G>, what was"
-	line "the first #MON"
-	cont "you ever caught?"
-
-	para "…Oh, really?"
-
-	para "I've seen lots of"
-	line "#MON around,"
-
-	para "but I've never"
-	line "caught one."
-
-	para "I should give it a"
-	line "try sometime."
-
-	para "Did you know that"
-	line "the first #MON"
-
-	para "MARY caught was a"
+	text "<PLAY_G>… ¿cuál fue"
+	line "el primer #MON"
+	cont "que atrapaste?"
+	para "Oh, ¿de verdad…?"
+	para "He visto muchos"
+	line "#MON por aquí,"
+	para "pero nunca he"
+	line "atrapado ninguno."
+	para "Debería intentarlo"
+	line "alguna vez."
+	para "¿Sabías que el"
+	line "primer #MON que"
+	para "atrapó ROSA fue un"
 	line "DROWZEE?"
-
-	para "Isn't that so out"
-	line "of character?"
-
-	para "But MARY's DROWZEE"
-	line "kept making her"
-
-	para "fall asleep on the"
-	line "job, so she traded"
-
-	para "with a fan for a"
-	line "MEOWTH."
-
-	para "Let's chat about"
-	line "#MON again!"
-
-	para "Bye-bye!"
+	para "Eso no es muy"
+	line "habitual…"
+	para "Pero el DROWZEE de"
+	line "ROSA la hacía"
+	para "dormirse en el"
+	line "trabajo, así que"
+	para "se lo cambió a un"
+	line "fan por un MEOWTH."
+	para "¡Hablemos de"
+	line "#MON en otra"
+	cont "ocasión!"
+	para "¡Adiós!"
 	done
 
 UnknownText_0xa19b1:
-	text "Guess what? All of"
-	line "us from the RADIO"
+	text "¿Sabes qué? Todos"
+	line "los de la TORRE"
 
-	para "TOWER are going on"
-	line "a company vacation"
+	para "RADIO nos vamos de"
+	line "vacaciones a la"
 
-	para "to the BATTLE"
-	line "TOWER in AMAMI."
+	para "TORRE BATALLA de"
+	line "PUEBLO AMAMI."
 
-	para "I'd much rather go"
-	line "to the beach!"
+	para "¡Preferiría ir a"
+	line "la playa!"
 
-	para "<PLAY_G>, I hope"
-	line "you have enough"
+	para "¡<PLAY_G>, espero"
+	line "que te diviertas"
 
-	para "fun for both of us"
-	line "on your journey!"
+	para "por los dos en tu"
+	line "viaje!"
 
-	para "Bye-bye!"
+	para "¡Adiós!"
 	done
 
 UnknownText_0xa1ac0:
-	text "Did you know…?"
-
-	para "BEN and FERN talk"
-	line "on the phone for"
-
-	para "hours about what"
-	line "#MON music they"
-
-	para "should play on"
-	line "different days of"
-	cont "the week."
-
-	para "One time, FERN's"
-	line "rapping style kind"
-
-	para "of rubbed off on"
-	line "BEN weirdly."
-
-	para "So we ended up"
-	line "enduring BEN's"
-
-	para "silly, chilly, a"
-	line "willy-nilly jive-"
-	cont "talking shtick for"
-	cont "a while."
-
-	para "Let's chat again!"
+	text "¿Sabías…?"
+	para "NARDO y FLORO"
+	line "hablan por teléfo-"
+	cont "no durante horas"
+	cont "acerca de la músi-"
+	cont "ca #MON que"
+	cont "deben poner los"
+	para "diferentes días de"
+	line "la semana."
+	para "Una vez, el estilo"
+	line "rapero de FLORO"
+	para "enfadó bastante a"
+	line "NARDO."
+	para "Así que tuvimos"
+	line "que aguantar la"
+	para "estúpida verbo-"
+	line "rrea sin sentido"
+	para "de NARDO un buen"
+	line "rato."
+	para "¡Hablamos otra vez"
+	line "cuando quieras!"
 	done
 
 UnknownText_0xa1bed:
-	text "I'm going shopping"
-	line "with MARY and LILY"
-	cont "soon."
+	text "Pronto me iré de"
+	line "compras con ROSA"
+	cont "y LILA."
 
-	para "It'll be great if"
-	line "CELADON DEPT."
+	para "Sería genial que"
+	line "el CENTRO COMER-"
+	cont "CIAL de AZULONA"
+	cont "tuviera rebajas"
+	cont "cuando vayamos…"
 
-	para "STORE has a sale"
-	line "on when we go…"
+	para "¡<PLAY_G>, quizá"
+	line "pudiéramos ir"
+	cont "contigo!"
 
-	para "<PLAY_G>, maybe we"
-	line "can hook up too!"
-
-	para "Catch you later!"
+	para "¡Luego te llamo!"
 	done
 
 UnknownText_0xa1c88:
-	text "I'm thinking of"
-	line "going to the GAME"
+	text "Estoy pensando en"
+	line "ir mañana al"
 
-	para "CORNER tomorrow."
-	line "It's been a while."
+	para "CASINO. Hace mucho"
+	line "que no voy."
 
-	para "You see, I have my"
-	line "favorite machine…"
+	para "Sabes… Tengo mi"
+	line "máquina favorita…"
 
-	para "It pays out a lot,"
-	line "I kid you not!"
+	para "Da muchos premios…"
+	line "¡no te engaño!"
 
-	para "Huh? Nuh-uh, it's"
-	line "my secret!"
+	para "¿Eh? No, no…"
+	line "¡Es mi secreto!"
 
-	para "You have to find"
-	line "it yourself!"
+	para "¡Debes encontrarla"
+	line "tú!"
 
-	para "Catch you later!"
+	para "¡Te llamo luego!"
 	done
 
 UnknownText_0xa1d5f:
-	text "Hey, <PLAY_G>. You"
-	line "use your #GEAR"
-
-	para "to listen to the"
-	line "radio, right?"
-
-	para "I heard that you"
-	line "can even display"
-
-	para "town maps with"
-	line "#GEAR."
-
-	para "I have a bad sense"
-	line "of direction, so"
-
-	para "#GEAR would be"
-	line "handy…"
-
-	para "Anyway, thanks for"
-	line "calling! Later!"
+	text "Eh, <PLAY_G>."
+	line "Usas tu #GEAR"
+	para "para escuchar la"
+	line "radio, ¿verdad?"
+	para "He oído que puedes"
+	line "ver mapas con el"
+	cont "#GEAR."
+	para "Como tengo muy mal"
+	line "sentido de la"
+	para "orientación, un"
+	line "#GEAR puede"
+	cont "serme útil…"
+	para "¡De todos modos,"
+	line "gracias!"
+	cont "¡Hasta luego!"
 	done
 
 UnknownText_0xa1e2f:
-	text "Is it sunny"
-	line "outside today?"
-
-	para "When you're cooped"
-	line "up in the RADIO"
-
-	para "TOWER as much as I"
-	line "am, you lose touch"
-
-	para "with the outside."
-	line "It can be boring."
-
-	para "Please call again!"
+	text "¿Hace sol hoy?"
+	para "Cuando se pasa"
+	line "tanto tiempo en la"
+	para "TORRE RADIO como"
+	line "yo hago, se pierde"
+	para "el contacto con el"
+	line "exterior."
+	para "Puede ser muy"
+	line "aburrido."
+	para "¡Por favor, llama"
+	line "de nuevo!"
 	done

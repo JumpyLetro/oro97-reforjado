@@ -30,25 +30,23 @@ BrassTower1FSign:
 	jumptext BrassTower1FSignText
 
 SageChowSeenText:
-	text "We stand guard in"
-	line "this tower."
-
-	para "Here, we express"
-	line "our gratitude to"
-	cont "honor all #MON."
+	text "Montamos guardia"
+	line "en esta torre."
+	para "Así expresamos"
+	line "nuestra gratitud a"
+	cont "todos los #MON."
 	done
 
 SageChowBeatenText:
-	text "Th-Thank you!"
+	text "Gra… ¡Gracias!"
 	done
 
 SageChowAfterBattleText:
-	text "All living beings"
-	line "coexist through"
-	cont "cooperation."
-
-	para "We must always be"
-	line "thankful for this."
+	text "Todos los seres"
+	line "vivos cooperan"
+	cont "para sobrevivir."
+	para "Deberíamos estar"
+	line "agradecidos."
 	done
 
 TrainerSageNico:
@@ -64,26 +62,27 @@ TrainerSageNico:
 
 
 SageNicoSeenText:
-	text "The BRASS TOWER"
-	line "was built many"
-	cont "centuries ago."
-	para "It is our honor"
-	line "to keep sacred"
-	cont "this place."
+	text "La sagrada TORRE"
+	line "LATÓN fue cons-"
+	cont "truida hace varios"
+	cont "siglos."
+	para "Es un honor para"
+	line "nosotros mantener"
+	cont "su legado."
 	done
 
 
 SageNicoBeatenText:
-	text "Perhaps you"
-	line "understand."
+	text "Parece que lo"
+	line "comprendes."
 	done
 
 SageNicoAfterBattleText:
-	text "We hope that this"
-	line "tower will"
-	para "continue to stand"
-	line "as long as it has"
-	cont "already stood."
+	text "Esperamos que esta"
+	line "torre se mantenga"
+	para "tanto tiempo como"
+	line "lo ha hecho hasta"
+	cont "ahora."
 	done
 
 TrainerSageTroy:
@@ -99,47 +98,45 @@ TrainerSageTroy:
 
 
 SageTroySeenText:
-	text "Why was this tower"
-	line "built?"
-	para "No one knows."
-	para "But it once served"
-	line "as a nest for"
-	cont "a bird of legends."
+	text "¿Para qué fue"
+	line "erigida esta"
+	cont "torre?"
+	para "Nadie lo sabe."
+	para "Pero antaño sirvió"
+	line "de nido para un"
+	cont "ave de leyendas."
 	done
 
 SageTroyBeatenText:
-	text "Be sure to honor"
-	line "this place."
+	text "Asegúrate de"
+	line "honrar este lugar."
 	done
 
 SageTroyAfterBattleText:
-	text "Be deliberate with"
-	line "each step as you"
-	cont "climb the tower."
+	text "Medita cada paso"
+	line "mientras subes por"
+	cont "la torre."
 	done
 
 BrassTower1FStatueText:
-	text "A #MON statue…"
-
-	para "It looks very"
-	line "distinguished."
+	text "Estatua #MON…"
+	para "Parece muy"
+	line "ilustre."
 	done
 	
 BrassTower1FSignText:
-	text "This is the"
-	line "BRASS TOWER."
-	para "An ancient"
-	line "monument that's"
-	para "dedicated to the"
-	line "#MON that"
-	para "enrich the lives"
-	line "of humans."
-	para "Carefully read"
-	line "the information"
-	para "by each statue"
-	line "above to"
-	para "understand what"
-	line "it teaches."
+	text "Esta es la TORRE"
+	line "LATÓN."
+	para "Un antiguo monu-"
+	line "mento dedicado a"
+	para "los #MON que"
+	line "enriquecen la vida"
+	cont "de los humanos."
+	para "Lee minuciosamente"
+	line "la inscripción de"
+	para "cada estatua para"
+	line "comprender sus"
+	cont "lecciones."
 	done
 
 BrassTower1F_MapEvents:

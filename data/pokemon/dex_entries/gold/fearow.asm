@@ -1,10 +1,10 @@
-	db "BEAK@" ; species name
-	dw 311, 840 ; height, weight
+	db "PICO@" ; species name
+	dw 12, 380 ; height, weight
 
-	db   "It shoots itself"
-	next "suddenly high into"
-	next "the sky, then"
+	db   "Utiliza el largo"
+	next "pico que tiene"
+	next "para atacar. Logra"
 
-	page "plummets down in"
-	next "one fell swoop to"
-	next "strike its prey.@"
+	page "un alcance sor-"
+	next "prendente, así que"
+	next "mucho ojo con él.@"

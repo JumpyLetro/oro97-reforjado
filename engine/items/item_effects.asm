@@ -1373,11 +1373,11 @@ StatStrings:
 	dw .speed
 	dw .special
 
-.health  db "HEALTH@"
-.attack  db "ATTACK@"
-.defense db "DEFENSE@"
-.speed   db "SPEED@"
-.special db "SPECIAL@"
+.health  db "SALUD@"
+.attack  db "ATAQUE@"
+.defense db "DEFENSA@"
+.speed   db "VELOCID.@"
+.special db "ESPECIAL@"
 
 GetStatExpRelativePointer:
 	ld a, [wCurItem]

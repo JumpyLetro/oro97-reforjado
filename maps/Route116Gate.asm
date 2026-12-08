@@ -3,6 +3,11 @@
 	const ROUTE2GATE_ROCKET1
 	const ROUTE2GATE_ROCKET2
 
+GetLanguage_Route116Gate:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 Route116Gate_MapScripts:
 	db 0 ; scene scripts
 
@@ -10,14 +15,44 @@ Route116Gate_MapScripts:
 	
 Route116GateRocket1Script:
 	opentext
-	writetext Route116GateRocket1Text
+	callasm GetLanguage_Route116Gate
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext Route116GateRocket1Text_ENG
+	jump .Continue
+.Spanish:
+	writetext Route116GateRocket1Text_ESP
+	jump .Continue
+.Japanese:
+	writetext Route116GateRocket1Text_JPN
+	jump .Continue
+.Continue:
 	waitbutton
 	closetext
 	end
 	
 Route116GateRocket2Script:
 	opentext
-	writetext Route116GateRocket2Text
+	callasm GetLanguage_Route116Gate
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext Route116GateRocket2Text_ENG
+	jump .Continue
+.Spanish:
+	writetext Route116GateRocket2Text_ESP
+	jump .Continue
+.Japanese:
+	writetext Route116GateRocket2Text_JPN
+	jump .Continue
+.Continue:
 	waitbutton
 	closetext
 	end
@@ -66,74 +101,118 @@ Route116GateAideScript:
 	end
 
 AideGivesEverstoneText1:
-	text "Hi there,"
-	line "<PLAY_G>!"
-	
-	para "Remember me?"
-	
-	para "I'm one of PROF."
-	line "OAK's AIDES."
-	
-	para "OAK forgot to give"
-	line "you this before he"
-	cont "left."
+	text "¡Hola, <PLAYER>!"
+
+	para "¿Te acuerdas"
+	line "de mí?"
+
+	para "Soy uno de los"
+	line "AYUDANTES del"
+	cont "PROF. OAK."
+
+	para "OAK olvidó darte"
+	line "esto antes de"
+	cont "marcharse."
 	done
 
 AideGivesEverstoneText2:
-	text "That EVERSTONE can"
-	line "prevent it's hold"
-	cont "-er from evolving!"
-	
-	para "It's a handy stone"
-	line "when you don't a"
-	cont "certain #MON"
-	cont "to evolve."
+	text "¡Esa PIEDRAETERNA"
+	line "impide evolucionar"
+	cont "al #MON que"
+	cont "la lleva!"
+
+	para "Es muy útil cuando"
+	line "no quieres que"
+	cont "algún #MON"
+	cont "evolucione."
 	done
 
 AideGivesEverstoneText3:
-	text "Oh dear…"
+	text "Oh, vaya…"
 
-	para "You have no room"
-	cont "for this!"
+	para "¡No tienes espacio"
+	line "para la PIEDRA!"
 	done
 	
-Route116GateRocket1Text:
-	text "Fufufufu…"
-	para "Our SLOWPOKE team"
-	line "should be back"
-	para "with the next"
-	line "batch of TAILS"
-	cont "soon…"
+Route116GateRocket1Text_ENG:
+	text "Jujujuju…"
+	para "Nuestro equipo de"
+	line "caza de SLOWPOKE"
+	para "debería volver"
+	line "pronto con el"
+	cont "siguiente lote de"
+	cont "COLAS…"
 	done
-	
-Route116GateRocket2Text:
-	text "Hehehehe…"
-	para "No one will even"
-	line "notice the TAILS"
-	para "missing from those"
-	line "SLOWPOKE until"
-	cont "it's too late…"
+Route116GateRocket1Text_ESP:
+	text "Jujujuju…"
+	para "Nuestro equipo de"
+	line "caza de FLEMOSTRUO"
+	para "debería volver"
+	line "pronto con el"
+	cont "siguiente lote de"
+	cont "COLAS…"
+	done
+Route116GateRocket1Text_JPN:
+	text "Jujujuju…"
+	para "Nuestro equipo de"
+	line "caza de YADON"
+	para "debería volver"
+	line "pronto con el"
+	cont "siguiente lote de"
+	cont "COLAS…"
+	done
+
+
+Route116GateRocket2Text_ENG:
+	text "Jejejeje…"
+	para "Nadie se dará"
+	line "cuenta de que le"
+	para "faltan COLAS a los"
+	line "SLOWPOKE hasta que"
+	cont "sea demasiado"
+	cont "tarde…"
+	done
+
+Route116GateRocket2Text_ESP:
+	text "Jejejeje…"
+	para "Nadie se dará"
+	line "cuenta de que le"
+	para "faltan COLAS a los"
+	line "FLEMOSTRUOS hasta"
+	cont "que sea demasiado"
+	cont "tarde…"
+	done
+
+Route116GateRocket2Text_JPN:
+	text "Jejejeje…"
+	para "Nadie se dará"
+	line "cuenta de que le"
+	para "faltan COLAS a los"
+	line "YADON hasta que"
+	cont "sea demasiado"
+	cont "tarde…"
 	done
 
 Route116GateScientistText:
-	text "These men look"
-	line "like members of"
-	cont "TEAM ROCKET."
-	para "Could they really"
-	line "be?"
-	para "I wish they'd stop"
-	line "blocking the gate,"
-	para "but they kind of"
-	line "scare me…"
+	text "Esos hombres"
+	line "parecen miembros"
+	cont "del TEAM ROCKET."
+	para "¿De verdad lo son?"
+	para "Ojalá dejasen de"
+	line "bloquear el paso,"
+	cont "pero les tengo"
+	cont "miedo…"
 	done
 	
 Route116GateScientistTextNoRockets:
-	text "Past here is a"
-	line "winding maze of"
-	para "trees and a tough"
-	line "cave to traverse."
-	para "Make sure you're"
-	line "prepared!"
+	text "Si sigues por"
+	line "aquí, hay un"
+	para "sinuoso laberinto"
+	line "de árboles y una"
+	cont "cueva difícil de"
+	cont "atravesar."
+	para "¡Asegúrate de"
+	line "estar preparado!"
 	done
 
 Route116Gate_MapEvents:

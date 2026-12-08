@@ -1,10 +1,10 @@
-	db "SCRATCHCAT@" ; species name
-	dw 104, 90 ; height, weight
+	db "GATO ARAÑA@" ; species name
+	dw 4, 42 ; height, weight
 
-	db   "It is fascinated"
-	next "by round objects."
-	next "It can't stop"
+	db   "Le fascina todo lo"
+	next "que brilla. Si ve"
+	next "algo que destelle,"
 
-	page "playing with them"
-	next "until it tires and"
-	next "falls asleep.@"
+	page "la moneda de oro"
+	next "que tiene en la"
+	next "cabeza brillará.@"

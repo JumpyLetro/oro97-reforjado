@@ -1,10 +1,10 @@
-	db "AQUAMOUSE@" ; species name
-	dw 104, 190 ; height, weight
+	db "RATÓN-AGUA@" ; species name
+	dw 4, 85 ; height, weight
 
-	db   "The tip of its"
-	next "tail, which con-"
-	next "tains oil that is"
+	db   "Tiene una piel que"
+	next "repele el agua."
+	next "De hecho, puede"
 
-	page "lighter than wa-"
-	next "ter, lets it swim"
-	next "without drowning.@"
+	page "pasarse horas"
+	next "jugando en el agua"
+	next "sin mojarse.@"

@@ -1,10 +1,10 @@
-	db "FLOWER@" ; species name
-	dw 104, 130 ; height, weight
+	db "FLOR@" ; species name
+	dw 4, 58 ; height, weight
 
-	db   "BELLOSSOM gather"
-	next "at times and"
-	next "appear to dance."
+	db   "Si los BELLOSSOM"
+	next "se ponen a bailar"
+	next "juntos, el roce de"
 
-	page "They say that the"
-	next "dance is a ritual"
-	next "to summon the sun.@"
+	page "los pétalos produ-"
+	next "ce unos sonidos"
+	next "muy relajantes.@"

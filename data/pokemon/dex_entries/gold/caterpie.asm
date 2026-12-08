@@ -1,10 +1,10 @@
-	db "WORM@" ; species name
-	dw 100, 60 ; height, weight
+	db "GUSANO@" ; species name
+	dw 3, 29 ; height, weight
 
-	db   "For protection, it"
-	next "releases a horri-"
-	next "ble stench from"
+	db   "Se agazapa en el"
+	next "follaje donde se"
+	next "camufla entre las"
 
-	page "the antenna on its"
-	next "head to drive away"
-	next "enemies.@"
+	page "hojas que son del"
+	next "mismo color que"
+	next "su cuerpo.@"

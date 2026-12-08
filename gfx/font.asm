@@ -1,3 +1,6 @@
+FontExtra:
+INCBIN "gfx/font/font_extra.2bpp"
+
 Font:
 INCBIN "gfx/font/font.1bpp"
 
@@ -14,8 +17,6 @@ INCBIN "gfx/frames/6.1bpp"
 INCBIN "gfx/frames/7.1bpp"
 INCBIN "gfx/frames/8.1bpp"
 INCBIN "gfx/frames/9.1bpp"
-
-; Various misc graphics here.
 
 StatsScreenPageTilesGFX:
 INCBIN "gfx/stats/stats_tiles.2bpp"
@@ -35,6 +36,9 @@ INCBIN "gfx/pokegear/town_map.2bpp.lz"
 UnusedWeekdayKanjiGFX: ; unused kanji
 INCBIN "gfx/font/unused_weekday_kanji.2bpp"
 
+PokegearPhoneIconGFX:
+INCBIN "gfx/font/phone_icon.2bpp"
+
 UnusedBoldFontGFX: ; unused bold letters + unown chars
 INCBIN "gfx/font/unused_bold_font.1bpp"
 
@@ -47,5 +51,15 @@ INCBIN "gfx/font/unused_up_arrow.1bpp"
 MobilePhoneTilesGFX:
 INCBIN "gfx/mobile/phone_tiles.2bpp"
 
+TextboxSpaceGFX:
+INCBIN "gfx/font/space.1bpp"
+
+FontsExtra_SolidBlackAndUpArrowGFX:
+INCBIN "gfx/font/black.1bpp"
+INCBIN "gfx/font/up_arrow.1bpp"
+
 Footprints:
 INCLUDE "gfx/footprints.asm"
+
+MapEntryFrameGFX::
+	INCBIN "gfx/frames/map_entry_sign.2bpp"

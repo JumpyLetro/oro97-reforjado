@@ -1,10 +1,10 @@
-	db "BIVALVE@" ; species name
-	dw 100, 90 ; height, weight
+	db "BIVALVO@" ; species name
+	dw 3, 40 ; height, weight
 
-	db   "It swims facing"
-	next "backward by open-"
-	next "ing and closing"
+	db   "Cuando utiliza la"
+	next "TENAZA en combate,"
+	next "se vuelve vulnera-"
 
-	page "its two-piece"
-	next "shell. It is"
-	next "surprisingly fast.@"
+	page "ble. Por eso sólo"
+	next "la usa como último"
+	next "recurso.@"

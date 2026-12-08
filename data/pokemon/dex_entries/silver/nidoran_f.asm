@@ -1,10 +1,10 @@
-	db "POISON PIN@" ; species name
-	dw 104, 150 ; height, weight
+	db "PIN VENENO@" ; species name
+	dw 4, 70 ; height, weight
 
-	db   "Although not very"
-	next "combative, it will"
-	next "torment its foes"
+	db   "Pequeña y dócil,"
+	next "cuando la atacan,"
+	next "utiliza el cuerno"
 
-	page "with poison spikes"
-	next "if it is threat-"
-	next "ened in any way.@"
+	page "venenoso que tiene"
+	next "encima de la"
+	next "cabeza.@"

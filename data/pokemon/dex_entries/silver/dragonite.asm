@@ -1,10 +1,10 @@
-	db "DRAGON@" ; species name
-	dw 703, 4630 ; height, weight
+	db "DRAGÓN@" ; species name
+	dw 22, 2100 ; height, weight
 
-	db   "This marine #-"
-	next "MON has an impres-"
-	next "sive build that"
+	db   "Dicen que viven en"
+	next "una isla en algún"
+	next "lugar del océano."
 
-	page "lets it freely fly"
-	next "over raging seas"
-	next "without trouble.@"
+	page "Es el único lugar"
+	next "donde se les puede"
+	next "encontrar.@"

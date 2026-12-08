@@ -1,10 +1,10 @@
-	db "DUCK@" ; species name
-	dw 207, 430 ; height, weight
+	db "PATO@" ; species name
+	dw 8, 196 ; height, weight
 
-	db   "If its chronic"
-	next "headache peaks, it"
-	next "may exhibit odd"
+	db   "Está dotado de un"
+	next "poder psíquico que"
+	next "no podrá usar"
 
-	page "powers. It seems"
-	next "unable to recall"
-	next "such an episode.@"
+	page "si no tiene las"
+	next "neuronas despier-"
+	next "tas del todo.@"

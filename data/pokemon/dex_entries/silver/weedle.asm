@@ -1,10 +1,10 @@
-	db "HAIRY BUG@" ; species name
-	dw 100, 70 ; height, weight
+	db "ORUGA@" ; species name
+	dw 3, 32 ; height, weight
 
-	db   "It attacks using a"
-	next "two-inch poison"
-	next "barb on its head."
+	db   "El cuerno de la"
+	next "cabeza segrega un"
+	next "potente veneno,"
 
-	page "It can usually be"
-	next "found under the"
-	next "leaves it eats.@"
+	page "algo que le"
+	next "resulta muy útil"
+	next "para protegerse.@"

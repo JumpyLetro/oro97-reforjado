@@ -155,30 +155,27 @@ postrematchscriptjasmine:
 	end
 
 JasmineRematchText:
-	text "I had faith that"
-	line "you would make"
-	cont "it through the"
-	cont "#MON LEAGUE!"
-	
-	para "Now, show me how"
-	line "much you've"
-	cont "improved since"
-	cont "last time!"
+	text "¡Tenía fe en que"
+	line "podrías ganar la"
+	cont "LIGA #MON!"
+	para "Ahora, ¡muéstrame"
+	line "cuánto has"
+	para "mejorado desde la"
+	line "última vez!"
 	done
 
 JasmineRematchWinText:
-	text "I hold strong"
-	line "that you are"
-	cont "indeed the better"
-	cont "trainer!"
+	text "Sigo manteniendo"
+	line "que entrenas mejor"
+	cont "que yo."
 	done
 
 JasmineAfterRematchText:
-	text "I hope to see"
-	line "you excel in"
-	cont "whatever other"
-	cont "challenges you"
-	cont "seek out!"
+	text "¡Espero verte"
+	line "triunfar en"
+	para "cualquier otro"
+	line "desafío que te"
+	cont "propongas!"
 	done
 
 
@@ -234,6 +231,10 @@ TrainerGentlemanPreston:
 	closetext
 	end
 
+GetLanguage_AlloyGym:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 TrainerGentlemanAlfred:
 	trainer GENTLEMAN, ALFRED, EVENT_BEAT_GENTLEMAN_ALFRED, GentlemanAlfredSeenText, GentlemanAlfredBeatenText, 0, .Script
@@ -241,7 +242,21 @@ TrainerGentlemanAlfred:
 .Script:
 	endifjustbattled
 	opentext
-	writetext GentlemanAlfredAfterBattleText
+	callasm GetLanguage_AlloyGym
+	ifequal GBPRINTER_LIGHTEST, .EnglishAlfredAfterBattle
+	ifequal GBPRINTER_LIGHTER, .EnglishAlfredAfterBattle
+	ifequal GBPRINTER_NORMAL, .SpanishAlfredAfterBattle
+	ifequal GBPRINTER_DARKER, .SpanishAlfredAfterBattle
+	ifequal GBPRINTER_DARKEST, .JapaneseAlfredAfterBattle
+.EnglishAlfredAfterBattle:
+	writetext GentlemanAlfredAfterBattleText_ENG
+	jump .AfterBattleTextDone
+.SpanishAlfredAfterBattle:
+	writetext GentlemanAlfredAfterBattleText_ESP
+	jump .AfterBattleTextDone
+.JapaneseAlfredAfterBattle:
+	writetext GentlemanAlfredAfterBattleText_JPN
+.AfterBattleTextDone:
 	waitbutton
 	closetext
 	end
@@ -260,160 +275,167 @@ TrainerSuperNerdTom:
 
 
 Jasmine_SteelTypeIntro:
-	text "Only those who"
-	line "have shown that"
-	para "they can handle"
-	line "the #MON of my"
-	para "GYM TRAINERS have"
-	line "proven themselves"
-	para "to be worthy"
-	line "opponents of the"
-	para "incredible defense"
-	line "of my STEEL"
-	cont "#MON."
-	para "You've done well"
-	line "to defeat them."
-	para "But are you ready"
-	line "for me?"
+	text "Solo quienes han"
+	line "podido enfrentar"
+	para "los #MON de los"
+	line "entrenadores de mi"
+	para "GIMNASIO han"
+	line "demostrado ser"
+	para "oponentes dignos"
+	line "de mis #MON"
+	para "acero y su"
+	line "increíble defensa."
+	para "Lo has hecho bien"
+	line "derrotándolos."
+	para "¿Pero podrás"
+	line "vencerme a mí?"
 	done
 
 Jasmine_BetterTrainer:
-	text "…You are a better"
-	line "trainer than me,"
-
-	para "and have proven"
-	line "it in this battle."
-
-	para "In accordance with"
-	line "LEAGUE rules, I"
-
-	para "confer upon you"
-	line "this BADGE."
+	text "Eres mejor entre-"
+	line "nando que yo, y lo"
+	para "has demostrado en"
+	line "este combate."
+	para "De acuerdo con las"
+	line "normas de la LIGA,"
+	cont "te concedo esta"
+	cont "MEDALLA."
 	done
 
 Text_ReceivedMineralBadge:
-	text "<PLAYER> received"
-	line "MINERALBADGE."
+	text "<PLAYER> recibió la"
+	line "MEDALLA MINERAL."
 	done
 
 Jasmine_BadgeSpeech:
-	text "MINERALBADGE"
-	line "raises #MON's"
-	cont "DEFENSE."
-	
-	para "It also lets you"
-	line "use FLY outside"
-	cont "of battle."
-
-	para "You've earned this"
-	line "too."
+	text "La MEDALLA MINERAL"
+	line "aumenta la DEFENSA"
+	cont "de los #MON."
+	para "Y te permite usar"
+	line "VUELO fuera de"
+	cont "combate."
+	para "También quiero"
+	line "entregarte esto."
 	done
 
 Text_ReceivedTM09:
-	text "<PLAYER> received"
-	line "TM09."
+	text "<PLAYER> recibió la"
+	line "MT09."
 	done
 
 Jasmine_IronTailSpeech:
-	text "You could use"
-	line "that TM to teach"
-	cont "IRON TAIL."
+	text "Usa esta MT para"
+	line "enseñar COLA"
+	cont "FÉRREA."
 	done
 
 Jasmine_GoodLuck:
-	text "Good luck with"
-	line "the rest of your"
-	cont "LEAGUE challenge."
-	para "I expect you to"
-	line "make it to the"
-	cont "end."
+	text "Buena suerte con"
+	line "el resto del desa-"
+	cont "fío de la LIGA."
+	para "Confío en que lo"
+	line "lograrás."
 	done
 
 AlloyGymGuyText:
-	text "JASMINE uses the"
-	line "newly discovered"
-	cont "STEEL-type."
-
-	para "I don't know very"
-	line "much about it."
+	text "YASMINA usa el"
+	line "tipo acero recién"
+	cont "descubierto."
+	para "No sé mucho sobre"
+	line "ese tipo."
 	done
 
 AlloyGymGuyWinText:
-	text "That was awesome."
-
-	para "The STEEL-type,"
-	line "huh?"
-
-	para "That was a close"
-	line "encounter of an"
-	cont "unknown kind!"
+	text "Ha sido increíble."
+	para "El tipo acero se"
+	line "las trae, ¿eh?"
+	para "¡No había visto un"
+	line "combate así en mi"
+	cont "vida!"
 	done
 
 
 	
 AlloyGymBoulderFilled:
-	text "The boulder filled"
-	line "the hole!"
+	text "¡La roca tapó el"
+	line "agujero!"
 	done
 
 
 GentlemanPrestonSeenText:
-	text "Have you ever"
-	line "faced off against"
-	para "the defenses of"
-	line "STEEL #MON?"
+	text "¿Alguna vez has"
+	line "enfrentado las"
+	para "defensas de los"
+	line "#MON acero?"
 	done
 
 GentlemanPrestonBeatenText:
-	text "A good trainer is"
-	line "ready to face all"
-	cont "types."
+	text "Un buen entrenador"
+ 	line "está preparado"
+ 	para "para enfrentarse"
+ 	line "a cualquier tipo."
 	done
 
 GentlemanPrestonAfterBattleText:
-	text "STEEL #MON have"
-	line "high DEFENSE."
-	para "But they're not"
+	text "Los #MON acero"
+	line "tienen mayor"
+	cont "DEFENSA."
+	para "Pero no es"
 	line "impenetrable."
 	done
 
 
 GentlemanAlfredSeenText:
-	text "This GYM used to"
-	line "use ROCK #MON."
-	para "But JASMINE found"
-	line "the new STEEL type"
-	cont "more appealing."
+	text "Este GIMNASIO"
+	line "solía usar #MON"
+	cont "roca."
+	para "Pero YASMINA acabó"
+	line "prefiriendo el"
+	cont "tipo acero."
 	done
 
 GentlemanAlfredBeatenText:
-	text "Good show!"
+	text "¡Vaya"
+	line "espectáculo!"
 	done
 
-GentlemanAlfredAfterBattleText:
-	text "ONIX wasn't known"
-	line "to have an evolved"
-	para "form until"
-	line "recently."
+
+GentlemanAlfredAfterBattleText_ENG:
+	text "Hasta hace poco,"
+	line "no se sabía que"
+	para "ONIX podía"
+	line "evolucionar."
 	done
-	
+
+GentlemanAlfredAfterBattleText_ESP:
+	text "Hasta hace poco,"
+	line "no se sabía que"
+	para "ÓNIX podía"
+	line "evolucionar."
+	done
+
+GentlemanAlfredAfterBattleText_JPN:
+	text "Hasta hace poco,"
+	line "no se sabía que"
+	para "IWARK podía"
+	line "evolucionar."
+	done
+
 SuperNerdTomSeenText:
-	text "The STEEL type"
-	line "is rare!"
-	para "Which means of"
-	line "course I have to"
-	cont "use it!"
+	text "¡El tipo acero es"
+	line "raro!"
+	para "¡Lo cual significa"
+	line "que debo usarlo!"
 	done
 
 SuperNerdTomBeatenText:
-	text "Victories are also"
-	line "rare…"
+	text "También es raro"
+	line "que gane…"
 	done
 
 SuperNerdTomAfterBattleText:
-	text "I only am"
-	line "interested in"
-	cont "rare things."
+	text "Solo me interesan"
+	line "las cosas raras."
 	done
 
 AlloyGym_MapEvents:

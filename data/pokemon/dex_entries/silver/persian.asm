@@ -1,10 +1,10 @@
-	db "CLASSY CAT@" ; species name
-	dw 303, 710 ; height, weight
+	db "GATO FINO@" ; species name
+	dw 10, 320 ; height, weight
 
-	db   "Its lithe muscles"
-	next "allow it to walk"
-	next "without making"
+	db   "Tras su aspecto"
+	next "ligero y elegante,"
+	next "se esconde su lado"
 
-	page "a sound. It"
-	next "attacks in an"
-	next "instant.@"
+	page "cruel. Hará trizas"
+	next "a su víctima a la"
+	next "mínima de cambio.@"

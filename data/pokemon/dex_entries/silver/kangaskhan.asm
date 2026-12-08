@@ -1,10 +1,10 @@
-	db "PARENT@" ; species name
-	dw 703, 1760 ; height, weight
+	db "MATERNAL@" ; species name
+	dw 22, 800 ; height, weight
 
-	db   "To protect its"
-	next "young, it will"
-	next "never give up"
+	db   "Tiene la costumbre"
+	next "de dormir de pie"
+	next "para no aplastar"
 
-	page "during battle, no"
-	next "matter how badly"
-	next "wounded it is.@"
+	page "a la cría que"
+	next "lleva acurrucada"
+	next "en la bolsa.@"

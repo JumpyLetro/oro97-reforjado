@@ -1,10 +1,10 @@
-	db "SPIRAL@" ; species name
-	dw 303, 770 ; height, weight
+	db "ESPIRAL@" ; species name
+	dw 10, 350 ; height, weight
 
-	db   "Apparently, it"
-	next "cracked SHELLDER's"
-	next "shell with its"
+	db   "El tamaño de la"
+	next "concha le impedía"
+	next "llegar a ciertos"
 
-	page "sharp fangs and"
-	next "sucked out the"
-	next "insides.@"
+	page "alimentos. Quizá"
+	next "fue el motivo de"
+	next "su extinción.@"

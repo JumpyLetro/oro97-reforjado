@@ -1,10 +1,10 @@
-	db "LITTLEBIRD@" ; species name
-	dw 8, 40 ; height, weight
+	db "PAJARITO@" ; species name
+	dw 2, 20 ; height, weight
 
-	db   "Because its wings"
-	next "aren't yet fully"
-	next "grown, it has to"
+	db   "Sabe trepar muy"
+	next "bien por el tronco"
+	next "de los árboles."
 
-	page "hop to get around."
-	next "It is always star-"
-	next "ing at something.@"
+	page "Además, aprovecha"
+	next "para zamparse los"
+	next "nuevos brotes.@"

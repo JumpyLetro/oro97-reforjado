@@ -1,10 +1,10 @@
-	db "POISON PIN@" ; species name
-	dw 211, 430 ; height, weight
+	db "PIN VENENO@" ; species name
+	dw 9, 195 ; height, weight
 
-	db   "Quick to anger, it"
-	next "stabs enemies with"
-	next "its horn to inject"
+	db   "Se altera con"
+	next "facilidad y usa"
+	next "el cuerno para"
 
-	page "a powerful poison"
-	next "when it becomes"
-	next "agitated.@"
+	page "embestir al mínimo"
+	next "indicio de algún"
+	next "ataque.@"

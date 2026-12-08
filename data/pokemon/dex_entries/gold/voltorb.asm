@@ -1,10 +1,10 @@
-	db "BALL@" ; species name
-	dw 108, 230 ; height, weight
+	db "BOLA@" ; species name
+	dw 5, 104 ; height, weight
 
-	db   "It rolls to move."
-	next "If the ground is"
-	next "uneven, a sudden"
+	db   "Tras muchas inves-"
+	next "tigaciones, se vio"
+	next "que los elementos"
 
-	page "jolt from hitting"
-	next "a bump can cause"
-	next "it to explode.@"
+	page "que componen este"
+	next "#MON no están"
+	next "en la naturaleza.@"

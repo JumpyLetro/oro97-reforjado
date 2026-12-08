@@ -1,10 +1,10 @@
-	db "FLAME@" ; species name
-	dw 211, 550 ; height, weight
+	db "LLAMA@" ; species name
+	dw 9, 250 ; height, weight
 
-	db   "It fluffs out its"
-	next "fur collar to cool"
-	next "down its body"
+	db   "Una vez ha almace-"
+	next "nado el calor"
+	next "suficiente, puede"
 
-	page "temperature, which"
-	next "can reach 1,650"
-	next "degrees.@"
+	page "llegar a alcanzar"
+	next "una temperatura"
+	next "de 900 grados.@"

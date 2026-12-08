@@ -1,10 +1,10 @@
-	db "SUPERPOWER@" ; species name
-	dw 411, 1550 ; height, weight
+	db "SUPERPODER@" ; species name
+	dw 15, 705 ; height, weight
 
-	db   "The muscles cover-"
-	next "ing its body teem"
-	next "with power. Even"
+	db   "Este gran #MON"
+	next "está siempre en su"
+	next "territorio."
 
-	page "when still, it"
-	next "exudes an amazing"
-	next "sense of strength.@"
+	page "Con cada combate,"
+	next "se le fortalecen"
+	next "los músculos.@"

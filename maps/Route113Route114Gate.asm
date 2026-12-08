@@ -3,6 +3,10 @@
 	const ROUTE34ILEXFORESTGATE_BUTTERFREE
 	const ROUTE34ILEXFORESTGATE_LASS
 	const ROUTE34ILEXFORESTGATE_TEACHER2
+GetLanguage_Route113Route114Gate:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 Route113Route114Gate_MapScripts:
 	db 0 ; scene scripts
@@ -19,7 +23,22 @@ Route113Route114GateTeacherScript:
 
 Route113Route114GateButterfreeScript:
 	opentext
-	writetext Route113Route114GateButterfreeText
+	callasm GetLanguage_Route113Route114Gate
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext Route113Route114GateButterfreeText_ENG
+	jump .Continue
+.Spanish:
+	writetext Route113Route114GateButterfreeText_ESP
+	jump .Continue
+.Japanese:
+	writetext Route113Route114GateButterfreeText_ENG
+	jump .Continue
+.Continue:
 	cry BUTTERFREE
 	waitbutton
 	closetext
@@ -29,27 +48,29 @@ Route113Route114GateLassScript:
 	jumptextfaceplayer Route113Route114GateLassText
 
 Route113Route114GateTeacherText:
-	text "Isn't the air so"
-	line "fresh around here?"
-	para "#MON love sweet"
-	line "air."
-	para "Certain #MON"
-	line "can make the air"
-	cont "sweet."
-	para "Did you know?"
+	text "¿A que corre un"
+	line "aire muy fresco"
+	cont "aquí?"
+	para "A los #MON les"
+	line "encanta."
+	para "Hay #MON que"
+	line "pueden crear un"
+	cont "aire fragante."
+	para "¿Lo sabías?"
 	done
 
-Route113Route114GateButterfreeText:
-	text "BUTTERFREE: Freeh!"
+Route113Route114GateButterfreeText_ENG:
+	text "BUTTERFREE: ¡Free!"
+	done
+Route113Route114GateButterfreeText_ESP:
+	text "MERIPOSA: ¡Posa!"
 	done
 
 Route113Route114GateLassText:
-	text "Where are you"
-	line "from?"
-	para "SILENT TOWN?"
-	para "That's actually"
-	line "not too far from"
-	cont "here."
+	text "¿De dónde eres?"
+	line "¿PUEBLO SILENTE?"
+	para "No está muy lejos"
+	line "de aquí."
 	done
 
 Route113Route114Gate_MapEvents:
@@ -69,3 +90,4 @@ Route113Route114Gate_MapEvents:
 	object_event  0,  3, SPRITE_OFFICER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, Route113Route114GateTeacherScript, EVENT_ROUTE_34_ILEX_FOREST_GATE_TEACHER_BEHIND_COUNTER
 	object_event  0,  4, SPRITE_BUTTERFREE, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, Route113Route114GateButterfreeScript, -1
 	object_event  6,  4, SPRITE_COOLTRAINER_F, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 1, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, Route113Route114GateLassScript, EVENT_ROUTE_34_ILEX_FOREST_GATE_LASS
+

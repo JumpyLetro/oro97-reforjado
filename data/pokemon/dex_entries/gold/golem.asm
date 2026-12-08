@@ -1,10 +1,10 @@
-	db "MEGATON@" ; species name
-	dw 407, 6620 ; height, weight
+	db "MEGATÓN@" ; species name
+	dw 14, 3000 ; height, weight
 
-	db   "It sheds its skin"
-	next "once a year. The"
-	next "discarded shell"
+	db   "Tiene un cuerpo"
+	next "rocoso tan fuerte"
+	next "que ni siquiera"
 
-	page "immediately hard-"
-	next "ens and crumbles"
-	next "away.@"
+	page "la dinamita más"
+	next "potente le haría"
+	next "ningún rasguño.@"

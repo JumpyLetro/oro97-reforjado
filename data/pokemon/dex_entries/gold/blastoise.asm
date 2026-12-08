@@ -1,10 +1,10 @@
-	db "SHELLFISH@" ; species name
-	dw 503, 1890 ; height, weight
+	db "ARMAZÓN@" ; species name
+	dw 16, 855 ; height, weight
 
-	db   "It deliberately"
-	next "makes itself heavy"
-	next "so it can with-"
+	db   "Planta firmemente"
+	next "las patas en el"
+	next "suelo antes de"
 
-	page "stand the recoil"
-	next "of the water jets"
-	next "it fires.@"
+	page "disparar chorros"
+	next "de agua desde la"
+	next "espalda.@"

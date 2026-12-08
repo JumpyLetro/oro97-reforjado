@@ -176,7 +176,7 @@ GetCaughtLevel:
 	ret
 
 .unknown_level
-	db "???@"
+	db "¿¿??@"
 
 GetCaughtTime:
 	ld a, [wSeerCaughtData]
@@ -201,9 +201,9 @@ GetCaughtTime:
 	ret
 
 .times
-	db "Morning@"
-	db "Day@"
-	db "Night@"
+	db "MAÑ@"
+	db "DÍA@"
+	db "NOCH@"
 
 UnknownCaughtData:
 	ld hl, .unknown
@@ -212,7 +212,7 @@ UnknownCaughtData:
 	ret
 
 .unknown
-	db "Unknown@"
+	db "DESCON.@"
 
 GetCaughtLocation:
 	ld a, [wSeerCaughtGender]

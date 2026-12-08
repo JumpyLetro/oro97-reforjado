@@ -1,10 +1,10 @@
-	db "CLASSY CAT@" ; species name
-	dw 303, 710 ; height, weight
+	db "GATO FINO@" ; species name
+	dw 10, 320 ; height, weight
 
-	db   "Many adore it for"
-	next "its sophisticated"
-	next "air. However, it"
+	db   "Tras su aspecto"
+	next "ligero y elegante,"
+	next "se esconde su lado"
 
-	page "will lash out and"
-	next "scratch for little"
-	next "reason.@"
+	page "cruel. Hará trizas"
+	next "a su víctima a la"
+	next "mínima de cambio.@"

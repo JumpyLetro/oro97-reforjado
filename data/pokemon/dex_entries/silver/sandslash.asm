@@ -1,10 +1,10 @@
-	db "MOUSE@" ; species name
-	dw 303, 650 ; height, weight
+	db "RATÓN@" ; species name
+	dw 10, 295 ; height, weight
 
-	db   "If it digs at an"
-	next "incredible pace,"
-	next "it may snap off"
+	db   "Lo suyo es trepar"
+	next "árboles, hacerse"
+	next "una bola de púas"
 
-	page "its spikes and"
-	next "claws. They grow"
-	next "back in a day.@"
+	page "y atacar desde"
+	next "arriba a sus"
+	next "enemigos.@"

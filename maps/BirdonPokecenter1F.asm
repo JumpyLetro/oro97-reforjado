@@ -26,40 +26,34 @@ BirdonPokecenter1FGentlemanScript:
 	jumptextfaceplayer BirdonPokecenter1FGentlemanText
 
 BirdonPokecenter1FFisherText:
-	text "Do your #MON"
-	line "know HM moves?"
-
-	para "Those moves can"
-	line "be used even if"
-
-	para "your #MON has"
-	line "fainted."
+	text "¿Tus #MON saben"
+	line "movimientos MO?"
+	para "Se pueden usar"
+	line "estos movimientos"
+	para "aunque el #MON"
+	line "esté debilitado."
 	done
 
 BirdonPokecenter1FPokefanMText:
-	text "BILL's PC can"
-	line "store up to 20"
-	cont "#MON per BOX."
+	text "El PC de BILL"
+	line "puede almacenar"
+	para "hasta 20 #MON"
+	line "por CAJA."
 	done
 
 BirdonPokecenter1FGentlemanText:
-	text "Do you know about"
-	line "APRICORNS?"
-
-	para "Crack one open,"
-	line "hollow it out and"
-
-	para "fit it with a"
-	line "special device."
-
-	para "Then you can catch"
-	line "#MON with it."
-
-	para "Before # BALLS"
-	line "were invented,"
-
-	para "everyone used"
-	line "APRICORNS."
+	text "¿Sabes algo sobre"
+	line "los BONGURI?"
+	para "Abre uno, vacíalo"
+	line "y rellénalo con"
+	para "un aparato"
+	line "especial."
+	para "Así podrás atrapar"
+	line "#MON."
+	para "Antes de que se"
+	line "inventaran las"
+	para "# BALL, todos"
+	line "usaban BONGURI."
 	done
 
 BirdonPokecenter1F_MapEvents:

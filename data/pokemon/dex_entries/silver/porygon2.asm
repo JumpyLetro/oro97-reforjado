@@ -1,10 +1,10 @@
 	db "VIRTUAL@" ; species name
-	dw 200, 720 ; height, weight
+	dw 6, 325 ; height, weight
 
-	db   "Further research"
-	next "enhanced its abil-"
-	next "ities. Sometimes,"
+	db   "Este avanzado"
+	next "#MON es obra"
+	next "del hombre y de la"
 
-	page "it may exhibit"
-	next "motions that were"
-	next "not programmed.@"
+	page "tecnología. Puede"
+	next "tener reacciones"
+	next "imprevisibles.@"

@@ -36,42 +36,51 @@ SilentTown_MapScripts:
 	return
 	
 MomHasBeenRenamed:
-	text "Your Mother's name"
-	line "is now <MOM>!"
+	text "¡Ahora tu madre se"
+	line "llama <MOM>!"
 	done
 	
 NameMomAgainText:
-	text "Hello!"
-	para "This message only"
-	line "appears on older"
-	para "save files that"
-	line "may have your MOM"
-	para "incorrectly named"
-	line "in the #GEAR"
-	cont "phone."
-	para "Check to see if"
-	line "MOM's name appears"
-	para "correct in the"
-	line "phone."
-	para "A common issue is"
-	line "having the name of"
-	para "the Player instead"
-	line "of MOM."
-	para "You can rename her"
-	line "here to fix any"
-	para "issues or if you"
-	line "just want to give"
-	para "her a different"
-	line "name."
-	para "This can only be"
-	line "done one time."
-	para "Rename your MOM?"
+	text "¡Hola!"
+
+	para "Este mensaje sólo"
+	line "aparece en"
+	para "archivos de"
+	line "guardado antiguos"
+	para "en los que MAMÁ"
+	line "tiene un nombre"
+	para "incorrecto en el"
+	line "TELÉFONO."
+
+	para "Comprueba si el"
+	line "nombre de MAMÁ"
+	para "aparece correcta-"
+	line "mente en el"
+	cont "TELÉFONO."
+
+	para "Suele ser un error"
+	line "común que tenga el"
+	para "nombre del jugador"
+	line "en lugar de MAMÁ."
+
+	para "Ahora, puedes"
+	line "renombrarla para"
+	para "arreglar el error"
+	line "o si tan sólo"
+	para "quieres ponerle"
+	line "otro nombre."
+
+	para "Esto sólo puede"
+	line "hacerse una vez."
+
+	para "¿Quieres renombrar"
+	line "a tu MAMÁ?"
 	done
 	
 NameMomAgainText2:
-	text "Talk to this sign"
-	line "again to name your"
-	cont "MOM."
+	text "Habla de nuevo con"
+	line "este cartel para"
+	cont "nombrar a tu MAMÁ."
 	done
 
 
@@ -91,11 +100,10 @@ SilentTown_RivalGreets:
 	opentext
 	writetext SilentTownRivalText2
 	waitbutton
-	special NameMom
 	closetext
+	special NameMom
 	setevent EVENT_NAMED_MOM_CHECK_FOR_SAVES
 	showemote EMOTE_SHOCK, SilentTown_SILVER, 15
-	opentext
 	writetext SilentTownRivalText3
 	closetext
 	applymovement SilentTown_SILVER, RivalGoesToLab
@@ -358,144 +366,144 @@ TrophyPackageScript:
 	jump .dummynotrophy
 	
 PackageIsHereText:
-	text "It's a package"
-	line "addressed to…"
+	text "Es un paquete"
+	line "enviado a…"
 	
-	para "<PLAYER>!"
+	para "¡<PLAYER>!"
 	
-	para "What could be"
-	line "inside this?"
+	para "¿Qué habrá"
+	line "aquí dentro?"
 	done
 	
 Text_Study101:
-	text "…And if we spend"
-	line "just a few more"
-	para "days observing the"
-	line "#MON living in"
-	para "ROUTE 101…"
-	
+	text "Y si pasamos"
+	line "unos días más"
+	para "observando a los"
+	line "#MON que viven"
+	cont "en la RUTA 101…"
 	para "…"
-	para "He seems to be"
-	line "completely"
-	cont "occupied…"
-	
+	para "Parece estar muy"
+	line "ocupado…"
 	done
 
 Text_GearIsImpressive:
-	text "Wow, your #GEAR"
-	line "is impressive!"
-
-	para "Did your mom get"
-	line "it for you?"
+	text "¡Uau! ¡Tu #GEAR"
+	line "es impresionante!"
+	para "¿Te lo ha dado tu"
+	line "madre?"
 	done
 
 Text_WaitPlayer:
-	text "Wait! Stop!"
+	text "¡Eh! ¡Espera!"
+	line "¡Alto ahí!"
 	done
 
 Text_ItsDangerousToGoAlone:
-	text "What do you think"
-	line "you're doing?"
-	
-	para "It's dangerous to"
-	line "go out without a"
+	text "¿Qué crees que"
+	line "estás haciendo?"
+
+	para "¡Es peligroso"
+	line "salir sin un"
 	cont "#MON!"
 
-	para "Wild #MON"
-	line "might attack you!"
+	para "¡En la hierba"
+	line "alta viven"
+	cont "#MON salvajes!"
 	
-	para "You need your own"
-	line "#MON for"
-	cont "protection!"
+	para "Necesitas tu"
+	line "propio #MON"
+	cont "como protección."
 	
-	para "Oh?"
+	para "¡Ah! ¿Acaso"
+	line "eres…?"
 	
-	para "Are you perhaps…?"
-	
-	para "…Come with me!"
+	para "¡Ven conmigo un"
+	line "segundo!"
 	done
 
 Text_YourMonIsAdorable:
-	text "Oh! Your #MON"
-	line "is adorable!"
-	cont "I wish I had one!"
+	text "¡Oh, tu #MON es"
+	line "adorable! ¡Ojalá"
+	cont "tuviera yo uno!"
 	done
 
 Text_CallMomOnGear:
-	text "Call your mom on"
-	line "your #GEAR to"
-
-	para "let her know how"
-	line "you're doing."
+	text "Llama a tu madre"
+	line "con el #GEAR"
+	cont "y cuéntale cómo"
+	cont "te va."
 	done
 
 Text_OakDiscoveredNewMon:
-	text "Yo, <PLAYER>!"
-
-	para "I hear PROF.OAK"
-	line "discovered some"
-	cont "new #MON."
+	text "¡Hola, <PLAYER>!"
+	para "Dicen que el PROF."
+	line "OAK ha descubierto"
+	cont "nuevos #MON."
 	done
 
 SilentTownRivalText1:
-	text "<RIVAL>: Hey,"
+	text "<RIVAL>: ¡Eh,"
 	line "<PLAYER>!"
-	para "There's something"
-	line "I gotta brag to"
-	cont "you about!"
-	
-	para "I got an e-mail"
-	line "from PROF.OAK!"
-
-	para "Yeah, the famous"
-	line "one!"
+	para "¡Vengo a presumir"
+	line "de una cosa!"
+	para "¡Recibí un correo"
+	line "del PROF. OAK!"
+	para "¡Sí, el mismísimo!"
 	done
 
 SilentTownRivalText2:
 	text "…"
-	para "You got one too?!"
-	para "Man, that's no"
-	line "fun!"
+	para "¡¿Tú también"
+	line "recibiste uno?!"
+	cont "¡Venga ya!"
 	
-	para "Hmph!"
+	para "Mmm… bueno…"
+	line "pues… eh…"
 	
-	para "Hmm…well…you…uh…"
-
-	para "What do you call"
-	line "your mother again?"
+	para "¿Cómo dices que"
+	line "llamas a tu madre?"
 	done
 	
 SilentTownRivalText3:
-	text "<MOM>?"
+	text "¿<MOM>?"
+	para "¡Ja, ja, ja!"
 
-	para "Bahaha!"
-	line "Don't make me"
-	cont "laugh!"
-	para "Calling her"
-	line "something so"
-	cont "childish is"
-	cont "hilarious!"
+	para "¡No me hagas reír!"
+
+	para "¡Qué gracia,"
+	line "con ese mote"
+	cont "tan infantil!"
 	
-	para "Well, I'm off to"
-	line "OAK's!"
-	cont "See you there!"
+	para "¡Pues bueno, a ver"
+	line "si a tu “<MOM>”"
+	para "le parece bien"
+	line "que vayas al"
+	cont "LABORATORIO de"
+	cont "OAK!"
+	
+	para "¡En fin, me voy!"
+
+	para "¡Te espero en el"
+	line "LABORATORIO!"
 	done
 
 SilentTownSignText:
-	text "Forever Peaceful"
-	line "SILENT TOWN"
+	text "PUEBLO SILENTE"
+	line "Un remanso de paz"
 	done
 
 SilentTownPlayersHouseSignText:
-	text "<PLAYER>'s House"
+	text "CASA DE <PLAYER>"
 	done
 
 SilentTownOaksLabSignText:
-	text "OAK #MON LAB"
+	text "LABORATORIO DE"
+	line "INVESTIGACIÓN"
+	cont "#MON DE OAK"
 	done
 
 SilentTownRivalsHouseSignText:
-	text "<RIVAL>'s House"
+	text "CASA DE <RIVAL>"
 	done
 
 SilentTown_MapEvents:

@@ -1,10 +1,10 @@
-	db "KICKING@" ; species name
-	dw 411, 1100 ; height, weight
+	db "PATADA@" ; species name
+	dw 15, 498 ; height, weight
 
-	db   "If it starts kick-"
-	next "ing repeatedly,"
-	next "both legs will"
+	db   "Se le conoce como"
+	next "el Maestro de las"
+	next "Patadas. Utiliza"
 
-	page "stretch even long-"
-	next "er to strike a"
-	next "fleeing foe.@"
+	page "la elasticidad que"
+	next "tiene para dar sus"
+	next "famosas patadas.@"

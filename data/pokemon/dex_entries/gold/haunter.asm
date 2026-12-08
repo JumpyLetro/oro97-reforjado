@@ -1,10 +1,10 @@
 	db "GAS@" ; species name
-	dw 503, 2 ; height, weight
+	dw 16, 1 ; height, weight
 
-	db   "In total darkness,"
-	next "where nothing is"
-	next "visible, HAUNTER"
+	db   "Se refugia en la"
+	next "oscuridad y perma-"
+	next "nece al acecho,"
 
-	page "lurks, silently"
-	next "stalking its next"
-	next "victim.@"
+	page "hasta que coge por"
+	next "sorpresa a su"
+	next "próxima víctima.@"

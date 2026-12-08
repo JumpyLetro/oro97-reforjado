@@ -1,10 +1,10 @@
-	db "RAINBOW@" ; species name
-	dw 1206, 4390 ; height, weight
+	db "ARCO IRIS@" ; species name
+	dw 38, 1990 ; height, weight
 
-	db   "A legend says that"
-	next "its body glows in"
-	next "seven colors. A"
+	db   "Se revelará ante"
+	next "entrenadores de"
+	next "corazón puro"
 
-	page "rainbow is said to"
-	next "form behind it"
-	next "when it flies.@"
+	page "mostrando sus"
+	next "brillantes alas"
+	next "arco iris.@"

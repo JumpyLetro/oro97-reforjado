@@ -1,10 +1,10 @@
-	db "MOLE@" ; species name
-	dw 8, 20 ; height, weight
+	db "TOPO@" ; species name
+	dw 2, 8 ; height, weight
 
-	db   "Its skin is very"
-	next "thin. If it is"
-	next "exposed to light,"
+	db   "Cava bajo tierra"
+	next "y roe las raíces"
+	next "de los árboles."
 
-	page "its blood heats"
-	next "up, causing it to"
-	next "grow weak.@"
+	page "Asomará la cabeza"
+	next "sólo cuando el sol"
+	next "no brille.@"

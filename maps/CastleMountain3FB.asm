@@ -39,6 +39,10 @@ CastleMountain3FB_MapScripts:
 .DoneC
 	return
 
+GetLanguage_CastleMountain3FB:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 Exec1Left:
 	checkevent EVENT_BEAT_CM_ROCKET_EXECUTIVE
@@ -108,40 +112,43 @@ Exec1Right:
 
 
 Exec1BeforeText:
-	text "So you made it"
-	line "all the way to"
-	cont "me, hm?"
+	text "¿Así que has"
+	line "logrado llegar"
+	cont "hasta mí, ¿eh?"
 	
-	para "Just because you"
-	line "made it past my"
-	cont "underlings, don't"
-	cont "think you'll last"
-	cont "even a second in"
-	cont "battle with me!"
-	
-	para "I'll show you why"
-	line "I'm GIOVANNI's"
-	cont "top EXECUTIVE!"
+	para "Solo porque hayas"
+	line "derrotado a mis"
+	cont "subordinados, no"
+	cont "creas que aguanta-"
+	cont "rás ni un segundo"
+	cont "contra mí."
+
+	para "¡Te enseñaré por"
+	line "qué soy la mejor"
+	cont "EJECUTIVA de"
+	cont "GIOVANNI!"
 	done
 
 Exec1BeatenText:
-	text "Impossible!"
-	line "Improbable!"
-	
-	para "No child should"
-	line "have such power!"
+	text "¡Imposible!"
+	line "¡Inconcebible!"
+
+	para "¿Pero cómo puedes"
+	line "tener tanto poder?"
 	done
 
 IllSendUToTheDungeonText:
-	text "Ha! Don't think"
-	line "you've won yet!"
-	
-	para "This tower room is"
-	line "boobytrapped!"
-	
-	para "Now, down into the"
-	line "dungeon you go!"
-	cont "Ohohoho!"
+	text "¡Ja! ¡No creas"
+	line "que has ganado!"
+
+	para "¡Esta sala de la"
+	line "torre está llena"
+	cont "de trampas!"
+
+	para "¡Ahora caerás"
+	line "de lleno en la"
+	cont "mazmorra!"
+	cont "¡Jo, jo, jo!"
 	done
 
 
@@ -173,24 +180,24 @@ CastleArianaScript:
 	
 
 HowDidUGetBackText:
-	text "W-what!?"
-	line "How did you make"
-	cont "it out of the"
-	cont "dungeon alive!?"
+	text "¿¡Qué!? ¿¡Cómo!?"
+	line "¿Cómo has logrado"
+	cont "escapar de la"
+	cont "dichosa mazmorra?"
 	done
 	
 BackToTheDungeonUGoText:
-	text "It's no matter!"
-	
-	para "This room is still"
-	line "full of traps!"
-	
-	para "I'll send you"
-	line "right back down!"
+	text "¡Da igual!"
+
+	para "¡Esta sala sigue"
+	line "llena de trampas!"
+
+	para "¡Te mandaré otra"
+	line "vez al fondo!"
 	done
 
 AhhhhText:
-	text "AHHHHHHHH!"
+	text "¡¡¡AAAAAHHHH!!!"
 	done
 
 CM3BItemball1:
@@ -211,20 +218,21 @@ TrainerGruntM40:
 	end
 	
 GruntM40SeenText:
-	text "I'm a veteran"
-	line "of the great"
-	cont "raid of SILPH"
-	cont "COMPANY!"
+	text "¡Soy un veterano"
+	line "del gran asalto"
+	cont "a SILPH S.A.!"
 	done
 	
 GruntM40BeatenText:
-	text "Kids these days."
+	text "Pues vaya con los"
+	line "niños de ahora."
 	done
 	
 GruntM40AfterBattleText:
-	text "I wonder what"
-	line "became of the 4"
-	cont "ROCKET BROTHERS."
+	text "Me pregunto qué"
+	line "habrá sido de"
+	cont "los 4 HERMANOS"
+	cont "ROCKET."
 	done
 
 
@@ -234,31 +242,66 @@ TrainerGruntM41:
 .Script:
 	endifjustbattled
 	opentext
-	writetext GruntM41AfterBattleText
+	callasm GetLanguage_CastleMountain3FB
+	ifequal GBPRINTER_LIGHTEST, .EnglishSmeargle
+	ifequal GBPRINTER_LIGHTER, .EnglishSmeargle
+	ifequal GBPRINTER_NORMAL, .SpanishSmeargle
+	ifequal GBPRINTER_DARKER, .SpanishSmeargle
+	ifequal GBPRINTER_DARKEST, .JapaneseSmeargle
+.EnglishSmeargle:
+	writetext GruntM41AfterBattleText_ENG
+	jump .SmeargleDone
+.SpanishSmeargle:
+	writetext GruntM41AfterBattleText_ESP
+	jump .SmeargleDone
+.JapaneseSmeargle:
+	writetext GruntM41AfterBattleText_JPN
+.SmeargleDone:
 	waitbutton
 	closetext
 	end
 	
 GruntM41SeenText:
-	text "I'm totally"
-	line "unpredictable!"
+	text "¡Soy del todo"
+	line "impredecible!"
 	
-	para "You'll never"
-	line "guess what moves"
-	cont "my #MON have!"
+	para "¡Nunca adivinarás"
+	line "qué ataques usarán"
+	cont "mis #MON!"
 	done
 	
 GruntM41BeatenText:
-	text "Outplayed!"
+	text "¡Derrotado!"
 	done
 	
-GruntM41AfterBattleText:
-	text "SMEARGLE is"
-	line "marvellous!"
-	
-	para "It can learn"
-	line "any move with"
-	cont "a little effort!"
+GruntM41AfterBattleText_ENG:
+	text "¡SMEARGLE es"
+	line "maravilloso!"
+
+	para "¡Puede aprender"
+	line "cualquier ataque"
+	cont "con un poco de"
+	cont "esfuerzo!"
+	done
+
+GruntM41AfterBattleText_ESP:
+	text "¡COLIÓN es"
+	line "maravilloso!"
+
+	para "¡Puede aprender"
+	line "cualquier ataque"
+	cont "con un poco de"
+	cont "esfuerzo!"
+	done
+
+GruntM41AfterBattleText_JPN:
+	text "¡DOBLE es"
+	line "maravilloso!"
+
+	para "¡Puede aprender"
+	line "cualquier ataque"
+	cont "con un poco de"
+	cont "esfuerzo!"
 	done
 
 
@@ -272,24 +315,26 @@ TrainerGruntF14:
 	waitbutton
 	closetext
 	end
-	
+
 GruntF14SeenText:
-	text "Your little"
-	line "medieval quest"
-	cont "ends right here!"
+	text "¡Tu pequeña"
+	line "cruzada contra"
+	cont "nosotros acaba"
+	cont "aquí mismo!"
 	done
 	
 GruntF14BeatenText:
-	text "Smashed down!"
+	text "¡Aplastada!"
 	done
 	
 GruntF14AfterBattleText:
-	text "If a GREEN DRAGON"
-	line "really does exist"
-	cont "in here, TEAM"
-	cont "ROCKET will catch"
-	cont "it and sell it"
-	cont "for profit!"
+	text "¡Si de verdad"
+	line "hay un DRAGÓN"
+	cont "VERDE aquí, el"
+	cont "TEAM ROCKET lo"
+	cont "capturará y lo"
+	cont "venderá para"
+	cont "ganar dinero!"
 	done
 
 TrainerGruntF15:
@@ -298,28 +343,57 @@ TrainerGruntF15:
 .Script:
 	endifjustbattled
 	opentext
-	writetext GruntF15AfterBattleText
+	callasm GetLanguage_CastleMountain3FB
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext GruntF15AfterBattleText_ENG
+	jump .Done
+.Spanish:
+	writetext GruntF15AfterBattleText_ESP
+	jump .Done
+.Japanese:
+	writetext GruntF15AfterBattleText_JPN
+.Done:
 	waitbutton
 	closetext
 	end
-	
+
 GruntF15SeenText:
-	text "I'll show you"
-	line "this mink's"
-	cont "hidden claws!"
+	text "¡Te enseñaré las"
+	line "garras ocultas de"
+	cont "este visón!"
 	done
 	
 GruntF15BeatenText:
-	text "Worn out like"
-	line "an old fur coat!"
+	text "¡He acabado como"
+	line "un abrigo de"
+	cont "piel desgastado!"
 	done
 	
-GruntF15AfterBattleText:
-	text "SNEASEL is cute"
-	line "but deceptively"
-	cont "sneaky, like me!"
+GruntF15AfterBattleText_ENG:
+	text "¡SNEASEL es"
+	line "adorable, pero"
+	cont "también muy"
+	cont "taimado, como yo!"
 	done
 
+GruntF15AfterBattleText_ESP:
+	text "¡ACHURÓN es"
+	line "adorable, pero"
+	cont "también muy"
+	cont "taimado, como yo!"
+	done
+
+GruntF15AfterBattleText_JPN:
+	text "¡NYURA es"
+	line "adorable, pero"
+	cont "también muy"
+	cont "taimado, como yo!"
+	done
 
 TrainerGruntF16:
 	trainer GRUNTF, GRUNTF_16, EVENT_BEAT_ROCKET_GRUNTF_16, GruntF16SeenText, GruntF16BeatenText, 0, .Script
@@ -333,24 +407,26 @@ TrainerGruntF16:
 	end
 	
 GruntF16SeenText:
-	text "TEAM ROCKET has"
-	line "nothing to fear!"
+	text "¡El TEAM ROCKET"
+	line "no le teme a nada!"
 	done
 	
 GruntF16BeatenText:
-	text "Eek!"
+	text "¡Eres temible!"
 	done
 	
 GruntF16AfterBattleText:
-	text "TEAM ROCKET is"
-	line "above the law!"
+	text "¡El TEAM ROCKET"
+	line "está por encima"
+	cont "de la ley!"
 	
-	para "Why do you think"
-	line "GIOVANNI is still"
-	cont "an ELITE FOUR?"
+	para "¿Por qué crees que"
+	line "GIOVANNI sigue en"
+	cont "el ALTO MANDO?"
 	
-	para "Use your brain!"
-	line "We run the show!"
+	para "¡Piensa un poco!"
+	line "¡Aquí mandamos"
+	cont "nosotros!"
 	done
 
 

@@ -4,6 +4,10 @@
 	const SAFARIPOKEFAN2
 	const SAFARITRAINER
 	const SAFARIITEM
+GetLanguage_SafariZoneBeta:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 SafariZoneBeta_MapScripts:
 	db 0 ; scene scripts
@@ -12,64 +16,142 @@ SafariZoneBeta_MapScripts:
 
 
 SafariFatman:
-	jumptextfaceplayer SafariFatmanText
+	faceplayer
+	opentext
+	callasm GetLanguage_SafariZoneBeta
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext SafariFatmanText_ENG
+	return
+.Spanish:
+	writetext SafariFatmanText_ESP
+	return
+.Japanese:
+	writetext SafariFatmanText_JPN
+	return
+SafariFatmanText_ENG:
+	text "Ahora que el"
+	line "programa de cría"
+	cont "ha terminado,"
+	cont "se puede entrar"
+	cont "gratis."
 	
-SafariFatmanText:
-	text "Now that the"
-	line "breeding program"
-	cont "is finished, the"
-	cont "park is totally"
-	cont "open for free."
+	para "El programa ayudó"
+	line "a devolver #MON"
+	cont "como RHYHORN y"
+	cont "EXEGGCUTE a sus"
+	cont "hábitats"
+	cont "naturales."
+	done
+SafariFatmanText_ESP:
+	text "Ahora que el"
+	line "programa de cría"
+	cont "ha terminado,"
+	cont "se puede entrar"
+	cont "gratis."
 	
-	para "The program here"
-	line "helped bring some"
-	cont "#MON such as"
-	cont "RHYHORN and"
-	cont "EXEGGCUTE back to"
-	cont "their native"
-	cont "habitats."
+	para "El programa ayudó"
+	line "a devolver #MON"
+	cont "como RINOCORNIO y"
+	cont "CLUECOCO a sus"
+	cont "hábitats"
+	cont "naturales."
+	done
+SafariFatmanText_JPN:
+	text "Ahora que el"
+	line "programa de cría"
+	cont "ha terminado,"
+	cont "se puede entrar"
+	cont "gratis."
+	
+	para "El programa ayudó"
+	line "a devolver #MON"
+	cont "como SAIHORN y"
+	cont "TAMATAMA a sus"
+	cont "hábitats"
+	cont "naturales."
 	done
 
 SafariPokefan1:
 	jumptextfaceplayer SafariPokefan1Text
 	
 SafariPokefan1Text:
-	text "I heard that"
-	line "WARDEN SLOWPOKE"
-	cont "went to invest"
-	cont "in other ventures"
-	cont "throughout NIHON."
+	text "He oído que el"
+	line "GUARDA se dedica"
 	
-	para "STAND CITY's ZOO"
-	line "is one of his"
-	cont "latest investment"
-	cont "plans apparently."
+	para "ahora a invertir"
+	line "en negocios por"
+	cont "todo NIHON."
+
+	para "Al parecer, el"
+	line "ZOO de CIUDAD"
+	cont "ENHIESTA es una de"
+	
+	para "sus inversiones"
+	line "más recientes."
 	done
 
 SafariPokefan2:
-	jumptextfaceplayer SafariPokefan2Text
+	callasm GetLanguage_SafariZoneBeta
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	jumptextfaceplayer SafariPokefan2Text_ENG
+.Spanish:
+	jumptextfaceplayer SafariPokefan2Text_ESP
+.Japanese:
+	jumptextfaceplayer SafariPokefan2Text_JPN
 	
-SafariPokefan2Text:
-	text "EXEGGUTOR is my"
-	line "favorite #MON!"
-	
-	para "I hope I can"
-	line "grow one tall"
-	cont "enough to shade"
-	cont "my whole backyard"
-	cont "patio!"
+SafariPokefan2Text_ENG:
+	text "¡EXEGGUTOR es"
+	line "mi #MON"
+	cont "favorito!"
+
+	para "¡Ojalá consiga"
+	line "que uno crezca"
+	cont "lo bastante para"
+	cont "dar sombra a"
+	cont "todo mi patio!"
 	done
 
+SafariPokefan2Text_ESP:
+	text "¡COCOTERROR es"
+	line "mi #MON"
+	cont "favorito!"
+
+	para "¡Ojalá consiga"
+	line "que uno crezca"
+	cont "lo bastante para"
+	cont "dar sombra a"
+	cont "todo mi patio!"
+	done
+
+SafariPokefan2Text_JPN:
+	text "¡NASSY es"
+	line "mi #MON"
+	cont "favorito!"
+
+	para "¡Ojalá consiga"
+	line "que uno crezca"
+	cont "lo bastante para"
+	cont "dar sombra a"
+	cont "todo mi patio!"
+	done
 
 SafariCooltrainer:
 	jumptextfaceplayer SafariCooltrainerText
 	
 SafariCooltrainerText:
-	text "The SAFARI ZONE"
-	line "is a great place"
-	cont "to pick up a"
-	cont "variety of strong"
-	cont "team members."
+	text "La ZONA SAFARI"
+	line "es un gran lugar"
+	cont "para conseguir"
+	cont "un equipo fuerte"
+	cont "y variado."
 	done
 	
 SafariItem:
@@ -79,23 +161,23 @@ SafarizoneSign:
 	jumptext SafarizoneSignText
 	
 SafarizoneSignText:
-	text "WELCOME TO THE"
-	line "SAFARI ZONE!"
-	
-	para "PLEASE HAVE SOME"
-	line "RESPECT: CARRY"
-	cont "OUT WHAT YOU"
-	cont "CARRY IN!"
-	cont "NO LITTERING!"
+	text "¡BIENVENIDOS A LA"
+	line "ZONA SAFARI!"
+
+	para "POR FAVOR,"
+	line "RESPETAD EL"
+	cont "ENTORNO."
+	cont "¡NO TIRÉIS"
+	cont "BASURA!"
 	done
 
 SafariTrash:
 	jumptext SafariTrashtext
 	
 SafariTrashtext:
-	text "The trash can"
-	line "is thankfully"
-	cont "not empty."
+	text "Por suerte,"
+	line "la papelera no"
+	cont "está vacía."
 	done
 
 SafariZoneBeta_MapEvents:

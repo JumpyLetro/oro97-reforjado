@@ -1,68 +1,53 @@
 ToddAskNumber1Text:
-	text "From here, I can"
-	line "see GOLDENROD's"
-
-	para "DEPT.STORE. They"
-	line "have bargain sales"
-
-	para "up on the rooftop"
-	line "every so often."
-
-	para "Could I get your"
-	line "phone number?"
-
-	para "I'll call you when"
-	line "they have a sale."
+	text "Desde aquí puedo"
+	line "ver el CENTRO"
+	para "COMERCIAL de"
+	line "CIUDAD PONIENTE."
+	para "Suelen tener"
+	line "rebajas en la"
+	para "azotea muy a"
+	line "menudo."
+	para "¿Me das tu número"
+	line "de teléfono?"
+	para "Te llamaré cuando"
+	line "vea alguna ganga."
 	done
 
 ToddAskNumber2Text:
-	text "If you give me"
-	line "your number, I'll"
-
-	para "call you when they"
-	line "have a sale."
+	text "Si me das tu"
+	line "número, te llamaré"
+	para "cuando tengan"
+	line "alguna ganga."
 	done
 
 ToddNumberAcceptedText:
-	text "I check GOLDENROD"
-	line "DEPT.STORE every"
-
-	para "day, so I know"
-	line "when there's a"
-	cont "sale."
+	text "Voy al CENTRO"
+	line "COMERCIAL de"
+	para "CIUDAD PONIENTE"
+	line "todos los días,"
+	para "así que sé cuándo"
+	line "hay rebajas."
 	done
 
 ToddNumberDeclinedText:
-	text "Anyway…"
-
-	para "If you're short on"
-	line "money, take down"
-	cont "my number."
-
-	para "I'll call you when"
-	line "there's a sale."
+	text "De todos modos…"
+	para "Si no tienes mucho"
+	line "dinero, apunta mi"
+	cont "teléfono."
+	para "Te llamaré si hay"
+	line "rebajas."
 	done
 
 ToddPhoneFullText:
-	text "Your phone doesn't"
-	line "have enough memory"
-	cont "for more numbers."
+	text "En tu teléfono"
+	line "no tienes espacio"
+	cont "para más números."
 	done
 
 ToddRematchText:
-	text "I waited for you!"
-	line "I even cut back my"
-
-	para "shopping to raise"
-	line "my #MON better!"
-	done
-
-UnusedText_0xa43ca:
-; This is unused; Todd says this during the department store sale,
-; but this is a duplicate of the actual string in the Route 34 scripts.
-	text "Shopping under the"
-	line "sky!"
-
-	para "It feels so nice"
-	line "up on a rooftop."
+	text "¡Te esperaba!"
+	line "¡Incluso he dejado"
+	para "de hacer compras"
+	line "para mejorar a mis"
+	cont "#MON!"
 	done

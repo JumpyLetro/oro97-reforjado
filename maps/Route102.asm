@@ -329,270 +329,264 @@ GardenerWalkAway:
 	step_end
 	
 Route102SilverWinText:
-	text "Wow! Looks like"
-	line "you've been"
-	para "working hard to"
-	line "raise your"
+	text "¡Hala! ¡Se ve que"
+	line "has trabajado duro"
+	cont "entrenando a tus"
 	cont "#MON!"
 	done
 	
 Route102SilverLossText:
-	text "My team is the"
-	line "best!"
+	text "¡Mi equipo es el"
+	line "mejor!"
 	done
 	
 Route102RivalBeforeText:
-	text "<PLAY_G>!"
+	text "¡<PLAYER>!"
 
-	para "I've started the"
-	line "LEAGUE challenge!"
-	
-	para "I heard you have,"
-	line "too!"
-	
-	para "This will be a"
-	line "great way to show"
-	cont "the world how my"
-	cont "team is the best!"
+	para "¡He empezado el"
+	line "desafío de la"
+	cont "LIGA!"
 
-	para "Let's battle to"
-	line "see which of us"
-	cont "is better!"
+	para "¡He oído que tú"
+	line "también!"
+
+	para "¡Será una gran"
+	line "oportunidad para"
+	cont "demostrar al mundo"
+	cont "que mi equipo es"
+	cont "el mejor!"
+
+	para "¡Luchemos para"
+	line "ver cuál de los"
+	cont "dos es mejor!"
 	done
 	
 Route102RivalAfterText:
-	text "Whew! It was good"
-	line "catching up with"
-	cont "you, <PLAY_G>!"
+	text "¡Uf! ¡Ha estado"
+	line "bien encontrarme"
+	cont "contigo, <PLAYER>!"
+	para "¡Voy a regresar a"
+	line "la ciudad!"
+	para "¡Nos vemos!"
 	done
 
 Route102RivalRadioCardText:
-	text "Oh!"
-	line "I almost forgot!"
-	
-	para "Be sure to check"
-	line "out the JOPM"
-	cont "RADIO TOWER."
-	
-	para "I hear they are"
-	line "giving out free"
-	cont "RADIO CARDs!"
-	
-	para "Well, I'm heading"
-	line "back to the city!"
-	
-	para "See you around!"
+	text "¡Ah!"
+	line "¡Casi lo olvido!"
+
+	para "Asegúrate de visi-"
+	line "tar la TORRE"
+	cont "RADIO de JOPM."
+
+	para "¡He oído que"
+	line "están regalando"
+	cont "TARJETAS RADIO!"
+
+	para "¡Bueno, me vuelvo"
+	line "a la ciudad!"
+
+	para "¡Hasta luego!"
 	done
 
 Route102LassText:
-	text "A small tree is"
-	line "blocking the way"
-	cont "to WESTPORT CITY."
-
-	para "If you need to"
-	line "get through, a"
-	para "#MON could"
-	line "probably CUT the"
-	cont "tree."
+	text "Un arbusto bloquea"
+	line "el paso a CIUDAD"
+	cont "PONIENTE."
+	para "Si necesitas"
+	line "pasar, un #MON"
+	cont "podría CORTAR el"
+	cont "árbol."
 	done
 
 PsychicMarkSeenText:
-	text "I'm going to read"
-	line "your thoughts!"
+	text "¡Te voy a leer"
+	line "el pensamiento!"
 	done
 
 PsychicMarkBeatenText:
-	text "I misread you!"
+	text "¡Te he leído"
+	line "mal!"
 	done
 
 PsychicMarkAfterBattleText:
-	text "I'd be strong if"
-	line "only I could tell"
-
-	para "what my opponent"
-	line "was thinking."
+	text "Sería fuerte si"
+	line "pudiera saber lo"
+	para "que está pensando"
+	line "mi rival."
 	done
 
 SchoolboyAlanSeenText:
-	text "Thanks to my stud-"
-	line "ies, I'm ready for"
-	cont "any #MON!"
+	text "¡Gracias a mis"
+	line "estudios, estoy"
+	para "preparado para"
+	line "cualquier #MON!"
 	done
 
 SchoolboyAlanBeatenText:
-	text "Oops! Computation"
-	line "error?"
+	text "¡Ups! ¿Error de"
+	line "cálculo?"
 	done
 
 SchoolboyAlanAfterBattleText:
-	text "Darn. I study five"
-	line "hours a day too."
-
-	para "There's more to"
-	line "learning than just"
-	cont "reading books."
+	text "También estudio"
+	line "5 horas al día."
+	para "Pero hay cosas que"
+	line "no puedes aprender"
+	cont "en los libros."
 	done
 
 MeetArthurText:
-	text "ARTHUR: Who are"
-	line "you?"
-
-	para "I'm ARTHUR of"
-	line "Thursday."
+	text "JOSUÉ: ¿Quién"
+	line "eres tú?"
+	para "Soy JOSUÉ, por"
+	line "jueves."
 	done
 
 ArthurGivesGiftText:
-	text "Here. You can have"
-	line "this."
+	text "Toma. Coge esto."
 	done
 
 ArthurGaveGiftText:
-	text "ARTHUR: A #MON"
-	line "that uses rock-"
-
-	para "type moves should"
-	line "hold on to that."
-
-	para "It pumps up rock-"
-	line "type attacks."
+	text "JOSUÉ: Debería"
+	line "usarlo un #MON"
+	para "con habilidades de"
+	line "tipo roca."
+	para "Mejora los ataques"
+	line "de tipo roca."
 	done
 
 ArthurThursdayText:
-	text "ARTHUR: I'm ARTHUR"
-	line "of Thursday. I'm"
-
-	para "the second son out"
-	line "of seven children."
+	text "JOSUÉ: Soy JOSUÉ,"
+	line "por jueves. Soy el"
+	cont "cuarto de siete"
+	cont "hermanos."
 	done
 
 ArthurNotThursdayText:
-	text "ARTHUR: Today's"
-	line "not Thursday. How"
-	cont "disappointing."
+	text "JOSUÉ: Hoy no es"
+	line "jueves."
+	cont "¡Qué desilusión!"
 	done
 
 Route102SignText:
-	text "ROUTE 102"
-	para "PAGOTA CITY -"
-	line "WESTPORT CITY"
+	text "RUTA 102"
+	para "CIUDAD PAGOTA -"
+	line "CIUDAD PONIENTE"
 	done
 
 RuinsOfAlphNorthSignText:
-	text "RUINS OF ALPH"
-	line "NORTH ENTRANCE"
+	text "ENTRADA NORTE DE"
+	line "LAS RUINAS ALFA"
 	done
 
 Route102TrainerTips1Text:
-	text "TRAINER TIPS"
-
-	para "#MON stats"
-	line "vary--even within"
-	cont "the same species."
-
-	para "Their stats may be"
-	line "similar at first."
-
-	para "However, differ-"
-	line "ences will become"
-
-	para "pronounced as the"
-	line "#MON grow."
+	text "PISTAS ENTRENADOR"
+	para "Las habilidades de"
+	line "los #MON varían"
+	para "incluso dentro de"
+	line "una misma especie."
+	para "Al principio, sus"
+	line "habilidades pueden"
+	cont "parecerse."
+	para "Sin embargo, las"
+	line "diferencias surgen"
+	para "a medida que el"
+	line "#MON crece."
 	done
 
 Route102TrainerTips2Text:
-	text "TRAINER TIPS"
-
-	para "Use DIG to return"
-	line "to the entrance of"
-	cont "any place."
-
-	para "It is convenient"
-	line "for exploring"
-
-	para "caves and other"
-	line "landmarks."
+	text "PISTAS ENTRENADOR"
+	para "Usa EXCAVAR para"
+	line "volver a la"
+	cont "entrada."
+	para "Es útil para"
+	line "explorar cuevas y"
+	cont "otros lugares."
 	done
 	
 Route102GameHouseText:
-	text "Come and take a"
-	line "break!"
-	para "GAME HOUSE"
+	text "SALÓN RECREATIVO"
+	para "¡Pasa a echar el"
+	line "rato!"
 	done
 	
 CamperSamuelSeenText:
-	text "This is where I do"
-	line "my training!"
+	text "¡Aquí es donde"
+	line "me entreno!"
 	done
 
 CamperSamuelBeatenText:
-	text "Beaten by a"
-	line "passing stranger!"
+	text "¡Me han"
+	line "derrotado!"
 	done
 
 CamperSamuelAfterText:
-	text "I'm going to train"
-	line "even harder."
-
-	para "After all, I'm"
-	line "trying to become"
-	cont "a GYM LEADER."
+	text "Voy a entrenarme"
+	line "mucho más."
+	para "Después de todo,"
+	line "intento ser un"
+	cont "LÍDER de GIMNASIO."
 	done
 
 YoungsterIanSeenText:
-	text "I'm the best in my"
-	line "class at #MON."
-	para "It's honestly not"
-	line "even close."
+	text "Soy el mejor de mi"
+	line "clase en #MON."
+	para "Te falta mucho"
+	line "para ser como yo."
 	done
 
 YoungsterIanBeatenText:
-	text "No! There are bet-"
-	line "ter trainers…"
+	text "¡No! Hay mejores"
+	line "entrenadores…"
 	done
 
 YoungsterIanAfterText:
-	text "I guess I gotta"
-	line "try even harder."
+	text "Supongo que debo"
+	line "esforzarme aún"
+	cont "más."
 	done
 	
 FledglingJohnnySeenText:
-	text "Do you like bird"
-	line "#MON?"
+	text "¿Te gustan los"
+	line "#MON pájaro?"
 	done
 
 FledglingJohnnyBeatenText:
-	text "You're wickedly"
-	line "tough!"
+	text "¡Eres fuerte,"
+	line "extremadamente!"
 	done
 
 FledglingJohnnyAfterBattleText:
-	text "I'm tired of train-"
-	line "ing. I need to"
-	cont "take a break."
+	text "Estoy cansado de"
+	line "entrenar. Necesito"
+	cont "descansar un rato."
 	done
 	
 GardenerTreeText:
-	text "Bah!"
-	para "This tree is"
-	line "blocking the path!"
-	
-	para "I think I can chop"
-	line "it down but it's"
-	cont "gonna take some"
-	cont "time…"
+	text "¡Bah!"
+
+	para "¡Este árbol blo-"
+	line "quea el camino!"
+
+	para "Creo que puedo"
+	line "cortarlo, pero"
+	cont "me va a llevar"
+	cont "un rato…"
 	done
-	
+
 GardenerTreeChoppedText:
-	text "Ha!"
-	para "I finally got that"
-	line "tree chopped down."
-	
-	para "Now I can get to"
-	line "WESTPORT CITY at"
-	cont "last!"
-	
-	para "See ya kid,"
-	line "and good luck!"
+	text "¡Ja!"
+
+	para "Por fin he cortado"
+	line "ese dichoso árbol."
+
+	para "¡Ahora por fin"
+	line "puedo llegar a"
+	cont "CIUDAD PONIENTE!"
+
+	para "¡Hasta luego,"
+	line "joven, y mucha"
+	cont "suerte!"
 	done
 
 

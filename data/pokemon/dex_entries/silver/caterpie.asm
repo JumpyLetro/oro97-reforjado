@@ -1,10 +1,10 @@
-	db "WORM@" ; species name
-	dw 100, 60 ; height, weight
+	db "GUSANO@" ; species name
+	dw 3, 29 ; height, weight
 
-	db   "Its feet have"
-	next "suction cups"
-	next "designed to stick"
+	db   "Se agazapa en el"
+	next "follaje donde se"
+	next "camufla entre las"
 
-	page "to any surface. It"
-	next "tenaciously climbs"
-	next "trees to forage.@"
+	page "hojas que son del"
+	next "mismo color que"
+	next "su cuerpo.@"

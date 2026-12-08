@@ -17,27 +17,61 @@ AlloyMartClerkScript:
 AlloyMartCooltrainerFScript:
 	jumptextfaceplayer AlloyMartCooltrainerFText
 
+GetLanguage_AlloyMart:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 AlloyMartLassScript:
-	jumptextfaceplayer AlloyMartLassText
+	callasm GetLanguage_AlloyMart
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	jumptextfaceplayer AlloyMartLassText_ENG
+.Spanish:
+	jumptextfaceplayer AlloyMartLassText_ESP
+.Japanese:
+	jumptextfaceplayer AlloyMartLassText_JPN
+
 
 AlloyMartCooltrainerFText:
-	text "Do your #MON"
-	line "already know the"
-
-	para "move for carrying"
-	line "people on water?"
+	text "¿Tus #MON saben"
+	line "un movimiento para"
+	para "llevar personas"
+	line "por el agua?"
 	done
 
-AlloyMartLassText:
-	text "My BUTTERFREE came"
-	line "from my boyfriend"
-	cont "overseas."
+AlloyMartLassText_ENG:
+	text "Mi BUTTERFREE ha"
+	line "estado con mi"
+	cont "novio extranjero."
+	para "Voló solo hasta"
+	line "aquí."
+	para "¿Tu #MON sabe"
+	line "usar VUELO?"
+	done
 
-	para "It flew here on"
-	line "its own."
-	
-	para "Do your #MON"
-	line "know how to FLY?"
+AlloyMartLassText_ESP:
+	text "Mi MERIPOSA ha"
+	line "estado con mi"
+	cont "novio extranjero."
+	para "Voló solo hasta"
+	line "aquí."
+	para "¿Tu #MON sabe"
+	line "usar VUELO?"
+	done
+
+AlloyMartLassText_JPN:
+	text "Mi BUTTERFREE ha"
+	line "estado con mi"
+	cont "novio extranjero."
+	para "Voló solo hasta"
+	line "aquí."
+	para "¿Tu #MON sabe"
+	line "usar VUELO?"
 	done
 
 AlloyMart_MapEvents:

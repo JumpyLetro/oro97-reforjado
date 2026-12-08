@@ -1,10 +1,10 @@
-	db "DRILL@" ; species name
-	dw 603, 2650 ; height, weight
+	db "TALADRO@" ; species name
+	dw 19, 1200 ; height, weight
 
-	db   "Its rugged hide"
-	next "protects it from"
-	next "even the heat of"
+	db   "Con poco que haga"
+	next "girar el cuerno"
+	next "anillado de la"
 
-	page "lava. However, the"
-	next "hide also makes it"
-	next "insensitive.@"
+	page "cabeza, será capaz"
+	next "de horadar el"
+	next "diamante más duro.@"

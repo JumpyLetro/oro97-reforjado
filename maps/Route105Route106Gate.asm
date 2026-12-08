@@ -2,6 +2,10 @@
 	const NEWECRUTEAKGATESOUTH_OFFICER
 	const NEWECRUTEAKGATESOUTH_ROCKER
 	const ROUTE105ROUTE106GATE_CLERK
+GetLanguage_Route105Route106Gate:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 Route105Route106Gate_MapScripts:
 	db 0 ; scene scripts
@@ -35,7 +39,19 @@ TravelingDollSalesmanWednesday:
 DollSalesmanWednesday_LoopScript:
 	writetext DollSalesmanTextWednesday_AskWhichPrizeText
 	special PlaceMoneyTopRight
-	loadmenu DollSalesmanWednesdayMenu
+	callasm GetLanguage_Route105Route106Gate
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	loadmenu DollSalesmanWednesdayMenu_ENG
+	jump .Menu
+.Spanish:
+	loadmenu DollSalesmanWednesdayMenu_ESP
+	jump .Menu
+.Japanese:
+	loadmenu DollSalesmanWednesdayMenu_JPN
+.Menu:
 	verticalmenu
 	closewindow
 	ifequal 1, .Doll1
@@ -88,7 +104,7 @@ DollSalesmanWednesday_LoopScript:
 	jump DollSalesmanWednesday_LoopScript
 
 	
-DollSalesmanWednesdayMenu:
+DollSalesmanWednesdayMenu_ENG:
 	db MENU_BACKUP_TILES ; flags
 	menu_coords 0, 2, 19, TEXTBOX_Y - 1
 	dw .MenuData
@@ -97,10 +113,38 @@ DollSalesmanWednesdayMenu:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "SQUIRTLE    ¥5000@"
-	db "MAGIKARP    ¥5000@"
-	db "ODDISH      ¥5000@"
-	db "CANCEL@"
+	db "SQUIRTLE    5000¥@"
+	db "MAGIKARP    5000¥@"
+	db "ODDISH      5000¥@"
+	db "SALIR@"
+
+DollSalesmanWednesdayMenu_ESP:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 19, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1 ; default option
+
+.MenuData:
+	db STATICMENU_CURSOR ; flags
+	db 4 ; items
+	db "CAPARUZÓN   5000¥@"
+	db "MAGICARPA   5000¥@"
+	db "YERBARRARA  5000¥@"
+	db "SALIR@"
+
+DollSalesmanWednesdayMenu_JPN:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 19, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1 ; default option
+
+.MenuData:
+	db STATICMENU_CURSOR ; flags
+	db 4 ; items
+	db "ZENIGAME    5000¥@"
+	db "KOIKING     5000¥@"
+	db "NAZONOKUSA  5000¥@"
+	db "SALIR@"
 	
 DollSalesmanWednesday_FinishScript:
 	waitsfx
@@ -123,69 +167,74 @@ DollSalesmanWednesdayNoMoney:
 	end
 	
 SendItemToPCTextDollWednesday:
-	text "Send this DOLL to"
-	line "your bedroom PC?"
+	text "¿Quieres enviar"
+	line "este MUÑECO al PC"
+	cont "de tu dormitorio?"
 	done
 
 AlreadyHaveDecorItemTextSalesmanWednesday:
-	text "You already have"
-	line "this DOLL!"
+	text "¡Ya tienes este"
+	line "MUÑECO!"
 	done
 
 DollSalesmanWednesday_HereYouGoText:
-	text "Here you go!"
+	text "¡Listo!"
 	done
 	
 DollSalesmanWednesdayComeAgain:
-	text "Hope to see you"
-	line "again somewhere!"
+	text "¡Espero que"
+	line "volvamos a vernos!"
 	done
 	
 DollSalesmanWednesdayNoMoneyText:
-	text "Sorry, you'll"
-	line "need more money!"
+	text "¡Lo siento, no"
+	line "tienes suficiente"
+	cont "dinero!"
 	done
 	
 DollSalesmanTextWednesday:
-	text "Hiya!"
-	para "I'm a traveling"
-	line "DOLL salesman!"
-	para "What does that"
-	line "mean?"
-	para "It means that I'm"
-	line "who you talk to"
-	para "if you want to"
-	line "deck out your"
-	cont "bedroom!"
-	para "My stock and my"
-	line "location change"
-	para "daily, so keep an"
-	line "eye out for me!"
+	text "¡Hola!"
+	para "¡Soy un vendedor"
+	line "de MUÑECOS"
+	cont "ambulante!"
+	para "¿Sabes lo que"
+	line "significa?"
+	para "¡Que soy la"
+	line "persona que buscas"
+	para "si quieres decorar"
+	line "tu dormitorio!"
+	para "¡Mi ubicación y lo"
+	line "que vendo cambia a"
+	para "diario, así que no"
+	line "me pierdas de"
+	cont "vista!"
 	done
 	
 DollSalesmanTextWednesday_AskWhichPrizeText:
-	text "Now which DOLL"
-	line "would you like?"
+	text "¿Qué MUÑECO"
+	line "quieres?"
 	done
 	
 ;---------------------------------
 
 
 Route105Route106GateOfficerText:
-	text "JADE FOREST is"
-	line "a mysterious area."
-	para "Be sure to treat"
-	line "it with respect."
+	text "El BOSQUE JADE"
+	line "es una zona"
+	cont "misteriosa."
+	para "Debes tratarla con"
+	line "respeto."
 	done
 
 Route105Route106GateRockerText:
-	text "I like going for"
-	line "peaceful walks in"
-	cont "JADE FOREST."
-	para "It's a lot less"
-	line "scary in there"
-	para "once you know your"
-	line "way around."
+	text "Me gusta dar"
+	line "paseos tranquilos"
+	cont "por el BOSQUE"
+	cont "JADE."
+	para "Da mucho menos"
+	line "miedo cuando"
+	cont "conoces bien el"
+	cont "camino."
 	done
 
 Route105Route106Gate_MapEvents:

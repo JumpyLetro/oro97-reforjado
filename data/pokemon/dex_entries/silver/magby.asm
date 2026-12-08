@@ -1,10 +1,10 @@
-	db "LIVE COAL@" ; species name
-	dw 204, 470 ; height, weight
+	db "ASCUAS@" ; species name
+	dw 7, 214 ; height, weight
 
-	db   "It is found in"
-	next "volcanic craters."
-	next "Its body temp. is"
+	db   "Su naturaleza le"
+	next "permite lanzar"
+	next "llamas a 600°. Se"
 
-	page "over 1100 degrees,"
-	next "so don't under-"
-	next "estimate it.@"
+	page "dice que si hay"
+	next "muchos, un volcán"
+	next "hará erupción.@"

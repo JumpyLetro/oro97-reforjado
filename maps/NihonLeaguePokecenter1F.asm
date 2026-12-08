@@ -50,22 +50,36 @@ NihonLeaguePokecenter1FClerkScript:
 	end
 
 NihonLeaguePokecenter1FCooltrainerMScript:
+	checkflag ENGINE_PLAYER_IS_FEMALE
+	iftrue .Female
 	jumptextfaceplayer NihonLeaguePokecenter1FCooltrainerMText
+.Female:
+	jumptextfaceplayer NihonLeaguePokecenter1FCooltrainerMTextF
+
 
 NihonLeaguePokecenter1FCooltrainerMText:
-	text "At the NIHON"
-	line "LEAGUE, you'll get"
-
-	para "tested by the"
-	line "ELITE FOUR."
-
-	para "You have to beat"
-	line "them all. If you"
-
-	para "lose, you have to"
-	line "start all over!"
+	text "En la LIGA de"
+	line "NIHON, serás"
+	para "puesto a prueba"
+	line "por el ALTO MANDO."
+	para "Tienes que"
+	line "derrotarlos a"
+	para "todos. Si pierdes,"
+	line "¡tendrás que"
+	cont "volver a empezar!"
 	done
 
+NihonLeaguePokecenter1FCooltrainerMTextF:
+	text "En la LIGA de"
+	line "NIHON, serás"
+	para "puesta a prueba"
+	line "por el ALTO MANDO."
+	para "Tienes que"
+	line "derrotarlos a"
+	para "todos. Si pierdes,"
+	line "¡tendrás que"
+	cont "volver a empezar!"
+	done
 
 NihonLeaguePokecenter1F_MapEvents:
 	db 0, 0 ; filler

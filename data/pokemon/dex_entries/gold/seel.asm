@@ -1,10 +1,10 @@
-	db "SEA LION@" ; species name
-	dw 307, 1980 ; height, weight
+	db "LEÓN MAR.@" ; species name
+	dw 11, 900 ; height, weight
 
-	db   "Although it can't"
-	next "walk well on land,"
-	next "it is a graceful"
+	db   "Está cubierto de"
+	next "un pelaje de color"
+	next "azul que le sirve"
 
-	page "swimmer. It espe-"
-	next "cially loves being"
-	next "in frigid seas.@"
+	page "de protección para"
+	next "el frío. Adora los"
+	next "océanos helados.@"

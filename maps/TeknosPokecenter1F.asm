@@ -90,84 +90,87 @@ TeknosPokecenter1FPlayerMovement1:
 	step_end
 
 TeknosPokecenter1F_BillText1:
-	text "Oh dear, oh dear."
+	text "¡Ay, mi madre!"
 	
-	para "She's not here"
-	line "either!"
+	para "¡Aquí tampoco"
+	line "está!"
 	
-	para "Oh dear, oh dear."
+	para "¡He buscado por"
+	line "todas partes!"
 	
-	para "Excuse me, son."
-	line "You wouldn't have"
-	cont "happened to see a"
-	cont "young girl come"
-	cont "through here?"
+	para "¡Ay, mi madre!"
 	
-	para "It's my"
-	line "granddaughter."
+	para "Perdona, joven."
+	line "¿No habrás visto"
 	
-	para "I can't find her"
-	line "anywhere!"
-
-	para "Oh, no. I hope she"
-	line "didn't wander into"
-	cont "in that dreaded"
-	cont "MINE…"
+	para "por aquí a una"
+	line "niña pequeña, no?"
+	para "Es mi nieta."
 	
-	para "Could you check?"
-
-	para "There is an old"
-	line "MINE just outside"
-	cont "the city."
+	para "¡No la encuentro"
+	line "por ninguna parte!"
 	
-	para "I pray she didn't"
-	line "go there…"
-
-	para "Oh dear, oh dear."
+	para "…"
+	
+	para "Oh, no. Espero que"
+	line "no haya ido a la"
+	cont "MINA PEÑASCO…"
+	para "Escucha, hay una"
+	line "vieja MINA al"
+	cont "oeste de la"
+	cont "ciudad."
+	para "¿Podrías ir a"
+	line "echar un vistazo"
+	cont "a ver si la ves?"
+	para "Espero que no"
+	line "haya ido allí…"
+	para "¡No sé dónde más"
+	line "podría estar!"
+	para "¡Ay, mi madre!"
 	done
 
 TeknosPokecenter1FPokefanMText:
-	text "Your #MON will"
-	line "become more"
-	para "friendly towards"
-	line "you if you treat"
-	cont "them well."
+	text "Tus #MON serán"
+	line "más amigables"
+	para "contigo si los"
+	line "tratas bien."
 	done
 
 TeknosPokecenter1FPokefanMTextMobile:
-	text "You must be hoping"
-	line "to battle more"
-
-	para "people, right?"
-	line "There's apparently"
-
-	para "some place where"
-	line "trainers gather."
-
-	para "Where, you ask?"
-
-	para "It's a little past"
-	line "OLIVINE CITY."
+	text "Supongo que"
+	line "quieres combatir"
+	cont "contra más gente,"
+	cont "¿verdad?"
+	para "Pues hay un lugar"
+	line "donde suelen"
+	cont "reunirse los"
+	cont "entrenadores."
+	para "¿Que dónde, dices?"
+	para "Está un poco más"
+	line "allá de CIUDAD"
+	cont "ALEAR."
 	done
 
 TeknosPokecenter1FCooltrainerFText:
-	text "Your #MON know"
-	line "HM moves, right?"
-	para "Those moves can"
-	line "be used outside of"
-	para "battle even if the"
-	line "#MON fainted."
+	text "Tus #MON"
+	line "conocen movimien-"
+	cont "tos de MO, ¿no?"
+	para "Pueden usarse"
+	line "fuera de combate"
+	para "incluso si el"
+	line "#MON está"
+	cont "debilitado."
 	done
 
 TeknosPokecenter1FGymGuyText:
-	text "Have you ever been"
-	line "to the SUNPOINT"
-	cont "CITY DOCKS?"
-	para "Forget any other"
-	line "port in NIHON,"
-	para "that's where the"
-	line "most trade"
-	cont "happens."
+	text "¿Has estado alguna"
+	line "vez en el MUELLE"
+	cont "CALORINA?"
+	para "Olvídate de"
+	line "cualquier otro"
+	para "MUELLE en NIHON,"
+	line "ahí es donde más"
+	cont "se comercia."
 	done
 
 TeknosPokecenter1F_MapEvents:

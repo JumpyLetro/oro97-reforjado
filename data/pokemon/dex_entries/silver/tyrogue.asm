@@ -1,10 +1,10 @@
-	db "SCUFFLE@" ; species name
-	dw 204, 460 ; height, weight
+	db "PELEÓN@" ; species name
+	dw 7, 210 ; height, weight
 
-	db   "Even though it is"
-	next "small, it can't be"
-	next "ignored because"
+	db   "Para mejorar sus"
+	next "técnicas de lucha,"
+	next "desafiará a"
 
-	page "it will slug any"
-	next "handy target with-"
-	next "out warning.@"
+	page "cualquiera. Tiene"
+	next "un espíritu muy"
+	next "competitivo.@"

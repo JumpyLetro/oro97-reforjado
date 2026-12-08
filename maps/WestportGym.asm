@@ -90,40 +90,38 @@ postrematchscriptBugsy:
 	end
 
 BugsyRematchText:
-	text "I've continued"
-	line "my deep study"
-	cont "on BUG #MON!"
-	
-	para "Allow me to"
-	line "show you the"
-	cont "fruits of my"
+	text "¡He seguido con"
+	line "mis estudios sobre"
+	cont "los #MON bicho!"
+	para "¡Permíteme"
+	line "mostrarte los"
+	cont "frutos de mi"
 	cont "labor!"
 	done
 
 BugsyRematchWinText:
-	text "Amazing!"
-	
-	para "I still have"
-	line "much to learn!"
+	text "¡Asombroso!"
+	para "¡Aún tengo mucho"
+	line "que aprender!"
 	done
 
 BugsyAfterRematchText:
-	text "CHAMPION, huh?"
-	
-	para "So I guess that"
-	line "makes you an"
-	cont "expert on all"
-	cont "#MON types!"
-	
-	para "I think I'll"
-	line "continue to"
-	cont "specialize in"
-	cont "BUG #MON."
-	
-	para "Every type of"
-	line "#MON has a"
-	cont "lot to learn"
-	cont "from!"
+	text "¿Venciste al"
+	line "CAMPEÓN?"
+
+
+	para "¡Supongo que eso"
+	line "te hace experto en"
+	para "todos los tipos"
+	line "de #MON!"
+	para "Yo creo que"
+	line "seguiré enfocán-"
+	cont "dome en los"
+	cont "#MON bicho."
+	para "¡Hay mucho que"
+	line "aprender sobre"
+	cont "cada tipo de"
+	cont "#MON!"
 	done
 
 
@@ -220,211 +218,193 @@ WestportGymStatue:
 	jumpstd gymstatue2
 
 BugsyText_INeverLose:
-	text "I'm BUGSY!"
-	para "I've dedicated my"
-	line "life to learning"
-	cont "about BUG #MON!"
-	para "My family has"
-	line "always been"
-	para "disgusted by BUGs,"
-	line "but not me!"
-	para "BUG #MON are"
-	line "fascinating, and"
-	para "grow strong very"
-	line "quickly!"
-	para "Here, let me show"
-	line "you what I've"
-	cont "learned!"
+	text "¡Soy ANTÓN!"
+	para "¡He dedicado mi"
+	line "vida a aprender"
+	cont "sobre los #MON"
+	cont "bicho!"
+	para "¡A mi familia"
+	line "siempre le han"
+	para "dado asco los"
+	line "bichos, pero a"
+	cont "mí no!"
+	para "¡Los #MON bicho"
+	line "son fascinantes,"
+	para "y crecen muy"
+	line "rápido!"
+	para "¡Déjame enseñarte"
+	line "cuánto he"
+	cont "aprendido!"
 	done
 
 BugsyText_ResearchIncomplete:
-	text "Whoa, amazing!"
-	line "You're an expert"
-	cont "on #MON!"
-
-	para "My research isn't"
-	line "complete yet."
-
-	para "OK, you win. Take"
-	line "this BADGE."
+	text "¡Uauu, increíble!"
+	line "¡No hay #MON"
+	cont "que se te resista!"
+	para "Mi investigación"
+	line "aún no ha acabado."
+	para "Vale, tú ganas."
+	line "Toma esta MEDALLA."
 	done
 
 Text_ReceivedHiveBadge:
-	text "<PLAYER> received"
-	line "HIVEBADGE."
+	text "<PLAYER> recibió la"
+	line "MEDALLA COLMENA."
 	done
 
 BugsyText_HiveBadgeSpeech:
-	text "Do you know the"
-	line "benefits of HIVE-"
-	cont "BADGE?"
-
-	para "If you have it,"
-	line "#MON up to L30"
-
-	para "will obey you,"
-	line "even traded ones."
-
-	para "#MON that know"
-	line "STRENGTH can now"
-
-	para "use it outside"
-	line "of battle too."
-
-	para "Here, I also want"
-	line "you to have this."
+	text "¿Conoces las"
+	line "ventajas de la"
+	cont "MEDALLA COLMENA?"
+	para "Si la tienes, los"
+	line "#MON hasta N.30"
+	cont "te obedecerán."
+	para "Y los #MON"
+	line "que sepan FUERZA"
+	para "pueden usarla"
+	line "fuera del combate."
+	para "Mira, también te"
+	line "daré esto."
 	done
 
 BugsyText_FuryCutterSpeech:
-	text "TM49 contains"
-	line "FURY CUTTER."
-
-	para "If you don't miss,"
-	line "it gets stronger"
-	cont "every turn."
-
-	para "The longer your"
-	line "battle goes, the"
-	cont "better it gets."
-
-	para "Isn't that great?"
-	line "I discovered it!"
+	text "MT49 contiene"
+	line "CORTE FURIA."
+	para "Si no fallas, se"
+	line "hace cada vez más"
+	cont "fuerte."
+	para "Cuanto más dure"
+	line "el combate, más"
+	cont "fuerte será."
+	para "¿No es genial?"
+	line "¡Lo descubrí yo!"
 	done
 
 BugsyText_BugMonsAreDeep:
-	text "Bug #MON are"
-	line "deep. There are"
-
-	para "many mysteries to"
-	line "be explored."
-
-	para "Study your favor-"
-	line "ites thoroughly."
+	text "Los #MON bicho"
+	line "son muy complejos."
+	para "Quedan muchos"
+	line "misterios por"
+	cont "resolver."
+	para "Estudia a fondo"
+	line "tus favoritos."
 	done
 
 BugCatcherBennySeenText:
-	text "Bug #MON evolve"
-	line "young. So they get"
-
-	para "stronger that much"
-	line "faster."
+	text "Los #MON bicho"
+	line "evolucionan pronto"
+	para "y se hacen fuertes"
+	line "mucho antes."
 	done
 
 BugCatcherBennyBeatenText:
-	text "Just evolving"
-	line "isn't enough!"
+	text "¡No se trata sólo"
+	line "de evolucionar!"
 	done
 
 BugCatcherBennyAfterBattleText:
-	text "#MON become"
-	line "stronger if they"
-	cont "evolve. Really!"
+	text "Los #MON se"
+	line "hacen más fuertes"
+	cont "si evolucionan."
 	done
 
 BugCatcherAlSeenText:
-	text "Bug #MON are"
-	line "cool and tough!"
-
-	para "I'll prove it to"
-	line "you!"
+	text "¡Los #MON bicho"
+	line "son buenos y muy"
+	para "fuertes! ¡Te lo"
+	line "demostraré!"
 	done
 
 BugCatcherAlBeatenText:
-	text "You proved how"
-	line "tough you are…"
+	text "Has demostrado lo"
+	line "fuerte que eres…"
 	done
 
 BugCatcherAlAfterBattleText:
-	text "They're so cool,"
-	line "but most girls"
-
-	para "don't like bug"
-	line "#MON."
-
-	para "I don't know why…"
+	text "Son geniales,"
+	line "pero la mayoría de"
+	para "las chicas odian"
+	line "los #MON bicho."
+	para "No sé por qué…"
 	done
 
 BugCatcherJoshSeenText:
-	text "Bug #MON get"
-	line "strong quickly!"
-	para "Want to see?"
+	text "¡Los #MON bicho"
+	line "se hacen fuertes"
+	cont "muy rápido!"
+	para "¿Quieres"
+	line "comprobarlo?"
 	done
 
 BugCatcherJoshBeatenText:
-	text "Urrgggh!"
+	text "¡Urrggg!"
 	done
 
 BugCatcherJoshAfterBattleText:
-	text "I guess I should"
-	line "teach them better"
-	cont "moves…"
+	text "Supongo que"
+	line "debería enseñarles"
+	cont "mejores ataques…"
 	done
 
 TwinsAmyandmay1SeenText:
-	text "AMY: Hi! Are you"
-	line "challenging the"
-	cont "LEADER? No way!"
+	text "AMY: ¡Hola! ¿Estás"
+	line "retando al LÍDER?"
+	cont "¡No puede ser!"
 	done
 
 TwinsAmyandmay1BeatenText:
-	text "AMY & MAY: Oh,"
-	line "double goodness!"
+	text "AMY-MAY: ¡Ay,"
+	line "Dios mío!"
 	done
 
 TwinsAmyandmay1AfterBattleText:
-	text "AMY: You're"
-	line "really strong!"
+	text "AMY: ¡Eres muy"
+	line "fuerte!"
 	done
 
 TwinsAmyandmay2SeenText:
-	text "MAY: You want to"
-	line "see the LEADER?"
-	cont "We come first!"
+	text "MAY: ¿Quieres ver"
+	line "al LÍDER? ¡Antes"
+	cont "vamos nosotras!"
 	done
 
 TwinsAmyandmay2BeatenText:
-	text "AMY & MAY: Oh,"
-	line "double goodness!"
+	text "AMY-MAY: ¡Ay,"
+	line "Dios mío!"
 	done
 
 TwinsAmyandmay2AfterBattleText:
-	text "MAY: Our bug #-"
-	line "MON lost! Oh, what"
-	cont "a shame."
+	text "MAY: Han perdido"
+	line "nuestros #MON."
+	cont "¡Qué lástima!"
 	done
 
 WestportGymGuyText:
-	text "Yo, challenger!"
-
-	para "BUGSY's young, but"
-	line "his knowledge of"
-
-	para "bug #MON is for"
-	line "real."
-
-	para "It's going to be"
-	line "tough without my"
-	cont "advice."
-
-	para "Let's see… Bug"
-	line "#MON don't like"
-	cont "fire."
-
-	para "Flying-type moves"
-	line "are super-effec-"
-	cont "tive too."
+	text "¡Hola, valiente!"
+	para "ANTÓN es joven,"
+	line "pero conoce muy"
+	para "bien a los #MON"
+	line "bicho."
+	para "Y sin mis consejos"
+	line "te resultaría aún"
+	cont "más duro."
+	para "Veamos… A los"
+	line "#MON bicho no"
+	cont "les va el fuego."
+	para "Y los ataques de"
+	line "tipo volador son"
+	cont "muy efectivos."
 	done
 
 WestportGymGuyWinText:
-	text "Well done! That"
-	line "was a great clash"
-
-	para "of talented young"
-	line "trainers."
-
-	para "With people like"
-	line "you, the future of"
-	cont "#MON is bright!"
+	text "¡Eso es! Ha sido"
+	line "un gran encuentro"
+	para "entre jóvenes con"
+	line "talento."
+	para "Con gente como tú,"
+	line "¡el futuro de los"
+	para "#MON será"
+	line "maravilloso!"
 	done
 
 WestportGym_MapEvents:

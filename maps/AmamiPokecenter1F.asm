@@ -22,32 +22,31 @@ AmamiPokecenter1FBugCatcherScript:
 	jumptextfaceplayer AmamiPokecenter1FBugCatcherText
 
 AmamiPokecenter1FFishingGuruText:
-	text "It has been said"
-	line "that a legendary"
-	para "trio of elemental"
-	line "birds will reveal"
-	para "themselves to he"
-	line "who holds the key."
-	para "I wonder what that"
-	line "key is?"
-	para "And who are those"
+	text "Se dice que un"
+	line "legendario trío de"
+	para "aves elementales"
+	line "se aparecerá"
+	para "frente a quien"
+	line "posea la llave."
+	para "¿Pero qué llave se"
+	line "supone que es?"
+	para "¿Y cuáles son esos"
 	line "#MON?"
 	done
 
 
 AmamiPokecenter1FSailorText:
-	text "The FAST SHIP is a"
-	line "great place to"
-
-	para "meet and battle"
-	line "trainers."
+	text "El FERRY es un"
+	line "buen lugar para"
+	para "luchar y conocer"
+	line "entrenadores."
 	done
 
 AmamiPokecenter1FBugCatcherText:
-	text "Oh? You have many"
-	line "BADGES."
-	para "You say you"
-	line "beat the LEAGUE?"
+	text "¿Y eso? Tienes"
+	line "muchas MEDALLAS."
+	para "¿Dices que has"
+	line "ganado la LIGA?"
 	done
 
 AmamiPokecenter1F_MapEvents:

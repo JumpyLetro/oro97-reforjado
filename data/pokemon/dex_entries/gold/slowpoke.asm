@@ -1,10 +1,10 @@
-	db "DOPEY@" ; species name
-	dw 311, 790 ; height, weight
+	db "ATONTADO@" ; species name
+	dw 12, 360 ; height, weight
 
-	db   "It lazes vacantly"
-	next "near water. If"
-	next "something bites"
+	db   "Está siempre tan"
+	next "ensimismado que,"
+	next "aunque le muerdan"
 
-	page "its tail, it won't"
-	next "even notice for a"
-	next "whole day.@"
+	page "la cola tan apeti-"
+	next "tosa que tiene, ni"
+	next "se inmutará.@"

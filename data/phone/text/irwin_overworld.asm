@@ -1,53 +1,56 @@
 IrwinAskNumber1Text:
-	text "You're the best"
-	line "I've ever battled!"
+	text "¡Nunca antes había"
+	line "luchado con"
+	cont "alguien tan bueno!"
 
-	para "Huh? You're"
-	line "helping PROF.OAK"
-	cont "research #MON?"
+	para "¿Eh? ¿Ayudas al"
+	line "PROF. OAK en"
+	
+	para "su investigación"
+	line "#MON?"
 
-	para "Well, no wonder I"
-	line "couldn't beat you!"
+	para "Claro… ¡Era"
+	line "imposible ganarte!"
 
-	para "Would it be OK to"
-	line "get your number?"
+	para "¿Te parece bien"
+	line "darme tu número de"
+	cont "teléfono?"
 
-	para "I don't want to"
-	line "miss anything you"
-	cont "do from now on!"
+	para "¡No me gustaría"
+	line "perderme nada de"
+
+	para "lo que hagas a"
+	line "partir de ahora!"
 	done
 
 IrwinAskNumber2Text:
-	text "You will tell me"
-	line "your phone number?"
+	text "¿Me dirás tu núme-"
+	line "ro de teléfono?"
 	done
 
 IrwinNumberAcceptedText:
-	text "Wow! Gee, thanks!"
-	line "Now I can call you"
-
-	para "anytime, whether"
-	line "anything's up or"
-
-	para "not. You know,"
-	line "just to chat!"
+	text "¡Guau! ¡Gracias!"
+	line "Ahora puedo"
+	para "llamarte cuando"
+	line "quiera, haya algo"
+	cont "interesante o no."
+	para "Ya sabes…"
+	line "Para charlar…"
 	done
 
 IrwinNumberDeclinedText:
-	text "Oh, but…"
-	line "I'm not dangerous!"
-
-	para "I just want to"
-	line "call and chat"
-
-	para "about everything"
-	line "and nothing!"
+	text "Oh, pero…"
+	line "¡Soy inofensivo!"
+	para "¡Sólo quiero"
+	line "llamar para hablar"
+	para "de todo y de nada"
+	line "al mismo tiempo!"
 	done
 
 IrwinPhoneFullText:
-	text "Your phone list is"
-	line "already full…"
-
-	para "You must be really"
+	text "Tu agenda de"
+	line "teléfonos ya está"
+	cont "llena…"
+	para "Debes de ser muy"
 	line "popular…"
 	done

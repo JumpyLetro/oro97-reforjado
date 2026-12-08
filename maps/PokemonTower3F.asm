@@ -6,6 +6,10 @@
 	const TOWER3PANGSHI
 	const TOWER3TRAINERSAGE
 	const TOWER3ITEMBALL
+GetLanguage_PokemonTower3F:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 PokemonTower3F_MapScripts:
 	db 0 ; scene scripts
@@ -40,17 +44,18 @@ defeatedGengar:
 	end
 
 GengarAttackingText:
-	text "Something is"
-	line "emanating from"
-	cont "inside the old"
-	cont "mausoleum…"
-	
-	para "GARAH!"
+	text "Algo está"
+	line "emanando desde"
+	cont "el interior del"
+	cont "viejo mausoleo…"
+
+	para "¡GARÁ!"
 	done
 
 GengarTombAfterText:
-	text "The mausoleum"
-	line "has gone quiet…"
+	text "El mausoleo"
+	line "ha quedado"
+	cont "en silencio…"
 	done
 
 ;----------------------------------------------------------------------------------------------------
@@ -64,13 +69,13 @@ Tower3Medium1After:
 	jumptextfaceplayer Tower3Medium1AfterText
 	
 Tower3Medium1WearyText:
-	text "The spirit…"
-	line "It's too strong…"
+	text "El espíritu…"
+	line "Es muy poderoso…"
 	done
 	
 Tower3Medium1AfterText:
-	text "Thank you for"
-	line "freeing us!"
+	text "¡Gracias por"
+	line "liberarnos!"
 	done
 
 Tower3Medium2:
@@ -82,14 +87,14 @@ Tower3Medium2After:
 	jumptextfaceplayer Tower3Medium2AfterText
 	
 Tower3Medium2WearyText:
-	text "We can't contain"
-	line "this force for"
-	cont "much longer…"
+	text "No podremos"
+	line "aguantar esta"
+	cont "fuerza mucho más…"
 	done
 	
 Tower3Medium2AfterText:
-	text "The spirits are"
-	line "at rest again…"
+	text "Los espíritus des-"
+	line "cansan de nuevo…"
 	done
 
 Tower3Medium3:
@@ -101,15 +106,15 @@ Tower3Medium3After:
 	jumptextfaceplayer Tower3Medium3AfterText
 	
 Tower3Medium3WearyText:
-	text "If we stop, the"
-	line "spirit could"
-	cont "get loose and"
-	cont "attack the town!"
+	text "¡Si nos detenemos,"
+	line "el espíritu podría"
+	cont "liberarse y"
+	cont "atacar el pueblo!"
 	done
 	
 Tower3Medium3AfterText:
-	text "We owe you much"
-	line "gratitude, child!"
+	text "¡Te estamos muy a-"
+	line "gradecidos, joven!"
 	done
 
 Tower3Medium4:
@@ -121,17 +126,19 @@ Tower3Medium4After:
 	jumptextfaceplayer Tower3Medium4AfterText
 	
 Tower3Medium4WearyText:
-	text "Hurrgh… I'm being"
-	line "overwhelmed with"
-	cont "supernatural"
-	cont "energy!"
+	text "¡Aaagh…!"
+	line "¡La energía"
+	cont "sobrenatural me"
+	cont "está superando!"
 	done
 	
 Tower3Medium4AfterText:
-	text "The spirits of"
-	line "#MON TOWER"
-	cont "rest easy thanks"
-	cont "to your help…"
+	text "Los espíritus de"
+	line "la TORRE #MON"
+
+	para "descansan en paz"
+	line "gracias a tu"
+	cont "ayuda…"
 	done
 
 
@@ -140,7 +147,22 @@ Tower3Pangshi:
 	iftrue Tower3PangshiAfter
 	faceplayer
 	opentext
-	writetext Tower3PangshiWearyText
+	callasm GetLanguage_PokemonTower3F
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext Tower3PangshiWearyText_ENG
+	jump .Continue
+.Spanish:
+	writetext Tower3PangshiWearyText_ESP
+	jump .Continue
+.Japanese:
+	writetext Tower3PangshiWearyText_JPN
+	jump .Continue
+.Continue:
 	writebyte PANGSHI
 	special PlaySlowCry
 	waitbutton
@@ -150,24 +172,62 @@ Tower3Pangshi:
 Tower3PangshiAfter:
 	faceplayer
 	opentext
-	writetext Tower3PangshiAfterText
+	callasm GetLanguage_PokemonTower3F
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext Tower3PangshiAfterText_ENG
+	jump .Done
+.Spanish:
+	writetext Tower3PangshiAfterText_ESP
+	jump .Done
+.Japanese:
+	writetext Tower3PangshiAfterText_JPN
+.Done:
 	cry PANGSHI
 	waitbutton
 	closetext
 	end
 	
-Tower3PangshiWearyText:
+Tower3PangshiWearyText_ENG:
 	text "PANGSHI: Shii…"
 	
-	para "It's looking"
-	line "weary…"
+	para "Parece muy"
+	line "cansado…"
+	done
+Tower3PangshiWearyText_ESP:
+	text "PANTASMA: Maa…"
+	
+	para "Parece muy"
+	line "cansado…"
+	done
+Tower3PangshiWearyText_JPN:
+	text "KYONPAN: Paan…"
+	
+	para "Parece muy"
+	line "cansado…"
 	done
 	
-Tower3PangshiAfterText:
-	text "PANGSHI: Shii!"
-	
-	para "It's looking"
-	line "stiff but happy!"
+Tower3PangshiAfterText_ENG:
+	text "PANGSHI: ¡Shii!"
+
+	para "¡Se ve entumecido"
+	line "pero feliz!"
+	done
+
+Tower3PangshiAfterText_ESP:
+	text "PANTASMA: ¡Maa!"
+
+	para "¡Se ve entumecido"
+	line "pero feliz!"
+	done
+
+Tower3PangshiAfterText_JPN:
+	text "KYONPAN: ¡Paan!"
+
+	para "¡Se ve entumecido"
+	line "pero feliz!"
 	done
 
 
@@ -192,31 +252,34 @@ SageWangAfterGengar:
 	end
 	
 SageWangAfterGengarText:
-	text "I am sorry for"
-	line "doubting your"
-	cont "prowess before!"
+	text "¡Perdón por haber"
+	line "dudado antes de"
+	cont "tu destreza!"
 	done
 
 
 SageWangSeenText:
-	text "There's paranormal"
-	line "activity in here!"
-	
-	para "Please leave at"
-	line "once!"
+	text "¡Hay actividad"
+	line "paranormal aquí!"
+
+	para "¡Por favor,"
+	line "márchate ahora"
+	cont "mismo!"
 	done
 
 SageWangBeatenText:
-	text "Strong…"
+	text "Qué fuerza…"
 	done
 
 SageWangAfterBattleText:
-	text "Perhaps you are"
-	line "strong enough to"
-	cont "help us contain"
-	cont "the spirit!"
-	
-	para "Please! Go help!"
+	text "Quizá seas lo"
+	line "bastante fuerte"
+	cont "para ayudarnos a"
+	cont "contener al"
+	cont "espíritu."
+
+	para "¡Por favor!"
+	line "¡Ve a ayudarnos!"
 	done
 
 

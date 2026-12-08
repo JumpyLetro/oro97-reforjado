@@ -1,10 +1,10 @@
-	db "TRANSFORM@" ; species name
-	dw 100, 90 ; height, weight
+	db "TRANSFORM.@" ; species name
+	dw 3, 40 ; height, weight
 
-	db   "Its transformation"
-	next "ability is per-"
-	next "fect. However, if"
+	db   "Cuando se enfrenta"
+	next "a otro DITTO, se"
+	next "mueve más rápido"
 
-	page "made to laugh, it"
-	next "can't maintain its"
-	next "disguise.@"
+	page "de lo normal para"
+	next "copiarle en todo"
+	next "lo que haga.@"

@@ -1,10 +1,10 @@
-	db "SEED@" ; species name
-	dw 303, 290 ; height, weight
+	db "SEMILLA@" ; species name
+	dw 10, 130 ; height, weight
 
-	db   "If the bud on its"
-	next "back starts to"
-	next "smell sweet, it"
+	db   "El bulbo de la"
+	next "espalda crece al"
+	next "absorber"
 
-	page "is evidence that"
-	next "the large flower"
-	next "will soon bloom.@"
+	page "nutrientes. Cuando"
+	next "florece, emite un"
+	next "aroma delicioso.@"

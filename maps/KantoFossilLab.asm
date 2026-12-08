@@ -2,6 +2,10 @@
 	const FOSSIL_LAB_SCIENTIST_1
 	const FOSSIL_LAB_SCIENTIST_2
 	const FOSSIL_LAB_GENTLEMAN
+GetLanguage_KantoFossilLab:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 KantoFossilLab_MapScripts:
 	db 0 ; scene scripts
@@ -58,7 +62,22 @@ KantoFossilLabFossilScientist:
 	opentext
 	writetext ScientistHereYouGoText
 	waitbutton
-	writetext PlayerGetsAnOmanyte
+	callasm GetLanguage_KantoFossilLab
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext PlayerGetsAnOmanyte_ENG
+	jump .Continue
+.Spanish:
+	writetext PlayerGetsAnOmanyte_ESP
+	jump .Continue
+.Japanese:
+	writetext PlayerGetsAnOmanyte_JPN
+	jump .Continue
+.Continue:
 	playsound SFX_CAUGHT_MON
 	waitsfx
 	givepoke OMANYTE, 15
@@ -164,7 +183,22 @@ KantoFossilLabFossilScientist:
 	opentext
 	writetext ScientistHereYouGoText
 	waitbutton
-	writetext PlayerGetsAnAerodactyl
+	callasm GetLanguage_KantoFossilLab
+	ifequal GBPRINTER_LIGHTEST, .English2
+	ifequal GBPRINTER_LIGHTER, .English2
+	ifequal GBPRINTER_NORMAL, .Spanish2
+	ifequal GBPRINTER_DARKER, .Spanish2
+	ifequal GBPRINTER_DARKEST, .Japanese2
+.English2:
+	writetext PlayerGetsAnAerodactyl_ENG
+	jump .Continue2
+.Spanish2:
+	writetext PlayerGetsAnAerodactyl_ESP
+	jump .Continue2
+.Japanese2:
+	writetext PlayerGetsAnAerodactyl_JPN
+	jump .Continue2
+.Continue2:
 	playsound SFX_CAUGHT_MON
 	waitsfx
 	givepoke AERODACTYL, 15
@@ -217,109 +251,132 @@ ScientistGoesToMachine4:
 	step_end
 	
 KantoFossilLabGentlemanText:
-	text "This place is a"
-	line "hub for NIHON's"
-	para "brightest"
-	line "researchers."
+	text "Este lugar es un"
+	line "punto de encuentro"
+	para "para los mejores"
+	line "investigadores de"
+	cont "NIHON."
 	done
 	
 KantoFossilLabScientist1Text:
-	text "Did you know?"
-	para "We've made great"
-	line "strides in #MON"
-	cont "fossil technology!"
-	para "We are now able"
-	line "to bring back"
-	para "fossilized #MON"
-	line "in mere seconds!"
+	text "¿Lo sabías?"
+	para "¡Hemos hecho"
+	line "grandes avances en"
+	para "la tecnología para"
+	line "estudiar los"
+	cont "#MON fósil!"
+	para "¡Ahora podemos"
+	line "revivir #MON"
+	para "fosilizados en"
+	line "apenas unos"
+	cont "segundos!"
 	done
 
 ScientistHereYouGoText:
-	text "All done!"
-	para "Here you go!"
+	text "¡Ya está!"
+	para "¡Aquí tienes!"
 	done
 	
 IfYouHaveAnyOtherFossilsText:
-	text "Let me know if"
-	line "you come across"
-	cont "any other fossils!"
+	text "¡Vuelve si llegas"
+	line "a conseguir otros"
+	cont "fósiles!"
 	done
 	
 NoRoomForFossilmon:
-	text "Oh, wait! I can't"
-	line "do this yet!"
-	para "You'd have no room"
-	line "to hold onto this"
+	text "¡Espera! ¡Aún no"
+	line "puedo hacerlo!"
+	para "¡Tienes que hacer"
+	line "un hueco para"
+	cont "llevar este"
 	cont "#MON!"
-	para "Come back once you"
-	line "have some space in"
-	cont "your party!"
+	para "¡Vuelve cuando"
+	line "tengas un espacio"
+	cont "libre en tu"
+	cont "equipo!"
 	done
 	
-PlayerGetsAnOmanyte:
-	text "<PLAY_G> received"
-	line "OMANYTE!"
+PlayerGetsAnOmanyte_ENG:
+	text "¡<PLAYER> recibió"
+	line "a OMANYTE!"
 	done
-	
-PlayerGetsAnAerodactyl:
-	text "<PLAY_G> received"
-	line "AERODACTYL!"
+PlayerGetsAnOmanyte_ESP:
+	text "¡<PLAYER> recibió"
+	line "a OMANITES!"
+	done
+PlayerGetsAnOmanyte_JPN:
+	text "¡<PLAYER> recibió"
+	line "a OMNITE!"
 	done
 	
 PlayerGetsAKabuto:
-	text "<PLAY_G> received"
-	line "KABUTO!"
+	text "¡<PLAYER> recibió"
+	line "a KABUTO!"
 	done
-	
+
+PlayerGetsAnAerodactyl_ENG:
+	text "¡<PLAYER> recibió"
+	line "a AERODACTYL!"
+	done
+PlayerGetsAnAerodactyl_ESP:
+	text "¡<PLAYER> recibió"
+	line "a PTERANO!"
+	done
+PlayerGetsAnAerodactyl_JPN:
+	text "¡<PLAYER> recibió"
+	line "a PTERA!"
+	done
+
 TimeToGetAFossilmonText:
-	text "Alright, just let"
-	line "me see this fossil"
-	para "and I'll have it"
-	line "back to life in"
-	cont "just a second!"
+	text "¡Muy bien, déjame"
+	line "el fósil y lo"
+	cont "reviviré en un"
+	cont "instante!"
 	done
 	
 YouHaveHelixFossilText:
-	text "Oh, what's this?"
-	para "You have a HELIX"
-	line "FOSSIL!"
-	para "Want me to turn it"
-	line "into a #MON?"
+	text "Oh, ¿qué es esto?"
+	para "¡Tienes un FÓSIL"
+	line "HELIX!"
+	para "¿Quieres que lo"
+	line "convierta en un"
+	cont "#MON?"
 	done
 	
 YouHaveDomeFossilText:
-	text "Oh, what's this?"
-	para "You have a DOME"
-	line "FOSSIL!"
-	para "Want me to turn it"
-	line "into a #MON?"
+	text "Oh, ¿qué es esto?"
+	para "¡Tienes un FÓSIL"
+	line "DOMO!"
+	para "¿Quieres que lo"
+	line "convierta en un"
+	cont "#MON?"
 	done
 	
 YouHaveOldAmberText:
-	text "Oh, what's this?"
-	para "You have an OLD"
-	line "AMBER!"
-	para "Want me to turn it"
-	line "into a #MON?"
+	text "Oh, ¿qué es esto?"
+	para "¡Tienes un ÁMBAR"
+	line "VIEJO!"
+	para "¿Quieres que lo"
+	line "convierta en un"
+	cont "#MON?"
 	done
 	
 AnotherTimeFossilText:
-	text "Oh, really?"
-	para "Well, let me know"
-	line "if you change your"
-	cont "mind."
+	text "¿En serio?"
+	para "Bueno, vuelve si"
+	line "cambias de"
+	cont "opinión."
 	done
 	
 FossilScientistIntroText:
-	text "Hiya! I'm a"
-	line "scientist who"
-	para "specializes in"
-	line "#MON fossils!"
-	para "Let me know if you"
-	line "have any fossils"
-	para "and I can turn"
-	line "them back into"
-	cont "living #MON!"
+	text "¡Hola! ¡Soy un"
+	line "científico"
+	para "especializado en"
+	line "#MON fósiles!"
+	para "¡Si tienes algún"
+	line "fósil, dámelo y"
+	para "podré revivir a"
+	line "esos #MON!"
 	done
 
 KantoFossilLab_MapEvents:

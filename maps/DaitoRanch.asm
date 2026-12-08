@@ -18,69 +18,88 @@ DaitoRanch_MapScripts:
 	setflag ENGINE_FLYPOINT_DAITO
 	return
 
+
+GetLanguage_DaitoRanch:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 DaitoRanchSign:
 	jumptext DaitoRanchSignText
 	
 DaitoRanchSignText:
-	text "DAITO RANCH -"
-	line "Dairy producers"
-	cont "of the SOUTHWEST"
-	cont "ISLANDS."
+	text "RANCHO DAITO"
+	para "Productores de"
+	line "leche de las ISLAS"
+	cont "DEL SUROESTE."
 	done
 
 SummerHomeSign:
 	jumptext SummerHomeSignText
 	
 SummerHomeSignText:
-	text "GEOFFREY the"
-	line "Gardener's summer"
-	cont "resort house."
+	text "CASA DE VERANEO DE"
+	line "GODOFREDO EL"
+	cont "JARDINERO"
 	done
 
 Route39Miltank:
 	opentext
-	writetext Route39MiltankText
+	callasm GetLanguage_DaitoRanch
+	ifequal GBPRINTER_LIGHTEST, .EnglishMiltank
+	ifequal GBPRINTER_LIGHTER, .EnglishMiltank
+	ifequal GBPRINTER_NORMAL, .SpanishMiltank
+	ifequal GBPRINTER_DARKER, .SpanishMiltank
+	ifequal GBPRINTER_DARKEST, .EnglishMiltank
+.EnglishMiltank:
+	writetext Route39MiltankText_ENG
+	jump .MiltankDone
+.SpanishMiltank:
+	writetext Route39MiltankText_ESP
+	jump .MiltankDone
+.MiltankDone:
 	cry MILTANK
 	waitbutton
 	closetext
 	end
 
-Route39MiltankText:
-	text "MILTANK: Mooo!"
+Route39MiltankText_ENG:
+	text "MILTANK: ¡Muu!"
+	done
+
+Route39MiltankText_ESP:
+	text "LACTANQUE: ¡Muu!"
 	done
 	
 DaitoFarmer1Script:
 	jumptextfaceplayer DaitoFarmer1Text
 	
 DaitoFarmer1Text:
-	text "See those trees?"
-	
-	para "This is called"
-	line "a windbreak, it"
-	cont "protects the"
-	cont "crops from being"
-	cont "damaged by the"
-	cont "winds that blow"
-	cont "through here."
+	text "¿Ves esos árboles?"
+	para "Esto es lo que se"
+	line "llama un"
+	cont "cortavientos."
+	para "Protege los"
+	line "cultivos de ser"
+	cont "dañados por el"
+	cont "vendaval."
 	done
 
 DaitoFarmer2Script:
 	jumptextfaceplayer DaitoFarmer2Text
 	
 DaitoFarmer2Text:
-	text "This crop field"
-	line "is full of"
-	cont "flowers right now"
-	cont "because we're"
-	cont "cycling the land"
-	cont "in preparation"
-	cont "for next planting"
-	cont "season!"
-	
-	para "If you look around"
-	line "you might find"
-	cont "some left over"
-	cont "berries."
+	text "Este campo de"
+	line "cultivo ahora está"
+	para "lleno de flores"
+	line "porque estamos"
+	para "ciclando la tierra"
+	line "de cara a la"
+	para "próxima estación"
+	line "de siembra."
+	para "Si miras bien a lo"
+	line "mejor encuentras"
+	cont "algunas bayas."
 	done
 
 HiddenBerry1:
@@ -114,37 +133,34 @@ DaitoGeoffPatioScript:
 	end
 
 GeoffThanksVisitText:
-	text "Hey hey, a"
-	line "visitor on my"
-	cont "patio deck!"
+	text "¡Vaya, vaya!"
+	line "¡Tengo visita"
+	cont "en mi terraza!"
 	
-	para "Since you took"
-	line "the time to come"
-	cont "all the way out"
-	cont "here to see me,"
-	cont "this drink's on"
-	cont "the house!"
+	para "Ya que te has"
+	line "tomado la molestia"
+	cont "de venir hasta"
+	cont "aquí para verme,"
+	cont "¡a esta bebida"
+	cont "invita la casa!"
 	done
 
 GeoffIslandLifeText:
-	text "What do you"
-	line "think of this"
-	cont "place?"
-	
-	para "Great view isn't"
-	line "it, sure beats"
-	cont "living out on"
-	cont "dusty ol' ROUTE"
-	cont "104!"
-	
-	para "I can grow all"
-	line "kinds of tropical"
-	cont "plants here too!"
-	
-	para "Come inside some"
-	line "time later and"
-	cont "I'll tell you"
-	cont "all about it."
+	text "¿Qué te parece"
+	line "este sitio?"
+	para "Una vista"
+	line "preciosa, ¿verdad?"
+	para "Mucho mejor que el"
+	line "esperpento de la"
+	cont "RUTA 104."
+	para "¡Aquí también"
+	line "puedo cultivar"
+	para "toda clase de"
+	line "plantas"
+	cont "tropicales!"
+	para "Ven más tarde y te"
+	line "contaré todo sobre"
+	cont "ellas."
 	done
 
 

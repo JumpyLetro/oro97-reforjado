@@ -2,6 +2,11 @@
 	const KIKAISTRAIT_SWIMMER1
 	const KIKAISTRAIT_SWIMMER2
 
+GetLanguage_KikaiStrait:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 KikaiStrait_MapScripts:
 	db 0 ; scene scripts
 
@@ -25,50 +30,77 @@ TrainerSwimmerfWendy:
 .Script:
 	endifjustbattled
 	opentext
-	writetext SwimmerfWendyAfterBattleText
+	callasm GetLanguage_KikaiStrait
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext SwimmerfWendyAfterBattleText_ENG
+	jump .Done
+.Spanish:
+	writetext SwimmerfWendyAfterBattleText_ESP
+	jump .Done
+.Japanese:
+	writetext SwimmerfWendyAfterBattleText_JPN
+.Done:
 	waitbutton
 	closetext
 	end
 
 SwimmerfDeniseSeenText:
-	text "The weather is so"
-	line "beautiful, I'm in"
-	cont "a daze!"
+	text "¡No me puedo creer"
+	line "el buen día que"
+	cont "hace!"
 	done
 
 SwimmerfDeniseBeatenText:
-	text "Ohhh!"
+	text "¡Oooh!"
 	done
 
 SwimmerfDeniseAfterBattleText:
-	text "A sunburn is the"
-	line "worst for skin."
-
-	para "But I don't use"
-	line "any sunblock."
-
-	para "I won't pollute"
-	line "the water."
+	text "Quemarse al sol es"
+	line "muy malo para la"
+	cont "piel."
+	para "Pero yo no uso"
+	line "protección solar."
+	para "No quiero ensuciar"
+	line "el agua."
 	done
 
 
 SwimmerfWendySeenText:
-	text "At night, STARYU"
-	line "gather near the"
-	cont "water's surface."
+	text "Por la noche,"
+	line "ciertos #MON se"
+	para "reúnen cerca de"
+	line "la superficie."
 	done
 
 SwimmerfWendyBeatenText:
-	text "Oh, dear…"
+	text "¡Oh, vaya…!"
 	done
 
-SwimmerfWendyAfterBattleText:
-	text "The clusters of"
-	line "STARYU light up"
-	cont "at the same time."
+SwimmerfWendyAfterBattleText_ENG:
+	text "Los grupos de"
+	line "STARYU se iluminan"
+	cont "al mismo tiempo."
+	para "Es muy bonito,"
+	line "pero da miedo."
+	done
 
-	para "It's so beautiful,"
-	line "it's scary."
+SwimmerfWendyAfterBattleText_ESP:
+	text "Los grupos de"
+	line "EZTRELLA se ilumi-"
+	cont "nan a la vez."
+	para "Es muy bonito,"
+	line "pero da miedo."
+	done
+
+SwimmerfWendyAfterBattleText_JPN:
+	text "Los grupos de"
+	line "HITODEMAN brillan"
+	cont "al mismo tiempo."
+	para "Es muy bonito,"
+	line "pero da miedo."
 	done
 
 

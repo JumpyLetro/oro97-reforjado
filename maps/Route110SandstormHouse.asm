@@ -40,57 +40,48 @@ SandstormHouseBookshelf:
 	jumpstd magazinebookshelf
 
 SandstormHouseWomanText1:
-	text "What is the"
-	line "ultimate goal for"
-	para "you and your"
-	line "#MON?"
-
-	para "NIHON LEAGUE?"
-
-	para "Are your #MON"
-	line "loyal enough for"
-	cont "you to win?"
-
-	para "Let me see…"
+	text "¿Cuál es la meta"
+	line "final para ti y"
+	cont "tus #MON?"
+	para "¿La LIGA de NIHON?"
+	para "¿Son tus #MON"
+	line "lo bastante fieles"
+	para "como para permi-"
+	line "tirte ganar?"
+	para "Déjame ver…"
 	done
 
 SandstormHouseWomanLoyalText:
-	text "Ah! Your #MON"
-	line "trusts you very"
-	cont "much."
-
-	para "It's nice to see a"
-	line "good trainer."
-
-	para "Here. A gift for"
-	line "your journey."
+	text "¡Ah! Tus #MON"
+	line "confían mucho"
+	cont "en ti."
+	para "Da gusto ver a"
+	line "alguien tan bueno."
+	para "Toma. Un regalo"
+	line "para el viaje."
 	done
 
 SandstormHouseSandstormDescription:
-	text "TM37 happens to be"
-	line "SANDSTORM."
-
-	para "It's a move that"
-	line "inflicts damage on"
-	cont "both battlers."
-
-	para "It's for advanced"
-	line "trainers only."
-
-	para "Use it if you"
-	line "dare. Good luck!"
+	text "MT37 contiene"
+	line "TORMENTA ARENA."
+	para "Este movimiento"
+	line "daña a ambos"
+	cont "combatientes."
+	para "Es para entrena-"
+	line "dores avanzados."
+	para "Úsala si te"
+	line "atreves. ¡Suerte!"
 	done
 
 SandstormHouseWomanDisloyalText:
-	text "If it doesn't come"
-	line "to trust you some"
-
-	para "more, it could be"
-	line "tough going."
-
-	para "Trust is the tie"
-	line "that binds #MON"
-	cont "and trainers."
+	text "Si no confían más"
+	line "en ti, tendras"
+	para "problemas para"
+	line "ganar."
+	para "La confianza es el"
+	line "vínculo entre los"
+	para "#MON y sus"
+	line "entrenadores."
 	done
 
 Route110SandstormHouse_MapEvents:

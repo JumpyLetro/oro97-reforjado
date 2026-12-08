@@ -1,10 +1,10 @@
-	db "MOLE@" ; species name
-	dw 204, 730 ; height, weight
+	db "TOPO@" ; species name
+	dw 7, 333 ; height, weight
 
-	db   "Extremely power-"
-	next "ful, they can DIG"
-	next "through even the"
+	db   "Estos trillizos"
+	next "DIGLETT cavan"
+	next "más de 100 km"
 
-	page "hardest ground to"
-	next "a depth of over 60"
-	next "miles.@"
+	page "bajo el mar. Nunca"
+	next "se sabe lo que hay"
+	next "bajo tierra.@"

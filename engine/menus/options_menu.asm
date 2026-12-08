@@ -61,21 +61,21 @@ _OptionsMenu:
 	ret
 
 StringOptions:
-	db "TEXT SPEED<LF>"
-	db "        :<LF>"
-	db "BATTLE SCENE<LF>"
-	db "        :<LF>"
-	db "BATTLE STYLE<LF>"
-	db "        :<LF>"
-	db "SOUND<LF>"
-	db "        :<LF>"
-	db "TYPE CHART<LF>"
-	db "        :<LF>"
-	db "MENU ACCOUNT<LF>"
-	db "        :<LF>"
-	db "FRAME<LF>"
-	db "        :TYPE<LF>"
-	db "CANCEL@"
+	db "VELOCIDAD TEXTO<LF>"
+	db "      :<LF>"
+	db "ANIMACIÓN BATALLA<LF>"
+	db "      :<LF>"
+	db "ESTILO BATALLA<LF>"
+	db "      :<LF>"
+	db "SONIDO<LF>"
+	db "      :<LF>"
+	db "TIPOS Y NOMBRES<LF>"
+	db "      :<LF>"
+	db "DESCRIPCIÓN MENÚ<LF>"
+	db "      :<LF>"
+	db "IMAGEN<LF>"
+	db "      :TIPO<LF>"
+	db "SALIR@"
 
 GetOptionPointer:
 	ld a, [wJumptableIndex] ; load the cursor position to a
@@ -157,9 +157,9 @@ Options_TextSpeed:
 	dw .Mid
 	dw .Slow
 
-.Fast: db "FAST@"
-.Mid:  db "MID @"
-.Slow: db "SLOW@"
+.Fast: db "3@"
+.Mid:  db "2@"
+.Slow: db "1@"
 
 GetTextSpeed:
 ; converts TEXT_DELAY_* value in a to OPT_TEXT_SPEED_* value in c,
@@ -221,8 +221,8 @@ Options_BattleScene:
 	and a
 	ret
 
-.On:  db "ON @"
-.Off: db "OFF@"
+.On:  db "SÍ@"
+.Off: db "NO@"
 
 Options_BattleStyle:
 	ld hl, wOptions
@@ -259,8 +259,8 @@ Options_BattleStyle:
 	and a
 	ret
 
-.Shift: db "SHIFT@"
-.Set:   db "SET  @"
+.Shift: db "CAMBIAR @"
+.Set:   db "MANTENER@"
 
 Options_Sound:
 	ld hl, wOptions
@@ -305,7 +305,7 @@ Options_Sound:
 	ret
 
 .Mono:   db "MONO  @"
-.Stereo: db "STEREO@"
+.Stereo: db "ESTÉREO@"
 
 	const_def
 	const OPT_PRINT_LIGHTEST ; 0
@@ -366,32 +366,47 @@ Options_Print:
 	dw .Darker
 	dw .Darkest
 
-.Lightest: db "SW97    @"
-.Lighter:  db "FINAL   @"
-.Normal:   db "SW97    @"
-.Darker:   db "FINAL   @"
-.Darkest:  db "SW97    @"
+.Lightest: db "SW97  EN@"
+.Lighter:  db "FINAL EN@"
+.Normal:   db "SW97  ES@"
+.Darker:   db "FINAL ES@"
+.Darkest:  db "SW97  JP@"
 
 GetPrinterSetting:
 ; converts GBPRINTER_* value in a to OPT_PRINT_* value in c,
 ; with previous/next GBPRINTER_* values in d/e
 	ld a, [wGBPrinter]
 	and a
-	jr z, .IsDark
+	jr z, .IsLightest
 	cp GBPRINTER_LIGHTER
-	jr z, .IsDark
+	jr z, .IsLight
 	cp GBPRINTER_DARKER
 	jr z, .IsDark
 	cp GBPRINTER_DARKEST
-	jr z, .IsDark
+	jr z, .IsDarkest
 	; none of the above
 	ld c, OPT_PRINT_NORMAL
-	lb de, GBPRINTER_DARKER, GBPRINTER_DARKER
+	lb de, GBPRINTER_LIGHTER, GBPRINTER_DARKER
+	ret
+
+.IsLightest:
+	ld c, OPT_PRINT_LIGHTEST
+	lb de, GBPRINTER_DARKEST, GBPRINTER_LIGHTER
+	ret
+
+.IsLight:
+	ld c, OPT_PRINT_LIGHTER
+	lb de, GBPRINTER_LIGHTEST, GBPRINTER_NORMAL
 	ret
 
 .IsDark:
 	ld c, OPT_PRINT_DARKER
-	lb de, GBPRINTER_NORMAL, GBPRINTER_NORMAL
+	lb de, GBPRINTER_NORMAL, GBPRINTER_DARKEST
+	ret
+
+.IsDarkest:
+	ld c, OPT_PRINT_DARKEST
+	lb de, GBPRINTER_DARKER, GBPRINTER_LIGHTEST
 	ret
 
 Options_MenuAccount:
@@ -429,8 +444,8 @@ Options_MenuAccount:
 	and a
 	ret
 
-.Off: db "OFF@"
-.On:  db "ON @"
+.Off: db "NO@"
+.On:  db "SÍ@"
 
 Options_Frame:
 	ld hl, wTextBoxFrame

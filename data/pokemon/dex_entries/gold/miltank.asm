@@ -1,10 +1,10 @@
-	db "MILK COW@" ; species name
-	dw 311, 1660 ; height, weight
+	db "LECHERA@" ; species name
+	dw 12, 755 ; height, weight
 
-	db   "Its milk is packed"
-	next "with nutrition,"
-	next "making it the"
+	db   "Para poder ordeñar"
+	next "a MILTANK, se re-"
+	next "quiere destreza a"
 
-	page "ultimate beverage"
-	next "for the sick or"
-	next "weary.@"
+	page "la hora de mover"
+	next "sus ubres arriba y"
+	next "abajo con ritmo.@"

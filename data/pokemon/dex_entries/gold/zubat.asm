@@ -1,10 +1,10 @@
-	db "BAT@" ; species name
-	dw 207, 170 ; height, weight
+	db "MURCIÉLAGO@" ; species name
+	dw 8, 75 ; height, weight
 
-	db   "While flying, it"
-	next "constantly emits"
-	next "ultrasonic waves"
+	db   "Durante el día, se"
+	next "reúne con otros de"
+	next "su especie y se"
 
-	page "from its mouth to"
-	next "check its sur-"
-	next "roundings.@"
+	page "cuelga de los"
+	next "techos de cuevas y"
+	next "edificios.@"

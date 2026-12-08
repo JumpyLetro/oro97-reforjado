@@ -1,10 +1,10 @@
-	db "VINE@" ; species name
-	dw 303, 770 ; height, weight
+	db "ENREDADERA@" ; species name
+	dw 10, 350 ; height, weight
 
-	db   "The vines that"
-	next "cloak its entire"
-	next "body are always"
+	db   "Durante el combate"
+	next "no deja de mover"
+	next "los tentáculos que"
 
-	page "jiggling. They"
-	next "effectively un-"
-	next "nerve its foes.@"
+	page "cubren su cuerpo"
+	next "para molestar a"
+	next "sus enemigos.@"

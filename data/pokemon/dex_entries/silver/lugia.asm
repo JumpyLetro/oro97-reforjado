@@ -1,10 +1,10 @@
-	db "DIVING@" ; species name
-	dw 1701, 4760 ; height, weight
+	db "BUCEO@" ; species name
+	dw 52, 2160 ; height, weight
 
-	db   "It is said to be"
-	next "the guardian of"
-	next "the seas. It is"
+	db   "Tiene la increíble"
+	next "habilidad de"
+	next "calmar tormentas."
 
-	page "rumored to have"
-	next "been seen on the"
-	next "night of a storm.@"
+	page "Se dice que LUGIA"
+	next "aparece cuando"
+	next "éstas empiezan.@"

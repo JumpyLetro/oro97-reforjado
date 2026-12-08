@@ -1,10 +1,10 @@
-	db "JELLYFISH@" ; species name
-	dw 211, 1000 ; height, weight
+	db "MEDUSA@" ; species name
+	dw 9, 455 ; height, weight
 
-	db   "It drifts aimless-"
-	next "ly in waves. Very"
-	next "difficult to see"
+	db   "Mientras está flo-"
+	next "tando en el agua,"
+	next "usa sus tóxicos"
 
-	page "in water, it may"
-	next "not be noticed"
-	next "until it stings.@"
+	page "tentáculos para"
+	next "envenenar a quien"
+	next "le roce.@"

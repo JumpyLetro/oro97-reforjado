@@ -1,10 +1,10 @@
-	db "LEGENDARY@" ; species name
-	dw 603, 3420 ; height, weight
+	db "LEYENDA@" ; species name
+	dw 19, 1550 ; height, weight
 
-	db   "Its magnificent"
-	next "bark conveys a"
-	next "sense of majesty."
+	db   "Cuenta un antiguo"
+	next "pergamino que la"
+	next "gente se sentía"
 
-	page "Anyone hearing it"
-	next "can't help but"
-	next "grovel before it.@"
+	page "atraída por cómo"
+	next "corría por las"
+	next "praderas.@"

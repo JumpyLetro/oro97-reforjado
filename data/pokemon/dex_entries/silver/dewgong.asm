@@ -1,10 +1,10 @@
-	db "SEA LION@" ; species name
-	dw 507, 2650 ; height, weight
+	db "LEÓN MAR.@" ; species name
+	dw 17, 1200 ; height, weight
 
-	db   "It loves frigid"
-	next "seas with ice"
-	next "floes. It uses its"
+	db   "Duerme en aguas"
+	next "poco profundas"
+	next "durante el día"
 
-	page "long tail to"
-	next "change swimming"
-	next "direction quickly.@"
+	page "y por la noche,"
+	next "cuando hace frío,"
+	next "busca comida.@"

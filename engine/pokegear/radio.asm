@@ -873,7 +873,7 @@ OaksPKMNTalk12:
 	jp PlaceRadioString
 
 .pokemon_channel_string
-	db "#MON Channel@"
+	db "Canal #MON@"
 
 OaksPKMNTalk13:
 	ld hl, wRadioTextDelay
@@ -1882,7 +1882,7 @@ BuenasPasswordCheckTime:
 	ret
 
 BuenasPasswordChannelName:
-	db "BUENA'S PASSWORD@"
+	db "CÓDIGO DE BUENA@"
 
 BuenaRadioText1:
 	; BUENA: BUENA here!

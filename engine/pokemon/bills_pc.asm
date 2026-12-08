@@ -234,10 +234,10 @@ BillsPCDepositMenuHeader:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "DEPOSIT@"
-	db "STATS@"
-	db "RELEASE@"
-	db "CANCEL@"
+	db "DEJAR@"
+	db "ESTAD.@"
+	db "SOLTAR@"
+	db "SALIR@"
 
 Unreferenced_BillsPCClearThreeBoxes:
 	hlcoord 0, 0
@@ -487,10 +487,10 @@ BillsPC_Withdraw:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "WITHDRAW@"
-	db "STATS@"
-	db "RELEASE@"
-	db "CANCEL@"
+	db "SACAR@"
+	db "ESTAD.@"
+	db "SOLTAR@"
+	db "SALIR@"
 
 _MovePKMNWithoutMail:
 	ld hl, wOptions
@@ -697,9 +697,9 @@ _MovePKMNWithoutMail:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 3 ; items
-	db "MOVE@"
-	db "STATS@"
-	db "CANCEL@"
+	db "MOVER@"
+	db "ESTAD.@"
+	db "SALIR@"
 
 .PrepInsertCursor:
 	xor a
@@ -1008,7 +1008,7 @@ BillsPC_BoxName:
 	ret
 
 .PartyPKMN:
-	db "PARTY <PK><MN>@"
+	db "EQUIPO@"
 
 PCMonInfo:
 ; Display a monster's pic and
@@ -1255,7 +1255,7 @@ BillsPC_RefreshTextboxes:
 	ret
 
 .CancelString:
-	db "CANCEL@"
+	db "SALIR@"
 
 .PlaceNickname:
 	ld a, [de]
@@ -1965,7 +1965,7 @@ MovePKMNWitoutMail_InsertMon:
 	ret
 
 .Saving_LeaveOn:
-	db "Saving… Leave ON!@"
+	db "Guardando-No Apag.@"
 
 .Jumptable:
 	dw .BoxToBox
@@ -2208,22 +2208,22 @@ BillsPC_InitGFX:
 PCSelectLZ: INCBIN "gfx/pc/pc.2bpp.lz"
 PCMailGFX:  INCBIN "gfx/pc/pc_mail.2bpp"
 
-PCString_ChooseaPKMN: db "Choose a <PK><MN>.@"
-PCString_WhatsUp: db "What's up?@"
-PCString_ReleasePKMN: db "Release <PK><MN>?@"
-PCString_MoveToWhere: db "Move to where?@"
-PCString_ItsYourLastPKMN: db "It's your last <PK><MN>!@"
-PCString_TheresNoRoom: db "There's no room!@"
-PCString_NoMoreUsablePKMN: db "No more usable <PK><MN>!@"
-PCString_RemoveMail: db "Remove MAIL.@"
-PCString_ReleasedPKMN: db "Released <PK><MN>.@"
-PCString_Bye: db "Bye,@"
-PCString_Stored: db "Stored @"
-PCString_Got: db "Got @"
-PCString_Non: db "Non.@"
-PCString_BoxFull: db "The BOX is full.@"
-PCString_PartyFull: db "The party's full!@"
-PCString_NoReleasingEGGS: db "No releasing EGGS!@"
+PCString_ChooseaPKMN: db "Elige un <PK><MN>.@"
+PCString_WhatsUp: db "¿Qué hacer?@"
+PCString_ReleasePKMN: db "¿Soltar <PK><MN>?@"
+PCString_MoveToWhere: db "¿Mover adónde?@"
+PCString_ItsYourLastPKMN: db "Es tu último <PK><MN>.@"
+PCString_TheresNoRoom: db "¡No hay sitio!@"
+PCString_NoMoreUsablePKMN: db "¡No quedan <PK><MN>!@"
+PCString_RemoveMail: db "Debe ir sin CARTA.@"
+PCString_ReleasedPKMN: db "Liberado <PK><MN>.@"
+PCString_Bye: db "Adiós @"
+PCString_Stored: db "Dejado @"
+PCString_Got: db "Sacado @"
+PCString_Non: db "Ninguno@"
+PCString_BoxFull: db "CAJA llena.@"
+PCString_PartyFull: db "¡Equipo completo!@"
+PCString_NoReleasingEGGS: db "No soltar HUEVOS.@"
 
 _ChangeBox:
 	call LoadStandardMenuHeader
@@ -2404,7 +2404,7 @@ BillsPC_PrintBoxName:
 	ret
 
 .Current:
-	db "CURRENT@"
+	db "ACTUAL@"
 
 BillsPC_ChangeBoxSubmenu:
 	ld hl, .MenuHeader
@@ -2484,24 +2484,24 @@ BillsPC_ChangeBoxSubmenu:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "SWITCH@"
-	db "NAME@"
-	db "PRINT@"
-	db "QUIT@"
+	db "CAMBIO@"
+	db "NOMBRE@"
+	db "IMPR.@"
+	db "SALIR@"
 
 BillsPC_PlaceChooseABoxString:
 	ld de, .ChooseABox
 	jr BillsPC_PlaceChangeBoxString
 
 .ChooseABox:
-	db "Choose a BOX.@"
+	db "Elige una caja.@"
 
 BillsPC_PlaceWhatsUpString:
 	ld de, .WhatsUp
 	jr BillsPC_PlaceChangeBoxString
 
 .WhatsUp:
-	db "What's up?@"
+	db "¿Qué hacer?@"
 
 BillsPC_PlaceEmptyBoxString_SFX:
 	ld de, .NoMonString
@@ -2514,7 +2514,7 @@ BillsPC_PlaceEmptyBoxString_SFX:
 	ret
 
 .NoMonString:
-	db "There's no #MON.@"
+	db "No hay #MON.@"
 
 BillsPC_PlaceChangeBoxString:
 	push de

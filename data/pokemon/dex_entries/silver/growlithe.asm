@@ -1,10 +1,10 @@
-	db "PUPPY@" ; species name
-	dw 204, 420 ; height, weight
+	db "PERRITO@" ; species name
+	dw 7, 190 ; height, weight
 
-	db   "Extremely loyal,"
-	next "it will fearlessly"
-	next "bark at any oppo-"
+	db   "Tiene marcado un"
+	next "vasto territorio."
+	next "Si detecta un olor"
 
-	page "nent to protect"
-	next "its own trainer"
-	next "from harm.@"
+	page "extraño, RUGE con"
+	next "fuerza para ahu-"
+	next "yentar al enemigo.@"

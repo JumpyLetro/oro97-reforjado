@@ -1,10 +1,10 @@
-	db "BEAK@" ; species name
-	dw 311, 840 ; height, weight
+	db "PICO@" ; species name
+	dw 12, 380 ; height, weight
 
-	db   "It cleverly uses"
-	next "its thin, long"
-	next "beak to pluck and"
+	db   "Utiliza el largo"
+	next "pico que tiene"
+	next "para atacar. Logra"
 
-	page "eat small insects"
-	next "that hide under"
-	next "the ground.@"
+	page "un alcance sor-"
+	next "prendente, así que"
+	next "mucho ojo con él.@"

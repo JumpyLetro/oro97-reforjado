@@ -83,22 +83,20 @@ KantoCeladonMansion3FReferenceMaterial:
 	jumptext KantoCeladonMansion3FReferenceMaterialText
 
 GameFreakGameDesignerText:
-	text "Is that right?"
-
-	para "I'm the GAME"
-	line "DESIGNER!"
-
-	para "Filling up your"
-	line "#DEX is tough,"
-	cont "but don't give up!"
+	text "¡Hola!"
+	para "¡Soy el DISEÑADOR"
+	line "DEL JUEGO!"
+	para "Te costará"
+	line "completar tu"
+	para "#DEX, pero…"
+	line "¡no te rindas!"
 	done
 
 GameFreakGameDesignerCompletedPokedexText:
-	text "Wow! Excellent!"
-	line "You completed your"
+	text "¡Uau! ¡Excelente!"
+	line "¡Has completado tu"
 	cont "#DEX!"
-
-	para "Congratulations!"
+	para "¡Enhorabuena!"
 	done
 
 GameFreakGameDesignerPauseForDiplomaText:
@@ -106,86 +104,79 @@ GameFreakGameDesignerPauseForDiplomaText:
 	done
 
 GameFreakGameDesignerAfterDiplomaText:
-	text "The GRAPHIC ARTIST"
-	line "will print out a"
-	cont "DIPLOMA for you."
-
-	para "You should go show"
-	line "it off."
+	text "El DISEÑADOR GRÁ-"
+	line "FICO te imprimirá"
+	cont "un DIPLOMA."
+	para "Deberías presumir"
+	line "de ello."
 	done
 
 GameFreakGraphicArtistText:
-	text "I'm the GRAPHIC"
-	line "ARTIST."
-
-	para "I drew you!"
+	text "Soy el DISEÑADOR"
+	line "GRÁFICO."
+	para "¡Yo te he"
+	line "dibujado!"
 	done
 
 GameFreakGraphicArtistPrintDiplomaText:
-	text "I'm the GRAPHIC"
-	line "ARTIST."
-
-	para "Oh, you completed"
-	line "your #DEX?"
-
-	para "Want me to print"
-	line "out your DIPLOMA?"
+	text "Soy el DISEÑADOR"
+	line "GRÁFICO."
+	para "¿Has completado tu"
+	line "#DEX?"
+	para "¿Quieres imprimir"
+	line "tu DIPLOMA?"
 	done
 
 GameFreakGraphicArtistRefusedText:
-	text "Give me a shout if"
-	line "you want your"
-	cont "DIPLOMA printed."
+	text "Avísame si quieres"
+	line "que te imprima tu"
+	cont "DIPLOMA."
 	done
 
 GameFreakGraphicArtistErrorText:
-	text "Something's wrong."
-	line "I'll have to can-"
-	cont "cel printing."
+	text "Algo va mal."
+	line "Tengo que cancelar"
+	cont "la impresión."
 	done
 
 GameFreakProgrammerText:
-	text "Who, me? I'm the"
-	line "PROGRAMMER."
-
-	para "Play the slot"
-	line "machines!"
+	text "¿Quién? ¿Yo? Soy"
+	line "el PROGRAMADOR."
+	para "¡Juega a las"
+	line "tragaperras!"
 	done
 
 GameFreakCharacterDesignerText:
-	text "Aren't the TWINS"
-	line "adorable?"
-
-	para "JASMINE's pretty"
-	line "too."
-
-	para "Oh, I love them!"
+	text "¿A que las GEMELAS"
+	line "son adorables?"
+	para "Y YASMINA también"
+	line "es muy guapa."
+	para "¡Me encantan!"
 	done
 
 KantoCeladonMansion3FDevRoomSignText:
-	text "GAME FREAK"
-	line "DEVELOPMENT ROOM"
+	text "SALA DE DESARROLLO"
+	line "DE GAME FREAK"
 	done
 
 KantoCeladonMansion3FDrawingText:
-	text "It's a detailed"
-	line "drawing of a"
-	cont "pretty girl."
+	text "Es un dibujo"
+	line "detallado de una"
+	cont "chica guapa."
 	done
 
 KantoCeladonMansion3FGameProgramText:
-	text "It's the game"
-	line "program. Messing"
-
-	para "with it could put"
-	line "a bug in the game!"
+	text "Es el programa del"
+	line "juego. ¡No lo"
+	para "toques! ¡Podrías"
+	line "estropearlo!"
 	done
 
 KantoCeladonMansion3FReferenceMaterialText:
-	text "It's crammed with"
-	line "reference materi-"
-	cont "als. There's even"
-	cont "a # DOLL."
+	text "Está lleno de"
+	line "material de"
+	para "referencia: hasta"
+	line "un # MUÑECO."
 	done
 
 KantoCeladonMansion3F_MapEvents:

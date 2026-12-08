@@ -10,11 +10,10 @@ UrasoeParkUrasoeTrailGateOfficerScript:
 	jumptextfaceplayer UrasoeParkUrasoeTrailGateOfficerText
 
 UrasoeParkUrasoeTrailGateOfficerText:
-	text "Have you been to"
-	line "WESTPORT CITY?"
-
-	para "There's a tall"
-	line "RADIO TOWER there."
+	text "¿Has estado en"
+	line "CIUDAD PONIENTE?"
+	para "Tiene una TORRE"
+	line "RADIO muy alta."
 	done
 
 UrasoeParkUrasoeTrailGate_MapEvents:

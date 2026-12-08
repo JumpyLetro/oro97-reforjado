@@ -515,7 +515,7 @@ CardFlip_PrintCoinBalance:
 	ret
 
 .CoinStr:
-	db "COIN@"
+	db "FICHAS@"
 
 CardFlip_InitTilemap:
 	xor a

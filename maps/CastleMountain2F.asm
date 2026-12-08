@@ -38,33 +38,32 @@ TrainerGruntM35:
 	end
 	
 GruntM35SeenText:
-	text "Dark and dingy,"
-	line "I couldn't have"
-	cont "picked a better"
-	cont "hideout spot"
-	cont "myself!"
+	text "Oscuro y lúgubre."
+	line "¡No podría haber"
+	cont "elegido un"
+	cont "escondite mejor!"
 	done
 	
 GruntM35BeatenText:
-	text "Now I'm all"
-	line "covered in dust!"
+	text "¡Ahora estoy"
+	line "cubierto de"
+	cont "polvo!"
 	
-	para "I love it!"
+	para "¡Me encanta!"
 	done
 	
 GruntM35AfterBattleText:
-	text "Madame EXECUTIVE"
-	line "always plans the"
-	cont "best missions."
-	
-	para "…Even if this"
-	line "mission involves"
-	cont "hiding as far"
-	cont "away from the"
-	cont "authorities in"
-	cont "NIHON as we can."
-	done
+	text "La EJECUTIVA"
+	line "siempre planea las"
+	cont "mejores misiones."
 
+	para "…Aunque esta"
+	line "consista en escon-"
+	cont "dernos lo más"
+	cont "lejos posible de"
+	cont "las autoridades de"
+	cont "NIHON."
+	done
 
 TrainerGruntM36:
 	trainer GRUNTM, GRUNTM_36, EVENT_BEAT_ROCKET_GRUNTM_36, GruntM36SeenText, GruntM36BeatenText, 0, .Script
@@ -78,29 +77,29 @@ TrainerGruntM36:
 	end
 	
 GruntM36SeenText:
-	text "We're an elite"
-	line "ROCKET unit!"
+	text "¡Somos una"
+	line "unidad de élite"
+	cont "del TEAM ROCKET!"
 	done
 	
 GruntM36BeatenText:
-	text "Y-you must be"
-	line "elite as well!"
+	text "¡Tú también debes"
+	line "de ser de élite!"
 	done
 	
 GruntM36AfterBattleText:
-	text "Hiding in this"
-	line "CASTLE makes me"
-	cont "feel like we"
-	cont "should call"
-	cont "ourselves a"
-	cont "better name than"
-	cont "just TEAM ROCKET."
-	
-	para "Something like…"
-	
-	para "TEAM GREAT ROCKET!"
-	done
+	text "Escondernos en"
+	line "este CASTILLO me"
+	cont "hace pensar que"
+	cont "deberíamos tener"
+	cont "un nombre mejor"
+	cont "que TEAM ROCKET."
 
+	para "Algo como…"
+
+	para "¡TEAM SÚPER"
+	line "ROCKET!"
+	done
 
 TrainerGruntF10:
 	trainer GRUNTF, GRUNTF_10, EVENT_BEAT_ROCKET_GRUNTF_10, GruntF10SeenText, GruntF10BeatenText, 0, .Script
@@ -114,29 +113,30 @@ TrainerGruntF10:
 	end
 	
 GruntF10SeenText:
-	text "Madame EXECUTIVE"
-	line "is too good to"
-	cont "fight some kid"
-	cont "like you, so"
-	cont "it's up to me!"
+	text "La EJECUTIVA es"
+	line "demasiado"
+	cont "importante para"
+	cont "luchar contra"
+	cont "alguien tan joven"
+	cont "como tú. ¡Me toca!"
 	done
 	
 GruntF10BeatenText:
-	text "You're not"
-	line "kidding around!"
+	text "¡Eres joven pero"
+	line "fuerte!"
 	done
 	
 GruntF10AfterBattleText:
-	text "There's more girls"
-	line "in our unit than"
-	cont "most others."
-	
-	para "That's because"
-	line "madame EXECUTIVE"
-	cont "picks all the"
-	cont "toughest girls"
-	cont "in TEAM ROCKET"
-	cont "to train herself!"
+	text "En nuestra unidad"
+	line "hay más chicas que"
+	cont "en las demás."
+
+	para "Es porque la"
+	line "EJECUTIVA elige"
+	cont "a las chicas más"
+	cont "duras del TEAM"
+	cont "ROCKET para entre-"
+	cont "narlas ella misma."
 	done
 
 TrainerGruntF11:
@@ -151,29 +151,31 @@ TrainerGruntF11:
 	end
 	
 GruntF11SeenText:
-	text "I heard that this"
-	line "old CASTLE is"
-	cont "cursed! As if I"
-	cont "would believe in"
-	cont "something so"
-	cont "stupid!"
+	text "¡He oído que este"
+	line "viejo CASTILLO"
+	cont "está maldito!"
+
+	para "¡Como si creyera"
+	line "en semejante"
+	cont "chorrada!"
 	done
 	
 GruntF11BeatenText:
-	text "Curses!"
+	text "¡Maldita sea!"
 	done
 	
 GruntF11AfterBattleText:
-	text "Everybody in town"
-	line "is afraid to come"
-	cont "in here because"
-	cont "of some GREEN"
-	cont "DRAGON and some"
-	cont "sad woman ghost."
-	
-	para "Well good! It"
-	line "means nobody will"
-	cont "come bother us!"
+	text "Todo el pueblo"
+	line "tiene miedo de"
+	cont "entrar por ese"
+	cont "DRAGÓN VERDE y"
+	cont "el fantasma de"
+	cont "esa mujer."
+
+	para "¡Pues mejor!"
+
+	para "¡Así nadie vendrá"
+	line "a molestarnos!"
 	done
 
 HiddenDebris1:

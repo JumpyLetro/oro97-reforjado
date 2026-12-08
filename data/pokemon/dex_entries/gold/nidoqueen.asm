@@ -1,10 +1,10 @@
-	db "DRILL@" ; species name
-	dw 403, 1320 ; height, weight
+	db "TALADRO@" ; species name
+	dw 13, 600 ; height, weight
 
-	db   "Its body is cover-"
-	next "ed with needle-"
-	next "like scales. It"
+	db   "Las duras escamas"
+	next "que le recubren"
+	next "el cuerpo son una"
 
-	page "never shows signs"
-	next "of shrinking from"
-	next "any attack.@"
+	page "protección"
+	next "excelente contra"
+	next "cualquier ataque.@"

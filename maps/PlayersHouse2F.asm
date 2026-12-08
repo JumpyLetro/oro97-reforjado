@@ -40,7 +40,7 @@ MeetKenScript:
 PlayersHouse2F_Ken:
 	faceplayer
 	opentext
-	writetext KenGreeting1
+	writetext KenGreeting1 ; TODO : Comprueba la lógica de este
 	waitbutton
 	checkevent EVENT_GOT_A_POKEMON_FROM_OAK
 	iftrue .KenPart2
@@ -79,36 +79,44 @@ PlayersHouse2F_Ken:
 	end
 
 KenGreeting1:
-	text "KEN: Hey, <PLAYER>!"
-	para "I think I saw that"
-	line "you got a new"
-	cont "e-mail on your PC."
-	para "You might want to"
-	line "check that before"
-	cont "you leave."
+	text "KEN: ¡Ey, <PLAYER>!"
+	para "Creo que tienes"
+	line "un correo nuevo"
+	cont "en tu PC."
+	para "¡Deberías leerlo"
+	line "antes de irte!"
 	done
-	
+
 KenGreeting2:
-	text "KEN: Hey, <PLAYER>!"
-	para "PROF.OAK asked you"
-	line "to help him make"
-	cont "a new #DEX?"
-	para "Wow, that's wild!"
-	line "Good luck on your"
-	cont "#MON journey!"
+	text "KEN: ¡Ey, <PLAYER>!"
+	para "¿El PROF. OAK te"
+	line "pidió que lo"
+	para "ayudases a"
+	line "completar una"
+	cont "nueva #DEX?"
+	para "¡Uau! ¡Qué fuerte!"
+	line "¡Buena suerte en"
+	cont "tu aventura!"
 	done
-	
+
+
 KenGreeting3:
-	text "I got an interview"
-	line "for a job as a"
-	para "radio DJ in"
-	line "WESTPORT CITY!"
-	para "I could be on the"
-	line "radio! How crazy!"
-	para "Listen for me in"
-	line "the future!"
-	para "And good luck out"
-	line "there!"
+	text "¡Me han llamado"
+	line "para una"
+	para "entrevista de"
+	line "trabajo como DJ de"
+	para "radio en CIUDAD"
+	line "PONIENTE!"
+
+	para "¡Podrías escuchar"
+	line "a tu hermano en"
+	cont "la radio!"
+
+	para "¡Deséame suerte!"
+
+	para "¡La misma que yo"
+	line "te deseo a ti!"
+	done
 	done
 
 
@@ -175,35 +183,36 @@ PlayerToReadEmailMovement:
 	step_end
 
 PlayersDollText:
-	text "It's a doll you"
-	line "got as a Christmas"
-	cont "present from a"
-	cont "relative in KANTO."
+	text "Es un muñeco que"
+	line "un familiar de"
+	para "KANTO te regaló"
+	line "en Navidad."
 	done
 
 PlayersRadioText2:
-	text "<PLAY_G> turned"
-	line "on the PC."
+	text "<PLAYER> encendió"
+	line "el PC."
 	
-	para "What's this?"
-	line "A new e-mail?"
+	para "¿Eh? ¡Parece que"
+	line "hay un nuevo"
+	para "correo dirigido a"
+	line "<PLAYER>!"
 	
 	para "…"
 	
-	para "I hope you'll"
-	line "excuse the sudden"
-	para "e-mail, but"
-	line "there's something"
-	para "that I would"
-	line "like to entrust"
-	para "you with."
+	para "Espero que me"
+	line "disculpes por"
+	para "enviarte un correo"
+	line "tan de repente,"
+	para "pero hay algo que"
+	line "me gustaría"
+	cont "entregarte."
 	
-	para "Won't you come by"
-	line "to collect it?"
+	para "¿Te importaría"
+	line "venir a recogerlo?"
 	
-	para "#MON researcher"
-	line "OAK"
-	
+	para "OAK, investigador"
+	line "#MON"	
 	done
 
 PlayersHouse2F_MapEvents:

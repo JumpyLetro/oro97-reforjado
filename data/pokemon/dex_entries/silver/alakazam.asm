@@ -1,10 +1,10 @@
 	db "PSI@" ; species name
-	dw 411, 1060 ; height, weight
+	dw 15, 480 ; height, weight
 
-	db   "Its brain cells"
-	next "multiply continu-"
-	next "ally until it"
+	db   "Tiene un C.I."
+	next "fuera de lo común."
+	next "Lo analiza todo al"
 
-	page "dies. As a result,"
-	next "it remembers"
-	next "everything.@"
+	page "detalle para coger"
+	next "ventaja en los"
+	next "combates.@"

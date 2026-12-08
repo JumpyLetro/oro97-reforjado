@@ -73,71 +73,61 @@ CredCheckRight:
 
 
 EventCopHALT:
-	text "HALT!"
+	text "¡ALTO!"
 	done
 
 EventCopText:
-	text "This is a"
-	line "restricted area!"
-	
-	para "No #MON"
-	line "trainers are"
-	cont "allowed past this"
-	cont "poin-"
-	
-	para "Wait."
-	
-	para "… … …"
-	line "… … …"
-	
-	para "Are you…"
-	
-	para "<PLAY_G>, the"
-	line "NIHON LEAGUE's"
-	cont "new CHAMPION?"
-	
-	para "You are!"
-	line "My apologies!"
-	
-	para "The two SOUTHERN"
-	line "ISLANDS are off"
-	cont "limits to members"
-	cont "of the general"
-	cont "public, but"
-	cont "someone of your"
-	cont "high level of"
-	cont "clearance I'll"
-	cont "allow through."
-	
-	para "These islands are"
-	line "natural #MON"
-	cont "paradises, fully"
-	cont "unspoiled by man."
-	
-	para "As such they are"
-	line "highly valuable"
-	cont "for scientific"
-	cont "research."
-	
-	para "I assume you"
-	line "must have been"
-	cont "informed by BLUE."
-	
-	para "He passed through"
-	line "on his way to"
-	cont "conduct research"
-	cont "on RAINBOW ISLAND"
-	cont "to the west."
-	
-	para "Now, carry on!"
+	text "¡Esta es una zona"
+	line "restringida!"
+	para "No se permiten"
+	line "entrenadores"
+	cont "#MON a partir"
+	cont "de…"
+	para "Un momento."
+	para "<……>"
+	line "<……>"
+	para "¿Eres…"
+	para "¿<PLAYER>?"
+	line "¡Entonces tú has"
+	cont "vencido la LIGA"
+	para "de NIHON!"
+	line "¡Mis disculpas!"
+	para "No se permite el"
+	line "paso a las ISLAS"
+	para "DEL SUR a gente de"
+	line "a pie, pero puedo"
+	para "permitir que viaje"
+	line "hasta allí alguien"
+	para "con una autoridad"
+	line "como la tuya."
+	para "Esas ISLAS son"
+	line "paraísos naturales"
+	para "de los #MON,"
+	line "libres de la"
+	cont "intervención"
+	cont "humana."
+	para "Es por ese motivo"
+	line "que tienen un gran"
+	para "valor para la"
+	line "investigación"
+	cont "científica."
+	para "Supongo que AZUL"
+	line "te ha informado"
+	cont "sobre ello."
+	para "Fue hacia allí"
+	line "para realizar una"
+	para "investigación en"
+	line "la ISLA ARCOÍRIS,"
+	cont "al oeste."
+	para "¡Puedes continuar!"
 	done
 
 ForkedStraitGateCopScript:
 	jumptextfaceplayer ForkedStraitGateCopNormalText
 	
 ForkedStraitGateCopNormalText:
-	text "<PLAY_G>!"
-	line "You may proceed!"
+	text "¡<PLAYER>!"
+	line "¡Puedes pasar!"
 	done
 
 
@@ -145,35 +135,37 @@ ForkedStraitGateScientist1Script:
 	jumptextfaceplayer ForkedStraitGateScientist1Text
 	
 ForkedStraitGateScientist1Text:
-	text "TROPICAL ISLAND"
-	line "to the east is"
-	cont "full of rare"
-	cont "#MON species!"
-	
-	para "I'm researching"
-	line "the potential"
-	cont "of a NEW SPECIES"
-	cont "on the island."
+	text "¡La ISLA TROPICAL,"
+	line "al este, está"
+	para "llena de especies"
+	line "raras de #MON!"
+	para "Estoy investigando"
+	line "una potencial"
+	para "NUEVA ESPECIE en"
+	line "la isla."
 	done
 
 ForkedStraitGateScientist2Script:
 	jumptextfaceplayer ForkedStraitGateScientist2Text
 	
 ForkedStraitGateScientist2Text:
-	text "I'm one of the"
-	line "lucky few that"
-	cont "could obtain the"
-	cont "clearance needed"
-	cont "to study the"
-	cont "SOUTHERN ISLANDS."
-	
-	para "They're even"
-	line "printing a promo"
-	cont "card set with"
-	cont "the incredible"
-	cont "#MON photos"
-	cont "taken during our"
-	cont "research tour!"
+	text "Soy una de las"
+	line "pocas personas que"
+	para "ha tenido la"
+	line "suerte de obtener"
+	para "una autorización"
+	line "para estudiar las"
+	cont "ISLAS DEL SUR."
+	para "¡Incluso están"
+	line "imprimiendo un"
+	para "conjunto de tarje-"
+	line "tas promocionales"
+	para "con las increíbles"
+	line "fotos que tomamos"
+	para "a los #MON"
+	line "durante nuestro"
+	cont "viaje de"
+	cont "investigación!"
 	done
 
 
@@ -181,19 +173,19 @@ ForkedStraitGateScientist3Script:
 	jumptextfaceplayer ForkedStraitGateScientist3Text
 	
 ForkedStraitGateScientist3Text:
-	text "There's ancient"
-	line "manuscripts that"
-	cont "describe RAINBOW"
-	cont "ISLAND as a"
-	cont "miraculous site"
-	cont "cloaked always in"
-	cont "rainbow light."
-	
-	para "I wonder if that"
-	line "was just a legend"
-	cont "or if the island"
-	cont "really had some"
-	cont "special power…"
+	text "Existen antiguos"
+	line "manuscritos que"
+	para "describen la ISLA"
+	line "ARCOÍRIS como un"
+	para "lugar milagroso"
+	line "que siempre está"
+	para "envuelto en una"
+	line "luz iridiscente."
+	para "Me pregunto si es"
+	line "solo una leyenda o"
+	para "si realmente la"
+	line "isla tiene algún"
+	cont "poder especial…"
 	done
 
 TropicalSign:
@@ -203,13 +195,13 @@ RainbowSign:
 	jumptext RainbowSignText
 	
 TropicalSignText:
-	text "TROPICAL ISLAND"
-	line "AHEAD TO EAST"
+	text "HACIA EL ESTE"
+	line "ISLA TROPICAL"
 	done
 	
 RainbowSignText:
-	text "RAINBOW ISLAND"
-	line "AHEAD TO WEST"
+	text "HACIA EL OESTE"
+	line "ISLA ARCOÍRIS"
 	done
 
 

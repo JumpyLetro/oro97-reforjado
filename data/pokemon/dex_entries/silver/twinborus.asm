@@ -1,10 +1,10 @@
-	db "DUAL SPIRIT@" ; species name
-	dw 108, 30 ; height, weight
-
-	db   "This #MON is"
-	next "a living embryo"
-	next "that has split"
-
-	page "into two separate"
-	next "#MON with two"
-	next "personalities.@"
+	db "DÚO@" ; species name
+	dw 5, 14 ; height, weight
+	
+	db   "Un embrión"
+	next "viviente que se"
+	next "separó en dos"
+	
+	page "#MON con"
+	next "diferentes"
+	next "personalidades.@"

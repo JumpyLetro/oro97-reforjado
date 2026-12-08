@@ -1,10 +1,10 @@
-	db "SUN@" ; species name
-	dw 207, 190 ; height, weight
+	db "SOL@" ; species name
+	dw 8, 85 ; height, weight
 
-	db   "It converts sun-"
-	next "light into energy."
-	next "In the darkness"
+	db   "A medida que se"
+	next "acerca el verano,"
+	next "va adquiriendo un"
 
-	page "after sunset, it"
-	next "closes its petals"
-	next "and becomes still.@"
+	page "color más vivo e"
+	next "intenso en los pé-"
+	next "talos de la cara.@"

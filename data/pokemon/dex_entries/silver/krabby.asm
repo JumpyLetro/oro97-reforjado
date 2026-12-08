@@ -1,10 +1,10 @@
-	db "RIVER CRAB@" ; species name
-	dw 104, 140 ; height, weight
+	db "CANGREJO@" ; species name
+	dw 4, 65 ; height, weight
 
-	db   "The pincers break"
-	next "off easily. If it"
-	next "loses a pincer,"
+	db   "Si no consigue"
+	next "encontrar comida,"
+	next "se conformará con"
 
-	page "it somehow becomes"
-	next "incapable of walk-"
-	next "ing sideways.@"
+	page "absorber los nu-"
+	next "trientes que pueda"
+	next "haber en la arena.@"

@@ -11,17 +11,51 @@ AmamiSwimmingPool_MapScripts:
 
 	db 0 ; callbacks
 
+GetLanguage_AmamiSwimmingPool:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 AmamiSwimmingPoolSwimmerSquirtle:
 	faceplayer
 	opentext
+	callasm GetLanguage_AmamiSwimmingPool
+	ifequal GBPRINTER_LIGHTEST, .SquirtleENG
+	ifequal GBPRINTER_LIGHTER, .SquirtleENG
+	ifequal GBPRINTER_NORMAL, .SquirtleESP
+	ifequal GBPRINTER_DARKER, .SquirtleESP
+	ifequal GBPRINTER_DARKEST, .SquirtleJPN
+
+.SquirtleENG:
 	checkevent EVENT_AMAMI_SWIMMING_POOL_GOT_SQUIRTLE
-	iftrue .AlreadyGotSquirtle
-	writetext ILoveSquirtleText
+	iftrue .AlreadyGotSquirtle_ENG
+	writetext ILoveSquirtleText_ENG
 	yesorno
 	iffalse .DontTakeSquirtle
 	checkcode VAR_PARTYCOUNT
 	ifequal PARTY_LENGTH, .PartyFullSquirtle
-	writetext ReceiveSquirtleText
+	writetext ReceiveSquirtleText_ENG
+	jump .ReceiveSquirtleDone
+.SquirtleESP:
+	checkevent EVENT_AMAMI_SWIMMING_POOL_GOT_SQUIRTLE
+	iftrue .AlreadyGotSquirtle_ESP
+	writetext ILoveSquirtleText_ESP
+	yesorno
+	iffalse .DontTakeSquirtle
+	checkcode VAR_PARTYCOUNT
+	ifequal PARTY_LENGTH, .PartyFullSquirtle
+	writetext ReceiveSquirtleText_ESP
+	jump .ReceiveSquirtleDone
+.SquirtleJPN:
+	checkevent EVENT_AMAMI_SWIMMING_POOL_GOT_SQUIRTLE
+	iftrue .AlreadyGotSquirtle_JPN
+	writetext ILoveSquirtleText_JPN
+	yesorno
+	iffalse .DontTakeSquirtle
+	checkcode VAR_PARTYCOUNT
+	ifequal PARTY_LENGTH, .PartyFullSquirtle
+	writetext ReceiveSquirtleText_JPN
+.ReceiveSquirtleDone:
 	playsound SFX_CAUGHT_MON
 	waitsfx
 	givepoke SQUIRTLE, 5
@@ -31,12 +65,24 @@ AmamiSwimmingPoolSwimmerSquirtle:
 	setevent EVENT_AMAMI_SWIMMING_POOL_GOT_SQUIRTLE
 	end
 	
-.AlreadyGotSquirtle
-	writetext AlreadyGotSquirtleText
+.AlreadyGotSquirtle_ENG
+	writetext AlreadyGotSquirtleText_ENG
 	waitbutton
 	closetext
 	end
-	
+
+.AlreadyGotSquirtle_ESP
+	writetext AlreadyGotSquirtleText_ESP
+	waitbutton
+	closetext
+	end
+
+.AlreadyGotSquirtle_JPN
+	writetext AlreadyGotSquirtleText_JPN
+	waitbutton
+	closetext
+	end
+
 .DontTakeSquirtle
 	writetext NoSquirtleText
 	waitbutton
@@ -65,91 +111,159 @@ AmamiSwimmingPoolLassScript:
 	jumptextfaceplayer AmamiSwimmingPoolLassText
 	
 AmamiSwimmingPoolLassText:
-	text "A more controlled"
-	line "environment like"
-	para "an indoor pool can"
-	line "be a better place"
-	para "to train weaker"
-	line "#MON than out"
-	cont "on the open sea."
+	text "Un ambiente más"
+	line "controlado, como"
+	para "una piscina"
+	line "cubierta, puede"
+	para "ser un lugar mejor"
+	line "para entrenar"
+	para "#MON débiles"
+	line "que en mar"
+	cont "abierto."
 	done
 	
 AmamiSwimmingPoolBugCatcherText:
-	text "I want to go"
-	line "swimming!"
+	text "¡Quiero ir a"
+	line "nadar!"
 	done
 	
 AmamiSwimmingPoolGrannyText:
-	text "I can't really"
-	line "swim so well any-"
-	cont "more."
-	para "But my #MON"
-	line "love the water,"
-	para "so I bring them"
-	line "here frequently."
+	text "Ya no nado tan"
+	line "bien como antes."
+	para "Pero a mis #MON"
+	line "les encanta el"
+	para "agua, así que los"
+	line "traigo aquí a"
+	cont "menudo."
 	done
 	
 AmamiSwimmingPoolSwimmerGirlText:
-	text "Water type #MON"
-	line "love being in the"
-	cont "water!"
-	para "Makes sense,"
-	line "right?"
+	text "¡A los #MON de"
+	line "agua les encanta"
+	cont "nadar!"
+	para "Tiene sentido,"
+	line "¿no?"
 	done
 	
 AmamiSwimmingPoolSwimmerGuyText:
-	text "Swimming is good"
-	line "exercise for both"
-	para "people and #-"
-	line "MON!"
+	text "¡Nadar es un buen"
+	line "ejercicio tanto"
+	cont "para personas como"
+	cont "#MON!"
 	done
 	
-ReceiveSquirtleText:
-	text "<PLAYER> received"
+ReceiveSquirtleText_ENG:
+	text "<PLAYER> recibió a"
 	line "SQUIRTLE."
 	done
-	
-AlreadyGotSquirtleText:
-	text "I come here to"
-	line "swim with my"
-	para "SQUIRTLE almost"
-	line "every day!"
+
+ReceiveSquirtleText_ESP:
+	text "<PLAYER> recibió a"
+	line "CAPARUZÓN."
+	done
+
+ReceiveSquirtleText_JPN:
+	text "<PLAYER> recibió a"
+	line "ZENIGAME."
 	done
 	
+AlreadyGotSquirtleText_ENG:
+	text "¡Vengo a nadar"
+	line "aquí con mi"
+	cont "SQUIRTLE casi a"
+	cont "diario!"
+	done
+
+AlreadyGotSquirtleText_ESP:
+	text "¡Vengo a nadar"
+	line "aquí con mi"
+	cont "CAPARUZÓN casi a"
+	cont "diario!"
+	done
+
+AlreadyGotSquirtleText_JPN:
+	text "¡Vengo a nadar"
+	line "aquí con mi"
+	cont "ZENIGAME casi a"
+	cont "diario!"
+	done
+
 PartyFullSquirtleText:
-	text "You've already got"
-	line "too many #MON"
-	cont "with you!"
+	text "¡Ya llevas muchos"
+	line "#MON en tu"
+	cont "equipo!"
 	done
 	
 NoSquirtleText:
-	text "You sure?"
-	para "They're such great"
+	text "¿Seguro?"
+	para "¡Es un gran"
 	line "#MON!"
 	done
 	
 	
-ILoveSquirtleText:
-	text "SQUIRTLE are great"
-	line "swimmers!"
-	para "Have you ever gone"
-	line "swimming with a"
-	cont "SQUIRTLE?"
-	para "You have to try"
-	line "it!"
-	para "They're also great"
-	line "#MON to raise!"
-	para "I've got a young"
-	line "one that needs"
-	para "someone to train"
-	line "it."
-	para "Here, you should"
-	line "raise a SQUIRTLE!"
+ILoveSquirtleText_ENG:
+	text "¡Los SQUIRTLE son"
+	line "fantásticos"
+	cont "nadadores!"
+	para "¿Has nadado alguna"
+	line "vez con uno?"
+	para "¡Tienes que"
+	line "intentarlo!"
+	para "Entrenarlos"
+	line "también es una"
+	cont "gran experiencia."
+	para "Tengo uno joven"
+	line "que necesita que"
+	cont "alguien lo cuide."
+	para "¡Deberías entrenar"
+	line "a este SQUIRTLE!"
+	para "¿Te gustaría"
+	line "llevártelo?"
+	done
+
+ILoveSquirtleText_ESP:
+	text "¡Los CAPARUZÓN"
+	line "son fantásticos"
+	cont "nadadores!"
+	para "¿Has nadado alguna"
+	line "vez con uno?"
+	para "¡Tienes que"
+	line "intentarlo!"
+	para "Entrenarlos"
+	line "también es una"
+	cont "gran experiencia."
+	para "Tengo uno joven"
+	line "que necesita que"
+	cont "alguien lo cuide."
+	para "¡Deberías entrenar"
+	line "a este CAPARUZÓN!"
+	para "¿Te gustaría"
+	line "llevártelo?"
+	done
+
+ILoveSquirtleText_JPN:
+	text "¡Los ZENIGAME son"
+	line "fantásticos"
+	cont "nadadores!"
+	para "¿Has nadado alguna"
+	line "vez con uno?"
+	para "¡Tienes que"
+	line "intentarlo!"
+	para "Entrenarlos"
+	line "también es una"
+	cont "gran experiencia."
+	para "Tengo uno joven"
+	line "que necesita que"
+	cont "alguien lo cuide."
+	para "¡Deberías entrenar"
+	line "a este ZENIGAME!"
+	para "¿Te gustaría"
+	line "llevártelo?"
 	done
 	
 GiveSquirtleText:
-	text "Help it grow up"
-	line "big and strong!"
+	text "¡Ayúdalo a crecer"
+	line "sano y fuerte!"
 	done
 	
 AmamiSwimmingPool_MapEvents:

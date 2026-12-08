@@ -1,10 +1,10 @@
-	db "MAGNET@" ; species name
-	dw 303, 1320 ; height, weight
+	db "IMÁN@" ; species name
+	dw 10, 600 ; height, weight
 
-	db   "Three MAGNEMITE"
-	next "are linked by a"
-	next "strong magnetic"
+	db   "Al unirse varios"
+	next "MAGNETON, se crea"
+	next "una tormenta"
 
-	page "force. Earaches"
-	next "will occur if you"
-	next "get too close.@"
+	page "magnética que"
+	next "trastorna las"
+	next "ondas de radio.@"

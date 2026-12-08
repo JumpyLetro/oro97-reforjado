@@ -1,10 +1,10 @@
-	db "JET@" ; species name
-	dw 200, 260 ; height, weight
+	db "REACTOR@" ; species name
+	dw 6, 120 ; height, weight
 
-	db   "It has superb ac-"
-	next "curacy. The water"
-	next "it shoots out can"
+	db   "Para escapar de su"
+	next "oponente, puede"
+	next "echar agua por la"
 
-	page "strike even moving"
-	next "prey from more"
-	next "than 300 feet.@"
+	page "boca. Además,"
+	next "usa el impulso"
+	next "para retroceder.@"

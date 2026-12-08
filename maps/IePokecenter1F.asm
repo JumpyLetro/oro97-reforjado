@@ -19,26 +19,25 @@ IePCNPC2Script:
 
 
 IePCNPC1Text:
-	text "I saw her!"
-	line "I saw the sad"
-	cont "woman's ghost up"
-	cont "on the balcony"
-	cont "above the CASTLE!"
-	
-	para "Nobody else will"
-	line "believe me but"
-	cont "it's true!"
+	text "¡La he visto!"
+	line "¡Vi al fantasma de"
+	cont "aquella dama tris-"
+	cont "te en el balcón"
+	cont "sobre el CASTILLO!"
+
+	para "¡Nadie me cree,"
+	line "pero es verdad!"
 	done
 
 IePCNPC2Text:
-	text "I'd go explore"
-	line "the inside of"
-	cont "CASTLE MOUNTAIN"
-	cont "but I don't want"
-	cont "to have a run in"
-	cont "with the GREEN"
-	cont "DRAGON!"
+	text "Exploraría el"
+	line "interior de la"
+	cont "MONTAÑA CASTILLO,"
+	cont "pero no quiero"
+	cont "toparme con el"
+	cont "DRAGÓN VERDE."
 	done
+
 
 
 IePokecenter1F_MapEvents:

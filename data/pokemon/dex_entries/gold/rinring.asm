@@ -1,10 +1,10 @@
-	db "LOUDCAT@" ; species name
-	dw 109, 220 ; height, weight
-
-	db   "This noisy #MON"
-	next "rings its bell"
-	next "for food, pets,"
-
-	page "and most of all"
-	next "the attention of"
-	next "its trainer.@"
+	db "GATO RUIDO@" ; species name
+	dw 5, 100 ; height, weight
+	
+	db   "Es muy juguetón y"
+	next "siempre está"
+	next "haciendo ruido con"
+	
+	page "tal de ser el"
+	next "centro de"
+	next "atención.@"

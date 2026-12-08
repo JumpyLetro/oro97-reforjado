@@ -19,22 +19,21 @@ KikaiPokecenter1FBlackBelt2Script:
 
 
 KikaiPokecenter1FBlackBeltText1:
-	text "I've been in this"
-	line "#MON CENTER"
-	cont "12 times in the"
-	cont "last week!"
+	text "¡Llegué a venir"
+	line "doce veces a este"
+	para "CENTRO #MON"
+	line "durante la semana"
+	cont "pasada!"
 	done
 
 KikaiPokecenter1FBlackBeltText2:
-	text "This place makes"
-	line "me wish people"
-	cont "could be healed"
-	cont "so easily."
-	
-	para "If they could,"
-	line "I would be able"
-	cont "to train much"
-	cont "harder!"
+	text "Ojalá la gente se"
+	line "curase igual de"
+	cont "rápido que los"
+	cont "#MON."
+	para "Si fuese así,"
+	line "¡podría entrenar"
+	cont "mucho más duro!"
 	done
 
 KikaiPokecenter1F_MapEvents:

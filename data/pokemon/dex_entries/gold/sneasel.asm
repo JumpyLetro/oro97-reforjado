@@ -1,10 +1,10 @@
-	db "SHARP CLAW@" ; species name
-	dw 211, 620 ; height, weight
+	db "GARRA-FILO@" ; species name
+	dw 9, 280 ; height, weight
 
-	db   "Its paws conceal"
-	next "sharp claws. If"
-	next "attacked, it sud-"
+	db   "Este #MON es"
+	next "muy astuto."
+	next "Se vale de la"
 
-	page "denly extends the"
-	next "claws and startles"
-	next "its enemy.@"
+	page "oscuridad de la"
+	next "noche para atacar"
+	next "a su presa.@"

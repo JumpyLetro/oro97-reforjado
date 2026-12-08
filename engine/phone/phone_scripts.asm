@@ -4,6 +4,11 @@ UnusedPhoneScript:
 
 ; Mom
 
+GetLanguage_OakPhone:
+	ld a, [wGBPrinter]
+	ld [wScriptVar], a
+	ret
+
 MomPhoneScript:
 	checkevent EVENT_TALKED_TO_MOM_AFTER_GETTING_POKEDEX
 	iftrue .bcec5
@@ -282,8 +287,26 @@ OakPhoneScript2:
 	specialphonecall SPECIALCALL_NONE
 	end
 
+
+
 .disaster
-	farwritetext OakPhoneDisasterText
+	callasm GetLanguage_OakPhone
+	ifequal GBPRINTER_NORMAL, .DisasterSpanish
+	ifequal GBPRINTER_DARKER, .DisasterSpanish
+	ifequal GBPRINTER_DARKEST, .DisasterJapanese
+
+.DisasterEnglish
+	farwritetext OakPhoneDisasterText_ENG
+	jump .DisasterDone
+
+.DisasterSpanish
+	farwritetext OakPhoneDisasterText_ESP
+	jump .DisasterDone
+
+.DisasterJapanese
+	farwritetext OakPhoneDisasterText_JPN
+
+.DisasterDone
 	specialphonecall SPECIALCALL_NONE
 	setevent EVENT_ELM_CALLED_ABOUT_STOLEN_POKEMON
 	end

@@ -8,6 +8,10 @@
 	const ROUTE35_FISHER
 	const ROUTE35_SLOWPOKE1
 	const ROUTE35_SLOWPOKE2
+GetLanguage_Route103:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 Route103_MapScripts:
 	db 2 ; scene scripts
@@ -24,26 +28,59 @@ Route103_MapScripts:
 	
 Route103SlowpokeScript:
 	opentext
-	writetext Route103SlowpokeText1
+	callasm GetLanguage_Route103
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext Route103SlowpokeText1_ENG
+	jump .Continued
+.Spanish:
+	writetext Route103SlowpokeText1_ESP
+	jump .Continued
+.Japanese:
+	writetext Route103SlowpokeText1_JPN
+.Continued:
 	pause 60
 	writetext Route103SlowpokeText2
 	cry SLOWPOKE
 	waitbutton
 	closetext
 	end
-	
+
 Route103SlowpokeGuyScript:
 	faceplayer
 	opentext
 	checkevent EVENT_BEAT_WHITNEY
 	iftrue .slowpokegone
-	writetext SlowpokeGuyText1
-	waitbutton
-	closetext
-	end
-	
-.slowpokegone
-	writetext SlowpokeGuyText2
+	callasm GetLanguage_Route103
+	ifequal GBPRINTER_NORMAL, .Spanish1
+	ifequal GBPRINTER_DARKER, .Spanish1
+	ifequal GBPRINTER_DARKEST, .Japanese1
+.English1:
+	writetext SlowpokeGuyText1_ENG
+	jump .Done
+.Spanish1:
+	writetext SlowpokeGuyText1_ESP
+	jump .Done
+.Japanese1:
+	writetext SlowpokeGuyText1_JPN
+	jump .Done
+
+.slowpokegone:
+	callasm GetLanguage_Route103
+	ifequal GBPRINTER_NORMAL, .Spanish2
+	ifequal GBPRINTER_DARKER, .Spanish2
+	ifequal GBPRINTER_DARKEST, .Japanese2
+.English2:
+	writetext SlowpokeGuyText2_ENG
+	jump .Done
+.Spanish2:
+	writetext SlowpokeGuyText2_ESP
+	jump .Done
+.Japanese2:
+	writetext SlowpokeGuyText2_JPN
+.Done:
 	waitbutton
 	closetext
 	end
@@ -52,7 +89,22 @@ SlowpokeVendor:
 	faceplayer
 	turnobject PLAYER, UP
 	opentext
-	writetext Text_MillionDollarSlowpokeTail
+	callasm GetLanguage_Route103
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext Text_MillionDollarSlowpokeTail_ENG
+	jump .Continue
+.Spanish:
+	writetext Text_MillionDollarSlowpokeTail_ESP
+	jump .Continue
+.Japanese:
+	writetext Text_MillionDollarSlowpokeTail_JPN
+	jump .Continue
+.Continue:
 	yesorno
 	iffalse .scenerefused
 	writetext Text_ThoughtKidsWereLoaded
@@ -129,7 +181,22 @@ Route103FruitTree:
 SlowpokeTailSalesmanScript:
 	faceplayer
 	opentext
-	writetext Text_MillionDollarSlowpokeTail
+	callasm GetLanguage_Route103
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext Text_MillionDollarSlowpokeTail_ENG
+	jump .Continue
+.Spanish:
+	writetext Text_MillionDollarSlowpokeTail_ESP
+	jump .Continue
+.Japanese:
+	writetext Text_MillionDollarSlowpokeTail_JPN
+	jump .Continue
+.Continue:
 	yesorno
 	iffalse .refused
 	writetext Text_ThoughtKidsWereLoaded
@@ -144,141 +211,218 @@ SlowpokeTailSalesmanScript:
 	end
 	
 
-Text_MillionDollarSlowpokeTail:
-	text "Hey, kid!"
-	para "How would you like"
-	line "to have this"
-
-	para "tasty, nutritious"
-	line "SLOWPOKETAIL?"
-
-	para "For you right now,"
-	line "just ¥1,000,000!"
-
-	para "You'll want this!"
+Text_MillionDollarSlowpokeTail_ENG:
+	text "¡Eh, tú!"
+	para "¿Te gustaría tener"
+	line "esta sabrosa y"
+	para "nutritiva"
+	line "COLASLOWPOKE?"
+	para "¡Sólo te costará"
+	line "1.000.000¥!"
+	para "¡Te gustará!"
+	para "¿Qué me dices?"
+	done
+Text_MillionDollarSlowpokeTail_ESP:
+	text "¡Eh, tú!"
+	para "¿Te gustaría tener"
+	line "esta sabrosa y"
+	para "nutritiva"
+	line "COLAFLEMOSTRUO?"
+	para "¡Sólo te costará"
+	line "1.000.000¥!"
+	para "¡Te gustará!"
+	para "¿Qué me dices?"
+	done
+Text_MillionDollarSlowpokeTail_JPN:
+	text "¡Eh, tú!"
+	para "¿Te gustaría tener"
+	line "esta sabrosa y"
+	para "nutritiva"
+	line "COLA YADON?"
+	para "¡Sólo te costará"
+	line "1.000.000¥!"
+	para "¡Te gustará!"
+	para "¿Qué me dices?"
 	done
 
 Text_ThoughtKidsWereLoaded:
-	text "Tch! I thought"
-	line "kids these days"
-	cont "were loaded…"
+	text "¡Vaya! Pensaba que"
+	line "los niños de hoy"
+	cont "en día estaban"
+	cont "forrados…"
 	done
 
 Text_RefusedToBuySlowpokeTail:
-	text "You don't want it?"
-	line "Then scram. Shoo!"
+	text "¿No la quieres?"
+	line "Pues lárgate."
 	done
 
 CamperIvanSeenText:
-	text "I've been getting"
-	line "#MON data off"
-
-	para "my radio. I think"
-	line "I'm good."
+	text "He estado cogiendo"
+	line "datos de #MON"
+	para "de mi radio. Creo"
+	line "que soy bueno."
 	done
 
 CamperIvanBeatenText:
-	text "I give!"
+	text "¡Me rindo!"
 	done
 
 CamperIvanAfterBattleText:
-	text "Music on the radio"
-	line "changes the moods"
-	cont "of wild #MON."
+	text "La música de la"
+	line "radio cambia el"
+	para "ánimo de los"
+	line "#MON salvajes."
 	done
 
 PicnickerKimSeenText:
-	text "Have you been to"
-	line "any #MON GYMS?"
+	text "¿Has ido a algún"
+	line "GIMNASIO #MON?"
 	done
 
 PicnickerKimBeatenText:
-	text "Oh. I couldn't"
-	line "win…"
+	text "¡Vaya! No pude"
+	line "ganar…"
 	done
 
 PicnickerKimAfterBattleText:
-	text "The GYM BADGES are"
-	line "pretty. I collect"
-	cont "them."
+	text "Me gustan las"
+	line "MEDALLAS de los"
+	cont "GIMNASIOS."
+	para "Las colecciono."
 	done
 
 BirdKeeperBryanSeenText:
-	text "What kinds of"
-	line "BALLS do you use?"
+	text "¿Qué tipo de"
+	line "# BALL usas?"
 	done
 
 BirdKeeperBryanBeatenText:
-	text "Yikes! Not fast"
-	line "enough!"
+	text "¡Vaya! ¡No lo"
+	line "bastante rápido!"
 	done
 
 BirdKeeperBryanAfterBattleText:
-	text "Some #MON flee"
-	line "right away."
-
-	para "If you can get"
-	line "ahold of KURT's"
-	para "custom FAST BALLS,"
-	line "they're great for"
-	cont "quick #MON."
+	text "Algunos #MON"
+	line "huyen enseguida."
+	para "Si puedes hazte"
+	line "con algunas"
+	para "RAPID BALLS de"
+	line "CÉSAR, te ayudarán"
+	cont "contra #MON"
+	cont "escurridizos."
 	done
 
 JugglerIrwin1SeenText:
-	text "Behold my graceful"
-	line "BALL dexterity!"
+	text "¡Observa cómo uso"
+	line "las # BALL!"
 	done
 
 JugglerIrwin1BeatenText:
-	text "Whew! That was a"
-	line "jolt!"
+	text "¡Uauuu! ¡Vaya"
+	line "sacudida!"
 	done
 
 JugglerIrwinAfterBattleText:
-	text "I was going to"
-	line "dazzle you with my"
-	cont "prize #MON."
-
-	para "But your prowess"
-	line "electrified me!"
+	text "Te iba a"
+	line "deslumbrar con mi"
+	cont "preciado #MON."
+	para "¡Pero tu habilidad"
+	line "me electrificó!"
 	done
 	
-Route103SlowpokeText1:
-	text "SLOWPOKE: …"
+Route103SlowpokeText1_ENG:
+	text "SLOWPOKE: ¡Mmm!"
+	line "(Bostezo)."
+	done
 
-	para "<……> <……> <……>"
+Route103SlowpokeText1_ESP:
+	text "FLEMOSTRUO: ¡Mmm!"
+	line "(Bostezo)."
+	done
+
+Route103SlowpokeText1_JPN:
+	text "YADON: ¡Mmm!"
+	line "(Bostezo)."
 	done
 
 Route103SlowpokeText2:
-	text "<……> <……>Yawn?"
+	text "<……> <……> <……>"
 	done
 
 Route103SignText:
-	text "ROUTE 103"
-	para "WESTPORT CITY -"
-	line "BIRDON TOWN"
+	text "RUTA 103"
+	para "CIUDAD PONIENTE -"
+	line "PUEBLO ERIAL"
 	done
 	
-SlowpokeGuyText1:
-	text "Yeah…"
+SlowpokeGuyText1_ENG:
+	text "Sí…"
 	
-	para "These SLOWPOKE"
-	line "are always lazing"
-	cont "around here."
+	para "Estos SLOWPOKE"
+	line "suelen gandulear"
+	cont "por aquí."
 	
-	para "It might be a"
-	line "while before the"
-	cont "road is clear…"
+	para "Puede que pase"
+	line "un buen rato"
+	cont "hasta que se"
+	cont "despeje el camino…"
 	done
 	
-SlowpokeGuyText2:
-	text "Looks like the"
-	line "SLOWPOKE have"
-	cont "finally left."
+SlowpokeGuyText1_ESP:
+	text "Sí…"
 	
-	para "You can get to"
-	line "BIRDON TOWN now"
-	cont "if you want."
+	para "Estos FLEMOSTRUOS"
+	line "suelen gandulear"
+	cont "por aquí."
+	
+	para "Puede que pase"
+	line "un buen rato"
+	cont "hasta que se"
+	cont "despeje el camino…"
+	done
+
+SlowpokeGuyText1_JPN:
+	text "Sí…"
+	
+	para "Estos YADON"
+	line "suelen gandulear"
+	cont "por aquí."
+	
+	para "Puede que pase"
+	line "un buen rato"
+	cont "hasta que se"
+	cont "despeje el camino…"
+	done
+
+SlowpokeGuyText2_ENG:
+	text "Parece que los"
+	line "SLOWPOKE por fin"
+	cont "se han marchado."
+	
+	para "Ya puedes ir a"
+	line "PUEBLO ERIAL"
+	cont "si quieres."
+	done
+
+SlowpokeGuyText2_ESP:
+	text "Parece que por fin"
+	line "los FLEMOSTRUOS"
+	cont "se han marchado."
+	
+	para "Ya puedes ir a"
+	line "PUEBLO ERIAL"
+	cont "si quieres."
+	done
+
+SlowpokeGuyText2_JPN:
+	text "Parece que los"
+	line "YADON por fin"
+	cont "se han marchado."
+	
+	para "Ya puedes ir a"
+	line "PUEBLO ERIAL"
+	cont "si quieres."
 	done
 
 Route103_MapEvents:
@@ -306,3 +450,4 @@ Route103_MapEvents:
 	object_event 11, 28, SPRITE_SLOWPOKE, SPRITEMOVEDATA_STANDING_DOWN, 1, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, Route103SlowpokeScript, EVENT_BEAT_WHITNEY
 	object_event  8, 30, SPRITE_POKEFAN_M, SPRITEMOVEDATA_STANDING_DOWN, 1, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, Route103SlowpokeGuyScript, -1
 	object_event 15, 10, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, Route103SuperPotion, EVENT_ROUTE_35_SUPER_POTION
+

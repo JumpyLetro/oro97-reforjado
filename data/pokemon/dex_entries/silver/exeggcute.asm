@@ -1,10 +1,10 @@
-	db "EGG@" ; species name
-	dw 104, 60 ; height, weight
+	db "HUEVO@" ; species name
+	dw 4, 25 ; height, weight
 
-	db   "Using telepathy"
-	next "only they can"
-	next "receive, they"
+	db   "Si alguno se sepa-"
+	next "ra de los seis,"
+	next "la energía que les"
 
-	page "always form a"
-	next "cluster of six"
-	next "EXEGGCUTE.@"
+	page "une le absorberá y"
+	next "le devolverá junto"
+	next "a sus compañeros.@"

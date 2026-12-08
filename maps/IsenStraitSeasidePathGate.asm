@@ -15,23 +15,25 @@ IsenStraitSeasidePathGateBugCatcherScript:
 	jumptextfaceplayer IsenStraitSeasidePathGateBugCatcherText
 	
 IsenStraitSeasidePathGateBugCatcherText:
-	text "The wild #MON"
-	line "on the ISLANDS are"
-	cont "very strong."
-	para "Much more tough"
-	line "than the mainland,"
-	cont "I think."
+	text "Los #MON"
+	line "salvajes de aquí"
+	cont "son muy fuertes."
+	para "Mucho más que los"
+	line "del continente,"
+	cont "diría yo."
 	done
 
 IsenStraitSeasidePathGateOfficerText:
-	text "I've heard that"
-	line "ISEN STRAIT holds"
-	para "hidden remnants of"
-	line "secret experiments"
-	para "into creating a"
-	line "manmade #MON."
-	para "What could that"
-	line "mean?"
+	text "He oído que el"
+	line "ESTRECHO ISEN"
+	para "esconde restos"
+	line "ocultos de"
+	para "experimentos"
+	line "secretos para"
+	cont "crear un #MON"
+	cont "artificial."
+	para "¿Qué podría"
+	line "significar eso?"
 	done
 
 

@@ -29,35 +29,35 @@ SunpointPhotoStudioFishingGuruScriptbackup:
 	end
 
 SunpointPhotoStudioFishingGuruText_Question:
-	text "You have magnifi-"
-	line "cent #MON with"
-	cont "you."
+	text "Llevas unos magní-"
+	line "ficos #MON"
+	cont "contigo."
 
-	para "How about a photo"
-	line "for a souvenir?"
+	para "¿Qué tal una foto"
+	line "conmemorativa?"
 	done
 
 SunpointPhotoStudioFishingGuruText_Yes:
-	text "OK! Big smile now!"
+	text "¡Vale! ¡Sonríe!"
 	done
 
 SunpointPhotoStudioFishingGuruText_No:
-	text "Oh, that's too"
-	line "bad. I thought it"
-
-	para "would be a great"
-	line "memento…"
+	text "¡Oh! ¡Qué mal!"
+	line "Pensaba que sería"
+	para "un maravilloso"
+	line "recuerdo…"
 	done
 
 CianwoodFishGuruText:
-	text "The MAGMA SHAFT"
-	line "on the west side"
-	para "of town is"
-	line "dangerously hot"
-	cont "inside."
-	para "FIRE #MON are"
-	line "said to be"
-	cont "attracted to it."
+	text "El calor que hace"
+	line "en el EJE MAGMA,"
+	para "al oeste de la"
+	line "ciudad, es"
+	cont "peligroso."
+	para "Los #MON de"
+	line "fuego se sienten"
+	cont "atraídos por ese"
+	cont "calor."
 	done
 
 SunpointPhotoStudio_MapEvents:

@@ -1,10 +1,10 @@
-	db "PINCER@" ; species name
-	dw 403, 1320 ; height, weight
+	db "TENAZA@" ; species name
+	dw 13, 600 ; height, weight
 
-	db   "It can hardly"
-	next "lift its massive,"
-	next "overgrown pincer."
+	db   "Las grandes dimen-"
+	next "siones de la pinza"
+	next "que posee son muy"
 
-	page "The pincer's size"
-	next "makes it difficult"
-	next "to aim properly.@"
+	page "útiles en combate,"
+	next "pero un estorbo a"
+	next "la hora de andar.@"

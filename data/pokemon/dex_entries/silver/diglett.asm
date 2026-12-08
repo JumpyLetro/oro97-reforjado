@@ -1,10 +1,10 @@
-	db "MOLE@" ; species name
-	dw 8, 20 ; height, weight
+	db "TOPO@" ; species name
+	dw 2, 8 ; height, weight
 
-	db   "If a DIGLETT DIGS"
-	next "through a field,"
-	next "it leaves the soil"
+	db   "Cava bajo tierra"
+	next "y roe las raíces"
+	next "de los árboles."
 
-	page "perfectly tilled"
-	next "and ideal for"
-	next "planting crops.@"
+	page "Asomará la cabeza"
+	next "sólo cuando el sol"
+	next "no brille.@"

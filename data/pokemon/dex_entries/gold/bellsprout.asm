@@ -1,10 +1,10 @@
-	db "FLOWER@" ; species name
-	dw 204, 90 ; height, weight
+	db "FLOR@" ; species name
+	dw 7, 40 ; height, weight
 
-	db   "Even though its"
-	next "body is extremely"
-	next "skinny, it is"
+	db   "Si detecta algún"
+	next "movimiento, no du-"
+	next "dará ni un segundo"
 
-	page "blindingly fast"
-	next "when catching its"
-	next "prey.@"
+	page "en inclinar el"
+	next "tallo hacia el"
+	next "objeto sospechoso.@"

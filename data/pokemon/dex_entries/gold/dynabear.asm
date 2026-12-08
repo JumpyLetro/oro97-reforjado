@@ -1,10 +1,10 @@
-	db "DEEP FLAME@" ; species name
-	dw 511, 2180 ; height, weight
-
-	db   "The fibres of its"
-	next "mane are infused"
-	next "with explosive"
-
-	page "material. At will"
-	next "it can explode"
-	next "its whole neck.@"
+	db "GRAN LLAMA@" ; species name
+	dw 18, 989 ; height, weight
+	
+	db   "Su calor corporal"
+	next "provoca que el"
+	next "aire que le rodea"
+	
+	page "se vuelva tórrido."
+	next "Acercársele puede"
+	next "causar quemaduras.@"

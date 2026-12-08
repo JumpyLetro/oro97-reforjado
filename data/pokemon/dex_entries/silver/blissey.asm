@@ -1,10 +1,10 @@
-	db "HAPPINESS@" ; species name
-	dw 411, 1030 ; height, weight
+	db "FELICIDAD@" ; species name
+	dw 15, 468 ; height, weight
 
-	db   "It has a very com-"
-	next "passionate nature."
-	next "If it sees a sick"
+	db   "Morder uno de los"
+	next "deliciosos huevos"
+	next "de BLISSEY, logra"
 
-	page "#MON, it will"
-	next "nurse the sufferer"
-	next "back to health.@"
+	page "que todos se"
+	next "vuelvan más"
+	next "agradables.@"

@@ -1,10 +1,10 @@
-	db "FLAME@" ; species name
-	dw 507, 2000 ; height, weight
+	db "LLAMA@" ; species name
+	dw 17, 905 ; height, weight
 
-	db   "If CHARIZARD be-"
-	next "comes furious, the"
-	next "flame at the tip"
+	db   "Utiliza las alas"
+	next "para volar muy"
+	next "alto. La tempera-"
 
-	page "of its tail flares"
-	next "up in a whitish-"
-	next "blue color.@"
+	page "tura de su fuego"
+	next "aumenta al ganar"
+	next "experiencia.@"

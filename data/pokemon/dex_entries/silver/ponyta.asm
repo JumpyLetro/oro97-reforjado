@@ -1,10 +1,10 @@
-	db "FIRE HORSE@" ; species name
-	dw 303, 660 ; height, weight
+	db "CABALLO F.@" ; species name
+	dw 10, 300 ; height, weight
 
-	db   "Its hind legs,"
-	next "which have hard-"
-	next "er-than-diamond"
+	db   "Tras largos perio-"
+	next "dos de entrena-"
+	next "miento en zonas de"
 
-	page "hooves, kick back"
-	next "at any presence it"
-	next "senses behind it.@"
+	page "exhuberante vege-"
+	next "tación, es todo un"
+	next "experto en salto.@"

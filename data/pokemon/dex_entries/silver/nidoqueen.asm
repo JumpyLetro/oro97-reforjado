@@ -1,10 +1,10 @@
-	db "DRILL@" ; species name
-	dw 403, 1320 ; height, weight
+	db "TALADRO@" ; species name
+	dw 13, 600 ; height, weight
 
-	db   "It uses its scaly,"
-	next "rugged body to"
-	next "seal the entrance"
+	db   "Las duras escamas"
+	next "que le recubren"
+	next "el cuerpo son una"
 
-	page "of its nest and"
-	next "protect its young"
-	next "from predators.@"
+	page "protección"
+	next "excelente contra"
+	next "cualquier ataque.@"

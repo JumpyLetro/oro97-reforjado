@@ -10,6 +10,11 @@
 	const ROUTE29_TEACHER2
 	const ROUTE29_FLEDELING
 
+GetLanguage_Route101:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 Route101_MapScripts:
 	db 2 ; scene scripts
 	scene_script .DummyScene0 ; SCENE_ROUTE29_NOTHING
@@ -37,10 +42,23 @@ TrainerFledglingHugo:
 TrainerTeacherColette:
 	trainer POKEFANF, COLETTE, EVENT_BEAT_TEACHER_COLETTE, TeacherColetteSeenText, TeacherColetteBeatenText, 0, .Script
 
+
 .Script:
 	endifjustbattled
 	opentext
-	writetext TeacherColetteAfterBattleText
+	callasm GetLanguage_Route101
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext TeacherColetteAfterBattleText_ENG
+	jump .Continued
+.Spanish:
+	writetext TeacherColetteAfterBattleText_ESP
+	jump .Continued
+.Japanese:
+	writetext TeacherColetteAfterBattleText_JPN
+.Continued:
 	waitbutton
 	closetext
 	end
@@ -233,191 +251,242 @@ DudeMovementData2b:
 	step_end
 	
 DebugSignText:
-	text "Debug sign"
+	text "Cartel Debug"
 	done
 
 CatchingTutorialBoxFullText:
-	text "#MON hide in"
-	line "the grass. Who"
-
-	para "knows when they'll"
-	line "pop out…"
+	text "Los #MON se"
+	line "esconden en la"
+	para "hierba. Nadie sabe"
+	line "cuándo salen…"
 	done
 
 CatchingTutorialIntroText:
-	text "Well, hey now!"
-
-	para "You sure look like"
-	line "a rookie trainer!"
-	
-	para "I bet you'll be"
-	line "wanting to catch"
-	cont "some #MON!"
-
-	para "Would you like me"
-	line "to show you how to"
-	cont "catch #MON?"
+	text "¡Oye, espera!"
+	para "¡Tienes pinta de"
+	line "principiante!"
+	para "¡Seguro que"
+	line "quieres atrapar"
+	cont "algunos #MON!"
+	para "¿Quieres que te"
+	line "enseñe cómo"
+	cont "atrapar #MON?"
 	done
 
 CatchingTutorialDebriefText:
-	text "That's how you do"
-	line "it."
+	text "Así es como se"
+	line "hace."
 
-	para "If you weaken them"
-	line "first, #MON are"
-	cont "easier to catch."
+	para "Si los #MON"
+	line "están débiles, son"
+
+	para "más fáciles de"
+	line "atrapar."
 	done
 
 CatchingTutorialDeclinedText:
-	text "Oh. Fine, then."
-
-	para "Anyway, if you"
-	line "want to catch"
-
-	para "#MON, you have"
-	line "to walk a lot."
+	text "¡Ah! ¡Muy bien!"
+	para "Pero si quieres"
+	line "atrapar #MON,"
+	para "tendrás que"
+	line "caminar mucho."
 	done
 
 CatchingTutorialRepeatText:
-	text "Huh? You want me"
-	line "to show you how to"
-	cont "catch #MON?"
+	text "¿Qué? ¿Quieres que"
+	line "te enseñe a"
+	cont "atrapar #MON?"
 	done
 
 Route101YoungsterText:
-	text "Yo. How are your"
+	text "¿Cómo están tus"
 	line "#MON?"
 
-	para "If they're weak"
-	line "and not ready for"
+	para "Si están débiles y"
+	line "no pueden luchar,"
 
-	para "battle, keep out"
-	line "of the grass."
+	para "no entres en la"
+	line "hierba."
 	done
 
 Route101TeacherText:
-	text "See those ledges?"
-	line "It's scary to jump"
-	cont "off them."
+	text "¿Ves esa cornisa?"
+	line "Da miedo saltarla."
 
-	para "But you can jump"
-	line "down them as a"
-
-	para "shortcut in many"
-	line "places."
+	para "Pero puedes saltar"
+	line "por encima de"
+	para "ellas para usarlas"
+	line "de atajo en muchos"
+	cont "sitios."
 	done
 
 Route101FisherText:
-	text "I wanted to take a"
-	line "break, so I saved"
-
-	para "to record my"
-	line "progress."
-	done
-
-; unused
-Text_WaitingForDay:
-	text "I'm waiting for"
-	line "#MON that"
-
-	para "appear only in the"
-	line "daytime."
+	text "Quería descansar"
+	line "un poco, así que"
+	cont "guardé la partida."
 	done
 
 Route101CooltrainerMText_WaitingForNight:
-	text "I'm waiting for"
-	line "#MON that"
-
-	para "appear only at"
-	line "night."
+	text "Estoy esperando a"
+	line "los #MON que"
+	cont "aparecen sólo por"
+	cont "la noche."
 	done
 
 Route101CooltrainerMText_WaitingForMorning:
-	text "I'm waiting for"
-	line "#MON that"
-
-	para "appear only in the"
-	line "morning."
+	text "Estoy esperando a"
+	line "los #MON que"
+	cont "aparecen sólo por"
+	cont "la mañana."
 	done
 
 
 Route101Sign1Text:
-	text "ROUTE 101"
+	text "RUTA 101"
+	para "PUEBLO SILENTE -"
+	line "CIUDAD PAGOTA"
 
-	para "SILENT TOWN -"
-	line "PAGOTA CITY"
-	
-	para "SILENT HILLS"
-	line "in between."
+	para "COLINAS SILENTES"
+	line "en medio"
 	done
 
 Route101Sign2Text:
-	text "TRAINER TIPS"
-
-	para "No stealing other"
-	line "people's #MON!"
-
-	para "# BALLS are to"
-	line "be thrown only at"
-	cont "wild #MON!"
+	text "PISTAS ENTRENADOR"
+	para "¡No robes los"
+	line "#MON de otros!"
+	para "¡Las # BALLS"
+	line "sólo se lanzan a"
+	cont "#MON salvajes!"
 	done
 
 SilentHillsEntranceSignText:
-	text "SILENT HILLS"
-	
-	para "Entrance to the"
-	line "left."
+	text "COLINAS SILENTES"
+	para "Entrada a la"
+	line "izquierda"
 	done
 	
 TeacherColetteSeenText:
-	text "My CHIX is the"
-	line "cutest in the"
-	cont "world."
+	text_asm
+	ld a, [wGBPrinter]
+	cp GBPRINTER_NORMAL
+	jr z, .Spanish
+	cp GBPRINTER_DARKER
+	jr z, .Spanish
+	cp GBPRINTER_DARKEST
+	jr z, .Japanese
+.English:
+	ld hl, TeacherColetteSeenText_ENG
+	ret
+.Spanish:
+	ld hl, TeacherColetteSeenText_ESP
+	ret
+.Japanese:
+	ld hl, TeacherColetteSeenText_JPN
+	ret
+
+TeacherColetteSeenText_ENG:
+	text "Mi CHIX es el más"
+	line "mono del mundo."
+	done
+
+TeacherColetteSeenText_ESP:
+	text "Mi DOLLUELO es"
+	line "monísimo."
+	done
+
+TeacherColetteSeenText_JPN:
+	text "Mi HINACKS es"
+	line "monísimo."
 	done
 
 TeacherColetteBeatenText:
-	text "My CHIX!"
+	text_asm
+	ld a, [wGBPrinter]
+	cp GBPRINTER_NORMAL
+	jr z, .Spanish
+	cp GBPRINTER_DARKER
+	jr z, .Spanish
+	cp GBPRINTER_DARKEST
+	jr z, .Japanese
+.English:
+	ld hl, TeacherColetteBeatenText_ENG
+	ret
+.Spanish:
+	ld hl, TeacherColetteBeatenText_ESP
+	ret
+.Japanese:
+	ld hl, TeacherColetteBeatenText_JPN
+	ret
+
+TeacherColetteBeatenText_ENG:
+	text "¡Mi CHIX!"
 	done
 
-TeacherColetteAfterBattleText:
-	text "Look how adorable"
-	line "my CHIX acts!"
-
-	para "Isn't it cute"
-	line "enough to make"
-	cont "your heart melt?"
+TeacherColetteBeatenText_ESP:
+	text "¡Mi DOLLUELO!"
 	done
-	
+
+TeacherColetteBeatenText_JPN:
+	text "¡Mi HINACKS!"
+	done
+
+TeacherColetteAfterBattleText_ENG:
+	text "¡Mira lo adorable"
+	line "que es mi CHIX!"
+	para "¿A qué es tan mono"
+	line "que se te derrite"
+	cont "el corazón?"
+	done
+
+TeacherColetteAfterBattleText_ESP:
+	text "¡Mira qué adorable"
+	line "es mi DOLLUELO!"
+	para "¿A qué es tan mono"
+	line "que se te derrite"
+	cont "el corazón?"
+	done
+
+TeacherColetteAfterBattleText_JPN:
+	text "¡Mira lo adorable"
+	line "que es mi HINACKS!"
+	para "¿A qué es tan mono"
+	line "que se te derrite"
+	cont "el corazón?"
+	done
+
+
 FledglingHugoSeenText:
-	text "Um…"
-	para "Are you a new"
-	line "trainer too?"
+	text "Erm…"
+	para "¿Tú también has"
+	line "comenzado hace"
+	cont "poquito?"
 	done
 
 FledglingHugoBeatenText:
-	text "Wow, you don't"
-	line "seem new…"
+	text "Pues pareces ya"
+	line "profesional…"
 	done
 
 FledglingHugoAfterBattleText:
-	text "How did you get"
-	line "so good?"
+	text "¿Cómo se te da"
+	line "tan bien?"
 	done
 	
 SwimmerfHikariSeenText:
-	text "Oops!"
-	para "You found my"
-	line "secret swim-spot!"
+	text "¡Ups!"
+	para "¡Has descubierto"
+	line "mi sitio secreto"
+	cont "de baño!"
 	done
 
 SwimmerfHikariBeatenText:
-	text "Aw…"
-	line "…bubble…"
+	text "Au…"
+	line "…burbujeo…"
 	done
 
 SwimmerfHikariAfterBattleText:
-	text "Don't tell anyone,"
-	line "'kay?"
+	text "No se lo cuentes"
+	line "a nadie, ¿vale?"
 	done
 
 Route101_MapEvents:

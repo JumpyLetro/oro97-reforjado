@@ -1,10 +1,10 @@
-	db "SUN@" ; species name
-	dw 207, 190 ; height, weight
+	db "SOL@" ; species name
+	dw 8, 85 ; height, weight
 
-	db   "In the daytime, it"
-	next "rushes about in a"
-	next "hectic manner, but"
+	db   "A medida que se"
+	next "acerca el verano,"
+	next "va adquiriendo un"
 
-	page "it comes to a com-"
-	next "plete stop when"
-	next "the sun sets.@"
+	page "color más vivo e"
+	next "intenso en los pé-"
+	next "talos de la cara.@"

@@ -1,10 +1,10 @@
-	db "LONG TAIL@" ; species name
-	dw 207, 250 ; height, weight
+	db "COLA LARGA@" ; species name
+	dw 8, 115 ; height, weight
 
-	db   "Its tail is so"
-	next "powerful that it"
-	next "can use it to grab"
+	db   "Se vale de la cola"
+	next "para colgarse de"
+	next "las ramas de los"
 
-	page "a tree branch and"
-	next "hold itself up in"
-	next "the air.@"
+	page "árboles y coge"
+	next "impulso para pasar"
+	next "de una a otra.@"

@@ -1,10 +1,10 @@
-	db "SPITFIRE@" ; species name
-	dw 403, 980 ; height, weight
+	db "ESCUPEFUE.@" ; species name
+	dw 13, 445 ; height, weight
 
-	db   "The fiery surface"
-	next "of its body gives"
-	next "off a wavering,"
+	db   "Es más frecuente"
+	next "encontrarle en"
+	next "zonas cálidas. Se"
 
-	page "rippling glare"
-	next "that is similar to"
-	next "the sun.@"
+	page "puede curar a sí"
+	next "mismo al sumer-"
+	next "girse en lava.@"

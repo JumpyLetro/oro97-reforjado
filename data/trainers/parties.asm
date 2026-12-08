@@ -12,13 +12,13 @@ Trainers:
 
 FalknerGroup:
 	; FALKNER (1)
-	db "FALKNER@", TRAINERTYPE_MOVES
+	db "PEGASO@", TRAINERTYPE_MOVES
 	db  10, PIDGEY,     TACKLE, MUD_SLAP, GUST, NO_MOVE
 	db  12, HOOTHOOT,  TACKLE, MUD_SLAP, GROWL, PECK
 	db  14, PIDGEOTTO,  TACKLE, MUD_SLAP, GUST, QUICK_ATTACK
 	db -1 ; end
 
-	db "FALKNER@", TRAINERTYPE_ITEM_MOVES ; rematch
+	db "PEGASO@", TRAINERTYPE_ITEM_MOVES ; rematch
 	db  60, FEAROW, SHARP_BEAK, FAINT_ATTACK, DRILL_PECK, STEEL_WING, AGILITY
 	db  61, MADAME, KINGS_ROCK, SWORDS_DANCE, SLASH, SKY_ATTACK, FAINT_ATTACK
 	db  62, NOCTOWL, GOLD_BERRY, HYPNOSIS, REFLECT, DREAM_EATER, SKY_ATTACK
@@ -29,12 +29,12 @@ FalknerGroup:
 
 WhitneyGroup:
 	; WHITNEY (1)
-	db "WHITNEY@", TRAINERTYPE_MOVES; used
+	db "BLANCA@", TRAINERTYPE_MOVES; used
 	db 19, CLEFAIRY,   DOUBLESLAP, MIMIC, ENCORE, METRONOME
 	db 23, MILTANK,    ROLLOUT, ATTRACT, STOMP, MILK_DRINK
 	db -1 ; end
 	
-	db "WHITNEY@", TRAINERTYPE_ITEM_MOVES; rematch
+	db "BLANCA@", TRAINERTYPE_ITEM_MOVES; rematch
 	db 61, CLEFABLE, LEFTOVERS, PSYCHIC_M, SING, MOONLIGHT, METRONOME
 	db 62, LICKILORD, BITTER_BERRY, THRASH, AMNESIA, LICK, SUPERSONIC
 	db 64, WIGGLYTUFF, PINK_BOW, SWEET_KISS, SING, BODY_SLAM, REST
@@ -45,13 +45,13 @@ WhitneyGroup:
 
 BugsyGroup:
 	; BUGSY (1)
-	db "BUGSY@", TRAINERTYPE_MOVES ;used, azalea gym
+	db "ANTÓN@", TRAINERTYPE_MOVES ;used, birdon gym
 	db 18, SPINARAK,   POISON_STING, SCARY_FACE, NIGHT_SHADE, NO_MOVE
 	db 18, TRIPSTAR,     SUPERSONIC, COMET_PUNCH, LIGHT_SCREEN, MACH_PUNCH
 	db 20, PINSIR,    VICEGRIP, FOCUS_ENERGY, FURY_CUTTER, BIND
 	db -1 ; end
 
-	db "BUGSY@", TRAINERTYPE_ITEM_MOVES ;rematch
+	db "ANTÓN@", TRAINERTYPE_ITEM_MOVES ;rematch
 	db 63, TUHEAD, SILVERPOWDER,   PIN_MISSILE, PSYCHIC_M, SLUDGE_BOMB, SPIDER_WEB
 	db 61, VENOMOTH, BRIGHTPOWDER,  SLEEP_POWDER, PSYCHIC_M, SLUDGE_BOMB, SUPERSONIC
 	db 63, TRIPSTAR, GOLD_BERRY, SUPERSONIC, REFLECT, LIGHT_SCREEN, DOUBLE_EDGE
@@ -62,13 +62,13 @@ BugsyGroup:
 
 MortyGroup:
 	; MORTY (1)
-	db "MORTY@", TRAINERTYPE_MOVES; used
+	db "ORFEO@", TRAINERTYPE_MOVES; used
 	db 22, KURSTRAW,     PSYWAVE, CURSE, CONFUSE_RAY, MEAN_LOOK
 	db 24, HAUNTER,    NIGHT_SHADE, SHADOW_BALL, MEAN_LOOK, CONFUSE_RAY
 	db 26, GENGAR,     HYPNOSIS, SHADOW_BALL, MEAN_LOOK, DREAM_EATER
 	db -1 ; end
 	
-	db "MORTY@", TRAINERTYPE_ITEM_MOVES; rematch
+	db "ORFEO@", TRAINERTYPE_ITEM_MOVES; rematch
 	db 64, TWINZ, GOLD_BERRY, CONFUSE_RAY, PAIN_SPLIT, SHADOW_BALL, MEAN_LOOK
 	db 62, PANGSHI, SPELL_TAG,  PSYBEAM, CURSE, CONFUSE_RAY, MEAN_LOOK
 	db 62, GENGAR, SPELL_TAG,   NIGHT_SHADE, SHADOW_BALL, MEAN_LOOK, CONFUSE_RAY
@@ -79,13 +79,13 @@ MortyGroup:
 
 PryceGroup:
 	; PRYCE (1)
-	db "PRYCE@", TRAINERTYPE_MOVES; used
+	db "FREDO@", TRAINERTYPE_MOVES; used
 	db 34, DEWGONG,   HEADBUTT, ICY_WIND, AURORA_BEAM, REST
 	db 35, CLOYSTER,  ICY_WIND, PROTECT, CLAMP, SWAGGER
 	db 38, WARWOLF,   ICE_PUNCH, SLASH, CONFUSE_RAY, LOW_KICK
 	db -1 ; end
 	
-	db "PRYCE@", TRAINERTYPE_ITEM_MOVES; rematch
+	db "FREDO@", TRAINERTYPE_ITEM_MOVES; rematch
 	db 63, DEWGONG, MINT_BERRY, SAFEGUARD, SURF, ICE_BEAM, REST
 	db 64, DELIBIRD, NEVERMELTICE, BLIZZARD, HEAL_BELL, HAZE, DRILL_PECK
 	db 62, CLOYSTER, LEFTOVERS,  HYDRO_PUMP, PROTECT, SPIKES, BLIZZARD
@@ -96,14 +96,14 @@ PryceGroup:
 
 JasmineGroup:
 	; JASMINE (1)
-	db "JASMINE@", TRAINERTYPE_MOVES; used
+	db "YASMINA@", TRAINERTYPE_MOVES; used
 	db 30, MAGNEMITE,  THUNDERBOLT, SUPERSONIC, SONICBOOM, THUNDER_WAVE
 	db 32, MAGNETON,  THUNDERBOLT, SUPERSONIC, SONICBOOM, THUNDER_WAVE
 	db 34, STEELIX,    SCREECH, SANDSTORM, ROCK_THROW, IRON_TAIL
 	db -1 ; end
 	
 	; JASMINE (2)
-	db "JASMINE@", TRAINERTYPE_ITEM_MOVES; rematch
+	db "YASMINA@", TRAINERTYPE_ITEM_MOVES; rematch
 	db 62, MAGNETON, MAGNET,  THUNDERBOLT, SUPERSONIC, LIGHT_SCREEN, THUNDER_WAVE
 	db 63, METTO, MYSTERYBERRY,  TRANSFORM, NO_MOVE, NO_MOVE, NO_MOVE
 	db 63, SKARMORY, BRIGHTPOWDER, PROTECT, MUD_SLAP, STEEL_WING, DRILL_PECK
@@ -114,7 +114,7 @@ JasmineGroup:
 
 OkeraGroup:
 	; OKERA (1)
-	db "OKERA@", TRAINERTYPE_MOVES
+	db "VELASCO@", TRAINERTYPE_MOVES
 	db 38, MURKROW,  WING_ATTACK, THIEF, STEEL_WING, DETECT
 	db 40, GIRAFARIG,  CONFUSE_RAY, THIEF, PAIN_SPLIT, CRUNCH
 	db 39, MURKROW,  QUICK_ATTACK, THIEF, TOXIC, HAZE
@@ -122,7 +122,7 @@ OkeraGroup:
 	db 42, HOUNDOOM,  FLAMETHROWER, CRUNCH, SWAGGER, SLUDGE_BOMB
 	db -1 ; end
 
-	db "OKERA@", TRAINERTYPE_ITEM_MOVES; rematch
+	db "VELASCO@", TRAINERTYPE_ITEM_MOVES; rematch
 	db 64, MURKROW, NO_ITEM,  DRILL_PECK, THIEF, STEEL_WING, DETECT
 	db 63, GIRAFARIG, MIRACLEBERRY,  CONFUSE_RAY, PSYCHIC_M, PAIN_SPLIT, CRUNCH
 	db 64, BELLRUN, BLACKGLASSES, GLARE, DISABLE, PURSUIT, ATTRACT
@@ -133,7 +133,7 @@ OkeraGroup:
 
 ClairGroup:
 	; CLAIR (1) ; used postgame now
-	db "CLAIR@", TRAINERTYPE_ITEM_MOVES
+	db "DÉBORA@", TRAINERTYPE_ITEM_MOVES
 	db 67, DRAGONAIR, MYSTIC_WATER,  THUNDER_WAVE, SURF, SLAM, DRAGONBREATH
 	db 64, AMPHAROS, BRIGHTPOWDER, THUNDER, CONFUSE_RAY, LIGHT_SCREEN, COTTON_SPORE
 	db 67, DRAGONAIR, MAGNET,  THUNDER_WAVE, THUNDERBOLT, SLAM, DRAGONBREATH
@@ -306,21 +306,21 @@ LoreleiGroup:
 
 PKMNTrainerGroup:
 	; CAL (1) ;unused
-	db "CAL@", TRAINERTYPE_NORMAL
+	db "ROLÁN@", TRAINERTYPE_NORMAL
 	db 10, CHIKORITA
 	db 10, FLAMBEAR
 	db 10, CRUIZE
 	db -1 ; end
 
 	; CAL (2) ;unused
-	db "CAL@", TRAINERTYPE_NORMAL
+	db "ROLÁN@", TRAINERTYPE_NORMAL
 	db 30, PETAMOLE
 	db 30, VOLBEAR
 	db 30, AQUALLO
 	db -1 ; end
 
 	; CAL (3) ;THIS IS USED NOW :^) Nerfed levels from 50 so he isn't stronger than red when you get to kanto region
-	db "CAL@", TRAINERTYPE_MOVES
+	db "ROLÁN@", TRAINERTYPE_MOVES
 	db 40, MEGANIUM, LEECH_SEED, REFLECT, LIGHT_SCREEN, PETAL_DANCE
 	db 40, DYNABEAR, FLAMETHROWER, CRUNCH, DOUBLE_TEAM, REST
 	db 40, AQUARIUS, BODY_SLAM, ICE_BEAM, HYDRO_PUMP, SAFEGUARD
@@ -418,7 +418,7 @@ GiovanniGroup:
 
 LtSurgeGroup: ; used in kanto power plant now :^)
 	; LT_SURGE (1)
-	db "LT.SURGE@", TRAINERTYPE_MOVES
+	db "LT. SURGE@", TRAINERTYPE_MOVES
 	db 44, RAICHU,     THUNDER_WAVE, QUICK_ATTACK, THUNDERBOLT, THUNDER
 	db 40, ELECTRODE,  SCREECH, DOUBLE_TEAM, SWIFT, EXPLOSION
 	db 40, MAGNETON,   LOCK_ON, DOUBLE_TEAM, SWIFT, ZAP_CANNON
@@ -428,40 +428,40 @@ LtSurgeGroup: ; used in kanto power plant now :^)
 
 ScientistGroup:
 	; SCIENTIST (1)
-	db "ROSS@", TRAINERTYPE_MOVES; used, base b2f
+	db "JASÓN@", TRAINERTYPE_MOVES; used, base b2f
 	db 38, PORYGON, TRI_ATTACK, RECOVER, AGILITY, PSYBEAM
 	db 38, PORYGON2, TRI_ATTACK, RECOVER, AGILITY, PSYBEAM
 	db -1 ; end
 
 	; SCIENTIST (2)
-	db "MITCH@", TRAINERTYPE_NORMAL; used, base b2f
+	db "MARIO@", TRAINERTYPE_NORMAL; used, base b2f
 	db 37, DITTO
 	db 39, METTO
 	db -1 ; end
 
 	; SCIENTIST (3)
-	db "JED@", TRAINERTYPE_NORMAL; used, radio tower 3f
+	db "GUIDO@", TRAINERTYPE_NORMAL; used, radio tower 3f
 	db 40, KOTORA
 	db 42, MAGNETON
 	db 42, RAITORA
 	db -1 ; end
 
 	; SCIENTIST (4)
-	db "MARC@", TRAINERTYPE_NORMAL; used, radio tower 4f
+	db "RÚPER@", TRAINERTYPE_NORMAL; used, radio tower 4f
 	db 40, MAGNEMITE
 	db 40, MAGNETON
 	db 40, ELECTABUZZ
 	db -1 ; end
 
 	; SCIENTIST (5)
-	db "RICH@", TRAINERTYPE_MOVES; used, radio tower 5f
+	db "ÁLVARO@", TRAINERTYPE_MOVES; used, radio tower 5f
 	db 40, OCTILLERY,   OCTAZOOKA, FOCUS_ENERGY, AURORA_BEAM, FLAMETHROWER
 	db 42, PORYGON2,    ICE_BEAM, PSYBEAM, RECOVER, TRI_ATTACK
 	db -1 ; end
 
 RedGroup:
 	; RED (1)
-	db "RED@", TRAINERTYPE_MOVES; used, 8th gym
+	db "ROJO@", TRAINERTYPE_MOVES; used, 8th gym
 	db 50, PIKACHU,    CHARM, QUICK_ATTACK, THUNDERBOLT, THUNDER_WAVE
 	db 46, ESPEON,     SHADOW_BALL, SWIFT, REFLECT, PSYCHIC_M
 	db 45, SNORLAX,    AMNESIA, SNORE, REST, BODY_SLAM
@@ -471,7 +471,7 @@ RedGroup:
 	db -1 ; end
 
 	; RED (2)
-	db "RED@", TRAINERTYPE_ITEM_MOVES ; used now in rematch battle
+	db "ROJO@", TRAINERTYPE_ITEM_MOVES ; used now in rematch battle
 	db 71, PIKACHU, LIGHT_BALL, CHARM, THUNDER_WAVE, THUNDERBOLT, DOUBLE_TEAM
 	db 63, ESPEON, TWISTEDSPOON,  MUD_SLAP, REFLECT, MORNING_SUN, PSYCHIC_M
 	db 65, SNORLAX, MIRACLEBERRY,  AMNESIA, SNORE, REST, BODY_SLAM
@@ -482,18 +482,18 @@ RedGroup:
 
 YoungsterGroup:
 	; YOUNGSTER (1)
-	db "JOEY@", TRAINERTYPE_NORMAL ; used, but check back to make sure later parties make sense 7/30/19 route 8
+	db "CHANO@", TRAINERTYPE_NORMAL ; used, but check back to make sure later parties make sense 7/30/19 route 8
 	db  14, RATTATA
 	db -1 ; end
 
 	; YOUNGSTER (2)
-	db "MIKEY@", TRAINERTYPE_NORMAL; used, route 30
+	db "MAURO@", TRAINERTYPE_NORMAL; used, route 30
 	db  28, PIDGEOTTO
 	db  29, RATICATE
 	db -1 ; end
 
 	; YOUNGSTER (3)
-	db "ALBERT@", TRAINERTYPE_NORMAL ;used
+	db "ALBERTO@", TRAINERTYPE_NORMAL ;used
 	db  4, RATTATA
 	db  5, HOPPIP
 	db -1 ; end
@@ -505,82 +505,82 @@ YoungsterGroup:
 	db -1 ; end
 
 	; YOUNGSTER (6)
-	db "IAN@", TRAINERTYPE_NORMAL; used, route 36
+	db "IRVIN@", TRAINERTYPE_NORMAL; used, route 36
 	db 10, MANKEY
 	db 12, DIGLETT
 	db -1 ; end
 
 	; YOUNGSTER (9)
-	db "WARREN@", TRAINERTYPE_NORMAL ;used, route 2
+	db "RAYCO@", TRAINERTYPE_NORMAL ;used, route 2
 	db 19, PIKACHU
 	db 18, QUAGSIRE
 	db -1 ; end
 
 	; YOUNGSTER (10)
-	db "JIMMY@", TRAINERTYPE_NORMAL; used ,battle club monday
+	db "JACOBO@", TRAINERTYPE_NORMAL; used ,battle club monday
 	db 20, EKANS
 	db 20, RATTATA
 	db 21, NATU
 	db -1 ; end
 	
 	; YOUNGSTER (11)
-	db "JASON@", TRAINERTYPE_NORMAL;  used grass fake gym
+	db "JONÁS@", TRAINERTYPE_NORMAL; potential 2, used grass
 	db 50, VENUSAUR
 	db 52, JUMPLUFF
 	db -1 ; end
 
 	; YOUNGSTER (12)
-	db "JASON@", TRAINERTYPE_NORMAL;  used grass fake gym
+	db "JONÁS@", TRAINERTYPE_NORMAL; potential 2, used fire
 	db 50, HOUNDOOM
 	db 52, FLAREON
 	db -1 ; end
 	
-	; YOUNGSTER (2)
-	db "JASON@", TRAINERTYPE_NORMAL;  used water fake gym
+	; YOUNGSTER (13)
+	db "JONÁS@", TRAINERTYPE_NORMAL
 	db 50, NUMBPUFF
 	db 52, QUAGSIRE
 	db -1 ; end
 	
 SchoolboyGroup:
 	; SCHOOLBOY (3)
-	db "ALAN@", TRAINERTYPE_NORMAL ; used, but only editied party 1 right now 7/24/19
+	db "ARTURO@", TRAINERTYPE_NORMAL ; used, but only editied party 1 right now 7/24/19
 	db 10, TANGTRIP
 	db 12, TANGELA
 	db -1 ; end
 	
 	; SCHOOLBOY (1)
-	db "JACK@", TRAINERTYPE_NORMAL; jack 1
+	db "AITOR@", TRAINERTYPE_NORMAL; jack 1
 	db 36, GLOOM
 	db 36, ELECTRODE
 	db -1 ; end
 
 	; SCHOOLBOY (5)
-	db "DANNY@", TRAINERTYPE_NORMAL ;unused
+	db "DANIEL@", TRAINERTYPE_NORMAL
 	db 31, JYNX
 	db 31, ELECTABUZZ
 	db 31, MAGMAR
 	db -1 ; end
 
 	; SCHOOLBOY (6)
-	db "TOMMY@", TRAINERTYPE_NORMAL
+	db "NACHO@", TRAINERTYPE_NORMAL
 	db 32, XATU
 	db 34, ALAKAZAM
 	db -1 ; end
 
 	; SCHOOLBOY (7)
-	db "DUDLEY@", TRAINERTYPE_NORMAL ;used, route 8
+	db "CHEMA@", TRAINERTYPE_NORMAL ;used, route 8
 	db 13, ODDISH
 	db 13, TRITALES
 	db -1 ; end
 
 	; SCHOOLBOY (8)
-	db "JOE@", TRAINERTYPE_NORMAL; used, route 25
+	db "JULIO@", TRAINERTYPE_NORMAL; used, route 25
 	db 52, GELANIA
 	db 54, LEAFEON
 	db -1 ; end
 
 	; SCHOOLBOY (9)
-	db "BILLY@", TRAINERTYPE_NORMAL
+	db "VICENTE@", TRAINERTYPE_NORMAL
 	db 27, PARAS
 	db 27, PARAS
 	db 27, POLIWHIRL
@@ -588,19 +588,19 @@ SchoolboyGroup:
 	db -1 ; end
 
 	; SCHOOLBOY (10)
-	db "CHAD@", TRAINERTYPE_NORMAL; used, route 38
+	db "JAVIER@", TRAINERTYPE_NORMAL; used, route 38
 	db 28, BALLERINE
 	db 30, MR__MIME
 	db -1 ; end
 
 	; SCHOOLBOY (11)
-	db "NATE@", TRAINERTYPE_NORMAL; used fast ship a2w
+	db "FÉLIX@", TRAINERTYPE_NORMAL; used fast ship a2w
 	db 36, TRIPSTAR
 	db 36, EXEGGUTOR
 	db -1 ; end
 
 	; SCHOOLBOY (12)
-	db "RICKY@", TRAINERTYPE_NORMAL; used fast ship a2w
+	db "RAMÓN@", TRAINERTYPE_NORMAL; used fast ship a2w
 	db 35, AIPOM
 	db 33, DITTO
 	db 36, METTO
@@ -608,25 +608,25 @@ SchoolboyGroup:
 
 BirdKeeperGroup:
 	; BIRD_KEEPER (1)
-	db "ROD@", TRAINERTYPE_NORMAL
+	db "RONY@", TRAINERTYPE_NORMAL
 	db  10, PIDGEY
 	db  12, HOOTHOOT
 	db -1 ; end
 
 	; BIRD_KEEPER (2)
-	db "ABE@", TRAINERTYPE_NORMAL
+	db "ABEL@", TRAINERTYPE_NORMAL
 	db  12, SPEAROW
 	db -1 ; end
 
 	; BIRD_KEEPER (3)
-	db "BRYAN@", TRAINERTYPE_NORMAL ;used, route 35 / 103
+	db "BRIAN@", TRAINERTYPE_NORMAL ;used, route 35 / 103
 	db 16, PIDGEY
 	db 16, PIDGEY
 	db 16, FARFETCH_D
 	db -1 ; end
 
 	; BIRD_KEEPER (4)
-	db "THEO@", TRAINERTYPE_NORMAL ; used, lighthouse 3f/endon cave 2f
+	db "TEO@", TRAINERTYPE_NORMAL ; used, lighthouse 3f/endon cave 2f
 	db 20, PIDGEY
 	db 20, PIDGEY
 	db 20, PIDGEY
@@ -634,33 +634,33 @@ BirdKeeperGroup:
 	db -1 ; end
 
 	; BIRD_KEEPER (5)
-	db "TOBY@", TRAINERTYPE_NORMAL; used, route 38
+	db "TOBI@", TRAINERTYPE_NORMAL; used, route 38
 	db 27, CHIX
 	db 30, DODUO
 	db 32, DODRIO
 	db -1 ; end
 
 	; BIRD_KEEPER (6) ; unused
-	db "DENIS@", TRAINERTYPE_NORMAL
+	db "DENÍS@", TRAINERTYPE_NORMAL
 	db 18, SPEAROW
 	db 20, FEAROW
 	db 18, SPEAROW
 	db -1 ; end
 
 	; BIRD_KEEPER (7) ;unused
-	db "VANCE@", TRAINERTYPE_NORMAL
+	db "VIDAL@", TRAINERTYPE_NORMAL
 	db 25, PIDGEOTTO
 	db 25, PIDGEOTTO
 	db -1 ; end
 
 	; BIRD_KEEPER (8)
-	db "HANK@", TRAINERTYPE_NORMAL ; used, route 4
+	db "PEPE@", TRAINERTYPE_NORMAL ; used, route 4
 	db 21, PIDGEY
 	db 21, PIDGEOTTO
 	db -1 ; end
 
 	; BIRD_KEEPER (9)
-	db "ROY@", TRAINERTYPE_NORMAL; used, victory road 2f
+	db "RUBÉN@", TRAINERTYPE_NORMAL; used, victory road 2f
 	db 46, NOCTOWL
 	db 46, PIDGEOT
 	db -1 ; end
@@ -678,55 +678,55 @@ BirdKeeperGroup:
 	db -1 ; end
 
 	; BIRD_KEEPER (12)
-	db "JOSE@", TRAINERTYPE_NORMAL; used, route 27 / 115
+	db "JOSÉ@", TRAINERTYPE_NORMAL; used, route 27 / 115
 	db 44, FARFETCH_D
 	db 46, MADAME
 	db -1 ; end
 
 	; BIRD_KEEPER (13)
-	db "PETER@", TRAINERTYPE_NORMAL; used, route 10 north
+	db "PEDRO@", TRAINERTYPE_NORMAL; used, route 10 north
 	db  49, PIDGEOT
 	db  53, SKARMORY
 	db -1 ; end
 
 	; BIRD_KEEPER (15) ; unused
-	db "PERRY@", TRAINERTYPE_NORMAL
+	db "PAOLO@", TRAINERTYPE_NORMAL
 	db 34, FARFETCH_D
 	db -1 ; end
 
 	; BIRD_KEEPER (16) ; unused
-	db "BRET@", TRAINERTYPE_NORMAL
+	db "BALDO@", TRAINERTYPE_NORMAL
 	db 32, PIDGEOTTO
 	db 32, FEAROW
 	db -1 ; end
 
 LassGroup:
 	; BEAUTY (1)
-	db "VICTORIA@", TRAINERTYPE_NORMAL ;used, silent hills
+	db "VICTORIA@", TRAINERTYPE_NORMAL ;used, route 25
 	db  3, PIDGEY
 	db  3, NYANYA
 	db -1 ; end
 
 	; LASS (1)
-	db "CARRIE@", TRAINERTYPE_MOVES ; used, teku gym
+	db "ADELA@", TRAINERTYPE_MOVES ; used, teku gym
 	db 20, SNUBBULL,   SCARY_FACE, CHARM, BITE, LICK
 	db -1 ; end
 
 	; LASS (2)
-	db "BRIDGET@", TRAINERTYPE_NORMAL ; used, teku gym
+	db "PALOMA@", TRAINERTYPE_NORMAL ; used, teku gym
 	db 18, JIGGLYPUFF
 	db 16, IGGLYBUFF
 	db 18, JIGGLYPUFF
 	db -1 ; end
 
 	; LASS (4)
-	db "KRISE@", TRAINERTYPE_NORMAL
+	db "KARINA@", TRAINERTYPE_NORMAL
 	db 36, WEEPINBELL
 	db 37, BELMITT
 	db -1 ; end
 
 	; LASS (5) ; unused
-	db "CONNIE@", TRAINERTYPE_NORMAL ;used route 8
+	db "ÁNGELA@", TRAINERTYPE_NORMAL ;used route 8
 	db 14, MARILL
 	db -1 ; end
 
@@ -738,27 +738,27 @@ LassGroup:
 	db -1 ; end
 
 	; LASS (8)
-	db "SHANNON@", TRAINERTYPE_NORMAL; used, route 25
+	db "ANDREA@", TRAINERTYPE_NORMAL; used, route 25
 	db 44, PARAMITE
 	db 48, PARAS
 	db 52, PARASECT
 	db -1 ; end
 
 	; LASS (9)
-	db "MICHELLE@", TRAINERTYPE_NORMAL; used, battle club tuesday
+	db "CHELO@", TRAINERTYPE_NORMAL; used, battle club tuesday
 	db 30, SKIPLOOM
 	db 30, FLAAFFY
 	db 31, PONYTA
 	db -1 ; end
 
 	; LASS (10)
-	db "DANA@", TRAINERTYPE_MOVES; used, route 38
+	db "SARA@", TRAINERTYPE_MOVES; used, route 38
 	db 29, FLAAFFY,    TACKLE, GROWL, THUNDERSHOCK, THUNDER_WAVE
 	db 30, PSYDUCK,    SCRATCH, TAIL_WHIP, DISABLE, CONFUSION
 	db -1 ; end
 
 	; LASS (11)
-	db "ELLEN@", TRAINERTYPE_NORMAL; used, route 25
+	db "PILAR@", TRAINERTYPE_NORMAL; used, silent hills
 	db 49, WIGGLYTUFF
 	db 54, BELLRUN
 	db -1 ; end
@@ -770,19 +770,19 @@ LassGroup:
 	db -1 ; end
 	
 	; LASS (3)
-	db "LINDA@", TRAINERTYPE_NORMAL;  used fire fake gym
+	db "ALICIA@", TRAINERTYPE_NORMAL; potential 3, used fire
 	db 50, ARCANINE
 	db 52, MAGMAR
 	db -1 ; end
 	
 	; LASS (6)
-	db "LINDA@", TRAINERTYPE_NORMAL; used water fake gym
+	db "ALICIA@", TRAINERTYPE_NORMAL; potential 3, used water
 	db 50, STARMIE
 	db 52, SEAKING
 	db -1 ; end-
 
 	; LASS (15)
-	db "ELIZA@", TRAINERTYPE_NORMAL
+	db "ELISA@", TRAINERTYPE_NORMAL
 	db 56, GOLDUCK
 	db 54, AMPHAROS
 	db -1 ; end
@@ -800,7 +800,7 @@ BrunoGroup:
 
 CooltrainerMGroup:
 	; COOLTRAINERM (1)
-	db "NICK@", TRAINERTYPE_MOVES ; used, lighthouse 3f/endon cave 2f
+	db "NANO@", TRAINERTYPE_MOVES ; used, lighthouse 3f/endon cave 2f
 	db 19, HOUNDOUR, EMBER, ROAR, DOUBLE_TEAM, BITE
 	db 18, WOLFAN, BITE, POWDER_SNOW, SWAGGER, PROTECT
 	db 20, METTO,  TRANSFORM, NO_MOVE, NO_MOVE, NO_MOVE
@@ -808,79 +808,79 @@ CooltrainerMGroup:
 	db -1 ; end
 
 	; COOLTRAINERM (2)
-	db "AARON@", TRAINERTYPE_NORMAL; used, stand gym/cianwood gym
+	db "LEÓN@", TRAINERTYPE_NORMAL; used, stand gym/sunpoint gym
 	db 37, HOUNDOUR
 	db 38, TWINZ
 	db -1 ; end
 
 	; COOLTRAINERM (3)
-	db "PAUL@", TRAINERTYPE_NORMAL; used, celadon gym
+	db "POLO@", TRAINERTYPE_NORMAL; used, kanto gym
 	db 43, STARMIE
 	db 43, LICKILORD
 	db 45, ELECTABUZZ
 	db -1 ; end
 
 	; COOLTRAINERM (4)
-	db "CODY@", TRAINERTYPE_NORMAL; used, victory road 1f
+	db "TATO@", TRAINERTYPE_NORMAL; used, victory road 1f
 	db 45, ANCHORAGE
 	db 45, SCIZOR
 	db 45, CHANSEY
 	db -1 ; end
 
 	; COOLTRAINERM (5)
-	db "MIKE@", TRAINERTYPE_NORMAL; used, celadon gym
+	db "MIKI@", TRAINERTYPE_NORMAL; used, kanto gym
 	db 43, POLITOED
 	db 43, MACHAMP
 	db 44, ARCANINE
 	db -1 ; end
 
 	; COOLTRAINERM (6)
-	db "GAVEN@", TRAINERTYPE_NORMAL ;used, kanto victory road
+	db "GALO@", TRAINERTYPE_NORMAL
 	db 38, VICTREEBEL
 	db 38, KINGLER
 	db 40, FLAREON
 	db -1 ; end
 
 	; COOLTRAINERM (7)
-	db "EVERIT@", TRAINERTYPE_NORMAL ;used, kanto victory road
+	db "BIEL@", TRAINERTYPE_NORMAL
 	db 38, HITMONLEE
 	db 39, HITMONCHAN
 	db 40, GOLEM
 	db -1 ; end
 
 	; COOLTRAINERM (8) 
-	db "RYAN@", TRAINERTYPE_NORMAL ;unused, going to use somewhere else
+	db "RAÚL@", TRAINERTYPE_NORMAL
 	db 25, PIDGEOT
 	db 27, ELECTABUZZ
 	db -1 ; end
 
 	; COOLTRAINERM (9)
-	db "JAKE@", TRAINERTYPE_MOVES; used, victory road 1f
+	db "JACK@", TRAINERTYPE_MOVES; used, victory road 1f
 	db 46, PARASECT,   LEECH_LIFE, SPORE, SLASH, SWORDS_DANCE
 	db 45, GOLDUCK,    CONFUSION, SCREECH, PSYCH_UP, FURY_SWIPES
 	db -1 ; end
 
 	; COOLTRAINERM (10)
-	db "CARL@", TRAINERTYPE_NORMAL ; used, kanto victory road
+	db "GALO@", TRAINERTYPE_NORMAL
 	db 40, PERSIAN
 	db 39, MR__MIME
 	db 40, BELLRUN
 	db -1 ; end
 
 	; COOLTRAINERM (11)
-	db "BLAKE@", TRAINERTYPE_MOVES; used, route 27 / 115
+	db "BOSCO@", TRAINERTYPE_MOVES
 	db 45, MAGNETON,   THUNDERBOLT, SUPERSONIC, SWIFT, SCREECH
 	db 45, QUAGSIRE,   WATER_GUN, SLAM, AMNESIA, EARTHQUAKE
 	db 45, EXEGGCUTE,  LEECH_SEED, CONFUSION, SLEEP_POWDER, SOLARBEAM
 	db -1 ; end
 
 	; COOLTRAINERM (12)
-	db "BRIAN@", TRAINERTYPE_MOVES; used, route 27 / 115
+	db "BENI@", TRAINERTYPE_MOVES; used, route 27 / 115
 	db 46, SANDSLASH,  MAGNITUDE, FURY_CUTTER, SLASH, SWIFT
 	db -1 ; end
 
 	; COOLTRAINERM (13)
-	db "ERICK@", TRAINERTYPE_NORMAL; used, victory road 1f
+	db "ERIC@", TRAINERTYPE_NORMAL; used, victory road 1f
 	db 46, TURBAN
 	db 46, PRAXE
 	db 48, MAROWAK
@@ -893,35 +893,35 @@ CooltrainerMGroup:
 	db -1 ; end
 
 	; COOLTRAINERM (15)
-	db "TYLER@", TRAINERTYPE_NORMAL; used, victory road 2f
+	db "ELÍAS@", TRAINERTYPE_NORMAL; used, victory road 2f
 	db 48, RHYDON
 	db 48, GELANIA
 	db 48, GROTESS
 	db -1 ; end
 
 	; COOLTRAINERM (16)
-	db "SEAN@", TRAINERTYPE_NORMAL; used fast ship w2a
+	db "CIRO@", TRAINERTYPE_NORMAL; used fast ship w2a
 	db 36, FLAREON
 	db 37, TANGELA
 	db 36, TAUROS
 	db -1 ; end
 
 	; COOLTRAINERM (17)
-	db "KEVIN@", TRAINERTYPE_NORMAL;used route 25
+	db "ÍÑIGO@", TRAINERTYPE_NORMAL;used route 25
 	db 50, RHYHORN
 	db 52, MADAME
 	db 51, RAITORA
 	db -1 ; end
 
 	; COOLTRAINERM (18)
-	db "STEVE@", TRAINERTYPE_NORMAL
+	db "TITO@", TRAINERTYPE_NORMAL
 	db 14, BULBASAUR
 	db 14, CHARMANDER
 	db 14, SQUIRTLE
 	db -1 ; end
 
 	; COOLTRAINERM (19)
-	db "ALLEN@", TRAINERTYPE_MOVES; used, battle club
+	db "ALAN@", TRAINERTYPE_MOVES; used, battle club
 	db 70, BLASTOISE, RAIN_DANCE, SKULL_BASH, HYDRO_PUMP, BITE
 	db 70, BELMITT, SLEEP_POWDER, POISONPOWDER, STUN_SPORE, RAZOR_LEAF
 	db 71, UMBREON, SLUDGE_BOMB, TOXIC, ACID_ARMOR, CONFUSE_RAY
@@ -931,7 +931,7 @@ CooltrainerMGroup:
 	db -1 ; end
 
 	; COOLTRAINERM (20)
-	db "DARIN@", TRAINERTYPE_MOVES; used, cave of dragons
+	db "DARÍN@", TRAINERTYPE_MOVES; used, cave of dragons
 	db 37, DRAGONAIR,  THUNDER_WAVE, SURF, DRAGON_RAGE, SLAM
 	db -1 ; end
 
@@ -942,12 +942,12 @@ CooltrainerMGroup:
 	db -1 ; end
 	
 	; COOLTRAINERM (22)
-	db "ROB@", TRAINERTYPE_NORMAL ;unused
+	db "POL@", TRAINERTYPE_NORMAL ;unused
 	db 39, GIRAFARIG
 	db -1 ; end
 	
-	; COOLTRAINERM (11)
-	db "WOZ@", TRAINERTYPE_NORMAL
+	; COOLTRAINERM (23)
+	db "DÍDAC@", TRAINERTYPE_NORMAL
 	db 53, FLAREON
 	db 55, PRAXE
 	db 54, GELANIA
@@ -955,7 +955,7 @@ CooltrainerMGroup:
 	
 CooltrainerFGroup:
 	; COOLTRAINERF (1)
-	db "GWEN@", TRAINERTYPE_NORMAL ;used, ilex forest
+	db "FLOR@", TRAINERTYPE_NORMAL ;used, ilex forest
 	db 25, FLAREON
 	db 25, VAPOREON
 	db 25, JOLTEON
@@ -965,26 +965,26 @@ CooltrainerFGroup:
 	db -1 ; end
 
 	; COOLTRAINERF (2)
-	db "LOIS@", TRAINERTYPE_MOVES ; unused
+	db "NOEMÍ@", TRAINERTYPE_MOVES
 	db 25, SKIPLOOM,   SYNTHESIS, POISONPOWDER, MEGA_DRAIN, LEECH_SEED
 	db 25, NINETALES,  EMBER, QUICK_ATTACK, CONFUSE_RAY, SAFEGUARD
 	db -1 ; end
 
 	; COOLTRAINERF (3)
-	db "FRAN@", TRAINERTYPE_NORMAL; used, celadon gym
+	db "LUPE@", TRAINERTYPE_NORMAL; used, kanto gym
 	db 44, SEADRA
 	db 45, GELANIA
 	db -1 ; end
 
 	; COOLTRAINERF (4)
-	db "LOLA@", TRAINERTYPE_NORMAL; used, celadon gym
+	db "LOLA@", TRAINERTYPE_NORMAL; used, kanto gym
 	db 43, NUMBPUFF
 	db 43, RHYDON
 	db 45, MAGMAR
 	db -1 ; end
 
 	; COOLTRAINERF (5)
-	db "KATE@", TRAINERTYPE_NORMAL; used, battle club
+	db "LISA@", TRAINERTYPE_NORMAL; used, battle club
 	db 60, CLOYSTER
 	db 60, PANGSHI
 	db 61, SKARMORY
@@ -993,87 +993,87 @@ CooltrainerFGroup:
 	db -1 ; end
 
 	; COOLTRAINERF (6)
-	db "IRENE@", TRAINERTYPE_NORMAL; used
+	db "MAR@", TRAINERTYPE_NORMAL; used
 	db 38, TWINZ
 	db 38, GIRAFARIG
 	db -1 ; end
 
 	; COOLTRAINERF (7)
-	db "KELLY@", TRAINERTYPE_NORMAL; used, cianwood gym/ stand gym
+	db "IRIS@", TRAINERTYPE_NORMAL; used, sunpoint gym/ stand gym
 	db 36, RINRING
 	db 36, MURKROW
 	db 37, BELLRUN
 	db -1 ; end
 
 	; COOLTRAINERF (8)
-	db "JOYCE@", TRAINERTYPE_MOVES; used, victory road 1f
+	db "RITA@", TRAINERTYPE_MOVES; used, victory road 1f
 	db 50, PIKACHU,    QUICK_ATTACK, DOUBLE_TEAM, THUNDERBOLT, THUNDER
 	db 46, BLASTOISE,  BITE, CURSE, SURF, RAIN_DANCE
 	db -1 ; end
 
 	; COOLTRAINERF (9)
-	db "BETH@", TRAINERTYPE_NORMAL ;used, kanto victory road
+	db "LAIA@", TRAINERTYPE_NORMAL
 	db 41, RAPIDASH
 	db 42, AMPHAROS
 	db -1 ; end
 
 	; COOLTRAINERF (10)
-	db "REENA@", TRAINERTYPE_NORMAL; used, route 27 / 115
+	db "TARA@", TRAINERTYPE_NORMAL; used, route 27 / 115
 	db 44, LICKILORD
 	db 44, NIDOQUEEN
 	db 46, WARWOLF
 	db -1 ; end
 
 	; COOLTRAINERF (11)
-	db "MEGAN@", TRAINERTYPE_MOVES; used, route 27 / 115
+	db "MAYA@", TRAINERTYPE_MOVES; used, route 27 / 115
 	db 42, BULBASAUR,  TAKE_DOWN, LEECH_SEED, POISONPOWDER, RAZOR_LEAF
 	db 44, IVYSAUR,    TAKE_DOWN, LEECH_SEED, POISONPOWDER, RAZOR_LEAF
 	db 46, VENUSAUR,   BODY_SLAM, SLEEP_POWDER, RAZOR_LEAF, SLUDGE_BOMB
 	db -1 ; end
 
 	; COOLTRAINERF (12)
-	db "KENZIE@", TRAINERTYPE_NORMAL ;used, kanto victory road
+	db "TINA@", TRAINERTYPE_NORMAL
 	db 39, PIDGEOT
 	db 40, ARCANINE
 	db 41, GYARADOS
 	db -1 ; end
 
 	; COOLTRAINERF (13)
-	db "CAROL@", TRAINERTYPE_NORMAL; used fast ship w2a
+	db "ASUN@", TRAINERTYPE_NORMAL; used fast ship w2a
 	db 37, ELECTRODE
 	db 36, STARMIE
 	db 37, NINETALES
 	db -1 ; end
 
 	; COOLTRAINERF (14)
-	db "QUINN@", TRAINERTYPE_NORMAL; used, victory road 1f
+	db "CARLA@", TRAINERTYPE_NORMAL; used, victory road 1f
 	db 46, IVYSAUR
 	db 46, CHARMELEON
 	db 46, WARTORTLE
 	db -1 ; end
 
 	; COOLTRAINERF (15)
-	db "EMMA@", TRAINERTYPE_NORMAL ;used, union cave 1f/boulder mine
+	db "YAIZA@", TRAINERTYPE_NORMAL ;used, union cave 1f/boulder mine
 	db 14, POLIWAG
 	db 16, SQUIRTLE
 	db -1 ; end
 
 	; COOLTRAINERF (16)
-	db "CYBIL@", TRAINERTYPE_MOVES; used, victory road 2f
+	db "EVA@", TRAINERTYPE_MOVES; used, victory road 2f
 	db 48, BUTTERFREE, CONFUSION, SLEEP_POWDER, WHIRLWIND, GUST
 	db 47, BELLOSSOM,  ABSORB, STUN_SPORE, ACID, SOLARBEAM
 	db 47, BELMITT,  SUNNY_DAY, SOLARBEAM, RAZOR_LEAF, ACID
 	db -1 ; end
 
 	; COOLTRAINERF (17)
-	db "JENN@", TRAINERTYPE_NORMAL; used, victory road 2f
+	db "ILDA@", TRAINERTYPE_NORMAL; used, victory road 2f
 	db 46, JYNX
 	db 46, DONPHAN
 	db 46, MAGMAR
 	db -1 ; end
 
 	; COOLTRAINERF (18)
-	db "ALLY@", TRAINERTYPE_NORMAL ;used, kanto victory road (funfact, if you count the number of heads her pokemon have, there's 7! Just like her badge dialog)
+	db "TANIA@", TRAINERTYPE_NORMAL
 	db 40, DODRIO
 	db 43, MAGNETON
 	db 42, SLOWKING
@@ -1087,26 +1087,26 @@ CooltrainerFGroup:
 	db -1 ; end
 	
 	; COOLTRAINERF (22)
-	db "JULIA@", TRAINERTYPE_NORMAL; used
+	db "ANAHÍ@", TRAINERTYPE_NORMAL; used
 	db 36, MURKROW
 	db 37, MURKROW
 	db 38, MURKROW
 	db -1 ; end
 	
 	; COOLTRAINERF (22)
-	db "AYANO@", TRAINERTYPE_NORMAL; used
+	db "ANAHÍ@", TRAINERTYPE_NORMAL; used
 	db 56, CHARIZARD
 	db 56, DYNABEAR
 	db -1 ; end
 	
 	; COOLTRAINERF (22)
-	db "YUKA@", TRAINERTYPE_NORMAL; used
+	db "ANAHÍ@", TRAINERTYPE_NORMAL; used
 	db 56, BLASTOISE
 	db 56, AQUARIUS
 	db -1 ; end
 	
 	; COOLTRAINERF (22)
-	db "AYAKA@", TRAINERTYPE_NORMAL; used
+	db "ANAHÍ@", TRAINERTYPE_NORMAL; used
 	db 56, VENUSAUR
 	db 56, MEGANIUM
 	db -1 ; end
@@ -1114,18 +1114,18 @@ CooltrainerFGroup:
 BeautyGroup:
 
 	; BEAUTY (2)
-	db "SAMANTHA@", TRAINERTYPE_MOVES ; used, teku gym
+	db "SAMANTA@", TRAINERTYPE_MOVES ; used, teku gym
 	db 18, NYANYA,     MUD_SLAP, GROWL, BITE, PAY_DAY
 	db 18, MEOWTH,     MUD_SLAP, GROWL, BITE, SLASH
 	db -1 ; end
 
 	; BEAUTY (3)
-	db "JULIE@", TRAINERTYPE_NORMAL
+	db "TERESA@", TRAINERTYPE_NORMAL
 	db 15, TANGTRIP
 	db -1 ; end
 
 	; BEAUTY (4)
-	db "JACLYN@", TRAINERTYPE_NORMAL
+	db "ISOLDA@", TRAINERTYPE_NORMAL
 	db 15, TANGTRIP
 	db -1 ; end
 
@@ -1135,55 +1135,55 @@ BeautyGroup:
 	db -1 ; end
 
 	; BEAUTY (6)
-	db "CASSIE@", TRAINERTYPE_NORMAL; used fast ship w2a
+	db "VANESA@", TRAINERTYPE_NORMAL; used fast ship w2a
 	db 35, VILEPLUME
 	db 37, BUTTERFREE
 	db -1 ; end
 
 	; BEAUTY (7)
-	db "CAROLINE@", TRAINERTYPE_NORMAL
+	db "CAROLINA@", TRAINERTYPE_NORMAL
 	db 30, MARILL
 	db 32, SEEL
 	db 30, AZUMARILL
 	db -1 ; end
 
 	; BEAUTY (8)
-	db "CARLENE@", TRAINERTYPE_NORMAL
+	db "CLEOPATRA@", TRAINERTYPE_NORMAL
 	db 15, TANGTRIP
 	db -1 ; end
 
 	; BEAUTY (9)
-	db "JESSICA@", TRAINERTYPE_NORMAL
+	db "SILVIA@", TRAINERTYPE_NORMAL
 	db 15, TANGTRIP
 	db -1 ; end
 
 	; BEAUTY (10)
-	db "RACHAEL@", TRAINERTYPE_NORMAL
+	db "RAQUEL@", TRAINERTYPE_NORMAL
 	db 15, TANGTRIP
 	db -1 ; end
 
 	; BEAUTY (11)
-	db "ANGELICA@", TRAINERTYPE_NORMAL
+	db "ANGÉLICA@", TRAINERTYPE_NORMAL
 	db 15, TANGTRIP
 	db -1 ; end
 
 	; BEAUTY (12)
-	db "KENDRA@", TRAINERTYPE_NORMAL
+	db "LOURDES@", TRAINERTYPE_NORMAL
 	db 15, TANGTRIP
 	db -1 ; end
 
 	; BEAUTY (13)
-	db "VERONICA@", TRAINERTYPE_NORMAL
+	db "VERÓNICA@", TRAINERTYPE_NORMAL
 	db 15, TANGTRIP
 	db -1 ; end
 
 	; BEAUTY (15)
-	db "THERESA@", TRAINERTYPE_NORMAL
+	db "NATALIA@", TRAINERTYPE_NORMAL
 	db 15, TANGTRIP
 	db -1 ; end
 
 	; BEAUTY (16)
-	db "VALERIE@", TRAINERTYPE_MOVES; used, route 39
+	db "VALERIA@", TRAINERTYPE_MOVES; used, route 39
 	db 31, HOPPIP,     SYNTHESIS, MEGA_DRAIN, TACKLE, POISONPOWDER
 	db 32, SKIPLOOM,   SYNTHESIS, MEGA_DRAIN, TACKLE, STUN_SPORE
 	db -1 ; end
@@ -1197,30 +1197,30 @@ BeautyGroup:
 
 PokemaniacGroup:
 	; POKEMANIAC (1)
-	db "LARRY@", TRAINERTYPE_NORMAL ;used, union cave 1f/ boulder mines
+	db "NICO@", TRAINERTYPE_NORMAL ;used, union cave 1f/ boulder mines
 	db 13, SLOWPOKE
 	db 14, KURSTRAW
 	db -1 ; end
 
 	; POKEMANIAC (2)
-	db "ANDREW@", TRAINERTYPE_NORMAL ;used, union cave b1f
+	db "INTI@", TRAINERTYPE_NORMAL ;used, union cave b1f
 	db 13, CUBONE
 	db 15, MAROWAK
 	db -1 ; end
 
 	; POKEMANIAC (3)
-	db "CALVIN@", TRAINERTYPE_NORMAL ;used, digletts cave/ endon cave 1f
+	db "NOÉ@", TRAINERTYPE_NORMAL ;used, digletts cave/ endon cave 1f
 	db 18, KANGASKHAN
 	db -1 ; end
 
 	; POKEMANIAC (4)
-	db "SHANE@", TRAINERTYPE_NORMAL; used, route 12
+	db "OTTO@", TRAINERTYPE_NORMAL; used, route 12
 	db 54, NIDORINA
 	db 54, NIDORINO
 	db -1 ; end
 
 	; POKEMANIAC (6)
-	db "BRENT@", TRAINERTYPE_NORMAL; used, boardwalk
+	db "TONI@", TRAINERTYPE_NORMAL; used, boardwalk
 	db 19, LICKITUNG
 	db 19, SLOWBRO
 	db 19, TURBAN
@@ -1233,263 +1233,263 @@ PokemaniacGroup:
 	db -1 ; end
 
 	; POKEMANIAC (8)
-	db "ETHAN@", TRAINERTYPE_NORMAL; used fast ship a2w
+	db "LEVI@", TRAINERTYPE_NORMAL; used fast ship a2w
 	db 34, RHYHORN
 	db 36, RHYDON
 	db -1 ; end
 
 	; POKEMANIAC (11)
-	db "ISAAC@", TRAINERTYPE_MOVES ; used, goldenrod underground
+	db "JOAN@", TRAINERTYPE_MOVES ; used, westport underground
 	db 15, LICKITUNG,  LICK, SUPERSONIC, CUT, NO_MOVE
 	db -1 ; end
 
 	; POKEMANIAC (12)
-	db "DONALD@", TRAINERTYPE_NORMAL ; used, goldenrod underground
+	db "DON@", TRAINERTYPE_NORMAL ; used, westport underground
 	db 12, SLOWPOKE
 	db 13, TURBAN
 	db -1 ; end
 
 	; POKEMANIAC (13)
-	db "ZACH@", TRAINERTYPE_NORMAL ;unused
+	db "IVÁN@", TRAINERTYPE_NORMAL
 	db 27, RHYHORN
 	db -1 ; end
 
 	; POKEMANIAC (15)
-	db "MILLER@", TRAINERTYPE_NORMAL; used, mount mortar
+	db "MILI@", TRAINERTYPE_NORMAL; used, mount mortar
 	db 50, NIDOKING
 	db 50, NIDOQUEEN
 	db -1 ; end
 
 GruntMGroup:
 	; GRUNTM (1)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, aquarium/lighthouse2f
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, aquarium/lighthouse2f
 	db 19, EKANS
 	db 20, RINRING
 	db -1 ; end
 
 	; GRUNTM (2)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, aquarium/lighthouse
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, aquarium/lighthouse
 	db  17, SPINARAK
 	db  18, RATTATA
 	db -1 ; end
 
 	; GRUNTM (3)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, aquarium/lighthouse
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, aquarium/lighthouse
 	db 18, ZUBAT
 	db 18, KOFFING
 	db -1 ; end
 
 	; GRUNTM (4)
-	db "GRUNT@", TRAINERTYPE_NORMAL ; used, slowpoke well battle
+	db "SOLDADO@", TRAINERTYPE_NORMAL ; used, slowpoke well battle
 	db 20, GRIMBY
 	db 21, GRIMER
 	db 21, MEOWTH
 	db -1 ; end
 
 	; GRUNTM (5)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, shocked rocket in safarizonewardenshome
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, shocked rocket in safarizonewardenshome
 	db 35, BELLRUN
 	db 36, RATICATE
 	db -1 ; end
 
 	; GRUNTM (6)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, wardens home 2nd floor
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, wardens home 2nd floor
 	db 37, GOLBAT
 	db 40, RHYHORN
 	db -1 ; end
 
 	; GRUNTM (7)
-	db "GRUNT@", TRAINERTYPE_NORMAL;used, wardens home 2nd floor
+	db "SOLDADO@", TRAINERTYPE_NORMAL;used, wardens home 2nd floor
 	db 38, WEEZING
 	db -1 ; end
 
 	; GRUNTM (8)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, base b2f
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, base b2f
 	db 38, WEEZING
 	db 39, GOLBAT
 	db -1 ; end
 
 	; GRUNTM (9)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, base b2f
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, base b2f
 	db 39, GRIMER
 	db 42, MUK
 	db -1 ; end
 
 	; GRUNTM (10)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, base b2f
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, base b2f
 	db 38, NIDORINO
 	db 40, NIDOKING
 	db 40, GOLEM
 	db -1 ; end
 
 	; GRUNTM (11)
-	db "GRUNT@", TRAINERTYPE_NORMAL ;used, rocket boat
+	db "SOLDADO@", TRAINERTYPE_NORMAL ;used, rocket boat
 	db 23, GRIMER
 	db 23, KOFFING
 	db 25, RATICATE
 	db -1 ; end
 
 	; GRUNTM (12)
-	db "GRUNT@", TRAINERTYPE_NORMAL ;used, radio tower 1f
+	db "SOLDADO@", TRAINERTYPE_NORMAL ;used, radio tower 1f
 	db 40, KOTORA
 	db 40, PERSIAN
 	db -1 ; end
 
 	; GRUNTM (13)
-	db "GRUNT@", TRAINERTYPE_NORMAL ;used, rocket boat
+	db "SOLDADO@", TRAINERTYPE_NORMAL ;used, rocket boat
 	db 24, KURSTRAW
 	db 26, KURSTRAW
 	db -1 ; end
 
 	; GRUNTM (15)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, base b2f
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, base b2f
 	db 39, PRIMEAPE
 	db 41, GOLBAT
 	db -1 ; end
 
 	; GRUNTM (16)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, base b2f
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, base b2f
 	db 37, RATICATE
 	db 37, BOMSHEAL
 	db 38, TUHEAD
 	db -1 ; end
 
 	; GRUNTM (17)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, base b3f
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, base b3f
 	db 42, BELLRUN
 	db -1 ; end
 
 	; GRUNTM (18)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, base b3f
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, base b3f
 	db 38, NOCTOWL
 	db 39, DROWZEE
 	db 40, HYPNO
 	db -1 ; end
 
 	; GRUNTM (20)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, base b3f
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, base b3f
 	db 38, MAROWAK
 	db 39, UMBREON
 	db 36, RHYHORN
 	db -1 ; end
 
 	; GRUNTM (21)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, base b3f
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, base b3f
 	db 40, TURBAN
 	db 39, GOLBAT
 	db -1 ; end
 
 	; GRUNTM (22)
-	db "GRUNT@", TRAINERTYPE_NORMAL ;used, rocket ship
+	db "SOLDADO@", TRAINERTYPE_NORMAL ;used, rocket ship
 	db 28, GOLBAT
 	db -1 ; end
 
 	; GRUNTM (23)
-	db "GRUNT@", TRAINERTYPE_NORMAL ;used, key giver in honto base
+	db "SOLDADO@", TRAINERTYPE_NORMAL ;used, key giver in honto base
 	db 25, GOLBAT
 	db 26, WOLFAN
 	db -1 ; end
 
 	; GRUNTM (25)
-	db "GRUNT@", TRAINERTYPE_NORMAL ;used, rocket ship
+	db "SOLDADO@", TRAINERTYPE_NORMAL ;used, rocket ship
 	db 25, KOFFING
 	db 26, KOTORA
 	db -1 ; end
 
 	; GRUNTM (26)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, radio tower 2f
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, radio tower 2f
 	db 39, NIDORINO
 	db 41, SKARMORY
 	db -1 ; end
 
 	; GRUNTM (27)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, radio tower 4f
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, radio tower 4f
 	db 42, WARWOLF
 	db -1 ; end
 
 	; GRUNTM (28)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, radio tower 4f
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, radio tower 4f
 	db 42, TUHEAD
 	db 42, TAUROS
 	db -1 ; end
 
 	; GRUNTM (29) ;used rocket guarding the ship at the docks
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "SOLDADO@", TRAINERTYPE_NORMAL
 	db  23, KOTORA
 	db  25, RATICATE
 	db -1 ; end
 
 	; GRUNTM (30)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, radio tower 5f
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, radio tower 5f
 	db 40, ARBOK
 	db 40, ANCHORAGE
 	db -1 ; end
 
 	; GRUNTM (31)
-	db "GRUNT@", TRAINERTYPE_NORMAL ;used, castle mountain
+	db "SOLDADO@", TRAINERTYPE_NORMAL
 	db 60, GOLBAT
 	db -1 ; end
 	
 	; GRUNTM (32)
-	db "GRUNT@", TRAINERTYPE_NORMAL ; used teknos city
+	db "SOLDADO@", TRAINERTYPE_NORMAL ; used teknos city
 	db 17, RATTATA
 	db 17, GRIMBY
 	db -1 ; end
 	
 	; GRUNTM (33)
-	db "GRUNT@", TRAINERTYPE_NORMAL ; used teknos city
+	db "SOLDADO@", TRAINERTYPE_NORMAL ; used teknos city
 	db 16, ZUBAT
 	db 16, RATTATA
 	db 18, DROWZEE
 	db -1 ; end
 	
 	;34 new
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "SOLDADO@", TRAINERTYPE_NORMAL
 	db 52, RATICATE
 	db 54, HYPNO
 	db -1
 	
 	; 35 new
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "SOLDADO@", TRAINERTYPE_NORMAL
 	db 53, MACHOKE
 	db 53, TUHEAD
 	db 55, MAROWAK
 	db -1 
 
 	; 36 new
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "SOLDADO@", TRAINERTYPE_NORMAL
 	db 54, MUK
 	db 53, CROBAT
 	db 55, TAUROS
 	db -1 
 	
 	; 37 new
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "SOLDADO@", TRAINERTYPE_NORMAL
 	db 54, RATICATE
 	db 55, GROTESS
 	db -1 
 
 	; 38 new 
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "SOLDADO@", TRAINERTYPE_NORMAL
 	db 52, RHYDON
 	db 54, WEEZING
 	db 55, NIDOKING
 	db -1
 
 	; 39 new
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "SOLDADO@", TRAINERTYPE_NORMAL
 	db 53, MAGNETON
 	db 54, ELECTRODE
 	db -1
 	
 	; 40 new
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "SOLDADO@", TRAINERTYPE_NORMAL
 	db 56, TURBAN
 	db 55, SLOWBRO
 	db -1
 	
 	; 41 new 
-	db "GRUNT@", TRAINERTYPE_MOVES
+	db "SOLDADO@", TRAINERTYPE_MOVES
 	db 54, SMEARGLE, SPIKES, TOXIC, LEECH_SEED, GLARE
 	db 55, SMEARGLE, HYPER_BEAM, FIRE_BLAST, BLIZZARD, THUNDER
 	db 56, SMEARGLE, MEGAPHONE, CROSS_CUTTER, ROCK_HEAD, COIN_HURL
@@ -1498,40 +1498,40 @@ GruntMGroup:
 
 GentlemanGroup:
 	; GENTLEMAN (1)
-	db "PRESTON@", TRAINERTYPE_NORMAL ;used, olivine gym
+	db "MATÍAS@", TRAINERTYPE_NORMAL ;used, alloy gym
 	db 28, MAGNEMITE
 	db 28, MAGNEMITE
 	db -1 ; end
 
 	; GENTLEMAN (2)
-	db "EDWARD@", TRAINERTYPE_NORMAL; used fast ship w2a
+	db "ENZO@", TRAINERTYPE_NORMAL; used fast ship w2a
 	db 38, PERSIAN
 	db -1 ; end
 
 	; GENTLEMAN (3)
-	db "GREGORY@", TRAINERTYPE_NORMAL; unused
+	db "GREG@", TRAINERTYPE_NORMAL; unused
 	db 37, PIKACHU
 	db 33, FLAAFFY
 	db -1 ; end
 
 	; GENTLEMAN (4)
-	db "VIRGIL@", TRAINERTYPE_NORMAL
+	db "URSO@", TRAINERTYPE_NORMAL
 	db 20, PONYTA
 	db -1 ; end
 
 	; GENTLEMAN (5)
-	db "ALFRED@", TRAINERTYPE_NORMAL ;used, olivine gym
+	db "HÉCTOR@", TRAINERTYPE_NORMAL ;used, alloy gym
 	db 30, ANCHORAGE
 	db -1 ; end
 
 SkierGroup:
 	; SKIER (1)
-	db "ROXANNE@", TRAINERTYPE_NORMAL; used, blue forest gym
+	db "ROSI@", TRAINERTYPE_NORMAL; used, blue forest gym
 	db 35, JYNX
 	db -1 ; end
 
 	; SKIER (2)
-	db "CLARISSA@", TRAINERTYPE_NORMAL; unused
+	db "CLARA@", TRAINERTYPE_NORMAL; unused
 	db 35, DEWGONG
 	db -1 ; end
 
@@ -1539,18 +1539,18 @@ TeacherGroup:
 
 
 	; TEACHER (2)
-	db "HILLARY@", TRAINERTYPE_NORMAL
+	db "GEMA@", TRAINERTYPE_NORMAL
 	db 32, AIPOM
 	db 36, CUBONE
 	db -1 ; end
 
 	; TEACHER (3)
-	db "SHIRLEY@", TRAINERTYPE_NORMAL
+	db "CLEO@", TRAINERTYPE_NORMAL
 	db 35, JIGGLYPUFF
 	db -1 ; end
 	
 	; new
-	db "HOLLY@", TRAINERTYPE_NORMAL
+	db "SALVA@", TRAINERTYPE_NORMAL ; used tatsugo path
 	db 48, JYNX
 	db 50, NIDOQUEEN
 	db -1
@@ -1574,26 +1574,26 @@ ImposterOakGroup:
 
 BugCatcherGroup:
 	; BUG_CATCHER (1)
-	db "DON@", TRAINERTYPE_NORMAL ;used
+	db "RAFA@", TRAINERTYPE_NORMAL ;used
 	db  3, CATERPIE
 	db  4, PARAMITE
 	db -1 ; end
 
 	; BUG_CATCHER (3)
-	db "ED@", TRAINERTYPE_NORMAL ;unused
+	db "SAM@", TRAINERTYPE_NORMAL ;unused
 	db 30, BEEDRILL
 	db 30, BEEDRILL
 	db 30, BEEDRILL
 	db -1 ; end
 
 	; BUG_CATCHER (4)
-	db "WADE@", TRAINERTYPE_NORMAL; used, route 31, only did first party
+	db "TOMY@", TRAINERTYPE_NORMAL; used, route 37, only did first party
 	db  28, TRIPSTAR
 	db  30, BUTTERFREE
 	db -1 ; end
 
 	; BUG_CATCHER (5)
-	db "BENNY@", TRAINERTYPE_MOVES ;used, azalea gym
+	db "TINO@", TRAINERTYPE_MOVES ;used, birdon gym
 	db 11, PARAMITE,	SCRATCH, STUN_SPORE, POISONPOWDER, NO_MOVE
 	db 14, METAPOD,	TACKLE, STRING_SHOT, HARDEN, NO_MOVE
 	db 14, KAKUNA,	TACKLE, STRING_SHOT, HARDEN, NO_MOVE
@@ -1601,45 +1601,45 @@ BugCatcherGroup:
 	db -1 ; end
 
 	; BUG_CATCHER (6)
-	db "AL@", TRAINERTYPE_NORMAL ;used, azalea gym
+	db "SUSO@", TRAINERTYPE_NORMAL ;used, birdon gym
 	db 16, CATERPIE
 	db 16, WEEDLE
 	db -1 ; end
 
 	; BUG_CATCHER (7)
-	db "JOSH@", TRAINERTYPE_NORMAL ;used, azalea gym
+	db "KAI@", TRAINERTYPE_NORMAL ;used, birdon gym
 	db 13, CATERPIE
 	db 14, METAPOD
 	db 15, BUTTERFREE
 	db -1 ; end
 
 	; BUG_CATCHER (8)
-	db "ARNIE@", TRAINERTYPE_NORMAL ;unused, in sailorhuey
+	db "ÁNGEL@", TRAINERTYPE_NORMAL ;unused, in sailorhuey
 	db 15, VENONAT
 	db -1 ; end
 
 	; BUG_CATCHER (9)
-	db "KEN@", TRAINERTYPE_NORMAL; used fast ship a2w
+	db "CURRO@", TRAINERTYPE_NORMAL; used fast ship a2w
 	db 36, TUHEAD
 	db 34, PINSIR
 	db 36, PRAXE
 	db -1 ; end
 
 	; BUG_CATCHER (12)
-	db "DOUG@", TRAINERTYPE_NORMAL ;used route 2
+	db "RUFO@", TRAINERTYPE_NORMAL ;used route 2
 	db 19, BUTTERFREE
 	db 19, BEEDRILL
 	db -1 ; end
 
 	; BUG_CATCHER (19)
-	db "WAYNE@", TRAINERTYPE_NORMAL; used, ilex forest
+	db "PABLO@", TRAINERTYPE_NORMAL; used, ilex forest
 	db 28, PARAS
 	db 30, TRIPSTAR
 	db -1 ; end
 
 FisherGroup:
 	; FISHER (1)
-	db "JUSTIN@", TRAINERTYPE_NORMAL ;used on route 7
+	db "JUSTINO@", TRAINERTYPE_NORMAL ;used on route 7
 	db 15, MAGIKARP
 	db 15, MAGIKARP
 	db 15, MAGIKARP
@@ -1647,7 +1647,7 @@ FisherGroup:
 	db -1 ; end
 
 	; FISHER (2)
-	db "RALPH@", TRAINERTYPE_NORMAL ;used on route 7, check parties and events for new battles later 
+	db "JOSERRA@", TRAINERTYPE_NORMAL ;used on route 8, check parties and events for new battles later 
 	db 15, GOLDEEN
 	db -1 ; end
 
@@ -1659,14 +1659,14 @@ FisherGroup:
 	db -1 ; end
 
 	; FISHER (4)
-	db "KYLE@", TRAINERTYPE_NORMAL; used route 24
+	db "KEVIN@", TRAINERTYPE_NORMAL; used route 24
 	db 56, SEAKING
 	db 56, POLIWHIRL
 	db 58, POLITOED
 	db -1 ; end
 
 	; FISHER (5)
-	db "HENRY@", TRAINERTYPE_NORMAL; used
+	db "HORACIO@", TRAINERTYPE_NORMAL; unused, in sailorhuey
 	db 32, POLIWHIRL
 	db 33, ANCHORAGE
 	db -1 ; end
@@ -1679,35 +1679,35 @@ FisherGroup:
 	db -1 ; end
 
 	; FISHER (7)
-	db "TULLY@", TRAINERTYPE_NORMAL
+	db "ÓSCAR@", TRAINERTYPE_NORMAL
 	db 10, MAGIKARP
 	db 15, MAGIKARP
 	db 12, QWILFISH
 	db -1 ; end
 
 	; FISHER (8)
-	db "ANDRE@", TRAINERTYPE_NORMAL ; used kanto region
+	db "ANDRÉS@", TRAINERTYPE_NORMAL
 	db 39, GYARADOS
 	db 38, SEAKING
 	db 40, QWILFISH
 	db -1 ; end
 
 	; FISHER (9)
-	db "STIRNER@", TRAINERTYPE_ITEM ;used, forked strait
+	db "FERNÁN@", TRAINERTYPE_ITEM ;used, forked strait
 	db 58, ANCHORAGE, NO_ITEM
 	db 60, GROTESS, NO_ITEM
 	db 62, HAUNTER, SPELL_TAG
 	db -1 ; end
 
 	; FISHER (10) 
-	db "WILTON@", TRAINERTYPE_NORMAL
+	db "DAVID@", TRAINERTYPE_NORMAL
 	db 33, GOLDEEN
 	db 33, REMORAID
 	db 34, NUMBPUFF
 	db -1 ; end
 
 	; FISHER (11)
-	db "EDGAR@", TRAINERTYPE_MOVES ; used, forked strait, the final boss of fishing (and the last regular trainer in the whole game)
+	db "VALENTE@", TRAINERTYPE_MOVES ; used, forked strait, the final boss of fishing (and the last regular trainer in the whole game)
 	db 58, OCTILLERY, ZAP_CANNON, LOCK_ON, OCTAZOOKA, ICE_BEAM
 	db 59, GYARADOS, EARTHQUAKE, SURF, FIRE_BLAST, RAIN_DANCE
 	db 60, NUMBPUFF, THUNDER, RAIN_DANCE, DESTINY_BOND, HYDRO_PUMP
@@ -1717,7 +1717,7 @@ FisherGroup:
 	db -1 ; end
 
 	; FISHER (12)
-	db "JONAH@", TRAINERTYPE_NORMAL; used fast ship w2a
+	db "JUNO@", TRAINERTYPE_NORMAL; used fast ship w2a
 	db 33, SHELLDER
 	db 34, OCTILLERY
 	db 33, REMORAID
@@ -1725,13 +1725,13 @@ FisherGroup:
 	db -1 ; end
 
 	; FISHER (13)
-	db "MARTIN@", TRAINERTYPE_NORMAL; used, route 24
+	db "MARTÍN@", TRAINERTYPE_NORMAL; used, route 24
 	db 55, REMORAID
 	db 57, OCTILLERY
 	db -1 ; end
 
 	; FISHER (14)
-	db "STEPHEN@", TRAINERTYPE_NORMAL; used, route 12
+	db "ESTEFAN@", TRAINERTYPE_NORMAL; used, route 12
 	db 62, MAGIKARP
 	db 62, MAGIKARP
 	db 52, QWILFISH
@@ -1739,14 +1739,14 @@ FisherGroup:
 	db -1 ; end
 
 	; FISHER (15)
-	db "BARNEY@", TRAINERTYPE_NORMAL; used route 12
+	db "REMO@", TRAINERTYPE_NORMAL; used route 12
 	db 50, GYARADOS
 	db 50, GYARADOS
 	db 52, GYARADOS
 	db -1 ; end
 
 	; FISHER (21)
-	db "SCOTT@", TRAINERTYPE_NORMAL ;unused
+	db "SCOT@", TRAINERTYPE_NORMAL
 	db 30, PRAXE
 	db 30, PRAXE
 	db 34, SEAKING
@@ -1754,33 +1754,33 @@ FisherGroup:
 
 SwimmerMGroup:
 	; SWIMMERM (1)
-	db "HAROLD@", TRAINERTYPE_NORMAL; used, victory road 1f
+	db "JORDI@", TRAINERTYPE_NORMAL; used, victory road 1f
 	db 46, REMORAID
 	db 47, OCTILLERY
 	db -1 ; end
 
 	; SWIMMERM (2)
-	db "SIMON@", TRAINERTYPE_NORMAL; used, route 40
+	db "SIMÓN@", TRAINERTYPE_NORMAL; used, route 40
 	db 30, TENTACOOL
 	db 32, SEEL
 	db -1 ; end
 
 	; SWIMMERM (3)
-	db "RANDALL@", TRAINERTYPE_NORMAL; used, route 4
+	db "RAMIRO@", TRAINERTYPE_NORMAL; used, route 4
 	db 22, SHELLDER
 	db 24, WARTORTLE
 	db 22, SHELLDER
 	db -1 ; end
 
 	; SWIMMERM (4)
-	db "CHARLIE@", TRAINERTYPE_NORMAL; used, route 4
+	db "CLAUDIO@", TRAINERTYPE_NORMAL;used, route 107
 	db 24, SHELLDER
 	db 22, CORASUN
 	db 22, TENTACRUEL
 	db -1 ; end
 
 	; SWIMMERM (5)
-	db "GEORGE@", TRAINERTYPE_NORMAL;used
+	db "JORGE@", TRAINERTYPE_NORMAL;used, route 107
 	db 30, TENTACOOL
 	db 32, TENTACRUEL
 	db 30, TENTACOOL
@@ -1790,60 +1790,60 @@ SwimmerMGroup:
 	db -1 ; end
 
 	; SWIMMERM (6)
-	db "BERKE@", TRAINERTYPE_NORMAL; used
+	db "BERNABÉ@", TRAINERTYPE_NORMAL;used route 118
 	db 35, SEEL
 	db 35, DEWGONG
 	db -1 ; end
 
 	; SWIMMERM (7)
-	db "KIRK@", TRAINERTYPE_NORMAL; used, victory road 2f
+	db "KLAUS@", TRAINERTYPE_NORMAL; used, victory road 2f
 	db 46, GYARADOS
 	db 46, NUMBPUFF
 	db -1 ; end
 
 	; SWIMMERM (8)
-	db "MATHEW@", TRAINERTYPE_NORMAL; used, route 41
+	db "MARCO@", TRAINERTYPE_NORMAL; used, route 41
 	db 34, KRABBY
 	db 32, KRABBY
 	db 34, SHELLDER
 	db -1 ; end
 
 	; SWIMMERM (9)
-	db "HAL@", TRAINERTYPE_NORMAL
+	db "RONALDO@", TRAINERTYPE_NORMAL; used route 118
 	db 24, SEEL
 	db 25, DEWGONG
 	db 24, SEEL
 	db -1 ; end
 
 	; SWIMMERM (10)
-	db "PATON@", TRAINERTYPE_NORMAL
+	db "PELAYO@", TRAINERTYPE_NORMAL
 	db 26, PANGSHI
 	db 26, PANGSHI
 	db -1 ; end
 
 	; SWIMMERM (11)
-	db "DARYL@", TRAINERTYPE_NORMAL
+	db "DONOVAN@", TRAINERTYPE_NORMAL
 	db 24, SHELLDER
 	db 25, CLOYSTER
 	db 24, SHELLDER
 	db -1 ; end
 
 	; SWIMMERM (12)
-	db "WALTER@", TRAINERTYPE_NORMAL
+	db "ROY@", TRAINERTYPE_NORMAL
 	db 15, HORSEA
 	db 15, HORSEA
 	db 20, SEADRA
 	db -1 ; end
 
 	; SWIMMERM (13)
-	db "TONY@", TRAINERTYPE_NORMAL
+	db "PABLO@", TRAINERTYPE_NORMAL
 	db 13, STARYU
 	db 18, STARMIE
 	db 16, HORSEA
 	db -1 ; end
 
 	; SWIMMERM (14)
-	db "JEROME@", TRAINERTYPE_NORMAL; used, route 19
+	db "JERÓNIMO@", TRAINERTYPE_NORMAL; used, route 19
 	db 54, SEADRA
 	db 55, TENTACOOL
 	db 56, TENTACRUEL
@@ -1851,13 +1851,13 @@ SwimmerMGroup:
 	db -1 ; end
 
 	; SWIMMERM (15)
-	db "TUCKER@", TRAINERTYPE_NORMAL; used route 19
+	db "TRISTÁN@", TRAINERTYPE_NORMAL; used route 19
 	db 54, SHELLDER
 	db 56, CLOYSTER
 	db -1 ; end
 
 	; SWIMMERM (16)
-	db "RICK@", TRAINERTYPE_NORMAL
+	db "RICARDO@", TRAINERTYPE_NORMAL
 	db 13, STARYU
 	db 18, STARMIE
 	db 16, HORSEA
@@ -1870,28 +1870,28 @@ SwimmerMGroup:
 	db -1 ; end
 
 	; SWIMMERM (18)
-	db "SETH@", TRAINERTYPE_NORMAL; used, route 21
+	db "SERGIO@", TRAINERTYPE_NORMAL; used, route 21
 	db 28, QUAGSIRE
 	db 28, REMORAID
 	db 29, QUAGSIRE
 	db -1 ; end
 
 	; SWIMMERM (19)
-	db "JAMES@", TRAINERTYPE_NORMAL
+	db "JAIME@", TRAINERTYPE_NORMAL
 	db 13, STARYU
 	db 18, STARMIE
 	db 16, HORSEA
 	db -1 ; end
 
 	; SWIMMERM (20)
-	db "LEWIS@", TRAINERTYPE_NORMAL
+	db "LÁZARO@", TRAINERTYPE_NORMAL
 	db 13, STARYU
 	db 18, STARMIE
 	db 16, HORSEA
 	db -1 ; end
 
 	; SWIMMERM (21)
-	db "PARKER@", TRAINERTYPE_NORMAL; unused, in sailorhuey
+	db "PASCUAL@", TRAINERTYPE_NORMAL; great east strait
 	db 32, HORSEA
 	db 32, HORSEA
 	db 35, SEADRA
@@ -1899,103 +1899,103 @@ SwimmerMGroup:
 
 SwimmerFGroup:
 	; SWIMMERF (1)
-	db "ELAINE@", TRAINERTYPE_NORMAL; used, route 118
+	db "MAITE@", TRAINERTYPE_NORMAL; unused, in sailorhuey
 	db 25, STARYU
 	db 25, PSYDUCK
 	db -1 ; end
 
 	; SWIMMERF (2)
-	db "PAULA@", TRAINERTYPE_NORMAL; used, route 118
+	db "PAULA@", TRAINERTYPE_NORMAL; unused, in sailorhuey
 	db 24, STARYU
 	db 24, SHELLDER
 	db 24, TURBAN
 	db -1 ; end
 
 	; SWIMMERF (3)
-	db "KAYLEE@", TRAINERTYPE_NORMAL; used, route 41
+	db "SUSA@", TRAINERTYPE_NORMAL; used, route 41
 	db 32, GOLDEEN
 	db 32, STARYU
 	db 34, SEAKING
 	db -1 ; end
 
 	; SWIMMERF (4)
-	db "SUSIE@", TRAINERTYPE_NORMAL ; used
+	db "ELENA@", TRAINERTYPE_NORMAL ;unused, in sailorhuey
 	db 33, PSYDUCK
 	db 35, GOLDUCK
 	db -1 ; end
 
 	; SWIMMERF (5)
-	db "DENISE@", TRAINERTYPE_NORMAL;used now, moved from sailorhuey.asm
+	db "DELFINA@", TRAINERTYPE_NORMAL;used now, moved from sailorhuey.asm
 	db 49, SEEL
 	db 48, SEADRA
 	db -1 ; end
 
 	; SWIMMERF (6)
-	db "KARA@", TRAINERTYPE_NORMAL; used
+	db "MAICA@", TRAINERTYPE_NORMAL; used
 	db 33, STARYU
 	db 34, STARMIE
 	db -1 ; end
 
 	; SWIMMERF (7)
-	db "WENDY@", TRAINERTYPE_NORMAL;used now, moved from sailorhuey.asm
+	db "IVÓN@", TRAINERTYPE_NORMAL;unused, in sailorhuey
 	db 50, MARILL
 	db 48, RAYLEEP
 	db -1 ; end
 
 	; SWIMMERF (8)
-	db "LISA@", TRAINERTYPE_NORMAL; used, victory road 1f
+	db "LUISA@", TRAINERTYPE_NORMAL; used, victory road 1f
 	db 45, RAYLEEP
 	db 47, KINGDRA
 	db -1 ; end
 
 	; SWIMMERF (9)
-	db "JILL@", TRAINERTYPE_NORMAL ; used, motobu path
+	db "JUANA@", TRAINERTYPE_NORMAL ; used, motobu path
 	db 50, DEWGONG
 	db 51, RAYLEEP
 	db -1 ; end
 
 	; SWIMMERF (10)
-	db "MARY@", TRAINERTYPE_NORMAL ; used, motobu path
+	db "MARINA@", TRAINERTYPE_NORMAL ; used, motobu path
 	db 51, SEAKING
 	db 52, SEADRA
 	db 50, STARMIE
 	db -1 ; end
 
 	; SWIMMERF (11)
-	db "KATIE@", TRAINERTYPE_NORMAL ; used, motobu path
+	db "KATIA@", TRAINERTYPE_NORMAL ; used, motobu path
 	db 61, AZUMARILL
 	db -1 ; end
 
 	; SWIMMERF (12)
-	db "DAWN@", TRAINERTYPE_NORMAL; used route 19
+	db "DAFNE@", TRAINERTYPE_NORMAL; used route 19
 	db 58, SEAKING
 	db -1 ; end
 
 	; SWIMMERF (13)
-	db "TARA@", TRAINERTYPE_NORMAL
+	db "TELMA@", TRAINERTYPE_NORMAL
 	db 20, SEAKING
 	db -1 ; end
 
 	; SWIMMERF (14)
-	db "NICOLE@", TRAINERTYPE_NORMAL; used, route 20
+	db "NINFA@", TRAINERTYPE_NORMAL; used, route 20
 	db 50, MARILL
 	db 50, AZUMARILL
 	db 53, LAPRAS
 	db -1 ; end
 
 	; SWIMMERF (15)
-	db "LORI@", TRAINERTYPE_MOVES; used, route 20
+	db "LUCÍA@", TRAINERTYPE_MOVES; used, route 20
 	db 51, STARMIE,      BUBBLEBEAM, RECOVER, PSYCHIC_M, CONFUSE_RAY
 	db 51, STARMIE,      BUBBLEBEAM, RECOVER, PSYCHIC_M, CONFUSE_RAY
 	db -1 ; end
 
 	; SWIMMERF (16)
-	db "JODY@", TRAINERTYPE_NORMAL
+	db "LIDIA@", TRAINERTYPE_NORMAL
 	db 20, SEAKING
 	db -1 ; end
 
 	; SWIMMERF (17)
-	db "NIKKI@", TRAINERTYPE_NORMAL; used, route 21
+	db "NEREA@", TRAINERTYPE_NORMAL; used, route 21
 	db 28, SEEL
 	db 27, RAYLEEP
 	db 28, SEEL
@@ -2008,7 +2008,7 @@ SwimmerFGroup:
 	db -1 ; end
 
 	; SWIMMERF (19)
-	db "BRIANA@", TRAINERTYPE_NORMAL; unused, in sailorhuey
+	db "BETTY@", TRAINERTYPE_NORMAL; unused, in sailorhuey
 	db 35, SEAKING
 	db 35, SEAKING
 	db -1 ; end
@@ -2022,25 +2022,25 @@ SwimmerFGroup:
 
 SailorGroup:
 	; SAILOR (1)
-	db "EUGENE@", TRAINERTYPE_NORMAL; used, moved from sailorhuey
+	db "MONCHO@", TRAINERTYPE_NORMAL; used, moved from sailorhuey
 	db 47, POLIWHIRL
 	db 47, RATICATE
 	db 49, KINGLER
 	db -1 ; end
 
 	; SAILOR (2)
-	db "HUEY@", TRAINERTYPE_NORMAL ; unused, from lighthouse 2f, I saved his info on a doc at project root cause he does phone stuff
+	db "KEN@", TRAINERTYPE_NORMAL ; unused, from lighthouse 2f, I saved his info on a doc at project root cause he does phone stuff
 	db 18, POLIWAG
 	db 18, POLIWHIRL
 	db -1 ; end
 
 	; SAILOR (3)
-	db "TERRELL@", TRAINERTYPE_NORMAL ; used, lighthouse 3f/endon cave 2f
+	db "LEAL@", TRAINERTYPE_NORMAL ; used, lighthouse 3f/endon cave 2f
 	db 23, POLIWHIRL
 	db -1 ; end
 
 	; SAILOR (4)
-	db "KENT@", TRAINERTYPE_NORMAL ; used, kanto dock
+	db "MANOLO@", TRAINERTYPE_NORMAL
 	db 45, KRABBY
 	db 40, KINGLER
 	db -1 ; end
@@ -2053,18 +2053,18 @@ SailorGroup:
 	db -1 ; end
 
 	; SAILOR (6)
-	db "JEFF@", TRAINERTYPE_NORMAL; used, fast ship 1
+	db "NELSON@", TRAINERTYPE_NORMAL; used, fast ship 1
 	db 50, RATICATE
 	db 50, RATICATE
 	db -1 ; end
 
 	; SAILOR (7)
-	db "GARRETT@", TRAINERTYPE_NORMAL; used fast ship w2a
+	db "MONTI@", TRAINERTYPE_NORMAL; used fast ship w2a
 	db 37, KINGLER
 	db -1 ; end
 
 	; SAILOR (8)
-	db "KENNETH@", TRAINERTYPE_NORMAL; used, fast ship a2w
+	db "DEREK@", TRAINERTYPE_NORMAL; used, fast ship a2w
 	db 30, POLIWAG
 	db 32, POLIWHIRL
 	db 36, POLIWRATH
@@ -2072,14 +2072,14 @@ SailorGroup:
 	db -1 ; end
 
 	; SAILOR (9)
-	db "STANLY@", TRAINERTYPE_NORMAL; used, fast ship 1
+	db "JESÚS@", TRAINERTYPE_NORMAL; used, fast ship 1
 	db 48, MACHOKE
 	db 50, MACHAMP
 	db 48, GOLDUCK
 	db -1 ; end
 
 	; SAILOR (10)
-	db "HARRY@", TRAINERTYPE_NORMAL; used, route 38
+	db "SATURNO@", TRAINERTYPE_NORMAL; used, route 38
 	db 31, CORASUN
 	db 33, ANCHORAGE
 	db -1 ; end
@@ -2093,60 +2093,60 @@ SailorGroup:
 
 SuperNerdGroup:
 	; SUPER_NERD (1)
-	db "STAN@", TRAINERTYPE_NORMAL
+	db "TANO@", TRAINERTYPE_NORMAL
 	db 20, GRIMER
 	db -1 ; end
 
 	; SUPER_NERD (2)
-	db "ERIC@", TRAINERTYPE_NORMAL ;used, goldenrod underground
+	db "PEP@", TRAINERTYPE_NORMAL ;used, westport underground
 	db 13, GRIMBY
 	db 14, GRIMER
 	db -1 ; end
 
 	; SUPER_NERD (3)
-	db "GREGG@", TRAINERTYPE_NORMAL
+	db "NATO@", TRAINERTYPE_NORMAL
 	db 20, MAGNEMITE
 	db 20, MAGNEMITE
 	db 20, MAGNEMITE
 	db -1 ; end
 
 	; SUPER_NERD (4)
-	db "JAY@", TRAINERTYPE_NORMAL
+	db "CANO@", TRAINERTYPE_NORMAL
 	db 22, KOFFING
 	db 22, KOFFING
 	db -1 ; end
 
 	; SUPER_NERD (5)
-	db "DAVE@", TRAINERTYPE_NORMAL
+	db "RUY@", TRAINERTYPE_NORMAL
 	db 24, DITTO
 	db -1 ; end
 
 	; SUPER_NERD (6)
-	db "SAM@", TRAINERTYPE_NORMAL ;used, route 33
+	db "POLI@", TRAINERTYPE_NORMAL ;used, route 33
 	db 19, GRIMER
 	db 20, MUK
 	db -1 ; end
 
 	; SUPER_NERD (7)
-	db "TOM@", TRAINERTYPE_NORMAL ;used, olivine gym
+	db "TOM@", TRAINERTYPE_NORMAL ;used, alloy gym
 	db 30, MAGNETON
 	db -1 ; end
 
 	; SUPER_NERD (8)
-	db "PAT@", TRAINERTYPE_MOVES; used, route 25
+	db "YAGO@", TRAINERTYPE_MOVES; used, route 25
 	db 52, PORYGON, TRI_ATTACK, RECOVER, LOCK_ON, ZAP_CANNON
 	db 52, PORYGON2, TRI_ATTACK, RECOVER, LOCK_ON, ZAP_CANNON
 	db -1 ; end
 
 	; SUPER_NERD (9)
-	db "SHAWN@", TRAINERTYPE_NORMAL; used fast ship w2a
+	db "UNAI@", TRAINERTYPE_NORMAL; used fast ship w2a
 	db 35, MAGNEMITE
 	db 36, MUK
 	db 35, MAGNEMITE
 	db -1 ; end
 
 	; SUPER_NERD (10)
-	db "TERU@", TRAINERTYPE_NORMAL ; used, goldenrod underground
+	db "JULI@", TRAINERTYPE_NORMAL ; used, westport underground
 	db 11, MAGNEMITE
 	db 12, VOLTORB
 	db 11, KOTORA
@@ -2154,26 +2154,26 @@ SuperNerdGroup:
 	db -1 ; end
 
 	; SUPER_NERD (11)
-	db "RUSS@", TRAINERTYPE_NORMAL
+	db "EDU@", TRAINERTYPE_NORMAL
 	db 27, MAGNEMITE
 	db 27, MAGNEMITE
 	db 27, MAGNEMITE
 	db -1 ; end
 
 	; SUPER_NERD (12)
-	db "NORTON@", TRAINERTYPE_MOVES ; used, tatsugo path
+	db "ALF@", TRAINERTYPE_MOVES ; used, tatsugo path
 	db 48, MUK, SLUDGE_BOMB, ACID_ARMOR, SCREECH, MINIMIZE
 	db 52, PORYGON2, TRI_ATTACK, PSYBEAM, LOCK_ON, ZAP_CANNON
 	db -1 ; end
 
 	; SUPER_NERD (13)
-	db "HUGH@", TRAINERTYPE_NORMAL
+	db "TONI@", TRAINERTYPE_NORMAL
 	db 41, SEADRA
 	db 42, WARWOLF
 	db -1 ; end
 
 	; SUPER_NERD (14)
-	db "MARKUS@", TRAINERTYPE_MOVES; used, mount monwal
+	db "MARC@", TRAINERTYPE_MOVES; used, mount monwal
 	db 52, SLOWKING,   AMNESIA, PSYCHIC_M, SURF, STRENGTH
 	db -1 ; end
 
@@ -2210,12 +2210,12 @@ Rival2Group:
 
 GuitaristGroup:
 	; GUITARIST (1)
-	db "CLYDE@", TRAINERTYPE_NORMAL; fast ship a2w
+	db "PACO@", TRAINERTYPE_NORMAL; fast ship a2w
 	db 37, ELECTABUZZ
 	db -1 ; end
 
 	; GUITARIST (2)
-	db "VINCENT@", TRAINERTYPE_NORMAL; unused
+	db "VITO@", TRAINERTYPE_NORMAL; unused
 	db 27, MAGNEMITE
 	db 33, VOLTORB
 	db 32, MAGNEMITE
@@ -2224,20 +2224,20 @@ GuitaristGroup:
 
 HikerGroup:
 	; HIKER (1)
-	db "ANTHONY@", TRAINERTYPE_NORMAL; used, route 31, only did first party
+	db "LUIS@", TRAINERTYPE_NORMAL; used, route 37, only did first party
 	db 29, MACHOKE
 	db 28, PHANPY
 	db -1 ; end
 
 	; HIKER (2)
-	db "RUSSELL@", TRAINERTYPE_NORMAL ;used, route 2
+	db "SANJAY@", TRAINERTYPE_NORMAL ;used, route 2
 	db  18, DIGLETT
 	db  18, GEODUDE
 	db  22, DUGTRIO
 	db -1 ; end
 
 	; HIKER (3)
-	db "PHILLIP@", TRAINERTYPE_NORMAL ;used, union cave b1f
+	db "RICKY@", TRAINERTYPE_NORMAL ;used, union cave b1f
 	db 13, GEODUDE
 	db 14, GEODUDE
 	db 15, GRAVELER
@@ -2250,98 +2250,98 @@ HikerGroup:
 	db -1 ; end
 
 	; HIKER (6)
-	db "BENJAMIN@", TRAINERTYPE_NORMAL; used, mount moon square
+	db "PASTOR@", TRAINERTYPE_NORMAL; used, mount moon square
 	db 45, DIGLETT
 	db 45, DIGLETT
 	db 46, DUGTRIO
 	db -1 ; end
 
 	; HIKER (7)
-	db "ERIK@", TRAINERTYPE_NORMAL; used mount mortar
+	db "ROBÍN@", TRAINERTYPE_NORMAL; used mount mortar
 	db 49, MACHOKE
 	db 50, GOLEM
 	db 50, MACHOKE
 	db -1 ; end
 
 	; HIKER (8)
-	db "MICHAEL@", TRAINERTYPE_NORMAL; used, victory road 2f
+	db "SANTI@", TRAINERTYPE_NORMAL; used, victory road 2f
 	db 47, ONIX
 	db 48, STEELIX
 	db -1 ; end
 
 	; HIKER (10)
-	db "TIMOTHY@", TRAINERTYPE_MOVES; used, route 10 north
+	db "JULIÁN@", TRAINERTYPE_MOVES; used, route 10 north
 	db 48, SANDSLASH,  EARTHQUAKE, DIG, SAND_ATTACK, SLASH
 	db 51, DUGTRIO,    EARTHQUAKE, DIG, SAND_ATTACK, SLASH
 	db -1 ; end
 
 	; HIKER (13)
-	db "TIM@", TRAINERTYPE_NORMAL; used, route 9
+	db "FALCÁN@", TRAINERTYPE_NORMAL; used, route 9
 	db 44, GEODUDE
 	db 45, GRAVELER
 	db 46, GOLEM
 	db -1 ; end
 
 	; HIKER (14)
-	db "NOLAND@", TRAINERTYPE_NORMAL; used, ss aqua 1
+	db "RANDY@", TRAINERTYPE_NORMAL; used, ss aqua 1
 	db 46, SANDSLASH
 	db 48, GOLEM
 	db -1 ; end
 
 	; HIKER (15)
-	db "SIDNEY@", TRAINERTYPE_NORMAL; used, route 9
+	db "XAVIER@", TRAINERTYPE_NORMAL; used, route 9
 	db 44, DUGTRIO
 	db 46, ONIX
 	db -1 ; end
 
 	; HIKER (16)
-	db "KENNY@", TRAINERTYPE_NORMAL; used, victory road 2f
+	db "PEPÍN@", TRAINERTYPE_NORMAL; used, victory road 2f
 	db 47, SANDSLASH
 	db 48, GOLEM
 	db 48, DUGTRIO
 	db -1 ; end
 
 	; HIKER (17)
-	db "JIM@", TRAINERTYPE_NORMAL; used, route 10 south
+	db "ROGER@", TRAINERTYPE_NORMAL; used, route 10 south
 	db 55, MACHAMP
 	db -1 ; end
 
 	; HIKER (18)
-	db "DANIEL@", TRAINERTYPE_NORMAL ;used, route 33
+	db "SEBAS@", TRAINERTYPE_NORMAL ;used, route 33
 	db 16, GEODUDE
 	db 17, ONIX
 	db -1 ; end
 
 	; HIKER (20)
-	db "PARRY@", TRAINERTYPE_NORMAL
+	db "ENRIQUE@", TRAINERTYPE_NORMAL
 	db 14, MACHOP
 	db 16, ONIX
 	db -1 ; end
 
 BikerGroup:
 	; BIKER (1)
-	db "BENNY@", TRAINERTYPE_NORMAL
+	db "TINO@", TRAINERTYPE_NORMAL
 	db 20, KOFFING
 	db 20, KOFFING
 	db 20, KOFFING
 	db -1 ; end
 
 	; BIKER (2)
-	db "KAZU@", TRAINERTYPE_NORMAL
+	db "GABI@", TRAINERTYPE_NORMAL
 	db 20, KOFFING
 	db 20, KOFFING
 	db 20, KOFFING
 	db -1 ; end
 
 	; BIKER (5)
-	db "ZEKE@", TRAINERTYPE_NORMAL ;used kanto region
+	db "ÁSTOR@", TRAINERTYPE_NORMAL ;unused
 	db 40, KOFFING
 	db 42, KOFFING
 	db 39, MAGMAR
 	db -1 ; end
 
 	; BIKER (6) 
-	db "CHARLES@", TRAINERTYPE_NORMAL ; used kanto region
+	db "RUDY@", TRAINERTYPE_NORMAL
 	db 39, KOFFING
 	db 40, CHARMELEON
 	db 40, WEEZING
@@ -2374,13 +2374,13 @@ BurglarGroup:
 	db -1 ; end
 
 	; BURGLAR (2)
-	db "EDDIE@", TRAINERTYPE_MOVES ;used, ship
+	db "DIMAS@", TRAINERTYPE_MOVES ;used, ship
 	db 26, GROWLITHE,  BITE, FLAME_WHEEL, REVERSAL, LEER
 	db 26, KOFFING,    SLUDGE, SELFDESTRUCT, FAINT_ATTACK, SMOKESCREEN
 	db -1 ; end
 
 	; BURGLAR (3)
-	db "COREY@", TRAINERTYPE_NORMAL; used fast ship a2w
+	db "CRISTÓBAL@", TRAINERTYPE_NORMAL; used fast ship a2w
 	db 34, KOFFING
 	db 35, MAGMAR
 	db 37, WEEZING
@@ -2389,50 +2389,50 @@ BurglarGroup:
 
 FirebreatherGroup:
 	; FIREBREATHER (1)
-	db "OTIS@", TRAINERTYPE_NORMAL ;used, route 2
+	db "OMAR@", TRAINERTYPE_NORMAL ;used, route 2
 	db 18, MAGBY
 	db 18, KOFFING
 	db 20, MAGMAR
 	db -1 ; end
 
 	; FIREBREATHER (2)
-	db "DICK@", TRAINERTYPE_NORMAL
+	db "DARÍO@", TRAINERTYPE_NORMAL
 	db 17, CHARMELEON
 	db -1 ; end
 
 	; FIREBREATHER (3)
-	db "NED@", TRAINERTYPE_NORMAL
+	db "NERÓN@", TRAINERTYPE_NORMAL
 	db 15, KOFFING
 	db 16, GROWLITHE
 	db 15, KOFFING
 	db -1 ; end
 
 	; FIREBREATHER (4)
-	db "BURT@", TRAINERTYPE_NORMAL ;used, route 33
+	db "BLASCO@", TRAINERTYPE_NORMAL ;used, route 33
 	db 26, KOFFING
 	db 27, VULPIX
 	db -1 ; end
 
 	; FIREBREATHER (5)
-	db "BILL@", TRAINERTYPE_NORMAL ;used, ilex forest
+	db "BILLI@", TRAINERTYPE_NORMAL ;used, ilex forest
 	db 29, VULPIX
 	db 29, PONYTA
 	db 32, NINETALES
 	db -1 ; end
 
 	; FIREBREATHER (6)
-	db "WALT@", TRAINERTYPE_NORMAL ;used, victory road 2f
+	db "TOBÍAS@", TRAINERTYPE_NORMAL ;used, victory road 2f
 	db 48, RAPIDASH
 	db 47, FLAREON
 	db -1 ; end
 
 	; FIREBREATHER (7)
-	db "RAY@", TRAINERTYPE_NORMAL ;unused
+	db "SIXTO@", TRAINERTYPE_NORMAL ;unused
 	db  9, VULPIX
 	db -1 ; end
 
 	; FIREBREATHER (8)
-	db "LYLE@", TRAINERTYPE_NORMAL; used fast ship 1
+	db "LIONEL@", TRAINERTYPE_NORMAL; used fast ship 1
 	db 50, WEEZING
 	db 48, FLAREON
 	db 48, KOFFING
@@ -2440,7 +2440,7 @@ FirebreatherGroup:
 
 JugglerGroup:
 	; JUGGLER (1)
-	db "IRWIN@", TRAINERTYPE_NORMAL ;used, route 35 / 103
+	db "RAFI@", TRAINERTYPE_NORMAL ;used, route 35 / 103
 	db  2, VOLTORB
 	db  8, VOLTORB
 	db 12, VOLTORB
@@ -2448,14 +2448,14 @@ JugglerGroup:
 	db -1 ; end
 
 	; JUGGLER (2)
-	db "FRITZ@", TRAINERTYPE_NORMAL; used, fast ship 1
+	db "ELOY@", TRAINERTYPE_NORMAL; used, fast ship 1
 	db 48, MR__MIME
 	db 48, MAGMAR
 	db 48, KADABRA
 	db -1 ; end
 
 	; JUGGLER (3)
-	db "HORTON@", TRAINERTYPE_NORMAL; unused
+	db "GINO@", TRAINERTYPE_NORMAL; unused
 	db 33, ELECTRODE
 	db 33, ELECTRODE
 	db 33, ELECTRODE
@@ -2463,7 +2463,7 @@ JugglerGroup:
 	db -1 ; end
 	
 	; BIKER (3)
-	db "DWAYNE@", TRAINERTYPE_MOVES ;unused
+	db "NINO@", TRAINERTYPE_MOVES ;unused
 	db 18, VOLTORB,		 TACKLE, SCREECH, SONICBOOM, NO_MOVE
 	db 18, EXEGGCUTE,	 ABSORB, REFLECT, LEECH_SEED, MEGA_DRAIN
 	db 20, CLEFFA,		 POUND, CHARM, SING, SWEET_KISS
@@ -2472,7 +2472,7 @@ JugglerGroup:
 
 BlackbeltGroup:
 	; BLACKBELT_T (1) ; used kikai caldera
-	db "IZO@", TRAINERTYPE_NORMAL
+	db "DARIÁN@", TRAINERTYPE_NORMAL
 	db 47, MACHOKE
 	db 50, HITMONCHAN
 	db 47, RHYDON
@@ -2484,7 +2484,7 @@ BlackbeltGroup:
 	db -1 ; end
 
 	; BLACKBELT_T (3)
-	db "KENJI@", TRAINERTYPE_MOVES ; used, kept his cool moveset that was already here
+	db "BERNARDO@", TRAINERTYPE_MOVES ; used, kept his cool moveset that was already here
 	db 46, ONIX,       BIND, ROCK_THROW, TOXIC, DIG
 	db 48, MACHOKE,    HEADBUTT, SWAGGER, THUNDERPUNCH, VITAL_THROW
 	db 47, STEELIX,    EARTHQUAKE, ROCK_THROW, IRON_TAIL, SANDSTORM
@@ -2498,7 +2498,7 @@ BlackbeltGroup:
 	db -1 ; end
 
 	; BLACKBELT_T (5)
-	db "NOB@", TRAINERTYPE_MOVES; used, dojo
+	db "NATAL@", TRAINERTYPE_MOVES; used, dojo
 	db 28, MACHOP,     LEER, FOCUS_ENERGY, KARATE_CHOP, SEISMIC_TOSS
 	db 28, MACHOKE,    LEER, KARATE_CHOP, SEISMIC_TOSS, ROCK_SLIDE
 	db -1 ; end
@@ -2510,26 +2510,26 @@ BlackbeltGroup:
 	db -1 ; end
 
 	; BLACKBELT_T (7)
-	db "LUNG@", TRAINERTYPE_NORMAL; used, dojo
+	db "DIONI@", TRAINERTYPE_NORMAL; used, dojo
 	db 27, MANKEY
 	db 29, MANKEY
 	db 30, PRIMEAPE
 	db -1 ; end
 
 	; BLACKBELT_T (8)
-	db "TARO@", TRAINERTYPE_NORMAL ; used kikai caldera
+	db "TAVO@", TRAINERTYPE_NORMAL ; used kikai caldera
 	db 55, MACHAMP
 	db -1 ; end
 
 	; BLACKBELT_T (9)
-	db "WAI@", TRAINERTYPE_NORMAL; used fast ship w2a
+	db "YERAY@", TRAINERTYPE_NORMAL; used fast ship w2a
 	db 32, MACHOKE
 	db 34, MACHOKE
 	db 35, MACHAMP
 	db -1 ; end
 	
 	;new
-	db "OKUMA@", TRAINERTYPE_NORMAL ; used kikai caldera
+	db "AARÓN@", TRAINERTYPE_NORMAL ; used kikai caldera
 	db 46, PRIMEAPE
 	db 47, PRIMEAPE
 	db 50, DYNABEAR
@@ -2537,14 +2537,14 @@ BlackbeltGroup:
 
 ExecutiveMGroup:
 	; EXECUTIVEM (1)
-	db "EXECUTIVE@", TRAINERTYPE_MOVES ;used, ship captain
+	db "EJECUTIVO@", TRAINERTYPE_MOVES ;used, ship captain
 	db 28, KOFFING,    SELFDESTRUCT, SLUDGE, SMOKESCREEN, HAZE
 	db 28, KURSTRAW,   MEAN_LOOK, CONFUSE_RAY, PSYBEAM, FAINT_ATTACK
 	db 30, HOUNDOOM,   EMBER, MUD_SLAP, BITE, FIRE_SPIN
 	db -1 ; end
 
 	; EXECUTIVEM (2)
-	db "EXECUTIVE@", TRAINERTYPE_MOVES; used, base b1f
+	db "EJECUTIVO@", TRAINERTYPE_MOVES; used, base office
 	db 42, HOUNDOOM,  FLAMETHROWER, ROAR, BITE, IRON_TAIL
 	db 41, CROBAT,    WING_ATTACK, CONFUSE_RAY, BITE, SLUDGE_BOMB
 	db 42, WEEZING,   THUNDERBOLT, SLUDGE_BOMB, SMOKESCREEN, EXPLOSION
@@ -2552,7 +2552,7 @@ ExecutiveMGroup:
 	db -1 ; end
 
 	; EXECUTIVEM (3)
-	db "EXECUTIVE@", TRAINERTYPE_MOVES
+	db "EJECUTIVO@", TRAINERTYPE_MOVES
 	db 44, HOUNDOOM,  FLAMETHROWER, ROAR, BITE, IRON_TAIL
 	db 42, CROBAT,    WING_ATTACK, CONFUSE_RAY, BITE, SLUDGE_BOMB
 	db 44, WEEZING,   THUNDERBOLT, SLUDGE_BOMB, SMOKESCREEN, EXPLOSION
@@ -2560,7 +2560,7 @@ ExecutiveMGroup:
 	db -1 ; end
 
 	; EXECUTIVEM (4)
-	db "EXECUTIVE@", TRAINERTYPE_NORMAL
+	db "EJECUTIVO@", TRAINERTYPE_NORMAL
 	db 22, ZUBAT
 	db 24, RATICATE
 	db 22, KOFFING
@@ -2568,17 +2568,17 @@ ExecutiveMGroup:
 
 PsychicGroup:
 	; PSYCHIC_T (1)
-	db "NATHAN@", TRAINERTYPE_NORMAL
+	db "LEANDRO@", TRAINERTYPE_NORMAL
 	db 26, GIRAFARIG
 	db -1 ; end
 
 	; PSYCHIC_T (2)
-	db "FRANKLIN@", TRAINERTYPE_NORMAL; unused, in sailorhuey
+	db "FELIPE@", TRAINERTYPE_NORMAL; unused, in sailorhuey
 	db 37, KADABRA
 	db -1 ; end
 
 	; PSYCHIC_T (3)
-	db "HERMAN@", TRAINERTYPE_NORMAL; unused, in sailorhuey
+	db "GERMÁN@", TRAINERTYPE_NORMAL; unused, in sailorhuey
 	db 30, EXEGGCUTE
 	db 30, EXEGGCUTE
 	db 30, EXEGGUTOR
@@ -2590,7 +2590,7 @@ PsychicGroup:
 	db -1 ; end
 
 	; PSYCHIC_T (5)
-	db "GREG@", TRAINERTYPE_MOVES
+	db "GREGORIO@", TRAINERTYPE_MOVES
 	db 17, DROWZEE,    HYPNOSIS, DISABLE, DREAM_EATER, NO_MOVE
 	db -1 ; end
 
@@ -2602,19 +2602,19 @@ PsychicGroup:
 	db -1 ; end
 
 	; PSYCHIC_T (7)
-	db "MARK@", TRAINERTYPE_NORMAL ;used
+	db "MENCEY@", TRAINERTYPE_NORMAL ;used
 	db 10, BALLERINE
 	db 12, SLOWPOKE
 	db -1 ; end
 
 	; PSYCHIC_T (8)
-	db "PHIL@", TRAINERTYPE_NORMAL ;used, kanto region
+	db "MANFRED@", TRAINERTYPE_NORMAL
 	db 39, EXEGGUTOR
 	db 42, KADABRA
 	db -1 ; end
 
 	; PSYCHIC_T (9)
-	db "RICHARD@", TRAINERTYPE_NORMAL; used, victory road 2f
+	db "RAFEL@", TRAINERTYPE_NORMAL; used, victory road 2f
 	db 46, ESPEON
 	db 47, CROBAT
 	db 46, HYPNO
@@ -2622,34 +2622,34 @@ PsychicGroup:
 	db -1 ; end
 
 	; PSYCHIC_T (10)
-	db "GILBERT@", TRAINERTYPE_NORMAL; used, Route 27 / 115
+	db "GASPAR@", TRAINERTYPE_NORMAL; used, Route 27 / 115
 	db 44, STARMIE
 	db 45, EXEGGCUTE
 	db 46, GIRAFARIG
 	db -1 ; end
 
 	; PSYCHIC_T (11)
-	db "JARED@", TRAINERTYPE_NORMAL; unused, in sailorhuey
+	db "ERNESTO@", TRAINERTYPE_NORMAL; unused, in sailorhuey
 	db 32, MR__MIME
 	db 32, EXEGGCUTE
 	db 35, EXEGGCUTE
 	db -1 ; end
 
 	; PSYCHIC_T (12)
-	db "RODNEY@", TRAINERTYPE_NORMAL; used fast ship w2a
+	db "SANDRO@", TRAINERTYPE_NORMAL; used fast ship w2a
 	db 35, DROWZEE
 	db 37, HYPNO
 	db -1 ; end
 	
 	; PSYCHIC_T (13)
-	db "RAPHAEL@", TRAINERTYPE_NORMAL; Hotel
+	db "RAFAEL@", TRAINERTYPE_NORMAL; used fast ship w2a
 	db 54, ALAKAZAM
 	db 55, HYPNO
 	db -1 ; end
 
 PicnickerGroup:
 	; PICNICKER (1)
-	db "LIZ@", TRAINERTYPE_NORMAL; used, route 32
+	db "LISI@", TRAINERTYPE_NORMAL; used, route 32
 	db 33, SNUBBULL
 	db 34, NIDORINA
 	db -1 ; end
@@ -2662,12 +2662,12 @@ PicnickerGroup:
 	db -1 ; end
 
 	; PICNICKER (3)
-	db "BROOKE@", TRAINERTYPE_MOVES ;brooke
+	db "BELÉN@", TRAINERTYPE_MOVES ;brooke
 	db 16, PIKACHU,    THUNDERSHOCK, GROWL, QUICK_ATTACK, DOUBLE_TEAM
 	db -1 ; end
 
 	; PICNICKER (4)
-	db "KIM@", TRAINERTYPE_NORMAL ; used, route 35 / 103
+	db "NORMA@", TRAINERTYPE_NORMAL ; used, route 35 / 103
 	db 17, TRITALES
 	db 19, VULPIX
 	db -1 ; end
@@ -2678,25 +2678,25 @@ PicnickerGroup:
 	db -1 ; end
 
 	; PICNICKER (6)
-	db "HOPE@", TRAINERTYPE_NORMAL ; used, route 4
+	db "VILMA@", TRAINERTYPE_NORMAL ; used, route 4
 	db 23, FLAAFFY
 	db 24, KOTORA
 	db -1 ; end
 
 	; PICNICKER (7)
-	db "SHARON@", TRAINERTYPE_NORMAL ; used, route 4
+	db "SOFÍA@", TRAINERTYPE_NORMAL ; used, route 4
 	db 23, PONYTA
 	db 23, BELMITT
 	db -1 ; end
 
 	; PICNICKER (8)
-	db "DEBRA@", TRAINERTYPE_NORMAL; used, fast ship 1
+	db "OLGA@", TRAINERTYPE_NORMAL; used, fast ship 1
 	db 48, SEAKING
 	db 50, ANCHORAGE
 	db -1 ; end
 
 	; PICNICKER (10)
-	db "ERIN@", TRAINERTYPE_NORMAL
+	db "ELISA@", TRAINERTYPE_NORMAL; unused, has phone
 	db 16, PONYTA
 	db 16, PONYTA
 	db -1 ; end
@@ -2714,7 +2714,7 @@ PicnickerGroup:
 	db -1 ; end
 
 	; PICNICKER (16)
-	db "TIFFANY@", TRAINERTYPE_MOVES; used, boardwalk
+	db "VERA@", TRAINERTYPE_MOVES; used, boardwalk
 	db 22, CLEFAIRY,   ENCORE, SING, DOUBLESLAP, MINIMIZE
 	db -1 ; end
 
@@ -2728,26 +2728,26 @@ CamperGroup:
 	db -1 ; end
 	
 	; CAMPER (1)
-	db "ROLAND@", TRAINERTYPE_NORMAL; used, route 32
+	db "ROMÁN@", TRAINERTYPE_NORMAL; used, route 32
 	db 33, SNEASEL
 	db 34, NIDORINO
 	db -1 ; end
 
 	; CAMPER (2)
-	db "TODD@", TRAINERTYPE_NORMAL; used, route 34
+	db "GORKA@", TRAINERTYPE_NORMAL; used, route 34
 	db 40, PSYDUCK
 	db 42, GOLDUCK
 	db -1 ; end
 
 	; CAMPER (3)
-	db "IVAN@", TRAINERTYPE_NORMAL ; used, route 35 / 103
+	db "IÑAKI@", TRAINERTYPE_NORMAL ; used, route 35 / 103
 	db 18, DIGLETT
 	db 18, ZUBAT
 	db 19, DIGLETT
 	db -1 ; end
 
 	; CAMPER (4)
-	db "ELLIOT@", TRAINERTYPE_NORMAL ;used, route 33
+	db "ELIOT@", TRAINERTYPE_NORMAL ;used, route 33
 	db 17, SANDSHREW
 	db 18, MARILL
 	db -1 ; end
@@ -2758,41 +2758,41 @@ CamperGroup:
 	db -1 ; end
 
 	; CAMPER (6)
-	db "LLOYD@", TRAINERTYPE_NORMAL; used, route 25
+	db "LORENZO@", TRAINERTYPE_NORMAL; used, route 25
 	db 50, NIDOKING
 	db 51, SANDSLASH
 	db -1 ; end
 
 	; CAMPER (7)
-	db "DEAN@", TRAINERTYPE_NORMAL; used, route 9
+	db "FEDE@", TRAINERTYPE_NORMAL; used, route 9
 	db 45, PSYDUCK
 	db 45, SANDSLASH
 	db -1 ; end
 
 	; CAMPER (8)
-	db "SID@", TRAINERTYPE_NORMAL; used, route 9
+	db "BARTOLO@", TRAINERTYPE_NORMAL; used, route 9
 	db 44, DUGTRIO
 	db 43, PRIMEAPE
 	db 45, POLIWRATH
 	db -1 ; end
 
 	; CAMPER (9)
-	db "HARVEY@", TRAINERTYPE_NORMAL
+	db "MANUEL@", TRAINERTYPE_NORMAL
 	db 15, NIDORINO
 	db -1 ; end
 
 	; CAMPER (10)
-	db "DALE@", TRAINERTYPE_NORMAL
+	db "DANILO@", TRAINERTYPE_NORMAL
 	db 15, NIDORINO
 	db -1 ; end
 
 	; CAMPER (11)
-	db "TED@", TRAINERTYPE_NORMAL
+	db "TEDI@", TRAINERTYPE_NORMAL; unused
 	db 17, MANKEY
 	db -1 ; end
 
 	; CAMPER (14)
-	db "THOMAS@", TRAINERTYPE_NORMAL
+	db "TOMÁS@", TRAINERTYPE_NORMAL
 	db 33, GRAVELER
 	db 36, GRAVELER
 	db 40, GOLBAT
@@ -2800,7 +2800,7 @@ CamperGroup:
 	db -1 ; end
 
 	; CAMPER (15)
-	db "LEROY@", TRAINERTYPE_NORMAL
+	db "LIDÓN@", TRAINERTYPE_NORMAL
 	db 33, GRAVELER
 	db 36, GRAVELER
 	db 40, GOLBAT
@@ -2808,7 +2808,7 @@ CamperGroup:
 	db -1 ; end
 
 	; CAMPER (16)
-	db "DAVID@", TRAINERTYPE_NORMAL
+	db "SAÚL@", TRAINERTYPE_NORMAL
 	db 33, GRAVELER
 	db 36, GRAVELER
 	db 40, GOLBAT
@@ -2816,7 +2816,7 @@ CamperGroup:
 	db -1 ; end
 
 	; CAMPER (17)
-	db "JOHN@", TRAINERTYPE_NORMAL
+	db "JUAN@", TRAINERTYPE_NORMAL
 	db 33, GRAVELER
 	db 36, GRAVELER
 	db 40, GOLBAT
@@ -2824,12 +2824,12 @@ CamperGroup:
 	db -1 ; end
 
 	; CAMPER (18)
-	db "JERRY@", TRAINERTYPE_NORMAL
+	db "JORDÁN@", TRAINERTYPE_NORMAL
 	db 37, SANDSLASH
 	db -1 ; end
 
 	; CAMPER (19)
-	db "SPENCER@", TRAINERTYPE_NORMAL ; used, boardwalk
+	db "QUIQUE@", TRAINERTYPE_NORMAL ; used, boardwalk
 	db 18, SANDSHREW
 	db 20, SANDSLASH
 	db 20, ZUBAT
@@ -2844,7 +2844,7 @@ CamperGroup:
 
 ExecutiveFGroup:
 	; EXECUTIVEF (1)
-	db "EXECUTIVE@", TRAINERTYPE_ITEM_MOVES; used, castle mountain
+	db "EJECUTIVO@", TRAINERTYPE_ITEM_MOVES; used, castle mountain
 	db 63, ARBOK, POISON_BARB, HAZE, SLUDGE_BOMB, CRUNCH, GLARE
 	db 64, MURKROW, FOCUS_BAND, MEAN_LOOK, FAINT_ATTACK, PERISH_SONG, DRILL_PECK
 	db 63, VILEPLUME, BITTER_BERRY,  PETAL_DANCE, MOONLIGHT, SLEEP_POWDER, SLUDGE_BOMB
@@ -2854,52 +2854,52 @@ ExecutiveFGroup:
 
 SageGroup:
 	; SAGE (1)
-	db "CHOW@", TRAINERTYPE_NORMAL ;used
+	db "BRANDON@", TRAINERTYPE_NORMAL ;used
 	db  6, TANGTRIP
 	db  6, BELLSPROUT
 	db  7, PARAMITE
 	db -1 ; end
 
 	; SAGE (2)
-	db "NICO@", TRAINERTYPE_NORMAL ;used
+	db "EUGENIO@", TRAINERTYPE_NORMAL ;used
 	db  6, HOOTHOOT
 	db  7, GRIMBY
 	db  6, ODDISH
 	db -1 ; end
 
 	; SAGE (3)
-	db "TROY@", TRAINERTYPE_NORMAL ;used
+	db "SÉNECA@", TRAINERTYPE_NORMAL ;used
 	db  7, PIDGEY
 	db  8, HOOTHOOT
 	db -1 ; end
 
 	; SAGE (4)
-	db "JEFFREY@", TRAINERTYPE_NORMAL ;used
+	db "JEREMÍAS@", TRAINERTYPE_NORMAL ;used
 	db 8, RINRING
 	db 8, PUDDIPUP
 	db -1 ; end
 
 	; SAGE (5)
-	db "PING@", TRAINERTYPE_NORMAL ;used
+	db "PLATÓN@", TRAINERTYPE_NORMAL ;used
 	db 7, TWINZ
 	db 9, GRIMBY
 	db -1 ; end
 
 	; SAGE (6)
-	db "EDMOND@", TRAINERTYPE_MOVES ;used
+	db "FAUSTO@", TRAINERTYPE_MOVES ;used
 	db 19, GASTLY, NIGHT_SHADE, CURSE, HYPNOSIS, MEAN_LOOK
 	db 19, KURSTRAW, PSYWAVE, SPITE, FAINT_ATTACK, CURSE
 	db 20, HAUNTER, NIGHT_SHADE, CURSE, HYPNOSIS, MEAN_LOOK
 	db -1 ; end
 
 	; SAGE (7)
-	db "NEAL@", TRAINERTYPE_NORMAL ;used
+	db "OCTAVIO@", TRAINERTYPE_NORMAL ;used
 	db  8, HOOTHOOT
 	db  9, KURSTRAW
 	db -1 ; end
 
 	; SAGE (8)
-	db "LI@", TRAINERTYPE_NORMAL ;used
+	db "AUGUSTO@", TRAINERTYPE_NORMAL ;used
 	db 7, BELLSPROUT
 	db 7, ODDISH
 	db 8, HOOTHOOT
@@ -2920,7 +2920,7 @@ SageGroup:
 	db -1 ; end
 
 	; SAGE (12)
-	db "KOJI@", TRAINERTYPE_NORMAL ;unused
+	db "CRISANTO@", TRAINERTYPE_NORMAL ;used
 	db 10, PARAMITE
 	db 10, HOOTHOOT
 	db -1 ; end
@@ -2933,41 +2933,41 @@ SageGroup:
 
 MediumGroup:
 	; MEDIUM (1)
-	db "MARTHA@", TRAINERTYPE_NORMAL ;used
+	db "EMMA@", TRAINERTYPE_NORMAL ;used
 	db 8, BELLSPROUT
 	db 8, BELLSPROUT
 	db 10, TANGTRIP
 	db -1 ; end
 
 	; MEDIUM (2)
-	db "GRACE@", TRAINERTYPE_NORMAL ;used
+	db "GRETA@", TRAINERTYPE_NORMAL ;used
 	db 9, TWINZ
 	db 8, RINRING
 	db -1 ; end
 
 	; MEDIUM (3)
-	db "BETHANY@", TRAINERTYPE_NORMAL ;used
+	db "BERTA@", TRAINERTYPE_NORMAL ;used
 	db 10, GASTLY
 	db -1 ; end
 
 	; MEDIUM (4)
-	db "MARGRET@", TRAINERTYPE_NORMAL ; unused
+	db "MARGA@", TRAINERTYPE_NORMAL ;unused
 	db 10, ODDISH
 	db -1 ; end
 
 	; MEDIUM (5)
-	db "ETHEL@", TRAINERTYPE_NORMAL ; used, pokemon tower
+	db "ELSA@", TRAINERTYPE_NORMAL
 	db 45, HAUNTER
 	db -1 ; end
 
 	; MEDIUM (6)
-	db "REBECCA@", TRAINERTYPE_MOVES ;used, birdon gym
+	db "RUTH@", TRAINERTYPE_MOVES ;used, birdon gym
 	db 21, KURSTRAW, PSYWAVE, SPITE, FAINT_ATTACK, CURSE
 	db 21, GASTLY,	NIGHT_SHADE, CURSE, HYPNOSIS, MEAN_LOOK
 	db -1 ; end
 
 	; MEDIUM (7)
-	db "DORIS@", TRAINERTYPE_MOVES ;used, birdon gym
+	db "DORA@", TRAINERTYPE_MOVES ;used, birdon gym
 	db 22, GASTLY, NIGHT_SHADE, CURSE, HYPNOSIS, MEAN_LOOK
 	db 22, GASTLY, NIGHT_SHADE, CURSE, HYPNOSIS, MEAN_LOOK
 	db -1 ; end
@@ -2987,20 +2987,20 @@ MediumGroup:
 
 BoarderGroup:
 	; BOARDER (1)
-	db "RONALD@", TRAINERTYPE_NORMAL ;unused
+	db "GIL@", TRAINERTYPE_NORMAL ;unused
 	db 32, SEEL
 	db 34, DEWGONG
 	db 32, SEEL
 	db -1 ; end
 
 	; BOARDER (2)
-	db "BRAD@", TRAINERTYPE_NORMAL ; used, blue forest gym
+	db "REX@", TRAINERTYPE_NORMAL ; used, blue forest gym
 	db 32, SEEL
 	db 34, WOLFAN
 	db -1 ; end
 
 	; BOARDER (3)
-	db "DOUGLAS@", TRAINERTYPE_NORMAL ; used, blue forest gym
+	db "EPI@", TRAINERTYPE_NORMAL ; used, blue forest gym
 	db 32, SHELLDER
 	db 34, CLOYSTER
 	db 33, SNEASEL
@@ -3008,23 +3008,23 @@ BoarderGroup:
 
 PokefanMGroup:
 	; POKEFANM (1)
-	db "WILLIAM@", TRAINERTYPE_ITEM
+	db "GUILLE@", TRAINERTYPE_ITEM
 	db 37, RAICHU,     BERRY
 	db -1 ; end
 
 	; POKEFANM (2)
-	db "DEREK@", TRAINERTYPE_ITEM; used, route 39
+	db "JONAY@", TRAINERTYPE_ITEM; used, route 39
 	db 34, PIKACHU,    BERRY
 	db -1 ; end
 
 	; POKEFANM (3)
-	db "ROBERT@", TRAINERTYPE_ITEM; used route 10 south
+	db "ROBERTO@", TRAINERTYPE_ITEM; used route 10 south
 	db 50, SNUBBULL,   BERRY
 	db 51, ESPEON,     BERRY
 	db -1 ; end
 
 	; POKEFANM (4)
-	db "JOSHUA@", TRAINERTYPE_ITEM; used, route 10 north
+	db "JOSUÉ@", TRAINERTYPE_ITEM; used, route 10 north
 	db 46, PIKACHU,    BERRY
 	db 47, PIKACHU,    BERRY
 	db 48, PIKACHU,    BERRY
@@ -3032,7 +3032,7 @@ PokefanMGroup:
 	db -1 ; end
 
 	; POKEFANM (5)
-	db "TREVOR@", TRAINERTYPE_ITEM; used grass fake gym
+	db "SERGI@", TRAINERTYPE_ITEM; used grass fake gym
 	db 53, VILEPLUME,  GOLD_BERRY
 	db 55, BELMITT,  GOLD_BERRY
 	db 56, BELLOSSOM,  GOLD_BERRY
@@ -3040,7 +3040,7 @@ PokefanMGroup:
 	db -1 ; end
 	
 	; POKEFANM (11)
-	db "TREVOR@", TRAINERTYPE_ITEM; used fire fake gym
+	db "SERGI@", TRAINERTYPE_ITEM; used fire fake gym
 	db 53, CHARIZARD,  GOLD_BERRY
 	db 55, MAGMAR,     GOLD_BERRY
 	db 56, RAPIDASH,   GOLD_BERRY
@@ -3048,7 +3048,7 @@ PokefanMGroup:
 	db -1 ; end
 
 	; POKEFANM (6)
-	db "TREVOR@", TRAINERTYPE_ITEM; used water fake gym
+	db "SERGI@", TRAINERTYPE_ITEM; used water fake gym
 	db 53, RAYLEEP,    GOLD_BERRY
 	db 55, OMASTAR,    GOLD_BERRY
 	db 56, BLASTOISE,  GOLD_BERRY
@@ -3056,20 +3056,20 @@ PokefanMGroup:
 	db -1 ; end
 
 	; POKEFANM (7)
-	db "BRANDON@", TRAINERTYPE_ITEM; used, route 34
+	db "ORESTES@", TRAINERTYPE_ITEM; used, route 34
 	db 44, SNUBBULL,   BERRY
 	db 44, SNUBBULL,   BERRY
 	db -1 ; end
 
 	; POKEFANM (8)
-	db "JEREMY@", TRAINERTYPE_ITEM; used fast ship a2w
+	db "LUCIANO@", TRAINERTYPE_ITEM; used fast ship a2w
 	db 35, NYANYA,     BERRY
 	db 36, MEOWTH,     BERRY
 	db 37, PERSIAN,     BERRY
 	db -1 ; end
 
 	; POKEFANM (9)
-	db "COLIN@", TRAINERTYPE_ITEM; used, fast ship 1
+	db "CAMILO@", TRAINERTYPE_ITEM; used, fast ship 1
 	db 49, DELIBIRD,   BERRY
 	db -1 ; end
 
@@ -3086,62 +3086,62 @@ PokefanMGroup:
 	db -1 ; end
 
 	; POKEFANM (14)
-	db "ALLAN@", TRAINERTYPE_ITEM
+	db "JAIME@", TRAINERTYPE_ITEM
 	db 35, QWILFISH,  BERRY
 	db -1 ; end
 
 KimonoGirlGroup:
 	; KIMONO_GIRL (1)
-	db "KYOKO@", TRAINERTYPE_NORMAL
+	db "LÍA@", TRAINERTYPE_NORMAL
 	db 70, LEAFEON
 	db -1 ; end
 
 	; KIMONO_GIRL (2)
-	db "NAOKO@", TRAINERTYPE_NORMAL
+	db "ISA@", TRAINERTYPE_NORMAL
 	db 70, FLAREON
 	db -1 ; end
 
 	; KIMONO_GIRL (3)
-	db "SAYO@", TRAINERTYPE_NORMAL
+	db "ICO@", TRAINERTYPE_NORMAL
 	db 70, ESPEON
 	db -1 ; end
 
 	; KIMONO_GIRL (4)
-	db "ZUKI@", TRAINERTYPE_NORMAL
+	db "ZOE@", TRAINERTYPE_NORMAL
 	db 70, UMBREON
 	db -1 ; end
 
 	; KIMONO_GIRL (5)
-	db "KUNI@", TRAINERTYPE_NORMAL
+	db "KIM@", TRAINERTYPE_NORMAL
 	db 70, VAPOREON
 	db -1 ; end
 
 	; KIMONO_GIRL (6)
-	db "MIKI@", TRAINERTYPE_NORMAL
+	db "BEA@", TRAINERTYPE_NORMAL
 	db 70, JOLTEON
 	db -1 ; end
 
 TwinsGroup:
 	; TWINS (1)
-	db "AMY & MAY@", TRAINERTYPE_NORMAL ; used, azalea gym
+	db "AMY-MAY@", TRAINERTYPE_NORMAL ; used, birdon gym
 	db 14, SPINARAK
 	db 14, LEDYBA
 	db -1 ; end
 
 	; TWINS (2)
-	db "ANN & ANNE@", TRAINERTYPE_MOVES
+	db "ANA-ANY@", TRAINERTYPE_MOVES
 	db 16, CLEFAIRY,   GROWL, ENCORE, DOUBLESLAP, METRONOME
 	db 16, JIGGLYPUFF, SING, DEFENSE_CURL, POUND, DISABLE
 	db -1 ; end
 
 	; TWINS (3)
-	db "ANN & ANNE@", TRAINERTYPE_MOVES
+	db "ANA-ANY@", TRAINERTYPE_MOVES
 	db 16, JIGGLYPUFF, SING, DEFENSE_CURL, POUND, DISABLE
 	db 16, CLEFAIRY,   GROWL, ENCORE, DOUBLESLAP, METRONOME
 	db -1 ; end
 
 	; TWINS (4)
-	db "AMY & MAY@", TRAINERTYPE_NORMAL
+	db "AMY-MAY@", TRAINERTYPE_NORMAL
 	db 14, LEDYBA
 	db 14, SPINARAK
 	db -1 ; end
@@ -3166,24 +3166,24 @@ TwinsGroup:
 
 PokefanFGroup:
 	; TEACHER (1)
-	db "COLETTE@", TRAINERTYPE_NORMAL ;used
+	db "SARAY@", TRAINERTYPE_NORMAL ;used
 	db 6, CHIX
 	db -1 ; end
 	
 	; POKEFANF (1)
-	db "BEVERLY@", TRAINERTYPE_ITEM
+	db "JULIA@", TRAINERTYPE_ITEM
 	db 37, SNUBBULL,   BERRY
 	db -1 ; end
 
 	; POKEFANF (2)
-	db "RUTH@", TRAINERTYPE_ITEM; used, route 39
+	db "ISABEL@", TRAINERTYPE_ITEM; used, route 39
 	db 28, CLEFFA,    BERRY
 	db 30, CLEFAIRY,  BERRY
 	db 32, CLEFABLE,  BERRY
 	db -1 ; end
 
 	; POKEFANF (5)
-	db "GEORGIA@", TRAINERTYPE_ITEM; used fast ship a2w
+	db "GALA@", TRAINERTYPE_ITEM; used fast ship a2w
 	db 35, TOGEPI,    BERRY
 	db 35, SNUBBULL,    BERRY
 	db 35, BELLRUN,    BERRY
@@ -3192,13 +3192,13 @@ PokefanFGroup:
 	db -1 ; end
 
 	; POKEFANF (6)
-	db "JAIME@", TRAINERTYPE_ITEM; used, route 39
+	db "ARAN@", TRAINERTYPE_ITEM; used, route 39
 	db 34, PONYTA,     BERRY
 	db -1 ; end
 
 BlueGroup:
 	; BLUE (1)
-	db "BLUE@", TRAINERTYPE_ITEM_MOVES
+	db "@", TRAINERTYPE_ITEM_MOVES
 	db 75, UMBREON, LEFTOVERS, TOXIC, SLUDGE_BOMB, SHADOW_BALL, MOONLIGHT
 	db 77, GYARADOS, BITTER_BERRY, SURF, FIRE_BLAST, THRASH, SWAGGER
 	db 74, PRAXE, SCOPE_LENS, METAL_CLAW, SUBMISSION, MEGAHORN, SWORDS_DANCE
@@ -3209,37 +3209,37 @@ BlueGroup:
 
 OfficerGroup:
 	; OFFICER (1)
-	db "KEITH@", TRAINERTYPE_NORMAL; used, route 34
+	db "ALEJO@", TRAINERTYPE_NORMAL; used, route 34
 	db 30, ARCANINE
 	db -1 ; end
 
 	; OFFICER (2)
-	db "DIRK@", TRAINERTYPE_NORMAL ;used, route 33
+	db "DONATO@", TRAINERTYPE_NORMAL ;used, route 33
 	db 17, PUDDIPUP
 	db 21, GROWLITHE
 	db -1 ; end
 
 GruntFGroup:
 	; GRUNTF (1)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used,  aquarium/lighthouse
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used,  aquarium/lighthouse
 	db 16, GRIMBY
 	db 18, GRIMER
 	db -1 ; end
 
 	; GRUNTF (2)
-	db "GRUNT@", TRAINERTYPE_NORMAL ;used, ship entrance ambush
+	db "SOLDADO@", TRAINERTYPE_NORMAL ;used, ship entrance ambush
 	db 24, EKANS
 	db 25, KOFFING
 	db -1 ; end
 
 	; GRUNTF (3)
-	db "GRUNT@", TRAINERTYPE_NORMAL ;used, ship
+	db "SOLDADO@", TRAINERTYPE_NORMAL ;used, ship
 	db 26, GLOOM
 	db 26, WEEPINBELL
 	db -1 ; end
 
 	; GRUNTF (4)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, wardens home 2f
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, wardens home 2f
 	db 34, EKANS
 	db 35, ODDISH
 	db 36, ARBOK
@@ -3247,105 +3247,105 @@ GruntFGroup:
 	db -1 ; end
 
 	; GRUNTF (5)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, radio tower 3f
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, radio tower 3f
 	db 41, TANGELA
 	db 41, CLOYSTER
 	db -1 ; end
 	
 	; GRUNTF (6)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, base b3f
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, base b3f
 	db 38, CUBONE
 	db 38, UMBREON
 	db 40, MAROWAK
 	db -1 ; end
 	
 	; GRUNTF (7)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, base b2f
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, base b2f
 	db 38, WEEPINBELL
 	db 42, PRIMEAPE
 	db -1 ; end
 	
 	; GRUNTF (8)
-	db "GRUNT@", TRAINERTYPE_NORMAL; used, radio tower 2f
+	db "SOLDADO@", TRAINERTYPE_NORMAL; used, radio tower 2f
 	db 39, NIDORINA
 	db 41, DONPHAN
 	db -1 ; end
 	
 	; 9, new
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "SOLDADO@", TRAINERTYPE_NORMAL
 	db 54, KADABRA
 	db 53, ARBOK
 	db 54, GELANIA
 	db -1
 
 	; 10, new
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "SOLDADO@", TRAINERTYPE_NORMAL
 	db 53, HAUNTER
 	db 54, BELMITT
 	db 55, BELLRUN
 	db -1
 	
 	;11 new
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "SOLDADO@", TRAINERTYPE_NORMAL
 	db 54, WEEZING
 	db 56, MURKROW
 	db -1
 	
 	;12 new
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "SOLDADO@", TRAINERTYPE_NORMAL
 	db 54, MILTANK
 	db 53, NIDOQUEEN
 	db 53, VILEPLUME
 	db -1
 	
 	; 13 new
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "SOLDADO@", TRAINERTYPE_NORMAL
 	db 53, PANGSHI
 	db 55, HOUNDOOM
 	db -1
 	
 	; 14 new
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "SOLDADO@", TRAINERTYPE_NORMAL
 	db 55, SKARMORY
 	db 54, MUK
 	db 55, JYNX
 	db -1
 	
 	; 15 new
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "SOLDADO@", TRAINERTYPE_NORMAL
 	db 54, GLOOM
 	db 53, HITMONTOP
 	db 56, SNEASEL
 	db -1
 	
 	; 16 new
-	db "GRUNT@", TRAINERTYPE_NORMAL
+	db "SOLDADO@", TRAINERTYPE_NORMAL
 	db 53, MADAME
 	db 56, UMBREON
 	db -1
 
 EngineerGroup:; use super nerd sprite
 	; ENGINEER (1)
-	db "DAVIDSON@", TRAINERTYPE_NORMAL ;used, victory road 1f
+	db "DAVIS@", TRAINERTYPE_NORMAL ;used, victory road 1f
 	db 45, ELEBABE
 	db 46, ELECTRODE
 	db 47, ELECTABUZZ
 	db -1 ; end
 	
 	; ENGINEER (2)
-	db "LANDON@", TRAINERTYPE_NORMAL ;used, route 10 south
+	db "PIERO@", TRAINERTYPE_NORMAL ;used, route 10 south
 	db 50, ELECTRODE
 	db 52, ELECTRODE
 	db -1 ; end
 	
 	; ENGINEER (3)
-	db "RICARDO@", TRAINERTYPE_NORMAL ;used, route 40
+	db "RICARD@", TRAINERTYPE_NORMAL ;used, route 40
 	db 30, MAGNEMITE
 	db 32, VOLTORB
 	db -1 ; end
 	
 	; ENGINEER (4)
-	db "HARRIS@", TRAINERTYPE_MOVES ;used, route 117
+	db "MARCOS@", TRAINERTYPE_MOVES ;
 	db 20, PICHU,	THUNDERSHOCK, CHARM, SWEET_KISS, THUNDER_WAVE
 	db 20, PIKACHU,	THUNDERSHOCK, QUICK_ATTACK, DOUBLE_TEAM, THUNDER_WAVE
 	db 22, MAGNEMITE, THUNDERSHOCK, SUPERSONIC, TACKLE, SONICBOOM
@@ -3353,14 +3353,14 @@ EngineerGroup:; use super nerd sprite
 
 SportsmanGroup:; use cooltrainer m sprite
 	; SPORTSMAN (1)
-	db "JACOB@", TRAINERTYPE_NORMAL ;used, route 9
+	db "DIEGO@", TRAINERTYPE_NORMAL ;used, route 9
 	db 44, DODUO
 	db 44, ELECTRODE
 	db 45, DODRIO
 	db -1 ; end
 	
 	; SPORTSMAN (2)
-	db "MANNY@", TRAINERTYPE_NORMAL ;used ,battle club wednesday
+	db "LOLO@", TRAINERTYPE_NORMAL ;used ,battle club wednesday
 	db 40, DODRIO
 	db 40, MAGNETON
 	db 40, TURBAN
@@ -3368,20 +3368,20 @@ SportsmanGroup:; use cooltrainer m sprite
 	db -1 ; end
 	
 	; SPORTSMAN (3)
-	db "ARTHUR@", TRAINERTYPE_NORMAL ;used, mount moon square
+	db "ARTUR@", TRAINERTYPE_NORMAL ;used, mount moon square
 	db 46, DODRIO
 	db 47, TAUROS
 	db -1 ; end
 	
 	; SPORTSMAN (4)
-	db "BRYSON@", TRAINERTYPE_NORMAL ;used, route 7
+	db "AGUSTÍN@", TRAINERTYPE_NORMAL ;used, route 7
 	db 18, DODUO
 	db 19, SCYTHER
 	db -1 ; end
 	
 SoldierGroup:; use officer sprite
 	; SOLDIER (1)
-	db "GERALD@", TRAINERTYPE_NORMAL ;used, route 34
+	db "GERALDO@", TRAINERTYPE_NORMAL ;used, route 34
 	db 45, GOLEM
 	db -1 ; end
 	
@@ -3393,7 +3393,7 @@ SoldierGroup:; use officer sprite
 	db -1 ; end
 	
 	; SOLDIER (3)
-	db "MAD DAN@", TRAINERTYPE_NORMAL ;used, great east strait
+	db "DANI@", TRAINERTYPE_NORMAL ;used
 	db 53, ARCANINE
 	db 54, NUMBPUFF
 	db 55, ELECTRODE
@@ -3401,20 +3401,20 @@ SoldierGroup:; use officer sprite
 	db -1 ; end
 	
 	; SOLDIER (4)
-	db "WARNELL@", TRAINERTYPE_NORMAL ;Hotel
+	db "WARNELLO@", TRAINERTYPE_NORMAL ;used, ryukyu hotel
 	db 52, ARCANINE
 	db 54, CLOYSTER
 	db -1 ; end
 	
 InstructorGroup:; use gentleman sprite
 	; INSTRUCTOR (1)
-	db "CLIFF@", TRAINERTYPE_NORMAL ;used, boardwalk
+	db "NILO@", TRAINERTYPE_NORMAL ;used, boardwalk
 	db 20, NATU
 	db 20, XATU
 	db -1 ; end
 	
 	; INSTRUCTOR (2)
-	db "RAND@", TRAINERTYPE_NORMAL ;used, cave of dragons
+	db "ÍÑIGO@", TRAINERTYPE_NORMAL ;used, cave of dragons
 	db 35, DRATINI
 	db 36, SEADRA
 	db -1 ; end
@@ -3428,26 +3428,26 @@ InstructorGroup:; use gentleman sprite
 	db -1 ; end
 	
 	; INSTRUCTOR (4)
-	db "GEOFF@", TRAINERTYPE_NORMAL ;used, victory road 1f
+	db "FERRÁN@", TRAINERTYPE_NORMAL ;used, victory road 1f
 	db 45, AMPHAROS
 	db 46, EXEGGUTOR
 	db -1 ; end
 	
 	; new
-	db "MOSHE@", TRAINERTYPE_NORMAL ; used tatsugo path
+	db "SALVA@", TRAINERTYPE_NORMAL ; used tatsugo path
 	db 48, SEAKING
 	db 50, NIDOKING
 	db -1
 	
 FledglingGroup:
 	; FLEDGLING (1)
-	db "CLAYTON@", TRAINERTYPE_NORMAL ;used, silent hills
+	db "JAIRO@", TRAINERTYPE_NORMAL ;used, silent hills
 	db 4, PIDGEY
 	db 5, HOOTHOOT
 	db -1 ; end
 	
 	; FLEDGLING (2)
-	db "EARNEST@", TRAINERTYPE_NORMAL ;used, battle club
+	db "KARLOS@", TRAINERTYPE_NORMAL ;used, battle club
 	db 10, TANGTRIP
 	db 10, RINRING
 	db 11, PHANPY
@@ -3460,13 +3460,13 @@ FledglingGroup:
 	db -1 ; end
 	
 	; FLEDGLING (4)
-	db "PAULSON@", TRAINERTYPE_NORMAL ;used, route 31
+	db "PAULO@", TRAINERTYPE_NORMAL ;used, route 31
 	db 28, HOUNDOUR
 	db 30, MARILL
 	db -1 ; end
 	
 	; FLEDGLING (5)
-	db "HUGO@", TRAINERTYPE_NORMAL ;used, battle club
+	db "HUGO@", TRAINERTYPE_NORMAL ;used, route 31
 	db 4, TANGTRIP
 	db 4, HOOTHOOT
 	db 5, NYANYA

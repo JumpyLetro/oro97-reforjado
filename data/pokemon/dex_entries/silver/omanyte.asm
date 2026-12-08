@@ -1,10 +1,10 @@
-	db "SPIRAL@" ; species name
-	dw 104, 170 ; height, weight
+	db "ESPIRAL@" ; species name
+	dw 4, 75 ; height, weight
 
-	db   "This #MON from"
-	next "ancient times is"
-	next "said to have navi-"
+	db   "En tiempos prehis-"
+	next "tóricos, vivía en"
+	next "el fondo del mar y"
 
-	page "gated the sea by"
-	next "adeptly twisting"
-	next "its 10 tentacles.@"
+	page "se alimentaba de"
+	next "plancton. Aún se"
+	next "ven sus fósiles.@"

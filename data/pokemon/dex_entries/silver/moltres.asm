@@ -1,10 +1,10 @@
-	db "FLAME@" ; species name
-	dw 607, 1320 ; height, weight
+	db "LLAMA@" ; species name
+	dw 20, 600 ; height, weight
 
-	db   "This legendary"
-	next "bird #MON is"
-	next "said to bring"
+	db   "Parece ser que"
+	next "este legendario"
+	next "#MON emigraba"
 
-	page "early spring to"
-	next "the wintry lands"
-	next "it visits.@"
+	page "desde el sur"
+	next "mientras duraba"
+	next "la primavera.@"

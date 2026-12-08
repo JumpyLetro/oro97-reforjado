@@ -42,43 +42,36 @@ Route32Pokecenter1FFishingGuruScript:
 
 
 Route32Pokecenter1FFishingGuruText_Question:
-	text "The river on"
-	line "ROUTE 119 is a"
-	para "popular fishing"
-	line "spot."
-	
-	para "You want to fish?"
-
-	para "Would you like one"
-	line "of my RODS?"
+	text "El río de la RUTA"
+	line "119 es un punto de"
+	cont "pesca popular."
+	para "¿Quieres pescar?"
+	para "¿Quieres una de"
+	line "mis CAÑAS?"
 	done
 
 Route32Pokecenter1FFishingGuruText_Yes:
-	text "Heh, that's good"
-	line "to hear."
-
-	para "Now you're an"
-	line "angler too!"
+	text "Eso está bien."
+	para "¡Ahora ya puedes"
+	line "pescar!"
 	done
 
 Route32Pokecenter1FFishingGuruText_GiveOldRod:
-	text "Fishing is great!"
-
-	para "If there's water,"
-	line "be it the sea or a"
-
-	para "stream, try out"
-	line "your ROD."
+	text "¡Pescar es genial!"
+	para "Si ves agua, ya"
+	line "sea el mar o un"
+	cont "río, utiliza tu"
+	cont "CAÑA."
 	done
 
 Route32Pokecenter1FFishingGuruText_No:
-	text "Oh. That's rather"
-	line "disappointing…"
+	text "¡Vaya! Me has"
+	line "decepcionado…"
 	done
 
 Route32Pokecenter1FFishingGuruText_After:
-	text "Yo, kid. How are"
-	line "they biting?"
+	text "Hola."
+	line "¿Están picando?"
 	done
 
 TeknosOldRodHouse_MapEvents:

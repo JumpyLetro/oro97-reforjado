@@ -1,10 +1,10 @@
-	db "PAINTER@" ; species name
-	dw 311, 1280 ; height, weight
+	db "PINTOR@" ; species name
+	dw 12, 580 ; height, weight
 
-	db   "Once it becomes an"
-	next "adult, it has a"
-	next "tendency to let"
+	db   "El color del"
+	next "misterioso fluido"
+	next "que segrega por la"
 
-	page "its comrades plant"
-	next "footprints on its"
-	next "back.@"
+	page "cola, varía"
+	next "dependiendo de"
+	next "cada SMEARGLE.@"

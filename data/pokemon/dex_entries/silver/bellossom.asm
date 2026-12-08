@@ -1,10 +1,10 @@
-	db "FLOWER@" ; species name
-	dw 104, 130 ; height, weight
+	db "FLOR@" ; species name
+	dw 4, 58 ; height, weight
 
-	db   "Plentiful in the"
-	next "tropics. When it"
-	next "dances, its petals"
+	db   "Si los BELLOSSOM"
+	next "se ponen a bailar"
+	next "juntos, el roce de"
 
-	page "rub together and"
-	next "make a pleasant"
-	next "ringing sound.@"
+	page "los pétalos produ-"
+	next "ce unos sonidos"
+	next "muy relajantes.@"

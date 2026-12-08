@@ -1,10 +1,10 @@
-	db "ARMOR BIRD@" ; species name
-	dw 507, 1110 ; height, weight
+	db "CORAZA-AVE@" ; species name
+	dw 17, 505 ; height, weight
 
-	db   "Its sturdy wings"
-	next "look heavy, but"
-	next "they are actually"
+	db   "Tiene unas plumas"
+	next "en las alas muy"
+	next "afiladas. Dicen"
 
-	page "hollow and light,"
-	next "allowing it to fly"
-	next "freely in the sky.@"
+	page "que, antiguamente,"
+	next "se utilizaban a"
+	next "modo de espadas.@"

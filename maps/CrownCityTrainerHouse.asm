@@ -43,62 +43,60 @@ CrownCityTrainerHouseLassScript:
 	end
 
 CrownCityDreamEaterFisherText:
-	text "Yawn!"
-
-	para "I've been training"
-	line "so much lately…"
-	para "I'm so tired, I"
-	line "could fall asleep."
-	
-	para "Did you know"
-	line "there's a move"
-
-	para "that's only"
-	line "effective against"
-	cont "sleeping #MON?"
-
-	para "Here, check this"
-	line "out."
+	text "¡Qué sueño!"
+	para "He estado entre-"
+	line "nando mucho"
+	cont "últimamente…"
+	para "Estoy tan cansada"
+	line "que podría dormir-"
+	cont "me aquí mismo."
+	para "¿Sabías que hay un"
+	line "movimiento que"
+	para "solo es efectivo"
+	line "contra #MON"
+	cont "dormidos?"
+	para "Toma, compruébalo."
 	done
 
 CrownCityDreamEaterFisherGotDreamEaterText:
-	text "TM42 contains"
-	line "DREAM EATER…"
-
-	para "…Zzzzz…"
+	text "MT42 contiene"
+	line "COMESUEÑOS…"
+	para "¡Zzzzz…!"
 	done
 
 CrownCityTrainerHouseRockerText:
-	text "Which of my #-"
-	line "MON are tough"
-	para "enough to take on"
-	line "the LEAGUE?"
+	text "¿Cuál de mis"
+	line "#MON es lo"
+	para "bastante fuerte"
+	line "para enfrentarse a"
+	cont "la LIGA?"
 	done
 
 CrownCityTrainerHouseCooltrainermText:
-	text "I'm ready!"
-	para "I can do this!"
-	para "Just psyching"
-	line "myself up."
+	text "¡Estoy listo!"
+	para "¡Puedo hacerlo!"
+	para "Solo me estoy"
+	line "mentalizando."
 	done
 
 CrownCityTrainerHouseSuperNerdText:
-	text "I hear there are"
-	line "trainers in the"
-	para "LEAGUE that use"
-	line "ICE, POISON,"
-	para "GHOST, GROUND,"
-	line "and DRAGON types."
+	text "He oído que en la"
+	line "LIGA hay entrena-"
+	para "dores que usan los"
+	line "tipos psíquico,"
+	para "veneno, fantasma,"
+	line "tierra y dragón."
 	done
 
 CrownCityTrainerHouseCooltrainerfText:
-	text "I had a tough time"
-	line "getting eight"
-	cont "BADGES."
-	para "I might need to"
-	line "train more before"
-	para "I take on the"
-	line "LEAGUE."
+	text "Tuve que esforzar-"
+	line "me mucho para"
+	cont "conseguir las ocho"
+	cont "MEDALLAS."
+	para "Creo que debo"
+	line "entrenar más antes"
+	cont "de desafiar a la"
+	cont "LIGA."
 	done
 
 CrownCityTrainerHouse_MapEvents:

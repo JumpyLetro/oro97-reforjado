@@ -1,10 +1,10 @@
-	db "TALISMAN@" ; species name
-	dw 211, 240 ; height, weight
-
-	db   "Despite its cute"
-	next "face and jolly"
-	next "hopping, it will"
-
-	page "attempt to drain"
-	next "the life force"
-	next "of its victims.@"
+	db "EMBRUJADO@" ; species name
+	dw 9, 109 ; height, weight
+	
+	db   "Cuidado cuando"
+	next "este #MON"
+	next "brinque. Puede"
+	
+	page "envolver y robar"
+	next "el alma de su"
+	next "objetivo.@"

@@ -10,6 +10,11 @@
 	const ROUTE4_SWIMMERF
 	const ROUTE4_SWIMMERF2
 
+GetLanguage_Route118:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 Route118_MapScripts:
 	db 0 ; scene scripts
 
@@ -73,7 +78,22 @@ TrainerPicnickerSharon:
 .Script:
 	endifjustbattled
 	opentext
-	writetext PicnickerSharonAfterBattleText
+	callasm GetLanguage_Route118
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext PicnickerSharonAfterBattleText_ENG
+	jump .Continue
+.Spanish:
+	writetext PicnickerSharonAfterBattleText_ESP
+	jump .Continue
+.Japanese:
+	writetext PicnickerSharonAfterBattleText_JPN
+	jump .Continue
+.Continue:
 	waitbutton
 	closetext
 	end
@@ -112,149 +132,155 @@ Route118HiddenUltraBall:
 	hiddenitem ULTRA_BALL, EVENT_ROUTE_4_HIDDEN_ULTRA_BALL
 
 BirdKeeperHankSeenText:
-	text "I'm raising my"
-	line "#MON. Want to"
-	cont "battle with me?"
+	text "Estoy mejorando"
+	line "mis #MON."
+	para "¿Quieres luchar"
+	line "contra mí?"
 	done
 
 BirdKeeperHankBeatenText:
-	text "Ack! I lost that"
-	line "one…"
+	text "¡Argh! He perdido"
+	line "esta vez…"
 	done
 
 BirdKeeperHankAfterBattleText:
-	text "If you have a"
-	line "specific #MON"
-
-	para "that you want to"
-	line "raise, put it out"
-
-	para "first, then switch"
-	line "it right away."
-
-	para "That's how to do"
-	line "it."
+	text "Si tienes un"
+	line "#MON que desees"
+	para "mejorar, ponlo en"
+	line "primer lugar y"
+	para "cámbialo nada más"
+	line "empezar."
+	para "Así es como hay"
+	line "que hacerlo."
 	done
 
 PicnickerHopeSeenText:
-	text "I have a feeling"
-	line "that I can win."
-
-	para "Let's see if I'm"
-	line "right!"
+	text "Presiento que"
+	line "puedo ganar."
+	para "¡Veamos si tengo"
+	line "razón!"
 	done
 
 PicnickerHopeBeatenText:
-	text "Aww, you are too"
-	line "strong."
+	text "¡Uau! Eres"
+	line "demasiado fuerte."
 	done
 
 PicnickerHopeAfterBattleText:
-	text "I hear that some"
-	line "#MON have baby"
-	para "forms that hatch"
-	line "from EGGS."
-
-	para "But where does one"
-	line "get #MON EGGS?"
+	text "He oído que algu-"
+	line "nos #MON tienen"
+	para "formas bebé que"
+	line "nacen de HUEVOS."
+	para "¿Pero de dónde"
+	line "saca uno un HUEVO"
+	cont "#MON?"
 	done
 
 PicnickerSharonSeenText:
-	text "Um…"
-	line "I…"
-	para "Battle me?"
+	text "Eh…"
+	line "Yo…"
+	para "¿Combates conmigo?"
 	done
 
 PicnickerSharonBeatenText:
 	text "…"
 	done
 
-PicnickerSharonAfterBattleText:
-	text "……I came here to"
-	line "look for CLEFAIRY,"
-	para "but I haven't"
-	line "found any."
+PicnickerSharonAfterBattleText_ENG:
+	text "Vine aquí por los"
+	line "CLEFAIRY, pero no"
+	cont "he encontrado ni"
+	cont "uno…"
+	done
+PicnickerSharonAfterBattleText_ESP:
+	text "Vine aquí por las"
+	line "CLAVADAS, pero no"
+	cont "he encontrado ni"
+	cont "una…"
+	done
+PicnickerSharonAfterBattleText_JPN:
+	text "Vine aquí por los"
+	line "PIPPI, pero no"
+	cont "he encontrado ni"
+	cont "uno…"
 	done
 	
 SwimmermCharlieSeenText:
-	text "The water's warm"
-	line "here. I'm loose"
-	cont "and limber."
-
-	para "Sure, I'll take"
-	line "you on!"
+	text "Aquí el agua está"
+	line "templada. Estoy"
+	cont "muy a gusto."
+	para "¡Claro que lucharé"
+	line "contigo!"
 	done
 	
 SwimmermCharlieBeatenText:
-	text "Yikes! I've got"
-	line "prune skin!"
+	text "¡Vaya! ¡Estoy"
+	line "como una pasa!"
 	done
 
 SwimmermCharlieAfterBattleText:
-	text "Isn't it relaxing"
-	line "just floating like"
-	cont "this?"
+	text "¡Qué relajante es"
+	line "flotar así!"
 	done
 	
 SwimmermRandallSeenText:
-	text "Hey, you're young"
-	line "and fit!"
-
-	para "Don't ride your"
-	line "#MON! Swim!"
+	text "¡Eres joven y"
+	line "estás en forma!"
+	para "¡No vayas sobre tu"
+	line "#MON! ¡Nada!"
 	done
 
 SwimmermRandallBeatenText:
-	text "Uh-oh. I lost…"
+	text "¡Oh, he perdido…!"
 	done
 
 SwimmermRandallAfterBattleText:
-	text "Swimming exercises"
-	line "your entire body."
-	cont "It's healthy."
+	text "La natación"
+	line "fortalece tu"
+	cont "cuerpo. Es sana."
 	done
 	
 SwimmerfElaineSeenText:
-	text "Are you going to"
-	line "SUNPOINT?"
-
-	para "How about a quick"
-	line "battle first?"
+	text "¿Vas hacia"
+	line "CALORINA?"
+	para "¿Te apetece luchar"
+	line "antes?"
 	done
 
 SwimmerfElaineBeatenText:
-	text "I lost that one!"
+	text "¡He perdido!"
 	done
 
 SwimmerfElaineAfterBattleText:
-	text "I'd say I'm a bet-"
-	line "ter swimmer than"
-	cont "you. Yeah!"
+	text "Creo que nado"
+	line "mejor que tú."
+	cont "¡Sin duda!"
 	done
 
 SwimmerfPaulaSeenText:
-	text "No inner tube for"
-	line "me."
+	text "No necesito"
+	line "flotador."
 
-	para "I'm hanging on to"
-	line "a sea #MON!"
+	para "¡Estoy agarrada"
+	line "a mis #MON"
+	cont "marinos!"
 	done
 
 SwimmerfPaulaBeatenText:
-	text "Ooh, I'm feeling"
-	line "dizzy!"
+	text "¡Oh, me estoy"
+	line "mareando!"
 	done
 
 SwimmerfPaulaAfterBattleText:
-	text "While I float like"
-	line "this, the waves"
-	cont "carry me along."
+	text "Cuando floto así,"
+	line "las olas me"
+	cont "llevan."
 	done
 
 MtMoonSquareSignText:
-	text "ROUTE 118"
-	para "SUNPOINT CITY -"
-	line "SANSKRIT TOWN"
+	text "RUTA 118"
+	para "CIUDAD CALORINA -"
+	line "PUEBLO SÁNSCRITO"
 	done
 
 Route118_MapEvents:
@@ -281,3 +307,4 @@ Route118_MapEvents:
 	object_event 50, 10, SPRITE_SWIMMER_GUY, SPRITEMOVEDATA_SPINRANDOM_FAST, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_TRAINER, 3, TrainerSwimmermCharlie, -1
 	object_event 42, 12, SPRITE_SWIMMER_GIRL, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 4, TrainerSwimmerfElaine, -1
 	object_event 57,  8, SPRITE_SWIMMER_GIRL, SPRITEMOVEDATA_SPINCLOCKWISE, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_TRAINER, 3, TrainerSwimmerfPaula, -1
+

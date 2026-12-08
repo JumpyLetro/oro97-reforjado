@@ -13,6 +13,10 @@
 	const KANTO_BIKER2
 	const KANTO_PSYCHIC
 	const KANTO_FISHERTR
+GetLanguage_KantoRegion:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 KantoRegion_MapScripts:
 	db 0 ; scene scripts
@@ -136,383 +140,423 @@ TrainerKFisher:
 ;----------------------------------------------------------
 
 BikerZekeSeenText:
-	text "Hey! This is the"
-	line "world famous"
-	cont "CYCLING ROAD!"
+	text "¡Ey! ¡Estás en el"
+	line "famosísimo"
+	cont "CARRIL BICIS!"
 
-	para "Get off your feet"
-	line "and respect the"
-	cont "road rules!"
+	para "¡No camines aquí y"
+	line "respeta las normas"
+	cont "del CARRIL!"
 	done
 
 BikerZekeBeatenText:
-	text "Hey come on!"
+	text "¿Eres un poli?"
 	done
 
 BikerZekeAfterBattleText:
-	text "It's way better"
-	line "getting around"
-	cont "KANTO on a bike!"
+	text "¡Atravesar KANTO"
+	line "sobre ruedas es"
+	cont "lo mejor que hay!"
 	done
 
 BikerCharlesSeenText:
-	text "You should learn"
-	line "to pick your"
-	cont "battles wisely"
-	cont "before stepping"
-	cont "onto our turf!"
+	text "¡Deberías aprender"
+	line "a escoger bien"
+	cont "tus batallas antes"
+	cont "de pisar nuestro"
+	cont "territorio!"
 	done
 
 BikerCharlesBeatenText:
-	text "Wise guy eh?"
+	text "¡Odio perder!"
 	done
 
 BikerCharlesAfterBattleText:
-	text "My battles?"
+	text "¿Mis batallas?"
 
-	para "Well right now"
-	line "I'm fighting to"
-	cont "get a row of"
-	cont "windmills put"
-	cont "along this road."
+	para "Ahora mismo estoy"
+	line "luchando para que"
+	cont "instalen una hile-"
+	cont "ra de molinos de"
+	cont "viento por aquí."
 
-	para "Think of the"
-	line "clean energy!"
+	para "¡Piensa en la"
+	line "energía limpia!"
 	done
 
 PsychicPhilSeenText:
-	text "My former mentor"
-	line "foresaw your"
-	cont "arrival, and so"
-	cont "I've waited here!"
+	text "Mi antiguo mentor"
+	line "predijo tu llegada"
+	cont "y ¡por eso te"
+	cont "estaba esperando!"
 	done
 
 PsychicPhilBeatenText:
-	text "As the fates"
-	line "suggested!"
+	text "¡Tal como dictaba"
+	line "el destino!"
 	done
 
 PsychicPhilAfterBattleText:
-	text "My mentor left to"
-	line "train elsewhere"
-	cont "so I've dedicated"
-	cont "myself to keeping"
-	cont "the PSYCHIC arts"
-	cont "alive in KANTO."
+	text "Mi mentor se fue"
+	line "a entrenar a otro"
+	cont "lugar, así que me"
+	cont "he consagrado a"
+	cont "mantener vivas"
+	cont "las artes psí-"
+	cont "quicas en KANTO."
 	done
 
 FisherAndreSeenText:
-	text "What's with this"
-	line "spot lately!"
+	text "¿Qué le pasa a"
+	line "este sitio"
+	cont "últimamente?"
 
-	para "I'm having just"
-	line "no luck!"
+	para "¡No pica nada!"
 	done
 
 FisherAndreBeatenText:
-	text "Gah, no luck!"
+	text "¡Bah, nada!"
 	done
 
 FisherAndreAfterBattleText:
-	text "I heard that fish"
-	line "might start to"
-	cont "act strangely"
-	cont "when a volcanic"
-	cont "eruption is going"
-	cont "to happen soon."
+	text "He oído que los"
+	line "peces empiezan"
+	cont "a comportarse"
+	cont "de forma extraña"
+	cont "cuando se viene"
+	cont "una erupción."
 
-	para "Maybe I should"
-	line "avoid CINNABAR"
-	cont "ISLAND for a"
-	cont "while, h-heheh."
+	para "Quizá debería"
+	line "evitar ISLA CANELA"
+	cont "durante un tiempo,"
+	cont "je, je."
 	done
 
 ;----------------------------------------------------------
 KantoLass2Text:
-	text "The SCIENTISTs in"
-	line "this lab are"
-	cont "amazing!"
-	para "They were able to"
-	line "turn my fossil"
-	para "into a living"
-	line "#MON!"
+	text "¡Los CIENTÍFICOS"
+	line "de este labora-"
+	cont "torio son"
+	cont "asombrosos!"
+	para "¡Han revivido mi"
+	line "fósil y ahora es"
+	cont "un #MON!"
 	done
 
 KantoFisher2Text:
-	text "Boy, I sure do"
-	line "love fishing!"
-	para "And this is such"
-	line "a peaceful spot"
-	cont "to do it!"
+	text "Oye, me encanta"
+	line "pescar!"
+	para "¡Y esta zona es"
+	line "estupenda para"
+	cont "hacerlo!"
 	done
 
 KantoYoungsterText:
-	text "One day, I want"
-	line "to be just as"
-	cont "strong as RED."
-	para "I'm not sure that"
-	line "will happen,"
-	cont "though."
-	para "Very few people"
-	line "are as good as"
-	cont "him."
+	text "Un día, quiero"
+	line "poder ganar en"
+	cont "este GIMNASIO."
+	para "Aunque no creo que"
+	line "lo consiga."
+	para "Muy pocos logran"
+	line "ser tan buenos"
+	cont "como el LÍDER de"
+	cont "GIMNASIO."
 	done
 
 KantoSuperNerdText:
-	text "The owner of this"
-	line "GAME CORNER"
-	para "recently bought"
-	line "ownership of the"
-	para "newer one over on"
-	line "TEKNOS BOARDWALK."
+	text "El dueño de este"
+	line "CASINO adquirió"
+	para "hace poco la"
+	line "propiedad del"
+	para "nuevo que abrieron"
+	line "en la PASARELA."
 	done
 
 KantoLassText:
-	text "Do you know about"
-	line "SILPH CO.?"
-	para "If not, you"
-	line "probably should."
-	para "There's a good"
-	line "chance they made"
-	para "the #BALLS your"
-	line "#MON are in!"
+	text "¿Conoces SILPH"
+	line "S.A.?"
+	para "Si no la conoces,"
+	line "deberías."
+	para "¡Seguramente las"
+	line "# BALLS en las"
+	para "que están tus"
+	line "#MON las"
+	cont "hicieron ellos!"
 	done
 
 KantoPokefanMText:
-	text "I've never been a"
-	line "serious trainer."
-	para "I mean, I train"
-	line "#MON, and I"
-	cont "battle."
-	para "But it's been more"
-	line "of a hobby."
-	para "The guy inside of"
-	line "the KANTO BATTLE"
-	para "CLUB wouldn't let"
-	line "me inside…"
+	text "Nunca he sido un"
+	line "gran entrenador."
+	para "Sí, entreno"
+	line "#MON y combato"
+	cont "con ellos."
+	para "Pero es más bien"
+	line "un pasatiempo."
+	para "El tipo del CLUB"
+	line "BATALLA de KANTO"
+	cont "no me dejó pasar…"
 	done
 
 KantoFisherText:
-	text "Technology is"
-	line "incredible!"
-	para "You can now trade"
-	line "#MON across"
-	cont "time!"
+	text "¡La tecnología es"
+	line "increíble!"
+	para "¡Ahora puedes"
+	line "intercambiar"
+	para "#MON a través"
+	line "del tiempo!"
 	done
 
 KantoSignText:
-	text "WELCOME TO THE"
-	line "KANTO REGION-"
-	para "NIHON's centre of"
-	line "urban prosperity."
+	text "BIENVENIDOS A LA"
+	line "REGIÓN DE KANTO"
+
+	para "Centro de la pros-"
+	line "peridad urbana de"
+	cont "NIHON."
 	done
 
 KantoGymSignText:
-	text "INDIGO PLATEAU"
-	line "#MON GYM"
-	cont "LEADER: RED"
+	text "GIMNASIO #MON"
+	line "DE LA MESETA AÑIL"
+	cont "LÍDER: ROJO"
 
-	para "The Experienced"
-	line "Veteran Trainer"
+	para "¡El entrenador"
+	line "veterano!"
 	done
 
 PalletTownSignText2:
-	text "PALLET TOWN"
+	text "PUEBLO PALETA"
 
-	para "A tranquil setting"
-	line "of peace and"
-	cont "purity."
+	para "Un tranquilo lugar"
+	line "de paz y pureza"
 	done
 
 RedsHouseSignText2:
-	text "RED's House"
+	text "CASA DE ROJO"
 	done
 
 BluesHouseSignText2:
-	text "BLUE's House"
+	text "CASA DE AZUL"
 	done
 
 OaksLabSign2Text:
-	text "OAK #MON LAB"
-	para "NOTICE: PROF.OAK"
-	line "is currently"
-	para "researching in"
-	line "SILENT TOWN."
+	text "LABORATORIO DE"
+	line "INVESTIGACIÓN"
+	cont "#MON DE OAK"
+
+	para "AVISO: El PROF."
+	line "OAK se encuentra"
+	para "investigando en"
+	line "PUEBLO SILENTE."
 	done
 
 KantoDeptSignText:
-	text "Full Selection of"
-	line "#MON Goods!"
-
-	para "CELADON DEPT.STORE"
+	text "CENTRO COMERCIAL"
+	line "DE AZULONA"
+	para "¡Una gran gama de"
+	line "artículos #MON!"
 	done
 
 KantoMansionSignText:
-	text "CELADON MANSION"
+	text "EDIFICIO AZULONA"
 	done
 
 KantoBattleClubSignText:
-	text "KANTO BATTLE CLUB"
-	para "A members-only"
-	line "club for serious"
-	cont "trainers."
+	text "CLUB BATALLA DE"
+	line "KANTO"
+	para "Un club de grandes"
+	line "entrenadores. Solo"
+	cont "para miembros."
 	done
 
 PokemonTowerSignText:
-	text "#MON TOWER"
-	para "A monument to"
-	line "#MON who have"
-	cont "passed."
+	text "TORRE #MON"
+	para "Un monumento a los"
+	line "#MON que han"
+	cont "partido."
 	done
 
 FossilLabSign:
 	jumptext FossilLabSignText
 
 FossilLabSignText:
-	text "CINNABAR ISLAND"
-	line "RESEARCH LAB"
+	text "LABORATORIO DE"
+	line "ISLA CANELA"
 	done
 
 SeafoamSign:
 	jumptext SeafoamSignText
 
 SeafoamSignText:
-	text "SEAFOAM ISLANDS"
+	text "ISLAS ESPUMA"
 	done
 
 SafariZoneSign:
 	jumptext SafariZoneSignText
 
 SafariZoneSignText:
-	text "SAFARI ZONE"
-	para "Now free for"
-	line "public access!"
+	text "ZONA SAFARI"
+	para "¡Ahora de acceso"
+	line "libre al público!"
 	done
 
 FujiHouseSign:
 	jumptext FujiHouseSignText
 
 FujiHouseSignText:
-	text "MR.FUJI's HOUSE"
+	text "CASA DEL SR. FUJI"
 	done
 
 DocksSign:
 	jumptext DocksSignText
 
 DocksSignText:
-	text "VERMILLION DOCKS"
+	text "PUERTO CARMÍN"
 	done
 
 PowerPlantSign:
 	jumptext PowerPlantSignText
 
 PowerPlantSignText:
-	text "POWER PLANT"
+	text "CENTRAL DE ENERGÍA"
 	done
 
 SilphCoSign:
 	jumptext SilphCoSignText
 
 SilphCoSignText:
-	text "SILPH COMPANY"
+	text "EDIFICIO-OFICINAS"
+	line "SILPH S.A."
 	done
 
 GameCornerSign:
 	jumptext GameCornerSignText
 
 GameCornerSignText:
-	text "GAME CORNER"
-	para "Redeem your coins"
-	line "next door."
+	text "CASINO"
+	
+	para "Cambia tus fichas"
+	line "al lado"
 	done
 
 TrainerHouseSign:
 	jumptext TrainerHouseSignText
 
 TrainerHouseSignText:
-	text "TRAINER HOUSE"
+	text "CASA DEL"
+	line "ENTRENADOR"
 
-	para "The Club for Top"
-	line "Trainer Battles"
+	para "Club de Mejores"
+	line "Entrenadores"
 	done
 
 VictoryRoadKSign:
 	jumptext VictoryRoadKSignText
 
 VictoryRoadKSignText:
-	text "INDIGO PLATEAU"
-	line "AHEAD THRU CAVE"
-	para "Former site of"
-	line "VICTORY ROAD."
+	text "MESETA AÑIL"
+	line "PASADA LA CUEVA"
+	para "Antiguamente"
+	line "CALLE VICTORIA."
 	done
 
 PewterMuseumSign:
 	jumptext PewterMuseumSignText
 
 PewterMuseumSignText:
-	text "PEWTER MUSEUM"
-	line "OF SCIENCE"
+	text "MUSEO DE LA"
+	line "CIENCIA DE CIUDAD"
+	cont "PLATEADA"
 	done
 
 PewterGardenSign:
 	jumptext PewterGardenSignText
 
 PewterGardenSignText:
-	text "Please do not"
-	line "trample the"
-	cont "flowers."
-	para "PEWTER GARDENING"
-	line "SOCIETY"
+	text "Por favor, no"
+	line "pisar las flores."
+	para "SOCIEDAD DE"
+	line "JARDINERÍA DE"
+	cont "CIUDAD PLATEADA"
 	done
 
 MtMoonSign:
 	jumptext MtMoonSignText
 
 MtMoonSignText:
-	text "MT.MOON"
-	para "Please visit our"
-	line "gift shop on your"
-	cont "way up!"
+	text "MT. MOON"
+	para "¡Visita nuestra"
+	line "tienda de recuer-"
+	cont "dos de camino!"
 	done
 
 SeaCottageSign:
 	jumptext SeaCottageSignText
 
 SeaCottageSignText:
-	text "SEA COTTAGE"
-	para "Now open for"
-	line "vacation rental!"
-	cont "Contact BILL for"
-	cont "booking & info."
+	text "CASA DEL MAR"
+	para "¡Ya disponible"
+	line "como alojamiento"
+	cont "vacacional!"
+
+	para "Contacta con BILL"
+	line "para reservas e"
+	cont "información."
 	done
 
 DiglettsCaveSign:
-	jumptext DiglettsCaveSignText
+	opentext
+	callasm GetLanguage_KantoRegion
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext DiglettsCaveSignText_ENG
+	jump .Continue
+.Spanish:
+	writetext DiglettsCaveSignText_ESP
+	jump .Continue
+.Japanese:
+	writetext DiglettsCaveSignText_JPN
+	jump .Continue
+.Continue:
+DiglettsCaveSignText_ENG:
+	text "CUEVA DIGLETT"
+	done
+DiglettsCaveSignText_ESP:
+	text "CUEVA TOPICO"
+	done
+DiglettsCaveSignText_JPN:
+	text "CUEVA DIGDA"
+	done
 
 DiglettsCaveSignText:
-	text "DIGLETTs CAVE"
+	text "CUEVA DIGLETT"
 	done
 
 KantoCooltrainerMText:
-	text "They're holding an"
-	line "eating contest in"
-	cont "the restaurant."
-	para "Just watching them"
-	line "go at it makes me"
-	cont "feel bloated…"
+	text "Hay un concurso de"
+	line "comida en el"
+	cont "restaurante."
+	para "Solo verlos comer"
+	line "me hace sentir"
+	cont "lleno…"
 	done
 
 KantoTeacherText:
-	text "The CELADON DEPT."
-	line "STORE has the best"
-	cont "selection."
-	para "If you can't get"
-	line "it there, you"
-	para "can't get it any-"
-	line "where!"
-	para "…Gee, I sound"
-	line "like a sales"
-	cont "clerk."
+	text "El CENTRO"
+	line "COMERCIAL de KANTO"
+	para "tiene la mejor"
+	line "selección de"
+	cont "artículos."
+	para "¡Si no los"
+	line "consigues allí, no"
+	para "los conseguirás en"
+	line "ninguna parte!"
+	para "Sueno como una"
+	line "vendedora…"
 	done
 
 KantoRegion_MapEvents:

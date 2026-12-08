@@ -20,68 +20,66 @@ AmamiBattleTowerGateTwinScript:
 
 AmamiBTGateCopScript:
 	jumptextfaceplayer AmamiBTGateCopText
-
+	
 UnknownText_0x9f66f:
-	text "Did you come to"
-	line "see the BATTLE"
-	cont "TOWER too?"
-
-	para "But I guess you"
-	line "can't go in yet."
+	text "¿También has"
+	line "venido a ver la"
+	cont "TORRE BATALLA?"
+	
+	para "Pero creo que"
+	line "aún no se"
+	cont "puede entrar."
 	done
 
 UnknownText_0x9f6ba:
-	text "BATTLE TOWER has"
-	line "opened."
-
-	para "I want to go, but"
-	line "I haven't thought"
-
-	para "up a cool line for"
-	line "when I win."
+	text "¡La TORRE BATALLA"
+	line "ya ha abierto!"
+	
+	para "Quiero ir, pero"
+	line "aún no he pensado"
+	cont "una frase guay"
+	cont "para cuando gane."
 	done
 
 AmamiBattleTowerGateRockerText:
-	text "Are you going to"
-	line "the BATTLE TOWER?"
-
-	para "This is a secret,"
-	line "but if you win a"
-
-	para "whole lot, you can"
-	line "win special gifts."
+	text "¿Vas a la"
+	line "TORRE BATALLA?"
+	
+	para "Es un secreto,"
+	line "pero si ganas"
+	cont "muchísimas veces,"
+	cont "recibirás premios"
+	cont "especiales."
 	done
 
 UnknownText_0x9f783:
-	text "I'm going to train"
-	line "my #MON so I'll"
-
-	para "be all ready for"
-	line "the BATTLE TOWER."
+	text "Voy a entrenar"
+	line "a mis #MON"
+	
+	para "para estar"
+	line "listo para la"
+	cont "TORRE BATALLA."
 	done
 
 AmamiBattleTowerGateTwinText:
-	text "The levels of the"
-	line "#MON I want to"
-
-	para "use are all"
-	line "different."
-
-	para "I have to go train"
-	line "them now!"
+	text "Los niveles de los"
+	line "#MON que quiero"
+	cont "usar son"
+	cont "distintos."
+	
+	para "¡Tengo que"
+	line "entrenarlos!"
 	done
 
 AmamiBTGateCopText:
-	text "If you keep going"
-	line "east, you'll"
-	cont "be heading to"
-	cont "KIKAI VILLAGE."
+	text "Si sigues hacia"
+	line "el este, llegarás"
+	cont "a VILLA KIKAI."
 	
-	para "More people come"
-	line "for the BATTLE"
-	cont "TOWER though."
+	para "Pero viene más"
+	line "gente por la"
+	cont "TORRE BATALLA."
 	done
-
 
 AmamiBattleTowerGate_MapEvents:
 	db 0, 0 ; filler

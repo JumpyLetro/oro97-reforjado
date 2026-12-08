@@ -1,10 +1,10 @@
-	db "MOLE@" ; species name
-	dw 204, 730 ; height, weight
+	db "TOPO@" ; species name
+	dw 7, 333 ; height, weight
 
-	db   "Its three heads"
-	next "bob separately up"
-	next "and down to loosen"
+	db   "Estos trillizos"
+	next "DIGLETT cavan"
+	next "más de 100 km"
 
-	page "the soil nearby,"
-	next "making it easier"
-	next "for it to burrow.@"
+	page "bajo el mar. Nunca"
+	next "se sabe lo que hay"
+	next "bajo tierra.@"

@@ -49,7 +49,6 @@ RyukyuHotelReceptionist:
 	iffalse HotelReceptionist_NoSale
 	checkmoney YOUR_MONEY, 10000
 	ifequal HAVE_LESS, HotelReceptionist_NoMoney
-;	giveitem MOOMOO_MILK; lolololol why was this here? Looks like the receptionist was handing out secret milk
 	takemoney YOUR_MONEY, 10000
 	special PlaceMoneyTopRight
 	waitsfx
@@ -93,7 +92,14 @@ HotelReceptionist_NoSale:
 	end
 	
 HotelReceptionist_NoMoney:
+	checkflag ENGINE_PLAYER_IS_FEMALE
+	iftrue .Female
 	writetext HotelReceptionistNoMoneyText
+	waitbutton
+	closetext
+	end
+.Female:
+	writetext HotelReceptionistNoMoneyTextF
 	waitbutton
 	closetext
 	end
@@ -123,117 +129,138 @@ RyukyuHotelJanine:
 	jumptextfaceplayer RyukyuHotelJanineText
 	
 RyukyuHotelYoungsterText:
-	text "I've never stayed"
-	line "in such a huge"
-	cont "hotel before!"
+	text "¡Nunca antes había"
+	line "estado en un hotel"
+	cont "tan grande!"
 	done
 	
 RyukyuHotelBugCatcherText:
-	text "I want to go out"
-	line "to the beach!"
+	text "¡Quiero ir a la"
+	line "playa!"
 	done
 	
 RyukyuHotelTeacherText:
-	text "Our hotel suite"
-	line "is so cozy!"
+	text "¡Nuestra habita-"
+	line "ción del hotel es"
+	cont "muy acogedora!"
 	done
 
 RyukyuHotelLassText:
-	text "Which floor is my"
-	line "room on?"
+	text "¿En qué planta"
+	line "está mi"
+	cont "habitación?"
 	done
 	
 RyukyuHotelJanineText:
-	text "The weather here"
-	line "is beautiful!"
+	text "¡El clima aquí es"
+	line "una maravilla!"
 	done
 	
 RyukyuHotelElevatorNeedsPassText:
-	text "It requires a ROOM"
-	line "PASS to access…"
+	text "Se necesita un"
+	line "PASE HOTEL para"
+	cont "pasar…"
 	done
 	
 RyukyuHotelClerkText:
-	text "I'm terribly"
-	line "sorry, but I can"
-	para "only allow access"
-	line "to those with a"
-	cont "ROOM PASS."
+	text "Lo siento mucho,"
+	line "pero solo puedo"
+	para "dejar pasar a"
+	line "quien tenga un"
+	cont "PASE HOTEL."
 	done
 	
 RyukyuHotelClerk2Text:
-	text "Welcome!"
-	para "Many of our guests"
-	line "are experienced"
-	para "#MON trainers"
-	line "who are waiting"
-	para "to battle in"
-	line "their suites!"
+	text "¡Hola!"
+	para "¡Muchos de nues-"
+	line "tros inquilinos"
+	para "son entrenadores"
+	line "#MON expertos,"
+	para "esperando a"
+	line "combatir en sus"
+	cont "habitaciones!"
 	done
 	
 HotelReceptionistNoSaleText:
-	text "Not interested?"
-	para "The offer will"
-	line "be waiting."
+	text "¿No te interesa?"
+	para "La oferta sigue"
+	line "en pie."
 	done
 	
 HotelReceptionistNoMoneyText:
-	text "Oh, I would have"
-	line "assumed the CHAMP-"
-	para "ION could have"
-	line "afforded this."
+	text "Vaya, creía que el"
+	line "CAMPEÓN podría"
+	cont "permitirse esto."
 	done
-	
+
+HotelReceptionistNoMoneyTextF:
+	text "Vaya, creía que la"
+	line "CAMPEONA podría"
+	cont "permitirse esto."
+	done
+
 HotelReceptionist_GotPass:
-	text "Here you go!"
-	para "Your room is on"
-	line "the 5th floor."
+	text "¡Aquí tienes!"
+	para "Tu habitación está"
+	line "en la quinta"
+	cont "planta."
 	done
 	
 
 HotelReceptionistText:
-	text "…Say, aren't you"
+	text "Oye… ¿Tú no eres"
 	line "<PLAYER>?"
-	para "As NIHON's CHAMP-"
-	line "ION, surely you'd"
-	para "want to book a"
-	line "room with us."
-	para "May I offer you"
-	line "a discounted ROOM"
-	cont "PASS?"
-	para "It's good for the"
-	line "year for only"
-	cont "¥10000."
+	para "Venciste a la LIGA"
+	line "de NIHON, ¿no?"
+
+	para "Seguro que te"
+	para "interesa reservar"
+	line "una de nuestras"
+	cont "habitaciones."
+
+	para "Te podemos ofrecer"
+	line "un PASE HOTEL,"
+	para "válido para todo"
+	line "el año, por solo"
+	cont "10000¥."
+	
+	para "¿Te interesa"
+	line "nuestra oferta?"
 	done
 	
 HotelReceptionistText2:
-	text "Welcome to RYUKYU"
-	line "HOTEL!"
-	para "We are a major"
-	line "tourist hotspot"
-	cont "for all of NIHON!"
-	para "We often have some"
-	line "well-known faces"
-	cont "booking with us!"
+	text "¡Te doy la bien-"
+	line "venida a nuestro"
+	cont "HOTEL RYUKYU!"
+
+	para "¡Somos la mejor"
+	line "zona turística de"
+	cont "todo NIHON!"
+	para "¡Varias caras muy"
+	line "conocidas han"
+	para "reservado habita-"
+	line "ciones en nuestro"
+	cont "hotel!"
 	done
 
 HotelReceptionistText3:
-	text "You know PROF.OAK,"
-	line "correct?"
-	para "He's recently"
-	line "started booking"
-	cont "weekends here."
+	text "Conoces al PROF."
+	line "OAK, ¿verdad?"
+	para "Últimamente ha"
+	line "venido a pasar"
+	cont "aquí los fines de"
+	cont "semana."
 	done
 	
 HotelReceptionistText4:
-	text "Though if what I"
-	line "hear about the"
-	para "S.S.AQUA being out"
-	line "of service is"
-	para "true, it may dis-"
-	line "rupt the travel"
-	para "plans of some of"
-	line "our future guests…"
+	text "Si es cierto el"
+	line "rumor de que el"
+	para "S.S.AQUA está"
+	line "fuera de servicio,"
+	para "podría arruinar"
+	line "los planes de"
+	para "viaje de nuestros"
+	line "futuros huéspedes…"
 	done
 
 RyukyuHotel_MapEvents:

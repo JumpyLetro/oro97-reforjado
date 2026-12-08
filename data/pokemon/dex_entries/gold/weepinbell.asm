@@ -1,10 +1,10 @@
-	db "FLYCATCHER@" ; species name
-	dw 303, 140 ; height, weight
+	db "MATAMOSCAS@" ; species name
+	dw 10, 64 ; height, weight
 
-	db   "Even though it is"
-	next "filled with ACID,"
-	next "it does not melt"
+	db   "Cuando tiene"
+	next "hambre, agita las"
+	next "hojas afiladas que"
 
-	page "because it also"
-	next "oozes a neutral-"
-	next "izing fluid.@"
+	page "tiene y rebana lo"
+	next "que tenga a mano"
+	next "para alimentarse.@"

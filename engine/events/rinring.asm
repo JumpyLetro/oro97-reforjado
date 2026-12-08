@@ -66,9 +66,9 @@ GiveRinring:
 	ret
 
 SpecialRinringOT:
-	db "MANIA@"
+	db "MANÍA@"
 SpecialRinringNick:
-	db "SHUCKIE@"
+	db "RINI@"
 
 ReturnRinring:
 	farcall SelectMonFromParty

@@ -1,10 +1,10 @@
-	db "FLOWER@" ; species name
-	dw 204, 90 ; height, weight
+	db "FLOR@" ; species name
+	dw 7, 40 ; height, weight
 
-	db   "It plants its feet"
-	next "deep underground"
-	next "to replenish wa-"
+	db   "Si detecta algún"
+	next "movimiento, no du-"
+	next "dará ni un segundo"
 
-	page "ter. It can't es-"
-	next "cape its enemy"
-	next "while it's rooted.@"
+	page "en inclinar el"
+	next "tallo hacia el"
+	next "objeto sospechoso.@"

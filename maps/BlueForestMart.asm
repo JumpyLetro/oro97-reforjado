@@ -21,27 +21,24 @@ BlueForestMartBlackBeltScript:
 	jumptextfaceplayer BlueForestMartBlackBeltText
 
 BlueForestMartCooltrainerMText:
-	text "You can't buy MAX"
-	line "REVIVE, but it"
-
-	para "fully restores a"
-	line "fainted #MON."
-
-	para "Beware--it won't"
-	line "restore PP, the"
-
-	para "POWER POINTS"
-	line "needed for moves."
+	text "No puedes comprar"
+	line "REVIVIR MÁX., pero"
+	para "éste reanima"
+	line "a un #MON"
+	cont "debilitado."
+	para "Atención: No"
+	line "restaura los PP o"
+	para "PUNTOS de PODER de"
+	line "los movimientos."
 	done
 
 BlueForestMartBlackBeltText:
-	text "MAX REPEL keeps"
-	line "weak #MON away"
-	cont "from you."
-
-	para "It's the longest"
-	line "lasting of the"
-	cont "REPEL sprays."
+	text "REPEL MÁX. evita"
+	line "que se acerquen"
+	cont "#MON débiles."
+	para "Es el repelente"
+	line "más duradero"
+	cont "de todos."
 	done
 
 BlueForestMart_MapEvents:

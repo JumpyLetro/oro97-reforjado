@@ -12,16 +12,17 @@ SproutTower4FSign:
 	jumptext SproutTower4FSignText
 	
 SproutTower4FSignText:
-	text "This is a statue"
-	line "of HO-OH."
-	para "The legendary bird"
-	line "#MON that once"
-	para "made roost on the"
-	line "top of this tower."
-	para "May we honor its"
-	line "nesting place so"
-	para "that one day it"
-	line "may return."
+	text "Es una estatua de"
+	line "HO-OH."
+	para "El #MON ave"
+	line "de la leyenda que"
+	para "antaño anidó en la"
+	line "cima de esta"
+	cont "torre."
+	para "Debemos honrar"
+	line "su nido para que"
+	cont "un día pueda"
+	cont "regresar."
 	done
 
 
@@ -42,20 +43,21 @@ TrainerSageLi:
 
 
 SageLiSeenText:
-	text "I sense that it"
-	line "was the right"
-	para "decision for you"
-	line "to make this"
-	cont "journey."
+	text "Siento que"
+	line "sugerirte que"
+	para "emprendieras este"
+	line "viaje fue la"
+	cont "decisión correcta."
 	done
 
 SageLiBeatenText:
-	text "I know it!"
+	text "¡Lo sabía!"
 	done
 
 SageLiAfterBattleText:
-	text "Please, continue"
-	line "to the last floor."
+	text "Por favor,"
+	line "continúa hasta el"
+	cont "último piso."
 	done
 	
 TrainerSageGaku:
@@ -71,20 +73,22 @@ TrainerSageGaku:
 
 
 SageGakuSeenText:
-	text "We spend our days"
-	line "in serious"
-	cont "reflection."
+	text "Pasamos nuestros"
+	line "días reflexionando"
+	cont "con diligencia."
 	done
 
 SageGakuBeatenText:
-	text "I feel whole."
+	text "Me siento"
+	line "realizado."
 	done
 
 SageGakuAfterBattleText:
-	text "The mind is able"
-	line "to think of and"
-	para "pass along many"
-	line "thoughts in a day."
+	text "La mente puede"
+	line "dejar ir y venir"
+	para "incontables"
+	line "recuerdos día tras"
+	cont "día."
 	done
 
 

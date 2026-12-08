@@ -7,6 +7,10 @@
 	const ROUTE39_POKEFAN_F2
 	const ROUTE39_STANDING_YOUNGSTER
 	const ROUTE39_BUENA2
+GetLanguage_Route109:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 Route109_MapScripts:
 	db 0 ; scene scripts
@@ -101,7 +105,19 @@ TrainerPokefanfJaime:
 	end
 
 .Beaten:
-	writetext PokefanfJaimeAfterBattleText
+	callasm GetLanguage_Route105Route106Gate
+	ifequal GBPRINTER_NORMAL, .SpanishBeaten
+	ifequal GBPRINTER_DARKER, .SpanishBeaten
+	ifequal GBPRINTER_DARKEST, .JapaneseBeaten
+.EnglishBeaten:
+	writetext PokefanfJaimeAfterBattleText_ENG
+	jump .DoneBeaten
+.SpanishBeaten:
+	writetext PokefanfJaimeAfterBattleText_ESP
+	jump .DoneBeaten
+.JapaneseBeaten:
+	writetext PokefanfJaimeAfterBattleText_ENG
+.DoneBeaten:
 	waitbutton
 	closetext
 	end
@@ -124,205 +140,200 @@ Route109FruitTree:
 Route109HiddenNugget:
 	hiddenitem NUGGET, EVENT_ROUTE_39_HIDDEN_NUGGET
 
-Route109ChixText:
-	text "CHIX: Mooo!"
-	done
-
 PokefanmDerekSeenText:
-	text "This is a good"
-	line "time to brag about"
-	cont "my PIKACHU!"
+	text "¡Es buen momento"
+	line "para alardear de"
+	cont "mi PIKACHU!"
 	done
 
 PokefanmDerekBeatenText:
-	text "I had no time to"
-	line "show off PIKACHU…"
+	text "No tuve tiempo de"
+	line "presumir de mi"
+	cont "PIKACHU…"
 	done
 
 PokefanMDerekText_NotBragging:
-	text "I'm not listening"
-	line "to your bragging!"
-
-	para "We # FANS have"
-	line "a policy of not"
-
-	para "listening to other"
-	line "people brag!"
+	text "¡No te estoy"
+	line "escuchando!"
+	para "¡Los #FANS"
+	line "tenemos por norma"
+	para "no escuchar a la"
+	line "gente presumida!"
 	done
 
 PokefanfRuthSeenText:
-	text "Such darling"
-	line "#MON."
-
-	para "Let's show our"
-	line "#MON together"
-	cont "at the same time."
+	text "¡Qué #MON más"
+	line "encantadores!"
+	para "Enseñemos nuestros"
+	line "#MON al mismo"
+	cont "tiempo."
 	done
 
 PokefanfRuthBeatenText:
-	text "I don't mind"
-	line "losing."
+	text "No me importa"
+	line "perder."
 	done
 
 PokefanfRuthAfterBattleText:
-	text "Do you know about"
-	line "baby #MON?"
-
-	para "They're all so"
-	line "adorable!"
+	text "¿Sabes algo sobre"
+	line "los #MON bebés?"
+	para "¡Son todos tan"
+	line "adorables!"
 	done
 
 PokefanMDerekPikachuIsItText:
-	text "PIKACHU is it!"
-	line "Don't you agree?"
+	text "¡PIKACHU es lo"
+	line "más! ¿No crees?"
 	done
 
 PsychicNormanSeenText:
-	text "Let me see what"
-	line "your #MON are"
-	cont "capable of."
+	text "Déjame ver de qué"
+	line "son capaces tus"
+	cont "#MON."
 	done
 
 PsychicNormanBeatenText:
-	text "Ooh, your #MON"
-	line "have potential."
+	text "¡Ooh! Tus #MON"
+	line "tienen potencial."
 	done
 
 PsychicNormanAfterBattleText:
-	text "You know how #-"
-	line "MON have different"
-	cont "abilities?"
-
-	para "People are like"
-	line "that too. Every-"
-	cont "one has different"
-	cont "potential."
+	text "¿Sabes que los"
+	line "#MON tienen"
+	para "distintas"
+	line "habilidades?"
+	para "Son como las"
+	line "personas. Cada uno"
+	para "tiene su propio"
+	line "potencial."
 	done
 
 PokefanfJaimeHopeItGetsDarkText:
-	text "Ufufufu… I hope it"
-	line "gets dark soon."
+	text "Jujujuju… Espero"
+	line "que oscurezca"
+	cont "pronto."
 	done
 
 PokefanfJaimeSeenText:
-	text "You came at just"
-	line "the right time."
-
-	para "Let's battle."
+	text "Llegas justo a"
+	line "tiempo."
+	para "Luchemos."
 	done
 
 PokefanfJaimeBeatenText:
-	text "Oh, how disap-"
-	line "pointing…"
+	text "Oh, qué"
+	line "decepcionante…"
 	done
 
-PokefanfJaimeAfterBattleText:
-	text "I met my PONYTA at"
-	line "night, right here"
-	cont "on ROUTE 109."
+PokefanfJaimeAfterBattleText_ENG:
+	text "Encontré mi PONYTA"
+	line "aquí por la noche,"
+	cont "en la RUTA 109."
+	para "No estoy segura,"
+	line "pero parece que"
+	para "le gusta que me"
+	line "entrene aquí."
+	para "Cuando estamos por"
+	line "esta zona, se"
+	cont "vuelve más cari-"
+	cont "ñoso."
+	done
 
-	para "I'm not sure why,"
-	line "but it seems to"
-
-	para "like it when I"
-	line "train here."
-
-	para "It seems to become"
-	line "friendlier by"
-
-	para "training here than"
-	line "anywhere else."
+PokefanfJaimeAfterBattleText_ESP:
+	text "Encontré mi PONITA"
+	line "aquí por la noche,"
+	cont "en la RUTA 109."
+	para "No estoy segura,"
+	line "pero parece que"
+	para "le gusta que me"
+	line "entrene aquí."
+	para "Cuando estamos por"
+	line "esta zona, se"
+	cont "vuelve más cari-"
+	cont "ñoso."
 	done
 
 
 BeautyValerieSeenText:
-	text "Hi! Aren't you a"
-	line "cute trainer!"
-
-	para "May I see your"
-	line "#MON?"
+	text "¡Hola! ¡Tienes"
+	line "buen aspecto!"
+	para "¿Me dejas ver a"
+	line "tus #MON?"
 	done
 
 BeautyValerieBeatenText:
-	text "I'm glad I got to"
-	line "see your #MON!"
+	text "Encantada de haber"
+	line "visto a tus"
+	cont "#MON."
 	done
 
 BeautyValerieAfterBattleText:
-	text "When I see #-"
-	line "MON, it seems to"
-	cont "soothe my nerves."
+	text "Cuando veo #MON"
+	line "me tranquilizo."
 	done
 	
 SailorHarrySeenText:
-	text "I've been over-"
-	line "seas, so I know"
-
-	para "about all sorts of"
-	line "#MON!"
+	text "He estado en el"
+	line "extranjero. ¡Así"
+	para "que conozco todo"
+	line "tipo de #MON!"
 	done
 
 SailorHarryBeatenText:
-	text "Your skill is"
-	line "world class!"
+	text "¡Tu destreza es de"
+	line "categoría mundial!"
 	done
 
 SailorHarryAfterBattleText:
-	text "All kinds of peo-"
-	line "ple around the"
-
-	para "world live happily"
-	line "with #MON."
+	text "Gentes de todo el"
+	line "mundo viven"
+	cont "felices con los"
+	cont "#MON."
 	done
 
 SchoolboyChad1SeenText:
-	text "Let me try some-"
-	line "thing I learned"
-	cont "today."
+	text "Déjame probar algo"
+	line "que he aprendido"
+	cont "hoy."
 	done
 
 SchoolboyChad1BeatenText:
-	text "I didn't study"
-	line "enough, I guess."
+	text "Creo que no"
+	line "estudié bastante."
 	done
 
 SchoolboyChad1AfterBattleText:
-	text "I have to take so"
-	line "many tests, I"
+	text "Tengo tantos exá-"
+	line "menes que casi no"
 
-	para "don't have much"
-	line "time for #MON."
+	para "me queda tiempo"
+	line "para los #MON."
 
-	para "So when I do get"
-	line "to play, I really"
-	cont "concentrate."
+	para "Así que, cuando"
+	line "por fin juego,"
+	cont "lo doy todo."
 	done	
 
-Route109SignText:
-	text "ROUTE 39"
-
-	para "OLIVINE CITY -"
-	line "ECRUTEAK CITY"
-	done
-
 MoomooFarmSignText:
-	text "Heal Your #MON!"
-	line "#MON CENTER"
+	text "CENTRO #MON"
+	line "Cura a tus #MON"
 	done
 
 Route109TrainerTipsText:
-	text "TRAINER TIPS"
+	text "PISTAS ENTRENADOR"
 
-	para "Use HEADBUTT on"
-	line "trees to shake"
-	cont "#MON out."
+	para "Usa GOLPE CABEZA"
+	line "contra los árboles"
+	cont "para hacer caer"
+	cont "#MON."
 
-	para "Different kinds of"
-	line "#MON drop out"
-	cont "of trees."
+	para "De los árboles"
+	line "caen distintas"
+	cont "clases de"
+	cont "#MON."
 
-	para "Use HEADBUTT on"
-	line "any tree you see!"
+	para "¡Usa GOLPE CABEZA"
+	line "en cada árbol!"
 	done
 
 Route109_MapEvents:

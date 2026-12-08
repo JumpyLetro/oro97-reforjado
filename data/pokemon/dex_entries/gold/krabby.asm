@@ -1,10 +1,10 @@
-	db "RIVER CRAB@" ; species name
-	dw 104, 140 ; height, weight
+	db "CANGREJO@" ; species name
+	dw 4, 65 ; height, weight
 
-	db   "If it senses dan-"
-	next "ger approaching,"
-	next "it cloaks itself"
+	db   "Si no consigue"
+	next "encontrar comida,"
+	next "se conformará con"
 
-	page "with bubbles from"
-	next "its mouth so it"
-	next "will look bigger.@"
+	page "absorber los nu-"
+	next "trientes que pueda"
+	next "haber en la arena.@"

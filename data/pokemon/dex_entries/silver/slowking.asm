@@ -1,10 +1,10 @@
-	db "ROYAL@" ; species name
-	dw 607, 1750 ; height, weight
-
-	db   "When its head was"
-	next "bitten, toxins"
-	next "entered SLOWPOKE's"
-
-	page "head and unlocked"
-	next "an extraordinary"
-	next "power.@"
+	db "REGIO@" ; species name
+	dw 20, 794 ; height, weight
+	
+	db   "Cada vez que"
+	next "bosteza, DISTURBAN"
+	next "se aferra más."
+	
+	page "Así, se vuelve"
+	next "cada vez más"
+	next "inteligente.@"

@@ -1,10 +1,10 @@
-	db "MOUSE@" ; species name
-	dw 200, 260 ; height, weight
+	db "RATÓN@" ; species name
+	dw 6, 120 ; height, weight
 
-	db   "Disliking water,"
-	next "it lives in deep"
-	next "burrows in arid"
+	db   "Habita zonas"
+	next "secas y arenosas."
+	next "Cuando se siente"
 
-	page "areas. It can roll"
-	next "itself instantly"
-	next "into a ball.@"
+	page "amenazado utiliza"
+	next "la arena como"
+	next "camuflaje.@"

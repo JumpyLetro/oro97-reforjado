@@ -1,10 +1,10 @@
-	db "TWIN BIRD@" ; species name
-	dw 407, 860 ; height, weight
+	db "AVE GEMELA@" ; species name
+	dw 14, 392 ; height, weight
 
-	db   "By alternately"
-	next "raising and lower-"
-	next "ing its two heads,"
+	db   "Vive en los pasti-"
+	next "zales, desde donde"
+	next "puede ver el hori-"
 
-	page "it balances itself"
-	next "to be more stable"
-	next "while running.@"
+	page "zonte. Si divisa"
+	next "al enemigo, corre"
+	next "a más de 100 km/h.@"

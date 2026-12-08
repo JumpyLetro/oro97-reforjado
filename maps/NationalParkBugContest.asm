@@ -12,6 +12,11 @@
 	const NATIONALPARKBUGCONTEST_POKE_BALL1
 	const NATIONALPARKBUGCONTEST_POKE_BALL2
 
+GetLanguage_NationalParkBugContest:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 NationalParkBugContest_MapScripts:
 	db 0 ; scene scripts
 
@@ -28,7 +33,17 @@ BugCatchingContestant1AScript:
 BugCatchingContestant2AScript:
 	faceplayer
 	opentext
-	writetext BugCatchingContestant2AText
+	callasm GetLanguage_NationalParkBugContest
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+.English:
+	writetext BugCatchingContestant2AText_ENG
+	jump .Continue
+.Spanish:
+	writetext BugCatchingContestant2AText_ESP
+	jump .Continue
+
+.Continue:
 	waitbutton
 	closetext
 	end
@@ -52,7 +67,24 @@ BugCatchingContestant4AScript:
 BugCatchingContestant5AScript:
 	faceplayer
 	opentext
-	writetext BugCatchingContestant5AText
+	callasm GetLanguage_NationalParkBugContest
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext BugCatchingContestant5AText_ENG
+	jump .Continued_27
+.Spanish:
+	writetext BugCatchingContestant5AText_ESP
+	jump .Continued_27
+.Japanese:
+	writetext BugCatchingContestant5AText_JPN
+.Continued_27:
+	waitbutton
+	writetext BugCatchingContestant5AText_End
+	jump .Continue
+
+.Continue:
 	waitbutton
 	closetext
 	end
@@ -116,106 +148,114 @@ NationalParkBugContestHiddenFullHeal:
 	hiddenitem FULL_HEAL, EVENT_NATIONAL_PARK_HIDDEN_FULL_HEAL
 
 BugCatchingContestant1AText:
-	text "DON: I'm going to"
-	line "win! Don't bother"
-	cont "me."
+	text "RAFA: ¡Voy a"
+	line "ganar!"
+	cont "No me molestes."
 	done
 
-BugCatchingContestant2AText:
-	text "ED: My PARASECT"
-	line "puts #MON to"
-	cont "sleep with SPORE."
+BugCatchingContestant2AText_ENG:
+	text "SAM: Mi PARASECT"
+	line "duerme a los #-"
+	cont "MON con ESPORA."
+	done
+
+BugCatchingContestant2AText_ESP:
+	text "SAM: Mi PARASECTO"
+	line "duerme a los #-"
+	cont "MON con ESPORA."
 	done
 
 BugCatchingContestant3AText:
-	text "NICK: I'm raising"
-	line "fast #MON for"
-	cont "battles."
+	text "NANO: Entreno a"
+	line "#MON rápidos"
+	cont "para luchar."
 	done
 
 BugCatchingContestant4AText:
-	text "WILLIAM: I'm not"
-	line "concerned about"
-	cont "winning."
-
-	para "I'm just looking"
-	line "for rare #MON."
+	text "GUILLE: No me"
+	line "importa ganar."
+	para "Sólo busco"
+	line "#MON raros."
 	done
 
-BugCatchingContestant5AText:
-	text "BENNY: Ssh! You'll"
-	line "scare off SCYTHER."
+BugCatchingContestant5AText_ENG:
+	text "TINO: ¡Ssh! Vas a"
+	line "asustar a SCYTHER."
+	done
 
-	para "I'll talk to you"
-	line "later."
+BugCatchingContestant5AText_ESP:
+	text "TINO: ¡Ssh! Asus-"
+	line "tarás a INSEGADOR."
+	done
+
+BugCatchingContestant5AText_JPN:
+	text "TINO: ¡Ssh! Vas a"
+	line "asustar a STRIKE."
+	done
+
+BugCatchingContestant5AText_End:
+	text "Hablaré contigo"
+	line "después."
 	done
 
 BugCatchingContestant6AText:
-	text "BARRY: You should"
-	line "weaken bug #MON"
-
-	para "first, then throw"
-	line "a BALL."
+	text "BENITO: Debilita a"
+	line "los #MON bicho"
+	para "y lánzales una"
+	line "PARQUE BALL."
 	done
 
 BugCatchingContestant7AText:
-	text "CINDY: I love bug"
-	line "#MON."
-
-	para "I guess you must"
-	line "like them too."
+	text "CINDY: Me gustan"
+	line "los #MON bicho."
+	para "Seguro que a ti"
+	line "también."
 	done
 
 BugCatchingContestant8AText:
-	text "JOSH: I've been"
-	line "collecting bug"
-
-	para "#MON since I"
-	line "was just a baby."
-
-	para "There's no way I'm"
-	line "going to lose!"
+	text "KAI: Colecciono"
+	line "#MON bicho"
+	para "desde que era sólo"
+	line "un niño."
+	para "¡Es imposible que"
+	line "pueda perder!"
 	done
 
 BugCatchingContestant9AText:
-	text "SAMUEL: If you've"
-	line "got the time to"
-
-	para "chat, go find some"
-	line "bug #MON."
+	text "SAMUEL: Si tienes"
+	line "tiempo para"
+	para "conversar, busca"
+	line "#MON bicho."
 	done
 
 BugCatchingContestant10AText:
-	text "KIPP: I've studied"
-	line "about bug #MON"
-	cont "a lot."
-
-	para "I'm going to win"
-	line "for sure."
+	text "KOLDO: Soy un gran"
+	line "estudioso de los"
+	cont "#MON bicho."
+	para "Estoy seguro de"
+	line "ganar."
 	done
 
 NationalParkBugContestRelaxationSquareText:
-	text "RELAXATION SQUARE"
-	line "NATIONAL PARK"
+	text "PLAZA DEL DESCANSO"
+	line "PARQUE NACIONAL"
 	done
 
 NationalParkBugContestBattleNoticeText:
-	text "What is this"
-	line "notice?"
-
-	para "Please battle only"
-	line "in the grass."
-
-	para "NATIONAL PARK"
-	line "WARDEN'S OFFICE"
+	text "¿Qué dice este"
+	line "cartel?"
+	para "Por favor, lucha"
+	line "sólo en la hierba."
+	para "PARQUE NACIONAL"
+	line "PUESTO DEL GUARDA"
 	done
 
 NationalParkBugContestTrainerTipsText:
-	text "TRAINER TIPS"
+	text "PISTAS ENTRENADOR"
 
-	para "Print out MAIL by"
-	line "opening it then"
-	cont "pressing START."
+	para "Imprime una CARTA"
+	line "abriéndola y"
+	cont "pulsando START"
 	done
 
 NationalParkBugContest_MapEvents:
@@ -246,3 +286,4 @@ NationalParkBugContest_MapEvents:
 	object_event 27,  1, SPRITE_YOUNGSTER, SPRITEMOVEDATA_WANDER, 3, 3, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, BugCatchingContestant10AScript, EVENT_BUG_CATCHING_CONTESTANT_10A
 	object_event 36,  7, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, NationalParkBugContestParlyzHeal, EVENT_NATIONAL_PARK_PARLYZ_HEAL
 	object_event 37, 48, SPRITE_POKE_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, -1, 0, OBJECTTYPE_ITEMBALL, 0, NationalParkBugContestTMDig, EVENT_NATIONAL_PARK_TM_DIG
+

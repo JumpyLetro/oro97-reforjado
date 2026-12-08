@@ -1,10 +1,10 @@
-	db "FAIRY@" ; species name
-	dw 200, 170 ; height, weight
+	db "HADA@" ; species name
+	dw 6, 75 ; height, weight
 
-	db   "Its adorable be-"
-	next "havior and cry"
-	next "make it highly"
+	db   "Aunque no es muy"
+	next "común, se le puede"
+	next "ver por la noche."
 
-	page "popular. However,"
-	next "this cute #MON"
-	next "is rarely found.@"
+	page "Curiosamente,"
+	next "ocurre en noches"
+	next "de luna llena.@"

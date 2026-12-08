@@ -1,10 +1,10 @@
 	db "AURORA@" ; species name
-	dw 607, 4120 ; height, weight
+	dw 20, 1870 ; height, weight
 
-	db   "Said to be the"
-	next "reincarnation of"
-	next "north winds, it"
+	db   "Este #MON"
+	next "divino recorre el"
+	next "mundo, siempre en"
 
-	page "can instantly"
-	next "purify filthy,"
-	next "murky water.@"
+	page "busca de un"
+	next "embalse de agua"
+	next "pura.@"

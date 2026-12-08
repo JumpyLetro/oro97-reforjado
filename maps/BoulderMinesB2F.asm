@@ -33,21 +33,26 @@ RockTunnelWhitneyScript:
 	end
 
 RockTunnelWhitneyText:
-	text "WHITNEY: Hi, I'm"
-	line "WHITNEY, leader of"
-	cont "the TEKNOS CITY"
-	cont "GYM."
-	para "I heard rumor that"
-	line "there could be a"
-	para "missing girl lost"
-	line "somewhere in here."
-	para "I'm doing my best"
-	line "to help locate"
-	cont "her."
-	para "Making sure she's"
-	line "safe is more"
-	para "important than GYM"
-	line "battles right now."
+	text "BLANCA: Hola, soy"
+	line "BLANCA, LÍDER de"
+	cont "GIMNASIO de"
+	cont "CIUDAD PUNTERA."
+	para "He oído el rumor"
+	line "de que podría"
+	para "haber una niña"
+	line "perdida aquí en"
+	cont "algún lugar."
+
+	para "Hago todo lo que"
+	line "puedo para ayudar"
+	cont "a encontrarla."
+
+
+	para "Asegurarnos de su"
+	line "bienestar es más"
+	para "importante que un"
+	line "combate de GIMNA-"
+	cont "SIO ahora mismo."
 	done
 
 BoulderMinesB2F_MapEvents:

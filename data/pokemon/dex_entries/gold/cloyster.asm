@@ -1,10 +1,10 @@
-	db "BIVALVE@" ; species name
-	dw 411, 2920 ; height, weight
+	db "BIVALVO@" ; species name
+	dw 15, 1325 ; height, weight
 
-	db   "Once it slams its"
-	next "shell shut, it is"
-	next "impossible to"
+	db   "Ni el misil más"
+	next "devastador podría"
+	next "destrozarle los"
 
-	page "open, even by"
-	next "those with superi-"
-	next "or strength.@"
+	page "pinchos que tiene."
+	next "Son aún más duros"
+	next "que la concha.@"

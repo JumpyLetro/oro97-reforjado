@@ -1,10 +1,10 @@
-	db "WILD BULL@" ; species name
-	dw 407, 1950 ; height, weight
+	db "TORO BRAVO@" ; species name
+	dw 14, 884 ; height, weight
 
-	db   "After heightening"
-	next "its will to fight"
-	next "by whipping itself"
+	db   "Los miembros de"
+	next "esta especie lu-"
+	next "chan entre sí para"
 
-	page "with its three"
-	next "tails, it charges"
-	next "at full speed.@"
+	page "medir la fuerza"
+	next "que tienen frente"
+	next "a la manada.@"

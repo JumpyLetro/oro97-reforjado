@@ -1,10 +1,10 @@
-	db "HERMITCRAB@" ; species name
-	dw 503, 1730 ; height, weight
-
-	db   "Naturally dull to"
-	next "begin with, it"
-	next "lost its ability"
-
-	page "to feel pain due"
-	next "to SHELLDER's"
-	next "seeping poison.@"
+	db "ERMITAÑO@" ; species name
+	dw 16, 785 ; height, weight
+	
+	db   "Al DISTURBAN que"
+	next "va enganchado a su"
+	next "cola se le hace"
+	
+	page "tan sabrosa que no"
+	next "se soltará por"
+	next "nada del mundo.@"

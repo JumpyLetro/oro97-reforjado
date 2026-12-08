@@ -1,10 +1,10 @@
-	db "FREEZE@" ; species name
-	dw 507, 1220 ; height, weight
+	db "CONGELAR@" ; species name
+	dw 17, 554 ; height, weight
 
-	db   "The magnificent,"
-	next "seemingly translu-"
-	next "cent wings of this"
+	db   "Este legendario"
+	next "pájaro #MON es"
+	next "capaz de hacer que"
 
-	page "legendary bird"
-	next "#MON are said"
-	next "to be made of ice.@"
+	page "nieve. Al volar,"
+	next "llega a helar el"
+	next "aire.@"

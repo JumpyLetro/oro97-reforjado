@@ -3,6 +3,10 @@
 	const CERULEANTRADESPEECHHOUSE_GRAMPS
 	const CERULEANTRADESPEECHHOUSE_RHYDON
 	const CERULEANTRADESPEECHHOUSE_ZUBAT
+GetLanguage_RyukyuTradeSpeechHouse:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 RyukyuTradeSpeechHouse_MapScripts:
 	db 0 ; scene scripts
@@ -17,7 +21,22 @@ RyukyuTradeSpeechHouseGrampsScript:
 
 RyukyuTradeSpeechHouseRhydonScript:
 	opentext
-	writetext RyukyuTradeSpeechHouseRhydonText
+	callasm GetLanguage_RyukyuTradeSpeechHouse
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext RyukyuTradeSpeechHouseRhydonText_ENG
+	jump .Continue
+.Spanish:
+	writetext RyukyuTradeSpeechHouseRhydonText_ESP
+	jump .Continue
+.Japanese:
+	writetext RyukyuTradeSpeechHouseRhydonText_JPN
+	jump .Continue
+.Continue:
 	cry KANGASKHAN
 	waitbutton
 	closetext
@@ -25,31 +44,53 @@ RyukyuTradeSpeechHouseRhydonScript:
 
 RyukyuTradeSpeechHouseZubatScript:
 	opentext
-	writetext RyukyuTradeSpeechHouseZubatText
+	callasm GetLanguage_RyukyuTradeSpeechHouse
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+.English:
+	writetext RyukyuTradeSpeechHouseZubatText_ENG
+	jump .Done
+.Spanish:
+	writetext RyukyuTradeSpeechHouseZubatText_ESP
+	jump .Done
+.Done:
 	cry ZUBAT
 	waitbutton
 	closetext
 	end
 
 RyukyuTradeSpeechHouseGrannyText:
-	text "My husband lives"
-	line "happily with #-"
-	cont "MON he got through"
-	cont "trades."
+	text "Mi marido vive"
+	line "feliz con los"
+	para "#MON que ha"
+	line "intercambiado."
 	done
 
 RyukyuTradeSpeechHouseGrampsText:
-	text "Ah… I'm so happy…"
+	text "Soy tan feliz…"
 	done
 
-RyukyuTradeSpeechHouseRhydonText:
-	text "KANGASKHAN: Garu"
-	line "garuu."
+RyukyuTradeSpeechHouseRhydonText_ENG:
+	text "KANGASKHAN:"
+	line "Kangas, kangas."
+	done
+RyukyuTradeSpeechHouseRhydonText_ESP:
+	text "KANGURO:"
+	line "Kangu, kangu."
+	done
+RyukyuTradeSpeechHouseRhydonText_JPN:
+	text "GARURA:"
+	line "Garu, garu."
 	done
 
-RyukyuTradeSpeechHouseZubatText:
-	text "ZUBAT: Zuba zubaa."
+RyukyuTradeSpeechHouseZubatText_ENG:
+	text "ZUBAT: Zu, zubaa."
 	done
+
+RyukyuTradeSpeechHouseZubatText_ESP:
+	text "VAMPEQUE: Va, vaa."
+	done
+
 
 RyukyuTradeSpeechHouse_MapEvents:
 	db 0, 0 ; filler

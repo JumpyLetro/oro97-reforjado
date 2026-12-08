@@ -1,10 +1,10 @@
-	db "MUSHROOM@" ; species name
-	dw 100, 120 ; height, weight
+	db "HONGO@" ; species name
+	dw 3, 54 ; height, weight
 
-	db   "As its body grows"
-	next "large, oriental"
-	next "mushrooms named"
+	db   "La gran seta que"
+	next "lleva a cuestas"
+	next "le sirve para"
 
-	page "tochukaso start"
-	next "sprouting out of"
-	next "its back.@"
+	page "obtener savia"
+	next "de los troncos"
+	next "de los árboles.@"

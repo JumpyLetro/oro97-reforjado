@@ -17,8 +17,8 @@ AppleOrchardSign:
 	jumptext AppleOrchardSignText
 	
 AppleOrchardSignText:
-	text "DAITO APPLE"
-	line "ORCHARD"
+	text "HUERTO DE MANZANAS"
+	line "DAITO"
 	done
 
 Appletree1:

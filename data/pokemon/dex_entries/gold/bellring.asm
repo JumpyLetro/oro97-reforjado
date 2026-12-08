@@ -1,10 +1,10 @@
-	db "LOUDCAT@" ; species name
-	dw 207, 410 ; height, weight
-
-	db   "Each clan has its"
-	next "own distinctive"
-	next "pitch to their"
-
-	page "bell chime. They"
-	next "communicate using"
-	next "chime sequences.@"
+	db "GATO RUIDO@" ; species name
+	dw 8, 186 ; height, weight
+	
+	db   "El cascabel de su"
+	next "cola alerta a sus"
+	next "enemigos de su"
+	
+	page "posición. Aun así,"
+	next "es lo bastante"
+	next "escurridizo.@"

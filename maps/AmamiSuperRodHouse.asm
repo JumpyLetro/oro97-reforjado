@@ -33,44 +33,37 @@ AmamiSuperRodHouseFishingGuruScript:
 	end
 
 OfferSuperRodText:
-	text "I can see that you"
-	line "like fishing."
-
-	para "There's no doubt"
-	line "in my mind at all!"
-
-	para "So? I know I'm"
-	line "right."
+	text "Veo que te gusta"
+	line "pescar."
+	para "¡No tengo ninguna"
+	line "duda!"
+	para "¿A que tengo"
+	line "razón?"
 	done
 
 GiveSuperRodText:
-	text "Yes, yes. Just as"
-	line "I thought!"
-
-	para "Here, fishing fan!"
-	line "Take this--it's a"
-	cont "SUPER ROD."
+	text "Sí, sí. ¡Justo lo"
+	line "que pensaba!"
+	para "¡Aquí tienes!"
+	line "Toma esto. Es"
+	cont "una SÚPERCAÑA."
 	done
 
 GaveSuperRodText:
-	text "Try your hand at"
-	line "fishing wherever"
-	cont "there is water."
-
-	para "Remember--you can"
-	line "catch different"
-
-	para "#MON using"
-	line "different RODS."
-	
-	para "The SUPER ROD is"
-	line "the best of them"
-	cont "all!"
+	text "Intenta pescar"
+	line "allí donde veas"
+	cont "agua."
+	para "Recuerda: puedes"
+	line "capturar #MON"
+	para "diferentes usando"
+	line "distintas CAÑAS."
+	para "La SÚPERCAÑA es"
+	line "la mejor de todas."
 	done
 
 DontWantSuperRodText:
-	text "Huh? My own eyes"
-	line "deceived me?"
+	text "¿Eh? ¿Me engañan"
+	line "mis ojos?"
 	done
 
 AmamiSuperRodHouse_MapEvents:

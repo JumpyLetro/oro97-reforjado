@@ -68,87 +68,81 @@ SunpointFruitTree2:
 	fruittree FRUITTREE_SUNPOINT_CITY_2
 
 ChucksWifeFlySpeechText:
-	text "The climate on"
-	line "this side of NIHON"
-	para "is considerably"
-	line "warmer than the"
-	cont "rest of it."
+	text "El clima en esta"
+	line "parte de NIHON es"
+	para "mucho más cálido"
+	line "que en el resto."
 	done
 
-ChucksWifeChubbyText:
-	text "My husband lost to"
-	line "you, so he needs"
-	cont "to train harder."
-
-	para "That's good, since"
-	line "he was getting a"
-	cont "little chubby."
-	done
 
 SunpointCityYoungsterText:
-	text "Have you ever been"
-	line "to BLUE FOREST?"
-	para "It's cold and"
-	line "snowy over there."
-	para "I couldn't live"
-	line "there!"
-	para "The cold is not"
-	line "for me."
+	text "¿Has ido alguna"
+	line "vez al BOSQUE"
+	cont "AZUL?"
+	para "Hace frío y está"
+	line "cubierto de nieve."
+	para "¡No podría vivir"
+	line "allí!"
+	para "No estoy hecho"
+	line "para el frío."
 	done
 
 SunpointCityPokefanMText:
-	text "Rare #MON are"
-	line "said to live in"
-	cont "the MAGMA SHAFT."
-	para "It's hard to get"
-	line "into the cave"
-	para "because rocks from"
-	line "it often fall down"
-	para "and block the"
-	line "entrance."
+	text "Se dice que viven"
+	line "#MON raros en"
+	cont "el EJE MAGMA."
+	para "Es difícil entrar"
+	line "en la cueva porque"
+	para "suelen desplomarse"
+	line "las rocas y"
+	cont "bloquean la"
+	cont "entrada."
 	done
 
 SunpointCityLassText:
-	text "This city doesn't"
-	line "have a GYM."
-	para "I don't think it"
-	line "needs one, though."
+	text "Esta ciudad no"
+	line "tiene GIMNASIO."
+	para "No creo que"
+	line "necesite uno, de"
+	cont "todos modos."
 	done
 
 SunpointCitySignText:
-	text "SUNPOINT CITY"
-	para "NIHON's link to"
-	line "international"
-	cont "trade."
+	text "CIUDAD CALORINA"
+	para "El enclave de"
+	line "NIHON para el"
+	cont "comercio"
+	cont "internacional"
 	done
 
 SunpointPharmacySignText:
-	text "SUNPOINT CITY"
-	line "PHARMACY"
+	text "FARMACIA DE"
+	line "CIUDAD CALORINA"
 
-	para "We Await Your"
-	line "Medicinal Queries"
+	para "Proveemos todas"
+	line "tus medicinas"
 	done
 
 SunpointPhotoStudioSignText:
-	text "TRAINER TIPS"
-	para "Certain HM moves"
-	line "require BADGES to"
-	para "use outside of"
-	line "battle!"
-	para "The moves can"
-	line "still be used in"
-	cont "battle, though."
+	text "PISTAS ENTRENADOR"
+	para "¡Hacen falta"
+	line "MEDALLAS para usar"
+	para "los movimientos de"
+	line "MO fuera de"
+	cont "combate!"
+	para "Aun así, pueden"
+	line "usarse en combate."
 	done
 
 SunpointPokeSeerSignText:
-	text "NOTICE:"
-	para "Dangerous rocks"
-	line "frequently fall"
-	para "from the MAGMA"
-	line "SHAFT."
-	para "Use proper caution"
-	line "if approaching."
+	text "AVISO:"
+	para "Desplome frecuente"
+	line "de rocas peligro-"
+	cont "sas desde el EJE"
+	cont "MAGMA."
+	para "Toma la debida"
+	line "precaución si te"
+	cont "acercas."
 	done
 
 SunpointCity_MapEvents:

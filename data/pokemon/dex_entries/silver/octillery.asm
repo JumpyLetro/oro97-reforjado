@@ -1,10 +1,10 @@
-	db "JET@" ; species name
-	dw 211, 630 ; height, weight
+	db "REACTOR@" ; species name
+	dw 9, 285 ; height, weight
 
-	db   "It instinctively"
-	next "sneaks into rocky"
-	next "holes. If it gets"
+	db   "Por instinto, se"
+	next "entierra en hoyos."
+	next "A menudo ocupa los"
 
-	page "sleepy, it steals"
-	next "the nest of a fel-"
-	next "low OCTILLERY.@"
+	page "que han hecho"
+	next "otros para anidar"
+	next "y duerme en ellos.@"

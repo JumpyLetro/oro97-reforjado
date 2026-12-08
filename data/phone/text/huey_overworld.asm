@@ -1,80 +1,68 @@
 HueyAskNumber1Text:
-	text "Cool! That's the"
-	line "first time I've"
-	cont "lost in a while!"
-
-	para "Hey, give me your"
-	line "phone number."
-
-	para "You'd be fun to"
-	line "battle, so I'll"
-
-	para "call you when I"
-	line "get stronger!"
+	text "¡Guay! ¡Es la"
+	line "primera vez que"
+	para "pierdo desde hace"
+	line "mucho!"
+	para "Dame tu número de"
+	line "teléfono."
+	para "Me lo paso bien"
+	line "luchando contigo;"
+	para "te llamaré cuando"
+	line "sea más fuerte…"
 	done
 
 HueyAskNumber2Text:
-	text "Hey, give me your"
-	line "phone number."
-
-	para "You'd be fun to"
-	line "battle, so I'll"
-
-	para "call you when I"
-	line "get stronger!"
+	text "Dame tu número de"
+	line "teléfono."
+	para "Me lo paso bien"
+	line "luchando contigo;"
+	para "te llamaré cuando"
+	line "sea más fuerte…"
 	done
 
 HueyNumberAcceptedText:
-	text "Hey, let's battle"
-	line "again!"
+	text "¡Eh, luchemos de"
+	line "nuevo!"
 	done
 
 HueyNumberDeclinedText:
-	text "Looks like you're"
-	line "a wimp…"
+	text "Parece que eres"
+	line "muy débil…"
 	done
 
 HueyPhoneFullText:
-	text "Hey! Your phone's"
-	line "already full!"
+	text "¡Eh! ¡Tu teléfono"
+	line "ya está lleno!"
 	done
 
 HueyRematchText:
-	text "Hey! I'm tired of"
-	line "waiting for you!"
+	text "¡Eh! ¡Estoy harto"
+	line "de esperarte!"
 	done
 
 HueyPackFullText:
-	text "Oh… Your PACK's"
-	line "full. I'll give it"
-	cont "to you later."
+	text "Oh… Tu MOCHILA"
+	line "está llena. Te lo"
+	cont "daré más tarde."
 	done
 
 HueyRematchGiftText:
-	text "Man! You're as"
-	line "tough as ever!"
-
-	para "I've battled you"
-	line "over and over, but"
-
-	para "<PLAYER>, I haven't"
-	line "won once."
-
-	para "I bought tons of"
-	line "items to toughen"
-
-	para "up my #MON, but"
-	line "to no avail…"
-
-	para "Items alone aren't"
-	line "the answer."
-
-	para "That must be what"
-	line "it is…"
-
-	para "Here, take this,"
+	text "¡Ufff! ¡Ha sido"
+	line "muy duro!"
+	para "He luchado contra"
+	line "ti una y otra vez,"
+	para "<PLAYER>, pero no"
+	line "he ganado nunca."
+	para "He comprado muchos"
+	line "objetos para"
+	para "mejorar a mis"
+	line "#MON, pero…"
+	para "Los objetos no son"
+	line "la solución."
+	para "Ése debe de ser el"
+	line "problema…"
+	para "Coge esto,"
 	line "<PLAYER>."
-
-	para "I won't be needing"
-	line "it anymore…"
+	para "No lo voy a"
+	line "necesitar más…"
 	done

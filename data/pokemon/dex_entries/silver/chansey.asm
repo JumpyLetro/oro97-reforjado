@@ -1,10 +1,10 @@
-	db "EGG@" ; species name
-	dw 307, 760 ; height, weight
+	db "HUEVO@" ; species name
+	dw 11, 346 ; height, weight
 
-	db   "Few in number and"
-	next "difficult to cap-"
-	next "ture, it is said"
+	db   "Es un #MON muy"
+	next "codiciado por los"
+	next "nutritivos huevos"
 
-	page "to bring happiness"
-	next "to the trainer who"
-	next "catches it.@"
+	page "que lleva. Pero,"
+	next "es realmente difí-"
+	next "cil dar con él.@"

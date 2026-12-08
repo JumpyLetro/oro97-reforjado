@@ -255,8 +255,11 @@ CreditsScript:
 
 	db CREDITS_WAIT, 12
 
-	db     TEXT_TRANSLATION, 1
-	db        NOB_OGASAWARA, 2
+	db     TEXT_TRANSLATION, 0
+	db        NOB_OGASAWARA, 1
+	db               JUMPUS, 2
+	db            EROSUNICA, 3
+	db            MALIGHERI, 4
 
 	db CREDITS_WAIT, 12
 

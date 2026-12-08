@@ -1,10 +1,10 @@
-	db "WILD DUCK@" ; species name
-	dw 207, 330 ; height, weight
+	db "PATO SALV.@" ; species name
+	dw 8, 150 ; height, weight
 
-	db   "If it eats the"
-	next "plant stick it"
-	next "carries as emer-"
+	db   "Muchas son las"
+	next "personas que se"
+	next "han ocupado de"
 
-	page "gency rations, it"
-	next "runs off in search"
-	next "of a new stick.@"
+	page "criar a estos"
+	next "#MON para evi-"
+	next "tar su extinción.@"

@@ -1,10 +1,10 @@
 	db "VIRTUAL@" ; species name
-	dw 207, 800 ; height, weight
+	dw 8, 365 ; height, weight
 
-	db   "A manmade #MON"
-	next "that came about as"
-	next "a result of re-"
+	db   "Es un #MON"
+	next "artificial, creado"
+	next "después de mucho"
 
-	page "search. It is pro-"
-	next "grammed with only"
-	next "basic motions.@"
+	page "investigar. Sólo"
+	next "hará lo que le"
+	next "hayan asignado.@"

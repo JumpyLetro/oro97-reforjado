@@ -1,10 +1,10 @@
-	db "WOOL@" ; species name
-	dw 200, 170 ; height, weight
+	db "LANA@" ; species name
+	dw 6, 78 ; height, weight
 
-	db   "Its fleece grows"
-	next "continually. In"
-	next "the summer, the"
+	db   "Almacena aire en"
+	next "el lanudo pelaje"
+	next "que tiene. Así, se"
 
-	page "fleece is fully"
-	next "shed, but it grows"
-	next "back in a week.@"
+	page "mantiene fresco en"
+	next "verano y caliente"
+	next "en invierno.@"

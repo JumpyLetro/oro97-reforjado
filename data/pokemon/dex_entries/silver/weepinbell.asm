@@ -1,10 +1,10 @@
-	db "FLYCATCHER@" ; species name
-	dw 303, 140 ; height, weight
+	db "MATAMOSCAS@" ; species name
+	dw 10, 64 ; height, weight
 
-	db   "If its prey is"
-	next "bigger than its"
-	next "mouth, it slices"
+	db   "Cuando tiene"
+	next "hambre, agita las"
+	next "hojas afiladas que"
 
-	page "up the victim with"
-	next "sharp leaves, then"
-	next "eats every morsel.@"
+	page "tiene y rebana lo"
+	next "que tenga a mano"
+	next "para alimentarse.@"

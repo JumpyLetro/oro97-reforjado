@@ -1,6 +1,10 @@
 	const_def 2 ; object constants
 	const ROUTE6SAFFRONGATE_OFFICER
 	const RYUKYUURASOEPARKGATE_CLERK
+GetLanguage_RyukyuUrasoeGate:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 RyukyuUrasoeGate_MapScripts:
 	db 1 ; scene scripts
@@ -35,7 +39,19 @@ TravelingDollSalesmanSaturday:
 DollSalesmanSaturday_LoopScript:
 	writetext DollSalesmanTextSaturday_AskWhichPrizeText
 	special PlaceMoneyTopRight
-	loadmenu DollSalesmanSaturdayMenu
+	callasm GetLanguage_RyukyuUrasoeGate
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	loadmenu DollSalesmanSaturdayMenu_ENG
+	jump .Menu
+.Spanish:
+	loadmenu DollSalesmanSaturdayMenu_ESP
+	jump .Menu
+.Japanese:
+	loadmenu DollSalesmanSaturdayMenu_JPN
+.Menu:
 	verticalmenu
 	closewindow
 	ifequal 1, .Doll1
@@ -76,7 +92,7 @@ DollSalesmanSaturday_LoopScript:
 	jump DollSalesmanSaturday_LoopScript
 
 	
-DollSalesmanSaturdayMenu:
+DollSalesmanSaturdayMenu_ENG:
 	db MENU_BACKUP_TILES ; flags
 	menu_coords 0, 2, 19, TEXTBOX_Y - 1
 	dw .MenuData
@@ -85,9 +101,35 @@ DollSalesmanSaturdayMenu:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 3 ; items
-	db "MACHOP      ¥5000@"
-	db "TENTACOOL   ¥5000@"
-	db "CANCEL@"
+	db "MACHOP      5000¥@"
+	db "TENTACOOL   5000¥@"
+	db "SALIR@"
+
+DollSalesmanSaturdayMenu_ESP:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 19, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1 ; default option
+
+.MenuData:
+	db STATICMENU_CURSOR ; flags
+	db 3 ; items
+	db "MACHOLPE    5000¥@"
+	db "TENTÁCHULO  5000¥@"
+	db "SALIR@"
+
+DollSalesmanSaturdayMenu_JPN:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 19, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1 ; default option
+
+.MenuData:
+	db STATICMENU_CURSOR ; flags
+	db 3 ; items
+	db "WANRIKY     5000¥@"
+	db "MENOKURAGE  5000¥@"
+	db "SALIR@"
 	
 DollSalesmanSaturday_FinishScript:
 	waitsfx
@@ -110,59 +152,63 @@ DollSalesmanSaturdayNoMoney:
 	end
 	
 SendItemToPCTextDollSaturday:
-	text "Send this DOLL to"
-	line "your bedroom PC?"
+	text "¿Quieres enviar"
+	line "este MUÑECO al PC"
+	cont "de tu dormitorio?"
 	done
 
 AlreadyHaveDecorItemTextSalesmanSaturday:
-	text "You already have"
-	line "this DOLL!"
+	text "¡Ya tienes este"
+	line "MUÑECO!"
 	done
 
 DollSalesmanSaturday_HereYouGoText:
-	text "Here you go!"
+	text "¡Listo!"
 	done
 	
 DollSalesmanSaturdayComeAgain:
-	text "Hope to see you"
-	line "again somewhere!"
+	text "¡Espero que"
+	line "volvamos a vernos!"
 	done
 	
 DollSalesmanSaturdayNoMoneyText:
-	text "Sorry, you'll"
-	line "need more money!"
+	text "¡Lo siento, no"
+	line "tienes suficiente"
+	cont "dinero!"
 	done
 	
 DollSalesmanTextSaturday:
-	text "Hiya!"
-	para "I'm a traveling"
-	line "DOLL salesman!"
-	para "What does that"
-	line "mean?"
-	para "It means that I'm"
-	line "who you talk to"
-	para "if you want to"
-	line "deck out your"
-	cont "bedroom!"
-	para "My stock and my"
-	line "location change"
-	para "daily, so keep an"
-	line "eye out for me!"
+	text "¡Hola!"
+	para "¡Soy un vendedor"
+	line "de MUÑECOS"
+	cont "ambulante!"
+	para "¿Sabes lo que"
+	line "significa?"
+	para "¡Que soy la"
+	line "persona que buscas"
+	para "si quieres decorar"
+	line "tu dormitorio!"
+	para "¡Mi ubicación y lo"
+	line "que vendo cambia a"
+	para "diario, así que no"
+	line "me pierdas de"
+	cont "vista!"
 	done
 	
 DollSalesmanTextSaturday_AskWhichPrizeText:
-	text "Now which DOLL"
-	line "would you like?"
+	text "¿Qué MUÑECO"
+	line "quieres?"
 	done
 	
 ;---------------------------------
 
 Route6SaffronGuardWelcomeText:
-	text "Somedays I wish"
-	line "I could leave my"
-	para "guard post and go"
-	line "relax out on the"
-	cont "beach."
+	text "Hay días en los"
+	line "que desearía dejar"
+	para "mi puesto de"
+	line "guardia e ir a"
+	cont "relajarme a la"
+	cont "playa."
 	done
 
 

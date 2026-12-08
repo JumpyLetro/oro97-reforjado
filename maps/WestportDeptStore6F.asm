@@ -2,6 +2,10 @@
 	const GOLDENRODDEPTSTORE6F_SUPER_NERD
 	const GOLDENRODDEPTSTORE6F_MON
 	const GOLDENRODDEPTSTORE6F_BIRD
+GetLanguage_WestportDeptStore6F:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 WestportDeptStore6F_MapScripts:
 	db 0 ; scene scripts
@@ -76,10 +80,10 @@ GoldenrodVendingMachine:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "FRESH WATER  ¥200@"
-	db "SODA POP     ¥300@"
-	db "LEMONADE     ¥350@"
-	db "CANCEL@"
+	db "AGUA FRESCA  200¥@"
+	db "REFRESCO     300¥@"
+	db "LIMONADA     350¥@"
+	db "SALIR@"
 
 
 WestportDeptStore6FSuperNerdScript:
@@ -94,7 +98,22 @@ WestportDeptStore6FElevatorButton:
 WestportDeptStore6FMonScript:
 	faceplayer
 	opentext
-	writetext WestportDeptStore6FMonText
+	callasm GetLanguage_WestportDeptStore6F
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext WestportDeptStore6FMonText_ENG
+	jump .Continue
+.Spanish:
+	writetext WestportDeptStore6FMonText_ESP
+	jump .Continue
+.Japanese:
+	writetext WestportDeptStore6FMonText_JPN
+	jump .Continue
+.Continue:
 	cry AMPHAROS
 	waitbutton
 	closetext
@@ -103,62 +122,85 @@ WestportDeptStore6FMonScript:
 WestportDeptStore6FBirdScript:
 	faceplayer
 	opentext
-	writetext WestportDeptStore6FBirdText
+	callasm GetLanguage_WestportDeptStore6F
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+.English:
+	writetext WestportDeptStore6FBirdText_ENG
+	jump .Done
+.Spanish:
+	writetext WestportDeptStore6FBirdText_ESP
+.Done:
 	cry MADAME
 	waitbutton
 	closetext
 	end
 	
-WestportDeptStore6FMonText:
+WestportDeptStore6FMonText_ENG:
 	text "AMPHAROS:"
-	line "Ampha!"
+	line "¡Ampha!"
+	done
+WestportDeptStore6FMonText_ESP:
+	text "AMFARIO:"
+	line "¡Amfa!"
+	done
+WestportDeptStore6FMonText_JPN:
+	text "DENRYU:"
+	line "¡Deen!"
 	done
 	
-WestportDeptStore6FBirdText:
+WestportDeptStore6FBirdText_ENG:
 	text "MADAME:"
-	line "Kwaa!"
+	line "¡Daame!"
+	done
+
+WestportDeptStore6FBirdText_ESP:
+	text "GANSEÑORA:"
+	line "¡Ñoora!"
 	done
 
 GoldenrodVendingText:
-	text "A vending machine!"
-	line "Here's the menu."
+	text "¡Una máquina"
+	line "expendedora!"
 	done
 
 GoldenrodClangText:
-	text "Clang! A can of"
-	line "@"
+	text "¡Clang! ¡Salió"
+	line "una lata de"
+	cont "@"
 	text_ram wStringBuffer3
-	text_start
-	cont "popped out!"
+	text "!"
 	done
 
 GoldenrodVendingNoMoneyText:
-	text "Oops, not enough"
-	line "money."
+	text "¡Uups! No tienes"
+	line "bastante dinero."
 	done
 
 GoldenrodVendingNoSpaceText:
-	text "There's no more"
-	line "room for stuff."
+	text "No hay sitio para"
+	line "nada más."
 	done
 
 
 
 WestportDeptStore6FSuperNerdText:
-	text "I'm off duty."
-	para "I like to take my"
-	line "#MON up here"
-	para "when I have the"
-	line "time."
-	para "#MON love the"
-	line "drinks from the"
-	cont "vending machines!"
+	text "Estoy fuera de"
+	line "servicio."
+	para "Me gusta traer a"
+	line "mis #MON aquí"
+	para "cuando tengo"
+	line "tiempo libre."
+	para "¡A los #MON les"
+	line "encantan las"
+	para "bebidas de"
+	line "las máquinas"
+	cont "expendedoras!"
 	done
 WestportDeptStore6FDirectoryText:
-	text "Take a Break from"
-	line "Shopping!"
-
-	para "6F TRANQUIL SQUARE"
+	text "¡Descansa de las"
+	line "compras!"
+	para "P5 PLAZA TRANQUILA"
 	done
 
 WestportDeptStore6F_MapEvents:
@@ -182,4 +224,5 @@ WestportDeptStore6F_MapEvents:
 	object_event  8,  3, SPRITE_OFFICER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 3, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, WestportDeptStore6FSuperNerdScript, -1
 	object_event  6,  5, SPRITE_MONSTER, SPRITEMOVEDATA_WALK_UP_DOWN, 2, 2, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, WestportDeptStore6FMonScript, -1
 	object_event  3,  6, SPRITE_BIRD, SPRITEMOVEDATA_WALK_UP_DOWN, 2, 2, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, WestportDeptStore6FBirdScript, -1
+
 

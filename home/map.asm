@@ -1952,7 +1952,6 @@ ReloadTilesetAndPalettes::
 	call ClearSprites
 	farcall RefreshSprites
 	call LoadStandardFont
-	call LoadFontsExtra
 	ldh a, [hROMBank]
 	push af
 	ld a, [wMapGroup]
@@ -1963,6 +1962,7 @@ ReloadTilesetAndPalettes::
 	farcall UpdateTimeOfDayPal
 	call OverworldTextModeSwitch
 	call LoadTilesetGFX
+	call LoadFontsExtra
 	ld a, 9
 	call SkipMusic
 	pop af

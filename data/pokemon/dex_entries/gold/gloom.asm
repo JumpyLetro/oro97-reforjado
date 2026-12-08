@@ -1,10 +1,10 @@
-	db "WEED@" ; species name
-	dw 207, 190 ; height, weight
+	db "HIERBAJO@" ; species name
+	dw 8, 86 ; height, weight
 
-	db   "What appears to be"
-	next "drool is actually"
-	next "sweet honey. It is"
+	db   "El aroma emitido"
+	next "por la miel de la"
+	next "boca y el polen de"
 
-	page "very sticky and"
-	next "clings stubbornly"
-	next "if touched.@"
+	page "los pétalos, son"
+	next "fulminantes para"
+	next "sus oponentes.@"

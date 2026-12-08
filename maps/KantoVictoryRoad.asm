@@ -109,165 +109,165 @@ TrainerKVR6:
 ;----------------------------------------------------------
 
 CTGavenSeenText:
-	text "If you're gunning"
-	line "for the top, then"
-	cont "you'll have to"
-	cont "make it through"
-	cont "me first!"
+	text "Si aspiras a"
+	line "llegar a lo más"
+	cont "alto, ¡antes"
+	cont "tendrás que"
+	cont "derrotarme!"
 	done
 
 CTGavenBeatenText:
-	text "Incredible!"
+	text "¡Increíble!"
 	done
 
 CTGavenAfterBattleText:
-	text "Even if this"
-	line "cave isn't desig-"
-	cont "nated as the real"
-	cont "VICTORY ROAD any-"
-	cont "more, you'll"
-	cont "still need to"
-	cont "make it through"
-	cont "here if you want"
-	cont "to see the"
-	cont "#MON LEAGUE!"
+	text "Esta cueva"
+	line "ya no es"
+	cont "oficialmente"
+	cont "la CALLE VICTORIA."
+
+	para "¡Aún así, tendrás"
+	line "que atravesarla si"
+	cont "quieres llegar"
+	cont "hasta la LIGA"
+	cont "#MON!"
 	done
 
 CTEverittSeenText:
-	text "Hiyah!"
+	text "¡Yajá!"
 
-	para "I've trained in"
-	line "this cavern for"
-	cont "a year now!"
+	para "¡Llevo un año"
+	line "entrenando en"
+	cont "esta caverna!"
 
-	para "I'll make you"
-	line "my last foe"
-	cont "before I take"
-	cont "it all to the"
-	cont "INDIGO PLATEAU!"
+	para "¡Serás mi último"
+	line "rival antes de"
+	cont "demostrar todo"
+	cont "lo que valgo en"
+	cont "la MESETA AÑIL!"
 	done
 
 CTEverittBeatenText:
-	text "Huh? What did"
-	line "you say?"
+	text "¿Eh? ¿Qué acabas"
+	line "de decir?"
 	done
 
 CTEverittAfterBattleText:
-	text "You mean to tell"
-	line "me the #MON"
-	cont "LEAGUE up and"
-	cont "moved?"
+	text "¿Me estás diciendo"
+	line "que la LIGA"
+	cont "#MON se ha"
+	cont "renovado?"
 
-	para "And I'll have to"
-	line "go get 8 new"
-	cont "BADGES!?"
+	para "¿Y ahora tengo"
+	line "que conseguir"
+	cont "otras 8 MEDALLAS?"
 
-	para "Haha! Hahahahah!"
+	para "¡Ja! ¡Ja, ja, ja!"
 	done
 
 
 CTChesterSeenText:
-	text "Hmph! If some kid"
-	line "from the boonies"
-	cont "of PALLET TOWN"
-	cont "can become the"
-	cont "LEAGUE CHAMPION"
-	cont "and a GYM LEADER"
-	cont "then a superior"
-	cont "urbanite such as"
-	cont "myself should"
-	cont "have no issue!"
+	text "¡Puf! Si un crío"
+	line "de un pueblucho"
+	cont "como PUEBLO PALETA"
+	cont "puede convertirse"
+	cont "en CAMPEÓN de la"
+	cont "LIGA, ¡alguien"
+	cont "tan refinado y"
+	cont "urbanita como yo"
+	cont "no tendrá ningún"
+	cont "problema!"
 	done
 
 CTChesterBeatenText:
-	text "P-pardon?"
+	text "¿Perdona?"
 	done
 
 CTChesterAfterBattleText:
-	text "Oh? And where are"
-	line "YOU from exactly?"
+	text "¿Ah, sí? ¿Y tú"
+	line "de dónde eres"
+	cont "exactamente?"
 
 	para "…"
 
-	para "SILENT TOWN?"
-	line "Never even heard"
-	cont "of it!"
+	para "¿PUEBLO SILENTE?"
+	line "¡Nunca había oído"
+	cont "hablar de él!"
 	done
 
 CTBethSeenText:
-	text "INDIGO PLATEAU…"
+	text "La MESETA AÑIL…"
 
-	para "This place used to"
-	line "be the pinnacle"
-	cont "of achievement"
-	cont "for all #MON"
-	cont "trainers…"
+	para "Este lugar era"
+	line "antes la máxima"
+	cont "aspiración de"
+	cont "todo entrenador"
+	cont "#MON…"
 
-	para "Prove to me that"
-	line "you deserve to"
-	cont "be here!"
+	para "¡Demuéstrame que"
+	line "mereces haber lle-"
+	cont "gado hasta aquí!"
 	done
 
 CTBethBeatenText:
-	text "Point taken…"
+	text "Demostrado queda…"
 	done
 
 CTBethAfterBattleText:
-	text "This used to be"
-	line "the site of the"
-	cont "#MON LEAGUE,"
-	cont "full stop."
+	text "¡Este era antes"
+	line "el lugar donde"
+	cont "estaba la LIGA"
+	cont "#MON, en serio!"
 
-	para "Now it's just a"
-	line "stepping stone"
-	cont "on a larger"
-	cont "journey since"
-	cont "they've taken it"
-	cont "nationwide!"
+	para "Ahora solo es"
+	line "una parada más"
+	cont "en un viaje mucho"
+	cont "mayor, desde que"
+	cont "la extendieron"
+	cont "por todo el país."
 	done
 
 CTKenzieSeenText:
-	text "RED? To be honest,"
-	line "I'm more of a"
-	cont "fan of BLUE!"
+	text "¿ROJO? La verdad,"
+	line "¡siempre he sido"
+	cont "más fan de AZUL!"
 	done
 
 CTKenzieBeatenText:
-	text "Smell ya later!"
+	text "¡AZUL es el mejor!"
 	done
 
 CTKenzieAfterBattleText:
-	text "I mean come on!"
-	line "RED dosen't have"
-	cont "half the charisma"
-	cont "BLUE did as a"
-	cont "CHAMPION!"
+	text "¡Vamos, hombre!"
+	line "¡ROJO no tiene"
+	cont "ni la mitad del"
+	cont "carisma que"
+	cont "tenía AZUL como"
+	cont "CAMPEÓN!"
 
-	para "He never even"
-	line "says anything!"
-	cont "What's up with"
-	cont "that!"
+	para "¡Si es que ni"
+	line "siquiera habla!"
+	cont "¿Qué le pasa?"
 	done
 
 CTAllySeenText:
-	text "I've got 7 of"
-	line "NIHON's BADGES"
-	cont "so far! You look"
-	cont "like a tough"
-	cont "opponent to"
-	cont "cut my teeth on!"
+	text "¡Ya llevo 7"
+	line "MEDALLAS de NIHON!"
+	cont "Pareces un rival"
+	cont "duro con el que"
+	cont "ponerme a prueba."
 	done
 
 CTAllyBeatenText:
-	text "You do too?"
+	text "¿Tú también?"
 	done
 
 CTAllyAfterBattleText:
-	text "Well of course you"
-	line "would have 7"
-	cont "BADGES, why else"
-	cont "would you be here"
-	cont "braving the caves!"
+	text "¡Claro que tienes"
+	line "7 MEDALLAS!"
+	cont "Si no, ¿por qué"
+	cont "te adentrarías en"
+	cont "estas cuevas?"
 	done
 
 KantoVictoryRoad_MapEvents:

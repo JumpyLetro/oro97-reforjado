@@ -1,10 +1,10 @@
-	db "TRANSPORT@" ; species name
-	dw 802, 4850 ; height, weight
+	db "TRANSPORTE@" ; species name
+	dw 25, 2200 ; height, weight
 
-	db   "It ferries people"
-	next "across the sea on"
-	next "its back. It may"
+	db   "A este amable"
+	next "#MON le encanta"
+	next "llevar a la gente"
 
-	page "sing an enchanting"
-	next "cry if it is in a"
-	next "good mood.@"
+	page "sobre el lomo."
+	next "Además, resulta"
+	next "bastante cómodo.@"

@@ -16,8 +16,21 @@ CrownCity_MapScripts:
 CrownCityLassCoordScript:
 	turnobject PLAYER, RIGHT
 	turnobject CROWN_CITY_LASS, LEFT
+	checkflag ENGINE_PLAYER_IS_FEMALE
+	iftrue .Female
 	opentext
 	writetext GoTrainerText
+	waitbutton
+    writetext GoTrainerText2
+	waitbutton
+	closetext
+	setscene SCENE_CROWNCITY_NOTHING
+	end
+.Female:
+	opentext
+	writetext GoTrainerTextF
+	waitbutton
+    writetext GoTrainerText2
 	waitbutton
 	closetext
 	setscene SCENE_CROWNCITY_NOTHING
@@ -26,7 +39,21 @@ CrownCityLassCoordScript:
 CrownCityLassScript:
 	faceplayer
 	opentext
+	checkflag ENGINE_PLAYER_IS_FEMALE
+	iftrue .Female
+	opentext
 	writetext GoTrainerText
+	waitbutton
+    writetext GoTrainerText2
+	waitbutton
+	closetext
+	setscene SCENE_CROWNCITY_NOTHING
+	end
+.Female:
+	opentext
+	writetext GoTrainerTextF
+	waitbutton
+    writetext GoTrainerText2
 	waitbutton
 	closetext
 	setscene SCENE_CROWNCITY_NOTHING
@@ -51,46 +78,56 @@ CrownCityJanineScript:
 	jumptextfaceplayer CrownCityJanineText
 	
 CrownCityJanineText:
-	text "My older brother"
-	line "challenged the"
-	cont "LEAGUE once."
-	para "He couldn't de-"
-	line "feat them."
+	text "Mi hermano mayor"
+	line "desafió una vez a"
+	cont "la LIGA."
+	para "No pudo"
+	line "derrotarles."
 	done
 	
 CrownCityRockerText:
-	text "As imposing as"
-	line "MT.FUJI is, this"
-	para "town at the base"
-	line "of the mountain"
-	cont "is really scenic."
+	text "A pesar de lo"
+	line "imponente que es"
+	para "el MT. FUJI, esta"
+	line "ciudad en la"
+	para "ladera de la mon-"
+	line "taña es realmente"
+	cont "pintoresca."
 	done
 	
 CrownCitySign2Text:
-	text "CROWN CITY"
-	line "TRAINER HOUSE"
+	text "CASA DEL"
+	line "ENTRENADOR"
 	done
 	
 CrownCitySignText:
-	text "CROWN CITY"
-	para "The base camp for"
-	line "LEAGUE Challengers"
+	text "CIUDAD CORONA"
+	para "El campamento para"
+	line "los aspirantes de"
+	cont "la LIGA"
 	done
 	
 GoTrainerText:
-	text "Trainer!"
-	para "You are here"
-	line "because you have"
-	para "committed to"
-	line "climbing MT.FUJI!"
-	para "Gather your best"
-	line "team of #MON"
-	para "and all of your"
-	line "strength!"
-	para "Ascend the water-"
-	line "fall and begin"
-	cont "your climb!"
-	para "The LEAGUE awaits!"
+	text "¡Entrenador!"
+	done
+
+GoTrainerTextF:
+	text "¡Entrenadora!"
+	done
+
+GoTrainerText2:
+	text "¡Estás aquí porque"
+	line "te has comprometi-"
+	cont "do a escalar el"
+	cont "MT. FUJI!"
+	para "¡Reúne tu mejor"
+	line "equipo #MON y"
+	cont "todo tu poder!"
+	para "¡Sube por la"
+	line "cascada y comienza"
+	cont "a escalar!"
+	para "¡La LIGA te"
+	line "espera!"
 	done
 
 CrownCity_MapEvents:

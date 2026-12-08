@@ -1,10 +1,10 @@
-	db "POISON PIN@" ; species name
-	dw 211, 430 ; height, weight
+	db "PIN VENENO@" ; species name
+	dw 9, 195 ; height, weight
 
-	db   "It raises its big"
-	next "ears to check its"
-	next "surroundings. If"
+	db   "Se altera con"
+	next "facilidad y usa"
+	next "el cuerno para"
 
-	page "it senses any-"
-	next "thing, it attacks"
-	next "immediately.@"
+	page "embestir al mínimo"
+	next "indicio de algún"
+	next "ataque.@"

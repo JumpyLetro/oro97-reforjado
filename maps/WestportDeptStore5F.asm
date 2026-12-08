@@ -4,6 +4,10 @@
 	const GOLDENRODDEPTSTORE5F_MIKE
 	const GOLDENRODDEPTSTORE5F_POKEFAN_M
 	const GOLDENRODDEPTSTORE5F_RECEPTIONIST
+GetLanguage_WestportDeptStore5F:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 WestportDeptStore5F_MapScripts:
 	db 0 ; scene scripts
@@ -118,7 +122,27 @@ Carrie:
 	end
 
 WestportDeptStore5FLassScript:
-	jumptextfaceplayer WestportDeptStore5FLassText
+	faceplayer
+	opentext
+	callasm GetLanguage_WestportDeptStore5F
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext WestportDeptStore5FLassText_ENG
+	jump .Continue
+.Spanish:
+	writetext WestportDeptStore5FLassText_ESP
+	jump .Continue
+.Japanese:
+	writetext WestportDeptStore5FLassText_JPN
+	jump .Continue
+.Continue:
+	waitbutton
+	closetext
+	end
 
 Mike:
 	faceplayer
@@ -131,7 +155,19 @@ Mike:
 WestportDeptStore5FPoliScript:
 	faceplayer
 	opentext
-	writetext WestportDeptStore5FPoliText
+	callasm GetLanguage_WestportDeptStore5F
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext WestportDeptStore5FPoliText_ENG
+	jump .Done
+.Spanish:
+	writetext WestportDeptStore5FPoliText_ESP
+	jump .Done
+.Japanese:
+	writetext WestportDeptStore5FPoliText_JPN
+.Done:
 	cry POLIWRATH
 	waitbutton
 	closetext
@@ -145,77 +181,112 @@ WestportDeptStore5FElevatorButton:
 	jumpstd elevatorbutton
 
 UnknownText_0x56143:
-	text "Hello. Oh, your"
-	line "#MON…"
+	text "Hola. ¡Oh, tu"
+	line "#MON…!"
 	done
 
 UnknownText_0x5615a:
-	text "It's very attached"
-	line "to you."
-
-	para "This move should"
-	line "be perfect for a"
-	cont "pair like you."
+	text "Está muy unido a"
+	line "ti."
+	para "Este movimiento"
+	line "sería perfecto"
+	cont "para vosotros."
 	done
 
 UnknownText_0x561a6:
-	text "It's adorable!"
-
-	para "You should teach"
-	line "it good TM moves."
+	text "¡Es adorable!"
+	para "Enséñale unas"
+	line "potentes MT."
 	done
 
 UnknownText_0x561d8:
-	text "It looks angry."
-	line "Maybe a BERRY will"
-	cont "chher it up?"
+	text "Parece malvado."
+	line "¿Qué te parece"
+	cont "esta MT para él?"
 	done
 
 UnknownText_0x56202:
-	text "There are sure to"
-	line "be TMs that are"
-
-	para "just perfect for"
-	line "your #MON."
+	text "Seguro que hay MT"
+	line "que serían"
+	cont "perfectas para tus"
+	cont "#MON."
 	done
 
 UnknownText_0x56241:
-	text "MYSTERY GIFT."
-
-	para "With just a"
-	line "little beep, you"
-	cont "get a gift."
+	text "REGALO MISTERIOSO."
+	para "Con un simple bip,"
+	line "recibes un regalo."
 	done
 
 UnknownText_0x56279:
-	text "The MYSTERY GIFT"
-	line "option requires a"
+	text "La opción REGALO"
+	line "MISTERIOSO es para"
 	cont "Game Boy Color."
 	done
 
-WestportDeptStore5FLassText:
-	text "Some #MON can"
-	line "evolve into many"
-	cont "forms, like EEVEE."
-	para "My POLIWRATH"
-	line "evolved from a"
+WestportDeptStore5FLassText_ENG:
+	text "Algunos #MON,"
+	line "como EEVEE, pueden"
+	para "evolucionar en"
+	line "distintas formas."
+	para "Mi POLIWRATH"
+	line "evolucionó de"
 	cont "POLIWHIRL."
-	para "But I also could"
-	line "have evolved it"
-	cont "into POLITOED."
+	para "Pero también"
+	line "podría haber"
+	cont "evolucionado a"
+	cont "POLITOED."
+	done
+WestportDeptStore5FLassText_ESP:
+	text "Algunos #MON,"
+	line "como EVOLIÓN,"
+
+	para "pueden evolucionar"
+	line "de muchas formas."
+
+	para "Mi IRACUAJO"
+	line "evolucionó de"
+	cont "GIRACUAJO."
+	para "Pero también"
+	line "podría haber"
+	cont "evolucionado a"
+	cont "SAPACUAJO."
+	done
+WestportDeptStore5FLassText_JPN:
+	text "Algunos #MON,"
+	line "como EIEVUI,"
+	
+	para "pueden evolucionar"
+	line "de muchas formas."
+
+	para "Mi NYOROBON"
+	line "evolucionó de"
+	cont "NYOROZO."
+	para "Pero también"
+	line "podría haber"
+	cont "evolucionado a"
+	cont "NYOROTONO."
 	done
 
-WestportDeptStore5FPoliText:
+WestportDeptStore5FPoliText_ENG:
 	text "POLIWRATH:"
-	line "Polipoli!"
+	line "¡Poli, poli!"
 	done
 
+WestportDeptStore5FPoliText_ESP:
+	text "IRACUAJO:"
+	line "¡Ira, ira!"
+	done
+
+WestportDeptStore5FPoliText_JPN:
+	text "NYOROBON:"
+	line "¡Nyoro, nyoro!"
+	done
 
 WestportDeptStore5FDirectoryText:
-	text "Customize Your"
+	text "Personaliza a tus"
 	line "#MON"
-
-	para "5F TM CORNER"
+	para "P4 TIENDA DE MT"
 	done
 
 WestportDeptStore5F_MapEvents:

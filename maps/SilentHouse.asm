@@ -18,63 +18,50 @@ SilentHousePC:
 
 SilentHouseBookshelf:
 	jumpstd difficultbookshelf
-
 ElmsWifeText:
-	text "Hi, <PLAY_G>! My"
-	line "son's always so"
-	cont "energetic."
-	para "When he gets his"
-	line "mind set on"
-	para "something, he'll"
-	line "just go at it,"
-	cont "full speed ahead."
+	text "¡Hola, <PLAYER>!"
+	line "Mi hijo siempre"
+	cont "está lleno de"
+	cont "energía."
+
+	para "Cuando se propone"
+	line "algo, se lanza"
+	cont "a por ello sin"
+	cont "pensárselo."
 	done
 
 ElmsSonText:
-	text "When I grow up,"
-	line "I'm going to be"
-	cont "a #MON breeder!"
+	text "¡Cuando sea mayor,"
+	line "seré un criador"
+	cont "de #MON!"
 
-	para "I'll raise all"
-	line "the #MON!"
-	done
-
-SilentHouseLabFoodText:
-; unused
-	text "There's some food"
-	line "here. It must be"
-	cont "for the LAB."
-	done
-
-SilentHousePokemonFoodText:
-; unused
-	text "There's some food"
-	line "here. This must be"
-	cont "for #MON."
+	para "¡Criaré a todos"
+	line "los #MON!"
 	done
 
 SilentHousePCText:
-	text "#MON. Where do"
-	line "they come from? "
+	text "#MON… ¿De"
+	line "dónde vienen?"
 
-	para "Where are they"
-	line "going?"
+	para "¿Adónde van?"
 
-	para "Why has no one"
-	line "ever witnessed a"
-	cont "#MON's birth?"
+	para "¿Por qué nadie ha"
+	line "visto un #MON"
+	cont "nacer?"
 
-	para "I want to know! I"
-	line "will dedicate my"
+	para "¡Quiero saberlo!"
+	line "¡Dedicaré mi vida"
 
-	para "life to the study"
-	line "of #MON!"
+	para "al estudio de"
+	line "los #MON!"
 
 	para "…"
 
-	para "It's a part of"
-	line "PROF.OAK's re-"
-	cont "search papers."
+	para "Es parte de los"
+	line "papeles de la"
+
+	para "investigación del"
+	line "PROF. OAK."
 	done
 
 SilentHouse_MapEvents:

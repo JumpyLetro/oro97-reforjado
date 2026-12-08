@@ -1,10 +1,10 @@
-	db "LIGHT@" ; species name
-	dw 407, 1360 ; height, weight
+	db "LUZ@" ; species name
+	dw 14, 615 ; height, weight
 
-	db   "The tail's tip"
-	next "shines brightly"
-	next "and can be seen"
+	db   "Al anochecer, la"
+	next "luz intensa que se"
+	next "desprende del ex-"
 
-	page "from far away. It"
-	next "acts as a beacon"
-	next "for lost people.@"
+	page "tremo de la cola,"
+	next "puede apreciarse"
+	next "desde muy lejos.@"

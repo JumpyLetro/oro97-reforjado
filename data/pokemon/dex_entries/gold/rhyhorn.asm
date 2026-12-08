@@ -1,10 +1,10 @@
-	db "SPIKES@" ; species name
-	dw 303, 2540 ; height, weight
+	db "CLAVOS@" ; species name
+	dw 10, 1150 ; height, weight
 
-	db   "It is inept at"
-	next "turning because of"
-	next "its four short"
+	db   "La cabeza no le da"
+	next "para retener más"
+	next "de una cosa. Si se"
 
-	page "legs. It can only"
-	next "charge and run in"
-	next "one direction.@"
+	page "pone a correr, se"
+	next "le olvida por qué"
+	next "empezó a hacerlo.@"

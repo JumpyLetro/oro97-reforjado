@@ -1,10 +1,10 @@
-	db "THUNDER@" ; species name
-	dw 603, 3920 ; height, weight
+	db "TRUENO@" ; species name
+	dw 19, 1780 ; height, weight
 
-	db   "The rain clouds it"
-	next "carries let it"
-	next "fire thunderbolts"
+	db   "Este duro #MON"
+	next "almacena energía"
+	next "en su cuerpo."
 
-	page "at will. They say"
-	next "that it descended"
-	next "with lightning.@"
+	page "Después, cuando"
+	next "se desplaza por"
+	next "tierra, la suelta.@"

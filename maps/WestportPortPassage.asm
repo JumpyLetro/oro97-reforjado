@@ -3,6 +3,10 @@
 	const OLIVINEPORTPASSAGE_GRAMPS
 	const OLIVINEPORTPASSAGE_ABRA
 	const WESTPORTPORTPASSAGE_CLERK
+GetLanguage_WestportPortPassage:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 WestportPortPassage_MapScripts:
 	db 0 ; scene scripts
@@ -25,7 +29,7 @@ WestportPortPassagePokefanMScript:
 	
 	
 ;-------------
-	
+
 TravelingDollSalesmanMonday:
 	faceplayer
 	opentext
@@ -34,14 +38,26 @@ TravelingDollSalesmanMonday:
 DollSalesmanMonday_LoopScript:
 	writetext DollSalesmanTextMonday_AskWhichPrizeText
 	special PlaceMoneyTopRight
-	loadmenu DollSalesmanMondayMenu
+	callasm GetLanguage_WestportPortPassage
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	loadmenu DollSalesmanMondayMenu_ENG
+	jump .Menu
+.Spanish:
+	loadmenu DollSalesmanMondayMenu_ESP
+	jump .Menu
+.Japanese:
+	loadmenu DollSalesmanMondayMenu_JPN
+.Menu:
 	verticalmenu
 	closewindow
 	ifequal 1, .Doll1
 	ifequal 2, .Doll2
 	ifequal 3, .Doll3
 	jump DollSalesmanMonday_Cancel
-	
+
 .Doll1
 	checkmoney YOUR_MONEY, 5000
 	ifequal HAVE_LESS, DollSalesmanMondayNoMoney
@@ -87,7 +103,7 @@ DollSalesmanMonday_LoopScript:
 	jump DollSalesmanMonday_LoopScript
 
 	
-DollSalesmanMondayMenu:
+DollSalesmanMondayMenu_ENG:
 	db MENU_BACKUP_TILES ; flags
 	menu_coords 0, 2, 19, TEXTBOX_Y - 1
 	dw .MenuData
@@ -96,10 +112,38 @@ DollSalesmanMondayMenu:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "POLIWRATH   ¥5000@"
-	db "JIGGLYPUFF  ¥5000@"
-	db "BULBASAUR   ¥5000@"
-	db "CANCEL@"
+	db "POLIWRATH   5000¥@"
+	db "JIGGLYPUFF  5000¥@"
+	db "BULBASAUR   5000¥@"
+	db "SALIR@"
+
+DollSalesmanMondayMenu_ESP:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 19, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1 ; default option
+
+.MenuData:
+	db STATICMENU_CURSOR ; flags
+	db 4 ; items
+	db "IRACUAJO    5000¥@"
+	db "BLANDUCHE   5000¥@"
+	db "BULBIZARRO  5000¥@"
+	db "SALIR@"
+
+DollSalesmanMondayMenu_JPN:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 19, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1 ; default option
+
+.MenuData:
+	db STATICMENU_CURSOR ; flags
+	db 4 ; items
+	db "NYOROBON    5000¥@"
+	db "PUDDING     5000¥@"
+	db "FUSIGIDANE  5000¥@"
+	db "SALIR@"
 	
 DollSalesmanMonday_FinishScript:
 	waitsfx
@@ -122,49 +166,52 @@ DollSalesmanMondayNoMoney:
 	end
 	
 SendItemToPCTextDollMonday:
-	text "Send this DOLL to"
-	line "your bedroom PC?"
+	text "¿Quieres enviar"
+	line "este MUÑECO al PC"
+	cont "de tu habitación?"
 	done
 
 AlreadyHaveDecorItemTextSalesmanMonday:
-	text "You already have"
-	line "this DOLL!"
+	text "¡Ya tienes este"
+	line "MUÑECO!"
 	done
 
 DollSalesmanMonday_HereYouGoText:
-	text "Here you go!"
+	text "¡Listo!"
 	done
 	
 DollSalesmanMondayComeAgain:
-	text "Hope to see you"
-	line "again somewhere!"
+	text "¡Espero que"
+	line "volvamos a vernos!"
 	done
 	
 DollSalesmanMondayNoMoneyText:
-	text "Sorry, you'll"
-	line "need more money!"
+	text "¡Lo siento, no"
+	line "tienes suficiente"
+	cont "dinero!"
 	done
 	
 DollSalesmanTextMonday:
-	text "Hiya!"
-	para "I'm a traveling"
-	line "DOLL salesman!"
-	para "What does that"
-	line "mean?"
-	para "It means that I'm"
-	line "who you talk to"
-	para "if you want to"
-	line "deck out your"
-	cont "bedroom!"
-	para "My stock and my"
-	line "location change"
-	para "daily, so keep an"
-	line "eye out for me!"
+	text "¡Hola!"
+	para "¡Soy un vendedor"
+	line "de MUÑECOS"
+	cont "ambulante!"
+	para "¿Sabes lo que"
+	line "significa?"
+	para "¡Que soy la"
+	line "persona que buscas"
+	para "si quieres decorar"
+	line "tu habitación!"
+	para "¡Mi ubicación y lo"
+	line "que vendo cambia a"
+	para "diario, así que no"
+	line "me pierdas de"
+	cont "vista!"
 	done
 	
 DollSalesmanTextMonday_AskWhichPrizeText:
-	text "Now which DOLL"
-	line "would you like?"
+	text "¿Qué MUÑECO"
+	line "quieres?"
 	done
 	
 ;---------------------------------
@@ -208,37 +255,38 @@ AbraScript2:
 	
 
 TeleportGuyText12:
-	text "Don't feel like"
-	line "taking the ship?"
-	para "Or maybe it isn't"
-	line "running today?"
-	para "Well look here!"
-	para "My beloved ABRA"
-	line "can send you over"
-	para "to the islands in"
-	line "an instant!"
-	para "I got a buddy"
-	line "waiting at the"
-	cont "AMAMI TOWN DOCKS."
-	para "I'll send you to"
-	line "him!"
-	para "How about it?"
+	text "¿No te apetece"
+	line "subir al barco?"
+	para "¿O es que hoy no"
+	line "zarpa?"
+	para "¡Bueno, escucha!"
+	para "¡Mi querido ABRA"
+	line "puede hacerte"
+	para "regresar a las"
+	line "ISLAS en un"
+	cont "instante!"
+	para "Tengo un compañero"
+	line "esperándome en el"
+	cont "MUELLE AMAMI."
+	para "¡Te enviaré con"
+	line "él!"
+	para "¿Qué me dices?"
 	done
 	
 TeleportGuyText12_2:
-	text "Want to go to"
-	line "AMAMI TOWN?"
+	text "¿Quieres ir a"
+	line "PUEBLO AMAMI?"
 	done
 
 TeleportGuyYesText2:
-	text "OK, OK. Picture"
-	line "AMAMI TOWN in your"
-	cont "mind…"
+	text "Vale. Concéntrate"
+	line "en la imagen de"
+	cont "PUEBLO AMAMI…"
 	done
 
 TeleportGuyNoText2:
-	text "OK, OK. I'll be"
-	line "here!"
+	text "Vale, vale. ¡Aquí"
+	line "estaré!"
 	done
 
 AbraText2:
@@ -247,10 +295,10 @@ AbraText2:
 
 
 WestportPortPassagePokefanMText:
-	text "FAST SHIP S.S.AQUA"
-	line "sails to AMAMI"
-	para "TOWN on Mondays"
-	line "and Fridays."
+	text "El FERRY S.S. AQUA"
+	line "zarpa hacia PUEBLO"
+	para "AMAMI los lunes y"
+	line "los viernes."
 	done
 
 WestportPortPassage_MapEvents:

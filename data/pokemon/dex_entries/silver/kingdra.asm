@@ -1,10 +1,10 @@
-	db "DRAGON@" ; species name
-	dw 511, 3350 ; height, weight
+	db "DRAGÓN@" ; species name
+	dw 18, 1520 ; height, weight
 
-	db   "It sleeps deep on"
-	next "the ocean floor to"
-	next "build its energy."
+	db   "Almacena energía"
+	next "durmiendo en las"
+	next "profundidades"
 
-	page "It is said to"
-	next "cause tornadoes as"
-	next "it wakes.@"
+	page "submarinas, allá"
+	next "donde no llegan"
+	next "otros seres.@"

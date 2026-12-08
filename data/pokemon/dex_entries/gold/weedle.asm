@@ -1,10 +1,10 @@
-	db "HAIRY BUG@" ; species name
-	dw 100, 70 ; height, weight
+	db "ORUGA@" ; species name
+	dw 3, 32 ; height, weight
 
-	db   "Its poison stinger"
-	next "is very powerful."
-	next "Its bright-colored"
+	db   "El cuerno de la"
+	next "cabeza segrega un"
+	next "potente veneno,"
 
-	page "body is intended"
-	next "to warn off its"
-	next "enemies.@"
+	page "algo que le"
+	next "resulta muy útil"
+	next "para protegerse.@"

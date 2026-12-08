@@ -1,10 +1,10 @@
-	db "FOX@" ; species name
-	dw 307, 440 ; height, weight
+	db "ZORRO@" ; species name
+	dw 11, 199 ; height, weight
 
-	db   "Some legends claim"
-	next "that each of its"
-	next "nine tails has its"
+	db   "Cuentan que llega"
+	next "a vivir hasta mil"
+	next "años y que cada"
 
-	page "own unique type"
-	next "of special"
-	next "mystical power.@"
+	page "una de las colas"
+	next "posee poderes"
+	next "sobrenaturales.@"

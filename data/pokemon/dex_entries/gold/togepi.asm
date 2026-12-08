@@ -1,10 +1,10 @@
-	db "SPIKE BALL@" ; species name
-	dw 100, 30 ; height, weight
+	db "BOLACLAVOS@" ; species name
+	dw 3, 15 ; height, weight
 
-	db   "The shell seems to"
-	next "be filled with"
-	next "joy. It is said"
+	db   "Todo el mundo"
+	next "coincide en que es"
+	next "el símbolo de la"
 
-	page "that it will share"
-	next "good luck when"
-	next "treated kindly.@"
+	page "buena suerte. Se"
+	next "dice que va reves-"
+	next "tido de felicidad.@"

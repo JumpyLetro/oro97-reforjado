@@ -1,10 +1,10 @@
-	db "POISON GAS@" ; species name
-	dw 200, 20 ; height, weight
+	db "GAS VENENO@" ; species name
+	dw 6, 10 ; height, weight
 
-	db   "Its thin, filmy"
-	next "body is filled"
-	next "with gases that"
+	db   "Si alguien se le"
+	next "acerca cuando li-"
+	next "bera gas venenoso,"
 
-	page "cause constant"
-	next "sniffles, coughs"
-	next "and teary eyes.@"
+	page "se puede ver el"
+	next "remolino gaseoso"
+	next "que tiene dentro.@"

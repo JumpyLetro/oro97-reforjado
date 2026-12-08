@@ -1,10 +1,10 @@
-	db "SLUDGE@" ; species name
-	dw 311, 660 ; height, weight
+	db "LODO@" ; species name
+	dw 12, 300 ; height, weight
 
-	db   "They love to gath-"
-	next "er in smelly areas"
-	next "where sludge ac-"
+	db   "A medida que se"
+	next "mueve, va goteando"
+	next "un veneno letal"
 
-	page "cumulates, making"
-	next "the stench around"
-	next "them worse.@"
+	page "que deja estéril"
+	next "el terreno"
+	next "durante tres años.@"

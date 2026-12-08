@@ -9,17 +9,50 @@ EarlsArtHouse_MapScripts:
 	db 0 ; scene scripts
 
 	db 0 ; callbacks
+
+GetLanguage_EarlsArtHouse:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 	
 BirdScript:
 	opentext
-	writetext BirdText
+	callasm GetLanguage_EarlsArtHouse
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext BirdText_ENG
+	jump .Done
+.Spanish:
+	writetext BirdText_ESP
+	jump .Done
+.Japanese:
+	writetext BirdText_JPN
+.Done:
 	waitbutton
 	closetext
 	end
 
 DragonScript:
 	opentext
-	writetext DragonText
+	callasm GetLanguage_EarlsArtHouse
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext DragonText_ENG
+	jump .Done
+.Spanish:
+	writetext DragonText_ESP
+	jump .Done
+.Japanese:
+	writetext DragonText_JPN
+.Done:
 	waitbutton
 	closetext
 	end
@@ -39,9 +72,27 @@ EarlScript:
 	iftrue .ShowedDratini
 	checkevent EVENT_SHOWED_FARFETCHD_TO_EARL
 	iftrue .ShowedFarfetchd
-	writetext EarlFarfetchdText
+	callasm GetLanguage_CastleMountainB1F
+	ifequal GBPRINTER_LIGHTEST, .EnglishFarf
+	ifequal GBPRINTER_LIGHTER, .EnglishFarf
+	ifequal GBPRINTER_NORMAL, .SpanishFarf
+	ifequal GBPRINTER_DARKER, .SpanishFarf
+	ifequal GBPRINTER_DARKEST, .JapaneseFarf
+.EnglishFarf:
+	writetext EarlFarfetchdText_ENG
 	buttonsound
-	writetext EarlAskToSeeMonText
+	writetext EarlAskToSeeMonText_ENG
+	jump .DoneFarfetchd
+.SpanishFarf:
+	writetext EarlFarfetchdText_ESP
+	buttonsound
+	writetext EarlAskToSeeMonText_ESP
+	jump .DoneFarfetchd
+.JapaneseFarf:
+	writetext EarlFarfetchdText_JPN
+	buttonsound
+	writetext EarlAskToSeeMonText_JPN
+.DoneFarfetchd:
 	yesorno
 	iffalse .SaidNo
 	scall .ExcitedToSee
@@ -54,9 +105,27 @@ EarlScript:
 	jump .ShowedFarfetchd
 
 .GotExpShare:
-	writetext EarlDratiniText
+	callasm GetLanguage_EarlsArtHouse
+	ifequal GBPRINTER_LIGHTEST, .EnglishDratini
+	ifequal GBPRINTER_LIGHTER, .EnglishDratini
+	ifequal GBPRINTER_NORMAL, .SpanishDratini
+	ifequal GBPRINTER_DARKER, .SpanishDratini
+	ifequal GBPRINTER_DARKEST, .JapaneseDratini
+.EnglishDratini:
+	writetext EarlDratiniText_ENG
 	buttonsound
-	writetext EarlAskToSeeMonText
+	writetext EarlAskToSeeMonText_ENG
+	jump .DratiniDone
+.SpanishDratini:
+	writetext EarlDratiniText_ESP
+	buttonsound
+	writetext EarlAskToSeeMonText_ESP
+	jump .DratiniDone
+.JapaneseDratini:
+	writetext EarlDratiniText_JPN
+	buttonsound
+	writetext EarlAskToSeeMonText_JPN
+.DratiniDone:
 	yesorno
 	iffalse .SaidNo
 	scall .ExcitedToSee
@@ -143,140 +212,245 @@ ArtHousePokefanMScript:
 	jumptextfaceplayer ArtHousePokefanMText
 
 ArtHousePokefanMText:
-	text "This guy's work"
-	line "is really impress-"
-	cont "ive!"
+	text "¡Las obras de este"
+	line "artista son"
+	cont "impresionantes!"
 	done
 
 ArtHouseLassText:
-	text "You know, I like"
-	line "this EGG one the"
-	cont "best."
+	text "Para serte"
+	line "sincera, el HUEVO"
+	cont "es mi estatua"
+	cont "favorita."
 	done
 
 EggStatueText:
-	text "#MON EGG STATUE"
-	line "by EARL"
+	text "ESTATUA DE"
+	line "HUEVO #MON,"
+	cont "hecha por GABRIEL"
 	done
 
 ArtSignText:
-	text "EARL'S ART HOUSE"
-	para "Please look, but"
-	line "do not touch."
+	text "GALERÍA DE ARTE"
+	line "DE GABRIEL"
+	para "No tocar, por"
+	line "favor."
 	done
 
 EarlIntroText:
-	text "Oh, boo."
-	line "I'm a failure."
+	text "Oh, soy un"
+	line "fracasado."
+	para "¡No preguntes"
+	line "por qué!"
+	para "Vale, te lo diré."
+	para "Soy GABRIEL, y soy"
+	line "un artista."
+	para "O al menos,"
+	line "desearía que me"
+	cont "vieran como uno."
+	para "Nunca me siento"
+	line "inspirado."
+	para "Abrí esta GALERÍA"
+	line "de ARTE para"
+	para "mostrar mis obras,"
+	line "pero la única"
+	para "escultura que he"
+	line "logrado terminar"
+	para "es una de un HUEVO"
+	line "#MON."
+	para "¡Tengo que hacer"
+	line "algo que"
+	cont "impresione!"
 
-	para "My name is EARL,"
-	line "and I'm an artist."
-
-	para "But inspiration"
-	line "has left me…"
-
-	para "The only sculpture"
-	line "I've finished so"
-	cont "far is a sculpture"
-	cont "of a #MON EGG."
-
-	para "I need to do"
-	line "something"
-	cont "impressive!"
-
-	para "I've been working"
-	line "on a statue of the"
-	cont "wild duck #MON"
-	cont "FARFETCH'D…"
-
-	para "It's not quite"
-	line "done yet though…"
+	para "He estado trabjan-"
+	line "do en una estatua"
+	
+	para "de un #MON"
+	line "pájaro, pero"
+	para "aún no la he"
+	line "terminado."
 	done
 
-EarlAskToSeeMonText:
-	text "If you have that"
-	line "#MON, may I see"
-	cont "it, please?"
+EarlAskToSeeMonText_ENG:
+	text "Si tienes a"
+	line "FARFETCH'D, ¿me"
+	cont "dejas verlo?"
+	done
+
+EarlAskToSeeMonText_ESP:
+	text "Si tienes a"
+	line "PATRAÑO, ¿me"
+	cont "dejas verlo?"
+	done
+
+EarlAskToSeeMonText_JPN:
+	text "Si tienes a"
+	line "KAMONEGI, ¿me"
+	cont "dejas verlo?"
 	done
 
 EarlExcitedToSeeText:
-	text "You will show me?"
-	line "How good of you!"
+	text "¿Me lo dejas ver?"
+	line "¡Qué amable eres!"
 	done
 
 EarlYouDontHaveItTextText:
-	text "You don't have it?"
-	line "That's too bad…"
+	text "¿No lo tienes?"
+	line "¡Qué pena…!"
 	done
 
 EarlShownPokemonText:
-	text "Ah, yes! That is"
+	text "¡Ah, sí! ¡Es un"
 	line "@"
 	text_ram wStringBuffer3
 	text "!"
-
-	para "Thank you so much!"
-	line "I feel inspired!"
+	para "¡Muchas gracias!"
+	para "¡Me siento"
+	line "inspirado!"
 	done
 
 EarlTokenOfAppreciationText:
-	text "This is a token of"
-	line "my appreciation."
+	text "Toma esto como"
+	line "agradecimiento."
 	done
 
 EarlComeAgainText:
-	text "Come by again"
-	line "sometime."
+	text "Vuelve cuando"
+	line "quieras."
 	done
 
 EarlShownAllThePokemonText:
-	text "Thanks for showing"
-	line "me those #MON."
-	para "With your help,"
-	line "I've made great"
-	para "progress on my"
-	line "dream!"
+	text "Gracias por"
+	line "enseñarme ese"
+	cont "#MON."
+	para "¡Con tu ayuda,"
+	line "ahora estoy mucho"
+	para "más cerca de"
+	line "cumplir mi sueño!"
 	done
 
 EarlWrongPokemonText:
-	text "Hm?"
-
-	para "That's not the"
-	line "#MON that I was"
-	cont "thinking about."
+	text "¿Eh?"
+	para "Ese no es el"
+	line "#MON en que"
+	cont "estaba pensando."
 	done
 
-EarlFarfetchdText:
-	text "If only I could"
-	line "see a FARFETCH'D"
-	para "in person, I might"
-	line "feel inspired to"
-	cont "finish my statue."
+EarlFarfetchdText_ENG:
+	text "Ojalá pudiera"
+	line "ver un FARFETCH'D"
+	cont "en persona."
+	
+	para "Así quizá me"
+	line "inspiraría para"
+	cont "acabar mi estatua."
 	done
 
-EarlDratiniText:
-	text "I've finished my"
-	line "FARFETCH'D statue!"
-	para "Now I'd like to"
-	line "finish my statue"
-	cont "of a DRATINI."
-	para "If I could only"
-	line "see a DRATINI in"
-	para "person, I might"
-	line "feel inspired to"
-	cont "finish my statue."
+EarlFarfetchdText_ESP:
+	text "Ojalá pudiera"
+	line "ver un PATRAÑO"
+	cont "en persona."
+	
+	para "Así quizá me"
+	line "inspiraría para"
+	cont "acabar mi estatua."
 	done
 
-BirdText:
-	text "FARFETCH'D STATUE"
-	line "by EARL"
+EarlFarfetchdText_JPN:
+	text "Ojalá pudiera"
+	line "ver un KAMONEGI"
+	cont "en persona."
+	
+	para "Así quizá me"
+	line "inspiraría para"
+	cont "acabar mi estatua."
 	done
 
-DragonText:
-	text "DRATINI STATUE"
-	line "by EARL"
+EarlDratiniText_ENG:
+	text "¡Ya terminé mi"
+	line "mi estatua de"
+	cont "FARFETCH'D!"
+	
+	para "Ahora quiero hacer"
+	line "una de DRATINI."
+
+	para "Ojalá pudiera ver"
+	line "uno en persona."
+	
+	para "Así quizá me"
+	line "inspiraría para"
+	cont "acabar mi estatua."
 	done
 
+EarlDratiniText_ESP:
+	text "¡Ya terminé mi"
+	line "mi estatua de"
+	cont "PATRAÑO!"
+	
+	para "Ahora quiero hacer"
+	line "una de DRAQUÍN."
+
+	para "Ojalá pudiera ver"
+	line "uno en persona."
+	
+	para "Así quizá me"
+	line "inspiraría para"
+	cont "acabar mi estatua."
+	done
+
+EarlDratiniText_JPN:
+	text "¡Ya terminé mi"
+	line "mi estatua de"
+	cont "KAMONEGI!"
+	
+	para "Ahora quiero hacer"
+	line "una de MINIRYU."
+
+	para "Ojalá pudiera ver"
+	line "uno en persona."
+	
+	para "Así quizá me"
+	line "inspiraría para"
+	cont "acabar mi estatua."
+	done
+
+
+BirdText_ENG:
+	text "ESTATUA DE"
+	line "FARFETCH'D,"
+	cont "hecha por GABRIEL"
+	done
+
+BirdText_ESP:
+	text "ESTATUA DE"
+	line "PATRAÑO,"
+	cont "hecha por GABRIEL"
+	done
+
+BirdText_JPN:
+	text "ESTATUA DE"
+	line "KAMONEGI,"
+	cont "hecha por GABRIEL"
+	done
+
+DragonText_ENG:
+	text "ESTATUA DE"
+	line "DRATINI,"
+	cont "hecha por GABRIEL"
+	done
+
+DragonText_ESP:
+	text "ESTATUA DE"
+	line "DRAQUÍN,"
+	cont "hecha por GABRIEL"
+	done
+
+DragonText_JPN:
+	text "ESTATUA DE"
+	line "MINIRYU,"
+	cont "hecha por GABRIEL"
+	done
+	
 EarlsArtHouse_MapEvents:
 	db 0, 0 ; filler
 

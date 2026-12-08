@@ -11,9 +11,9 @@ GreatEastSign:
 	jumptext GreatEastSignText
 	
 GreatEastSignText:
-	text "GREAT EAST STRAIT"
-	line "ahead, watch out"
-	cont "for whirlpools!"
+	text "GRAN ESTRECHO ESTE"
+	line "ADELANTE, ¡OJO CON"
+	cont "LOS REMOLINOS!"
 	done
 
 
@@ -29,26 +29,26 @@ TrainerSoldierDan:
 	end
 
 DanSeenText:
-	text "This island is"
-	line "my battleground,"
-	cont "the waves my war"
-	cont "siren."
-
-	para "As long as I'm"
-	line "above water you"
-	cont "will never take"
-	cont "me alive!"
+	text "Esta isla es mi"
+	line "campo de batalla,"
+	para "y las olas mi"
+	line "sirena de guerra."
+	para "¡Mientras esté en"
+	line "el agua, jamás me"
+	cont "atraparás con"
+	cont "vida!"
 	done
 
 DanBeatenText:
-	text "TELSOOOOOON!"
+	text "¡TELSOOOOOOON!"
 	done
 
 DanAfterBattleText:
-	text "The war is never"
-	line "over! I fight my"
-	cont "own war every day"
-	cont "in this place!"
+	text "¡La guerra nunca"
+	line "acaba! ¡Cada día"
+	para "libro mi propia"
+	line "guerra en este"
+	cont "lugar!"
 	done
 
 GreatEastStraitItemball:

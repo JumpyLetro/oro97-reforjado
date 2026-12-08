@@ -1,10 +1,10 @@
-	db "BUBBLE JET@" ; species name
-	dw 303, 640 ; height, weight
+	db "BURBUJA@" ; species name
+	dw 10, 290 ; height, weight
 
-	db   "It prefers beauti-"
-	next "ful shores. With"
-	next "cells similar to"
+	db   "Como puede usar"
+	next "las aletas que"
+	next "tiene en la punta"
 
-	page "water molecules,"
-	next "it could melt in"
-	next "water.@"
+	page "de la cola, sinto-"
+	next "niza muy bien con"
+	next "el medio acuático.@"

@@ -1,10 +1,10 @@
-	db "POISON GAS@" ; species name
-	dw 200, 20 ; height, weight
+	db "GAS VENENO@" ; species name
+	dw 6, 10 ; height, weight
 
-	db   "The poisonous"
-	next "gases it contains"
-	next "are a little bit"
+	db   "Si alguien se le"
+	next "acerca cuando li-"
+	next "bera gas venenoso,"
 
-	page "lighter than air,"
-	next "keeping it slight-"
-	next "ly airborne.@"
+	page "se puede ver el"
+	next "remolino gaseoso"
+	next "que tiene dentro.@"

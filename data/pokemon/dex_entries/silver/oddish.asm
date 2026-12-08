@@ -1,10 +1,10 @@
-	db "WEED@" ; species name
-	dw 108, 120 ; height, weight
+	db "HIERBAJO@" ; species name
+	dw 5, 54 ; height, weight
 
-	db   "If exposed to"
-	next "moonlight, it"
-	next "starts to move."
+	db   "Durante el día, se"
+	next "agazapa en el frío"
+	next "subsuelo huyendo"
 
-	page "It roams far and"
-	next "wide at night to"
-	next "scatter its seeds.@"
+	page "del sol. La luz de"
+	next "la luna le hace"
+	next "crecer mucho.@"

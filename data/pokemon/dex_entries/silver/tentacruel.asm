@@ -1,10 +1,10 @@
-	db "JELLYFISH@" ; species name
-	dw 503, 1210 ; height, weight
+	db "MEDUSA@" ; species name
+	dw 16, 550 ; height, weight
 
-	db   "In battle, it"
-	next "extends all 80 of"
-	next "its tentacles to"
+	db   "Al chupar agua con"
+	next "sus 80 tentáculos,"
+	next "se estira formando"
 
-	page "entrap its oppo-"
-	next "nent inside a"
-	next "poisonous net.@"
+	page "una red para"
+	next "atrapar a su"
+	next "víctima en ella.@"

@@ -1,1727 +1,1533 @@
 
 UnknownText_0x64000:
-	text "I hate having to"
-	line "hang up on you!"
-
-	para "Call you later!"
+	text "¡Siento tener que"
+	line "colgarte!"
+	para "¡Luego te llamo!"
 	done
 
-UnknownText_0x64032:
-	text "<PLAY_G>, have you"
-	line "heard?"
+UnknownText_0x64032: 
+	text "¿<PLAY_G>, te has"
+	line "enterado?"
 
-	para "WESTPORT's RADIO"
-	line "TOWER has been"
+	para "¡La TORRE RADIO de"
+	line "CIUDAD PONIENTE"
 
-	para "taken over by TEAM"
-	line "ROCKET!"
+	para "ha sido tomada por"
+	line "el TEAM ROCKET!"
 
-	para "…Um… What's TEAM"
-	line "ROCKET?"
-	done
-
-UnknownText_0x64099:
-	text "<PLAY_G>, I heard!"
-
-	para "You defeated that"
-	line "WHITNEY?"
-
-	para "It makes me proud"
-	line "to be your friend!"
-	done
-
-UnknownText_0x640e6:
-	text "Hey, I heard about"
-	line "you!"
-
-	para "You saved the"
-	line "SLOWPOKE at the"
-
-	para "WELL, didn't"
-	line "you?"
-
-	para "<PLAY_G>, I wish"
-	line "you'd come see me"
-
-	para "when I'm sick in"
-	line "bed with a cold!"
-	done
-
-UnknownText_0x6416d:
-	text "I heard, I heard,"
-	line "I heard!"
-
-	para "You smashed TEAM"
-	line "ROCKET's hideout!"
-
-	para "You're like a"
-	line "movie hero, even!"
-
-	para "But um… What was"
+	para "Um… ¿Qué es el"
 	line "TEAM ROCKET?"
 	done
 
+UnknownText_0x64099:
+	text "¡<PLAY_G>, me he"
+	line "enterado!"
+	para "¿Derrotaste a"
+	line "BLANCA?"
+	para "¡Me siento muy"
+	line "orgulloso de ser"
+	cont "tu amigo!"
+	done
+
+UnknownText_0x640e6: 
+	text "¡Oye! ¡He oído"
+	line "hablar de ti!"
+
+	para "Tú salvaste a los"
+	line "SLOWPOKE del"  		;
+
+	para "POZO, ¿verdad?"
+
+	para "<PLAY_G>, ¡ojalá"
+	line "vinieras a verme"
+
+	para "cuando estoy en"
+	line "la cama con un"
+	cont "resfriado!"
+	done
+
+UnknownText_0x6416d:
+	text "¡Lo sé, lo sé,"
+	line "lo sé!"
+	para "¡Acabaste con el"
+	line "escondite del"
+	cont "TEAM ROCKET!"
+	para "¡Eres como los"
+	line "héroes de las"
+	cont "películas!"
+	para "Pero… ¿Qué era"
+	line "el TEAM ROCKET?"
+	done
+
 UnknownText_0x641e8:
-	text "I heard, I heard,"
-	line "I heard!"
-
-	para "About your heroic"
-	line "liberation of the"
-
-	para "RADIO TOWER! You"
-	line "rock so hard!"
+	text "¡Lo sé, lo sé,"
+	line "lo sé!"
+	para "¡Me he enterado de"
+	line "tu heroica libera-"
+	cont "ción de la TORRE"
+	cont "RADIO!"
+	cont "¡Eres genial!"
 	done
 
-UnknownText_0x64247:
-	text "I saw, I saw!"
+UnknownText_0x64247: 
+	text "¡Te vi, te vi!"
 
-	para "I saw you go into"
-	line "the CAVE OF"
-	cont "DRAGONS."
+	para "Te vi adentrarte"
+	line "en la MANDÍBULA"
+	cont "DRAGÓN."
 
-	para "I'm certain you"
-	line "passed! Aww, no"
+	para "¡Seguro que supe-"
+	line "raste la prueba!"
 
-	para "need to be modest!"
-	line "You can't fail!"
+	para "¡Venga, no seas"
+	line "humilde!"
+
+	para "¡Es imposible que"
+	line "tú la falles!"
 	done
 
-UnknownText_0x642bb:
-	text "Yesterday, I went"
-	line "out to SILENT"
+UnknownText_0x642bb: 
+	text "Ayer salí por"
+	line "PUEBLO SILENTE."
 
-	para "TOWN.  There was a"
-	line "lady who looked a"
+	para "Había una señora"
+	line "que se parecía"
 
-	para "lot like you,"
+	para "mucho a ti,"
 	line "<PLAY_G>."
 
-	para "What? That lady"
-	line "was your mom?"
+	para "¿Qué? ¿Esa señora"
+	line "era tu madre?"
 
-	para "Aww, I should've"
-	line "introduced myself!"
+	para "¡Debería haberme"
+	line "presentado!"
 
-	para "I bet your mom's"
-	line "really proud of"
+	para "Seguro que tu"
+	line "madre está muy"
 
-	para "all that you've"
-	line "accomplished."
+	para "orgullosa de lo"
+	line "que has hecho."
 
-	para "Heh, put it this"
-	line "way. I'd be proud"
+	para "Míralo de este"
+	line "modo. Yo también"
 
-	para "if I were your"
-	line "mom, believe me!"
+	para "lo estaría si"
+	line "fuera tu madre."
+	cont "¡Créeme!"
 	done
 
 UnknownText_0x643d4:
-	text "I saw, I saw,"
-	line "I saw!"
-
-	para "You striding onto"
-	line "a ship, <PLAY_G>!"
-
-	para "I can't get over"
-	line "how good you look"
-
-	para "with the sea as"
-	line "your backdrop!"
+	text "¡Lo vi, lo vi,"
+	line "lo vi!"
+	para "¡Subiste a un"
+	line "barco, <PLAY_G>!"
+	para "¡No puedes ni"
+	line "imaginar lo bien"
+	para "que te queda el"
+	line "mar de fondo!"
 	done
 
 UnknownText_0x64448:
-	text "I heard, I heard!"
-
-	para "You got a MAGNET"
-	line "TRAIN PASS!"
-
-	para "When I saw you"
-	line "departing on the"
-
-	para "ship, I felt sad"
-	line "that I wouldn't be"
-
-	para "able to see you"
-	line "for a while."
-
-	para "But since you have"
-	line "that PASS, you can"
-
-	para "zip back anytime!"
-	line "That's reassuring!"
-
-	para "What? You can FLY"
-	line "back anytime?"
-
-	para "What do you mean"
-	line "by FLY?"
+	text "¡Ya sé, ya sé!"
+	para "¡Tienes un PASE"
+	line "para el"
+	cont "MAGNETOTRÉN!"
+	para "Cuando te vi par-"
+	line "tir en el barco,"
+	para "me sentí muy"
+	line "triste porque no"
+	para "te podría ver en"
+	line "cierto tiempo."
+	para "¡Pero, como tienes"
+	line "ese PASE, puedes"
+	para "regresar en un"
+	line "instante!"
+	cont "¡Qué alivio!"
+	para "¿Qué? ¿Puedes"
+	line "VOLAR de vuelta en"
+	cont "cualquier momento?"
+	para "¿Qué quieres decir"
+	line "con VOLAR?"
 	done
 
 UnknownText_0x6455b:
-	text "I saw, I saw!"
-
-	para "You waking up"
-	line "SNORLAX!"
-
-	para "I was watching you"
-	line "from afar, so I"
-
-	para "couldn't tell what"
-	line "you did exactly."
-
-	para "Did you play a"
-	line "flute to wake it?"
-
-	para "Wow! That's like"
-	line "magic!"
+	text "¡Lo vi, lo vi!"
+	para "¡Despertaste a"
+	line "SNORLAX!"            ; SNORLAX
+	para "Te estaba mirando"
+	line "de lejos, así que"
+	para "no sabría decir lo"
+	line "que hiciste"
+	cont "exactamente."
+	para "¿Tocaste una"
+	line "flauta para"
+	cont "despertarle?"
+	para "¡Uau! ¡Como por"
+	line "arte de magia!"
 	done
 
-UnknownText_0x645ff:
-	text "I hear rumors"
-	line "about you all over"
-	cont "the place."
+UnknownText_0x645ff: 
+	text "He oído rumores"
+	line "acerca de ti por"
+	cont "todo el lugar."
 
-	para "It just makes me"
-	line "sigh, <PLAY_G>."
+	para "Me da envidia,"
+	line "<PLAY_G>."
 
-	para "How did you get so"
-	line "strong?"
+	para "¿Cómo puedes ser"
+	line "tan fuerte?"
 
-	para "I'll always be"
-	line "cheering you on!"
+	para "¡Ve a por el"
+	line "campeonato del"
+	cont "mundo ahora!"
+
+	para "¡Siempre te estaré"
+	line "animando!"
 	done
 
 IrwinCalledRightAwayText:
-	text "Hehe, I called"
-	line "right away!"
-
-	para "I think we can be"
-	line "good friends!"
+	text "¡Je, je, acabo de"
+	line "llamar!"
+	para "¡Creo que podemos"
+	line "ser buenos amigos!"
 	done
 
-UnknownText_0x646df:
-	text "I saw, I heard!"
+UnknownText_0x646df: 
+	text "¡Lo vi, lo oí!"
 
-	para "You beat MORTY of"
-	line "BIRDON GYM!"
+	para "¡Derrotaste a"
+	line "ORFEO del GIMNASIO"
+	cont "de PUEBLO ERIAL!"
 
-	para "Th-that's just"
-	line "incredible!"
+	para "¡Eso es increíble!"
 
-	para "I actually went to"
-	line "the GYM's entrance"
+	para "En realidad, fui a"
+	line "la entrada del"
 
-	para "to cheer you on."
-	line "Did you know that?"
+	para "GIMNASIO a"
+	line "animarte."
+	cont "¿Lo sabías?"
 
-	para "But there were"
-	line "ghost everywhere!"
+	para "Pero todo el mundo"
+	line "flotaba y había"
 
-	para "I chickened out"
-	line "and left for home…"
+	para "fantasmas por todo"
+	line "el lugar. Así que"
+
+	para "me asusté y me fui"
+	line "a casa…"
 	done
 
 UnknownText_0x647d8:
-	text "<PLAY_G>, I heard!"
-
-	para "You're kicking up"
-	line "a mighty ruckus"
-
-	para "over in KANTO!"
-	line "What a glorious"
-
-	para "rampage it must"
-	line "be!"
-
-	para "You so rock!"
+	text "¡<PLAY_G>, lo oí!"
+	para "¡Organizaste un"
+	line "buen jaleo en"
+	para "KANTO!"
+	line "¡Qué glorioso"
+	para "espectáculo tuvo"
+	line "que ser!"
+	para "¡Cómo molas!"
 	done
 
 UnknownText_0x64846:
-	text "Hearing about your"
-	line "escapades rocks my"
-
-	para "soul!"
-	line "It sure does!"
+	text "¡Oír lo de tus"
+	line "aventuras me"
+	para "alegra el alma!"
+	line "¡Te lo aseguro!"
 	done
 
 UnknownText_0x64881:
-	text "I'm so glad you"
-	line "called!"
-
-	para "I was just about"
-	line "to call you too!"
-
-	para "I guess we must be"
-	line "a good match!"
+	text "¡Me encanta que"
+	line "hayas llamado!"
+	para "¡Estaba a punto de"
+	line "llamarte yo!"
+	para "¡Creo que podemos"
+	line "llevarnos bien!"
 	done
 
 UnknownText_0x648dc:
-	text "How are you?"
-
-	para "What are you"
-	line "doing?"
-
-	para "Where are you?"
-
-	para "How many BADGES do"
-	line "you have now?"
-
-	para "How much money"
-	line "have you saved?"
-
-	para "How's your mom?"
-
-	para "Have you got lots"
-	line "of #MON?"
-
-	para "Is it going to be"
-	line "sunny tomorrow?"
-
-	para "Arrgh, there's so"
-	line "much I want to"
-
-	para "chat about! This"
-	line "is going nowhere!"
+	text "¿Cómo estás?"
+	para "¿Qué estás"
+	line "haciendo?"
+	para "¿Dónde estás?"
+	para "¿Cuántas MEDALLAS"
+	line "has conseguido?"
+	para "¿Cuánto dinero has"
+	line "ahorrado?"
+	para "¿Cómo está tu"
+	line "madre?"
+	para "¿Tienes muchos"
+	line "#MON?"
+	para "¿Va a hacer sol"
+	line "mañana?"
+	para "Arrgh… ¡Hay"
+	line "tantas cosas de"
+	para "las que quiero"
+	line "hablar! ¡Esto no"
+	para "lleva a ninguna"
+	line "parte!"
 	done
 
 ArnieLovesTheCuteText:
-	text "I'm always with my"
-	line "@"
+	text "¡Siempre estoy con"
+	line "mi @"
 	text_ram wStringBuffer4
 	text "!"
-
-	para "It's so cute!"
-	line "I just love it!"
+	para "¡Es tan mono!"
+	line "¡Me encanta!"
 	done
 
 UnknownText_0x64a13:
-	text "Changing the topic"
-	line "here, I saw this"
-
+	text "Cambiando de tema,"
+	line "he visto a un"
 	para "@"
 	text_ram wStringBuffer4
-	text " for the"
-	line "first time."
-
-	para "It was easy to"
-	line "beat, actually."
+	text " por"
+	line "primera vez."
+	para "La verdad, fue"
+	line "fácil vencerlo."
 	done
 
 UnknownText_0x64a71:
-	text "I was wondering,"
-	line "do you happen to"
-	cont "have @"
+	text "Me pregunto…"
+	line "¿tienes algún"
+	cont "@"
 	text_ram wStringBuffer4
 	text "?"
-
-	para "I can't seem to"
-	line "catch one. What is"
-
-	para "its weakness, I"
-	line "wonder."
+	para "No consigo atrapar"
+	line "ninguno. ¿Cuál"
+	para "será su punto"
+	line "débil?"
 	done
 
 UnknownText_0x64ada:
-	text "Hey, let's battle"
-	line "our #MON!"
-
-	para "I won't lose to"
-	line "you battling or in"
-
-	para "the Bug-Catching"
-	line "Contest!"
-
-	para "I'll be here on"
+	text "¡Enfrentemos a"
+	line "nuestros #MON!"
+	para "¡No me vencerás ni"
+	line "en combate ni en"
+	para "el Concurso de"
+	line "Captura de Bichos!"
+	para "¡Estaré en"
 	line "@"
 	text_ram wStringBuffer5
 	text "!"
 	done
 
 UnknownText_0x64b48:
-	text "Let's talk again,"
-	line "huh?"
+	text "Volvemos a hablar"
+	line "pronto, ¿vale?"
 	done
 
 UnknownText_0x64b5f:
-	text "Boy, am I glad I"
-	line "caught you!"
-
-	para "A whole bunch of"
+	text "¡Qué bien que te"
+	line "localizo!"
+	para "¡Hay un montón de"
 	line "@"
 	text_ram wStringBuffer4
-	text " have"
-
-	para "appeared around"
+	text " por"
+	para "los alrededores de"
 	line "@"
 	text_ram wStringBuffer5
 	text "!"
-
-	para "You have to see"
-	line "this!"
+	para "¡No te lo puedes"
+	line "perder!"
 	done
 
 UnknownText_0x64bc6:
-	text "I haven't had any"
-	line "luck seeing rare"
-	cont "#MON lately…"
-
-	para "But I know they're"
-	line "out there!"
+	text "Últimamente no he"
+	line "tenido suerte para"
+	cont "ver #MON raros…"
+	para "¡Pero sé que están"
+	line "ahí fuera!"
 	done
 
 UnknownText_0x64c13:
-	text "Hey, where are you"
-	line "now?"
-
-	para "Let's battle. I'll"
-	line "be waiting for you"
-	cont "on @"
+	text "Eh, ¿dónde estás?"
+	para "Luchemos. ¡Te"
+	line "estaré esperando"
+	cont "en @"
 	text_ram wStringBuffer5
 	text "!"
 	done
 
-UnknownText_0x64c5a:
-	text "Hello? Are you"
-	line "coming or what?"
+UnknownText_0x64c5a: 
+	text "¿Hola?"
+	line "¿Vienes o qué?"
 
-	para "You're missing out"
-	line "on seeing CORASUN!"
+	para "¡Te estás"
+	line "perdiendo a los"
+	
+	para "CORASUN!"  ;
 
-	para "Get down to ROUTE"
-	line "35 right now!"
+	para "¡Ve a la RUTA 35"
+	line "ahora mismo!"
 	done
 
 AlanGettingStrongerText:
-	text "My @"
+	text "Mi @"
 	text_ram wStringBuffer4
-	text "'s"
-	line "getting stronger,"
-
-	para "exactly as I"
-	line "calculated!"
+	text " está"
+	line "cada vez más"
+	para "fuerte, ¡justo"
+	line "como calculé!"
 	done
 
 UnknownText_0x64cf3:
-	text "By the way, we"
-	line "knocked out a wild"
-
-	para "@"
+	text "Por cierto, el"
+	line "otro día noqueamos"
+	para "a un @"
 	text_ram wStringBuffer4
-	text " just"
-	line "the other day."
-
-	para "Studying up in"
-	line "advance worked!"
+	line "salvaje."
+	para "¡Estudiar"
+	line "funciona!"
 	done
 
 UnknownText_0x64d4f:
-	text "By the way, a wild"
-	line "@"
+	text "Por cierto, ayer"
+	line "se me escapó un"
+	para "@"
 	text_ram wStringBuffer4
-	text " escaped"
-	cont "on me yesterday."
-
-	para "A computational"
-	line "error on my part…"
+	line "salvaje."
+	para "Ha sido un error"
+	line "de cálculo mío…"
 	done
 
 UnknownText_0x64da4:
-	text "I've studied quite"
-	line "a bit since then,"
-
-	para "and I've gotten a"
-	line "lot better!"
-
-	para "I'm hanging out on"
+	text "¡He estado"
+	line "estudiando este"
+	para "tiempo y he"
+	line "mejorado mucho!"
+	para "Estoy en"
 	line "@"
 	text_ram wStringBuffer5
 	text "."
-
-	para "Can you come down"
-	line "for a battle?"
+	para "¿Te puedes pasar"
+	line "para luchar?"
 	done
 
 UnknownText_0x64e1f:
-	text "See you later!"
+	text "¡Hasta luego!"
 	done
 
 UnknownText_0x64e2f:
-	text "Hehehe, I picked"
-	line "up something nice!"
-
-	para "You can have it!"
-	line "Why don't you come"
-
-	para "to @"
+	text "¡Je, je, he cogido"
+	line "algo interesante!"
+	para "¡Es tuyo!"
+	line "¿Por qué no vienes"
+	para "a @"
 	text_ram wStringBuffer5
 	text_start
-	line "and pick it up?"
+	line "y te lo llevas?"
 	done
 
 UnknownText_0x64e90:
-	text "I haven't picked"
-	line "up anything yet."
-
-	para "I'll call you if I"
-	line "find something."
+	text "Todavía no he"
+	line "cogido nada."
+	para "Te llamaré si"
+	line "encuentro algo."
 	done
 
 UnknownText_0x64ed4:
-	text "If we don't battle"
-	line "soon, I'll forget"
-	cont "my strategy!"
-
-	para "I'm waiting on"
+	text "¡Si no luchamos"
+	line "pronto, olvidaré"
+	cont "mis estrategias!"
+	para "¡Te espero en"
 	line "@"
 	text_ram wStringBuffer5
 	text "!"
 	done
 
 UnknownText_0x64f1a:
-	text "I have to do my"
-	line "homework, so can"
-
-	para "you come get your"
-	line "gift right away?"
-
-	para "I'm waiting on"
+	text "Tengo que hacer"
+	line "los deberes,"
+	para "¿vienes ahora a"
+	line "por tu regalo?"
+	para "¡Te espero en"
 	line "@"
 	text_ram wStringBuffer5
 	text "!"
 	done
 
 UnknownText_0x64f74:
-	text "My @"
+	text "¡Mi @"
 	text_ram wStringBuffer4
-	text " is"
-	line "getting prettier!"
-
-	para "I've been taking"
-	line "photos galore!"
+	line "está precioso!"
+	para "¡Le he hecho un"
+	line "montón de fotos!"
 	done
 
 UnknownText_0x64fb2:
-	text "It took only an"
-	line "instant to KO a"
-	cont "wild @"
+	text "Acabé con un"
+	line "@"
 	text_ram wStringBuffer4
-	text "."
-
-	para "It must be because"
-	line "you gave me some"
-
-	para "battling tips last"
-	line "time."
+	text " salvaje"
+	cont "en un segundo."
+	para "Debe de ser porque"
+	line "la última vez me"
+	para "diste consejos"
+	line "de combate."
 	done
 
 UnknownText_0x6501c:
-	text "You know what?"
-	line "A wild @"
+	text "¿Sabes una cosa?"
+	line "Se me ha vuelto a"
+	para "escapar un"
+	line "@"
 	text_ram wStringBuffer4
 	text_start
-	para "got away from me"
-	line "again."
-
-	para "It was so close!"
-	line "Really, just a"
-
-	para "little bit more,"
-	line "and I would've…"
+	cont "salvaje."
+	para "¡Estuvo tan cerca!"
+	line "En serio, un poco"
+	cont "más y hubiera…"
 	done
 
 UnknownText_0x65091:
-	text "Right now, I'm on"
+	text "Ahora estoy en"
 	line "@"
 	text_ram wStringBuffer5
 	text "."
-
-	para "If you're close"
-	line "by, let's battle!"
-
-	para "I'll be waiting"
-	line "for you!"
+	para "¡Si estás cerca,"
+	line "podemos luchar!"
+	para "¡Te estaré"
+	line "esperando!"
 	done
 
 UnknownText_0x650e2:
-	text "See you!"
+	text "¡Hasta la vista!"
 	done
 
 UnknownText_0x650ec:
-	text "You know what?"
-	line "I got a good gift!"
-
-	para "As I promised,"
-	line "it's yours!"
-
-	para "I'm sure you'd"
-	line "like it. Come get"
-
-	para "it! I'm waiting on"
+	text "¿Sabes una cosa?"
+	line "¡Conseguí un gran"
+	cont "regalo!"
+	para "¡Como prometí, es"
+	line "tuyo!"
+	para "Sabía que te"
+	line "gustaría. ¡Ven a"
+	cont "por él!"
+	para "¡Te espero en"
 	line "@"
 	text_ram wStringBuffer5
 	text "!"
 	done
 
 UnknownText_0x65161:
-	text "Oh! You wanted a"
-	line "gift, right?"
-
-	para "I got one, but I"
-	line "want to keep this."
-
-	para "Can you wait a bit"
-	line "longer?"
+	text "¡Oh! Querías un"
+	line "regalo, ¿verdad?"
+	para "Tengo uno, pero"
+	line "quiero quedármelo."
+	para "¿Puedes esperar"
+	line "un poco más?"
 	done
 
 UnknownText_0x651bf:
-	text "Hi! You haven't"
-	line "forgotten about"
-
-	para "your promise to"
-	line "battle me?"
-
-	para "I'm waiting on"
+	text "¡Hola! No habrás"
+	line "olvidado tu"
+	para "promesa de luchar"
+	line "conmigo, ¿verdad?"
+	para "¡Te espero en"
 	line "@"
 	text_ram wStringBuffer5
 	text "!"
 	done
 
 UnknownText_0x6520f:
-	text "Hello?"
-
-	para "If you don't come"
-	line "get your present"
-
-	para "soon, I'll give it"
-	line "to someone else."
-
-	para "I'm waiting on"
+	text "¿Hola?"
+	para "Si no vienes a por"
+	line "tu regalo pronto,"
+	para "se lo daré a otra"
+	line "persona."
+	para "¡Te espero en"
 	line "@"
 	text_ram wStringBuffer5
 	text "!"
 	done
 
 ChadObservingWildText:
-	text "I recently began"
-	line "observing wild"
-	cont "@"
+	text "Hace poco empecé"
+	line "a observar"
+	para "@"
 	text_ram wStringBuffer4
-	text "."
-
-	para "I've been learning"
-	line "all sorts of new"
-
-	para "things through my"
-	line "observations."
-
-	para "I wish I could"
-	line "become a #MON"
-
-	para "researcher like"
-	line "PROF.OAK soon."
+	line "salvajes."
+	para "He aprendido toda"
+	line "clase de cosas"
+	para "gracias a mis"
+	line "observaciones."
+	para "Ojalá llegue a ser"
+	line "un investigador"
+	para "#MON como el"
+	line "PROF. OAK pronto…"
 	done
 
 UnknownText_0x65318:
-	text "Oh yes, I managed"
-	line "to knock out a"
-
-	para "wild @"
+	text "Oh, sí, conseguí"
+	line "noquear a un"
+	para "@"
 	text_ram wStringBuffer4
-	text " a"
-	line "while back."
-
-	para "Well, considering"
-	line "all the studying I"
-
-	para "do every day, it"
-	line "was inevitable."
+	text " salvaje"
+	line "hace un rato."
+	para "Bueno, teniendo en"
+	line "cuenta que estudio"
+	para "cada día, era"
+	line "inevitable."
 	done
 
 UnknownText_0x65399:
-	text "Oh yes, I came"
-	line "close to catching"
-
-	para "a wild @"
+	text "Ah, sí, estuve a"
+	line "punto de atrapar a"
+	para "un @"
 	text_ram wStringBuffer4
-	text ","
-	line "but it got away."
-
-	para "For the longest"
-	line "time, I've been"
-
-	para "wanting to observe"
+	line "salvaje, pero"
+	cont "se escapó."
+	para "Durante mucho"
+	line "tiempo, he querido"
+	para "observar a los"
 	line "@"
 	text_ram wStringBuffer4
-	text ". Rats…"
+	text "."
+	cont "Lástima…"
 	done
 
 UnknownText_0x65419:
-	text "Want to battle?"
-	line "I have to battle"
-
-	para "every so often to"
-	line "avoid rusting out."
-
-	para "I'll be on"
+	text "¿Quieres luchar?"
+	line "Debo hacerlo a"
+	para "menudo para no"
+	line "perder facultades."
+	para "¡Estaré en"
 	line "@"
 	text_ram wStringBuffer5
 	text "!"
 	done
 
 UnknownText_0x65471:
-	text "See you later!"
+	text "¡Hasta luego!"
 	done
 
 ChadBlueGossipText:
-	text "Do you know BLUE?"
-
-	para "He's PROF.OAK's"
-	line "grandson and a"
-
-	para "former #MON"
-	line "LEAGUE CHAMPION!"
-
-	para "He's one super"
-	line "#MON trainer!"
+	text "¿Conoces a AZUL?"
+	para "¡Es el nieto del"
+	line "PROF. OAK y"
+	para "antiguo CAMPEÓN de"
+	line "la LIGA #MON!"
+	para "¡Es un súper en-"
+	line "trenador #MON!"
 	done
 
 ChadDaisyGossipText:
-	text "PROF.OAK has a"
-	line "granddaughter"
-	cont "named DAISY."
-
-	para "When she's around,"
-	line "even the most"
-
-	para "ferocious #MON"
-	line "calm right down."
+	text "El PROF. OAK tiene"
+	line "una nieta que se"
+	cont "llama DALIA."
+	para "Cuando está cerca,"
+	line "hasta el #MON"
+	para "más feroz se"
+	line "calma."
 	done
 
-ChadProfElmGossipText:
-	text "Everyone's talking"
-	line "about PROF.OAK."
+ChadProfElmGossipText: 
+	text "Todo el mundo"
+	line "habla sobre el"
 
-	para "He is so cool!"
-	line "I envy him!"
+	para "PROF. OAK."
+
+	para "¡Es tan guay!"
+	line "¡Qué envidia!"
 	done
 
 ChadDreamGossipText:
-	text "PROF.OAK's dream"
-	line "is to compile a"
-
-	para "comprehensive"
+	text "El sueño del PROF."
+	line "OAK es conseguir"
+	para "completar la"
 	line "#DEX."
-
-	para "I envy you for"
-	line "taking part in"
-	cont "that project…"
+	para "Te envidio por ser"
+	line "parte de ese"
+	cont "proyecto…"
 	done
 
 ChadKurtGossipText:
-	text "Do you know KURT,"
-	line "the BALL creator?"
-
-	para "He and PROF.OAK go"
-	line "back a long way."
-
-	para "I guess great"
-	line "people attract one"
-	cont "another!"
+	text "¿Conoces a CÉSAR,"
+	line "el creador de"
+	cont "BALL?"
+	para "Él y el PROF. OAK"
+	line "se conocen desde"
+	cont "hace mucho."
+	para "¡Supongo que los"
+	line "grandes hombres se"
+	cont "atraen mutuamente!"
 	done
 
 ChadLeagueGossipText:
-	text "#MON LEAGUE is"
-	line "the great gather-"
-	cont "ing place for all"
-
-	para "trainers who wish"
-	line "to become CHAMP."
-
-	para "PROF.OAK acts as"
-	line "an advisor to the"
-
-	para "#MON LEAGUE's"
-	line "headquarters."
-
-	para "He really is a"
-	line "great man."
+	text "La LIGA #MON"
+	line "es el lugar de"
+	para "encuentro de los"
+	line "entrenadores que"
+	para "quieren ser"
+	line "CAMPEONES."
+	para "El PROF.OAK es el"
+	line "asesor del CUARTEL"
+	para "GENERAL de la LIGA"
+	line "#MON."
+	para "Es un gran"
+	line "hombre."
 	done
 
-ChadRadioShowGossipText:
-	text "KEN'S #MON"
-	line "TALK is a popular"
-	cont "radio show, right?"
-
-	para "Did you know that"
-	line "PROF.OAK has been"
-
-	para "a guest on that"
-	line "show before?"
+ChadRadioShowGossipText: 
+	text "La HORA #MON"
+	line "de KEN es un"
 	
-	para "He helps out with"
-	line "the data they use!"
+	para "programa de radio"
+	line "famoso, ¿verdad?"
+
+	para "¿Sabías que el"
+	line "PROF.OAK ha sido"
+
+	para "invitado a ese"
+	line "programa varias"
+
+	para "veces?"
+
+	para "¡Ayuda con los"
+	line "datos que usan!"
 	done
 
 ChadBattlingGossipText:
-	text "PROF.OAK used to"
-	line "be a trainer a"
-	cont "long time ago."
-
-	para "But rather than"
-	line "battling, he found"
-
-	para "#MON themselves"
-	line "to be interesting."
-
-	para "So he abandoned"
-	line "his training to"
-
-	para "focus on becoming"
-	line "a researcher."
+	text "Hace mucho tiempo,"
+	line "el PROF. OAK era"
+	cont "un entrenador."
+	para "Pero los #MON"
+	line "en sí le parecían"
+	para "más interesantes"
+	line "que el combate."
+	para "Así que abandonó"
+	line "su entrenamiento"
+	para "y se centró en la"
+	line "investigación."
 	done
 
 ChadDaisyTeaGossipText:
-	text "PROF.OAK has a"
-	line "granddaughter"
-	cont "named DAISY."
-
-	para "She has tea every"
-	line "day for an hour"
-
-	para "from three in the"
-	line "afternoon."
-
-	para "I wish I could"
-	line "join her for tea"
-
-	para "and chat about"
-	line "PROF.OAK."
+	text "El PROF. OAK tiene"
+	line "una nieta llamada"
+	cont "DALIA."
+	para "Toma el té cada"
+	line "día de tres a"
+	para "cuatro de la"
+	line "tarde."
+	para "Me gustaría tomar"
+	line "el té con ella"
+	para "y charlar sobre"
+	line "el PROF. OAK."
 	done
 
 ChadTravelGossipText:
-	text "Did you know?"
-	line "PROF.OAK traveled"
-
-	para "all over the world"
-	line "when he was young."
-
-	para "While traveling,"
-	line "he must've learned"
-
-	para "about #MON"
-	line "naturally."
-
-	para "I envy him…"
-	line "I'd like to travel"
-
-	para "and learn about"
-	line "things too…"
+	text "¿Sabes una cosa?"
+	line "El PROF. OAK viajó"
+	para "por todo el mundo"
+	line "cuando era joven."
+	para "Mientras viajaba,"
+	line "aprendió mucho"
+	para "sobre los #MON"
+	line "sin esfuerzo."
+	para "Le envidio…"
+	line "También quisiera"
+	para "viajar y aprender"
+	line "tantas cosas…"
 	done
 
 UnknownText_0x65a23:
-	text "I'm going to study"
-	line "hard so PROF.OAK"
-
-	para "will make me his"
-	line "assistant!"
+	text "¡Voy a estudiar"
+	line "mucho para ser el"
+	para "ayudante del"
+	line "PROF. OAK!"
 	done
 
 UnknownText_0x65a63:
-	text "Do you remember"
-	line "about our battle?"
-
-	para "The place is"
+	text "¿Recuerdas"
+	line "nuestro combate?"
+	para "Estoy en"
 	line "@"
 	text_ram wStringBuffer5
 	text "."
-
-	para "Hurry over--I'm"
-	line "waiting."
+	para "Date prisa, te"
+	line "espero."
 	done
 
 DerekCheekPincherText:
-	text "Listen to this."
-	line "My @"
+	text "Escucha esto. Mi"
+	line "@"
 	text_ram wStringBuffer4
 	text_start
-	para "grins happily when"
-	line "I pinch its cheek."
-
-	para "But it never grins"
-	line "for anyone else."
-
-	para "I must be special."
+	text " sonríe"
+	para "alegre si le pe-"
+	line "llizco el moflete."
+	para "Pero sólo si lo"
+	line "hago yo."
+	para "Debo de ser"
+	line "especial."
 	done
 
 UnknownText_0x65b29:
-	text "Oh, and recently,"
-	line "my PIKACHU beat a"
-	cont "wild @"
+	text "¡Oh, hace poco mi"
+	line "PIKACHU venció a"
+	para "un @"
 	text_ram wStringBuffer4
-	text "!"
-
-	para "A wild @"
+	line "salvaje!"
+	para "¡Un @"
 	text_ram wStringBuffer4
-	text ","
-	line "I tell you!"
-
-	para "Don't you think"
-	line "that's astounding?"
-
-	para "My PIKACHU is"
-	line "awesome!"
-
-	para "My PIKACHU is the"
-	line "greatest!"
+	line "salvaje!"
+	para "¿No crees que es"
+	line "impresionante?"
+	para "¡Mi PIKACHU es"
+	line "asombroso!"
+	para "¡Mi PIKACHU es el"
+	line "mejor!"
 	done
 
 UnknownText_0x65bc8:
-	text "Oh, and I saw a"
-	line "wild @"
+	text "Oh, vi a un"
+	line "@"
 	text_ram wStringBuffer4
-	text " a"
-	cont "little while ago."
-
-	para "But it wasn't very"
-	line "cute, so I left"
-
-	para "it…"
-	line "#MON have to be"
-
-	para "cute. They're no"
-	line "good otherwise."
+	text " salvaje"
+	cont "hace un tiempo."
+	para "Pero no era muy"
+	line "bonito, así que lo"
+	para "dejé…"
+	line "Los #MON han de"
+	para "ser bonitos, si"
+	line "no, no sirven."
 	done
 
 UnknownText_0x65c4e:
-	text "Well, let's talk"
-	line "again!"
+	text "¡Bien, volvamos"
+	line "a hablar!"
 	done
 
 DerekBugCatchingContestText:
-	text "Did you remember?"
-	line "The Bug-Catching"
-	cont "Contest is today."
-
-	para "You're going to"
-	line "go, aren't you?"
-
-	para "I think I'll"
-	line "participate with"
-
-	para "PIKACHU to show"
-	line "off its cuteness."
+	text "¿Recuerdas? Hoy es"
+	line "el Concurso de"
+	cont "Captura de Bichos."
+	para "¿Vas a ir, no?"
+	para "Creo que"
+	line "participaré con"
+	para "PIKACHU para que"
+	line "todos lo admiren."
 	done
 
 UnknownText_0x65cf9:
-	text "I'd like you to"
-	line "have a NUGGET."
-
-	para "My PIKACHU just"
-	line "loves it."
-
-	para "I'm certain your"
-	line "PIKACHU will love"
-	cont "it too!"
+	text "Quiero darte"
+	line "una PEPITA."
+	para "A mi PIKACHU"
+	line "le encanta."
+	para "¡Seguro que"
+	line "a tu PIKACHU"
+	cont "también!"
 	done
 
 UnknownText_0x65d5c:
-	text "How is your"
-	line "PIKACHU doing?"
-
-	para "Let's get together"
-	line "and brag about our"
-	cont "PIKACHU!"
+	text "¿Cómo está tu"
+	line "PIKACHU?"
+	para "¡Reunámonos para"
+	line "presumir de"
+	cont "nuestros PIKACHU!"
 	done
 
 UnknownText_0x65da6:
-	text "What's wrong?"
-
-	para "I'm waiting on"
+	text "¿Qué ocurre?"
+	para "Te espero en"
 	line "@"
 	text_ram wStringBuffer5
 	text "."
-
-	para "Come pick this up"
-	line "anytime."
+	para "Ven a recoger esto"
+	line "cuando quieras."
 	done
 
 TullyGrownText:
-	text "My @"
+	text "Mi @"
 	text_ram wStringBuffer4
-	text " has"
-	line "grown again."
-
-	para "It was only about"
-	line "so big when I"
-
-	para "caught it, but now"
-	line "it's way bigger."
+	text " ha"
+	line "vuelto a crecer."
+	para "Sólo era así de"
+	line "grande cuando lo"
+	para "atrapé, pero ahora"
+	line "es mucho mayor."
 	done
 
 UnknownText_0x65e42:
-	text "Oh yeah, I KO'd a"
-	line "wild @"
+	text "Ya lo creo, noqueé"
+	line "a un @"
 	text_ram wStringBuffer4
-	text "."
-
-	para "It was huge, like"
-	line "this big even."
-
-	para "Heh, I guess you"
-	line "can't tell over"
-	cont "the phone…"
+	cont "salvaje."
+	para "Era enorme, así"
+	line "de grande."
+	para "Eh, seguro que no"
+	line "te lo crees por"
+	cont "teléfono…"
 	done
 
 UnknownText_0x65eac:
-	text "Oh yeah, I lost a"
-	line "wild @"
+	text "Ya lo creo, perdí"
+	line "un @"
 	text_ram wStringBuffer4
-	text "."
-
-	para "It was huge, like"
-	line "this big even."
-
-	para "Heh, I guess you"
-	line "can't tell over"
-	cont "the phone…"
+	cont "salvaje."
+	para "Era enorme, así"
+	line "de grande."
+	para "Eh, seguro que no"
+	line "te lo crees por"
+	cont "teléfono…"
 	done
 
 UnknownText_0x65f17:
-	text "We should get a"
-	line "battle going!"
-
-	para "I'll be fishing on"
+	text "¡Tendríamos que"
+	line "luchar!"
+	para "Estaré pescando en"
 	line "@"
 	text_ram wStringBuffer5
 	text "."
-
-	para "Swing by if you"
-	line "have the time."
+	para "Pásate por ahí si"
+	line "tienes tiempo."
 	done
 
 UnknownText_0x65f6e:
-	text "Well, I'll be"
-	line "seeing you."
+	text "Bueno, nos vemos"
+	line "pronto."
 	done
 
 UnknownText_0x65f88:
-	text "I picked up a good"
-	line "little thing at"
-	cont "the water's edge."
-
-	para "Like I promised,"
-	line "it's yours."
-
-	para "I'll be waiting on"
+	text "Pesqué una cosita"
+	line "interesante en la"
+	cont "orilla."
+	para "Como te prometí,"
+	line "es tuyo."
+	para "Te espero en"
 	line "@"
 	text_ram wStringBuffer5
 	text "."
 	done
 
 UnknownText_0x65ff2:
-	text "Have I found"
-	line "anything good?"
-
-	para "Nope, not yet."
-
-	para "It's like fishing,"
-	line "you need patience."
+	text "¿Que si he encon-"
+	line "trado algo bueno?"
+	para "No, aún no."
+	para "Es como pescar,"
+	line "ten paciencia."
 	done
 
 UnknownText_0x66043:
-	text "Yup, TULLY here…"
-
-	para "<PLAY_G>? What?"
-	line "You're lost?"
-
-	para "Our battle will be"
-	line "on @"
+	text "Soy ÓSCAR…"
+	para "¿<PLAY_G>? ¿Cómo?"
+	line "¿Te has perdido?"
+	para "Nuestro combate"
+	line "será en"
+	cont "@"
 	text_ram wStringBuffer5
 	text "."
 	done
 
 UnknownText_0x66087:
-	text "I've got something"
-	line "good for you."
-
-	para "Hustle over to"
+	text "Tengo algo bueno"
+	line "para ti."
+	para "Ven rápido a"
 	line "@"
 	text_ram wStringBuffer5
 	text "."
 	done
 
 BrentRareTradeText:
-	text "Oh yeah, I got an"
-	line "extremely rare"
-
-	para "#MON in a trade"
-	line "a while back."
-
-	para "Do you want to"
-	line "know what it is?"
-
-	para "Hehe, I'm keeping"
-	line "it a secret!"
+	text "Sí, conseguí un"
+	line "#MON raro"
+	para "mediante intercam-"
+	line "bio hace un rato."
+	para "¿Quieres saber"
+	line "cuál es?"
+	para "Je, je, ¡es un"
+	line "secreto!"
 	done
 
 UnknownText_0x6613c:
-	text "Oh yeah, I took"
-	line "down this wild"
-
-	para "@"
+	text "Ya lo creo, acabé"
+	line "con este @"
 	text_ram wStringBuffer4
-	text "."
-	line "It wasn't rare"
-
-	para "enough to bother"
-	line "catching."
+	para "salvaje."
+	line "No era bastante"
+	para "raro como para"
+	line "atraparlo."
 	done
 
 UnknownText_0x6618c:
-	text "Oh yeah, I saw a"
-	line "rare #MON about"
-	cont "an hour ago."
-
-	para "It was my first"
-	line "sighting. But I"
-
-	para "didn't have any"
-	line "# BALLS…"
-
-	para "Would BILL laugh"
-	line "at my mistakes?"
+	text "Ya lo creo, vi a"
+	line "un #MON raro"
+	cont "hará una hora."
+	para "Ha sido el primero"
+	line "que he visto, pero"
+	para "no tenía ninguna"
+	line "# BALL…"
+	para "¿Se reiría BILL"
+	line "de mis errores?"
 	done
 
 UnknownText_0x66214:
-	text "You've got time"
-	line "like usual, right?"
-
-	para "Feel like having a"
-	line "battle?"
-
-	para "It'll be a chance"
-	line "to see my rare"
-
-	para "#MON. It'll be"
-	line "worth your time!"
-
-	para "You know where--"
+	text "Tienes tiempo,"
+	line "como siempre, ¿eh?"
+	para "¿Te apetece entrar"
+	line "en combate?"
+	para "Será tu ocasión"
+	line "para ver a mis"
+	para "#MON raros."
+	line "¡Merece la pena!"
+	para "Ya sabes dónde, en"
 	line "@"
 	text_ram wStringBuffer5
 	text "."
 	done
 
 UnknownText_0x662a9:
-	text "So that's it then."
+	text "Pues esto es todo."
 	done
 
 UnknownText_0x662bc:
-	text "Did you know…?"
-	line "BILL's father is"
-
-	para "supposed to be a"
-	line "great #MANIAC."
+	text "¿Sabías que…?"
+	line "Parece ser que el"
+	para "padre de BILL es"
+	line "un #MANÍACO."
 	done
 
 UnknownText_0x662fc:
-	text "Did you know…?"
-	line "Apparently BILL's"
-
-	para "grandpa isn't a"
-	line "#MANIAC."
+	text "¿Sabías que…?"
+	line "Al parecer, el"
+	para "abuelo de BILL no"
+	line "es un #MANÍACO."
 	done
 
-UnknownText_0x66335:
-	text "Did you know…?"
-	line "BILL's originally"
-	cont "from PAGOTA CITY."
+UnknownText_0x66335: 
+	text "¿Sabías que…?"
+	line "BILL proviene"
+	cont "de CIUDAD PAGOTA."
 	done
 
-UnknownText_0x66366:
-	text "Did you know…?"
-	line "BILL evidently"
+UnknownText_0x66366: 
+	text "¿Sabías que…?"
+	line "Al parecer, BILL"
 
-	para "created many"
-	line "versions of the"
-	cont "storage system."
-	para "The one we use"
-	line "is the latest"
-	cont "and greatest!"
+	para "creó muchas"
+	line "versiones del"
+
+	para "sistema de"
+	line "almacenamiento."
+
+	para "¡El que usamos es"
+	line "el más reciente y"
+	cont "el mejor de todos!"
 	done
 
 UnknownText_0x663a1:
-	text "Did you know…?"
-	line "ABRA was the first"
-
-	para "#MON that BILL"
-	line "ostensibly caught."
+	text "¿Sabías que…?"
+	line "ABRA fue el primer"
+	para "#MON que BILL"
+	line "capturó."
 	done
 
 UnknownText_0x663e6:
-	text "Did you know…?"
-	line "BILL's younger"
-
-	para "sister apparently"
-	line "can't wink."
+	text "¿Sabías que…?"
+	line "La hermana menor"
+	para "de BILL al parecer"
+	line "no sabe guiñar."
 	done
 
 UnknownText_0x66421:
-	text "Did you know…?"
-	line "BILL supposedly"
-
-	para "hates milk and"
-	line "can't drink it."
+	text "¿Sabías que…?"
+	line "Se supone que BILL"
+	para "odia la leche y"
+	line "no puede tomarla."
 	done
 
 UnknownText_0x6645f:
-	text "Did you know…?"
-	line "Evidently, BILL"
-
-	para "isn't very good at"
-	line "battling."
+	text "¿Sabías que…?"
+	line "Como es obvio, a"
+	para "BILL no se le da"
+	line "bien luchar."
 	done
 
-UnknownText_0x6649b:
-	text "Did you know…?"
-	line "BILL appears to"
+UnknownText_0x6649b: 
+	text "¿Sabías que…?"
+	line "Parece que a BILL"
 
-	para "like the lady at"
-	line "the KANTO BATTLE"
-	cont "CLUB."
+	para "le gusta la chica"
+	line "del CLUB BATALLA"
+	cont "DE KANTO."
 	done
 
-UnknownText_0x664dd:
-	text "Did you know…?"
-	line "BILL's mother had"
-	para "once been a GYM"
-	line "LEADER."
+UnknownText_0x664dd: 
+	text "¿Sabías que…?"
+	line "Dicen que la madre"
+
+	para "de BILL fue una"
+	line "LÍDER DE GIMNASIO."
 	done
 
 UnknownText_0x6651e:
-	text "You wanted to hear"
-	line "about BILL?"
-
-	para "Sorry, but I'm too"
-	line "busy for you."
-
-	para "I'll call when I"
-	line "have time."
+	text "¿Querías saber más"
+	line "acerca de BILL?"
+	para "Lo siento, estoy"
+	line "muy ocupado."
+	para "Te llamaré cuando"
+	line "tenga tiempo."
 	done
 
 UnknownText_0x66579:
-	text "You want to see my"
-	line "rare #MON."
-
-	para "Hurry over to"
+	text "Quieres ver a mis"
+	line "#MON raros."
+	para "Apresúrate y ven a"
 	line "@"
 	text_ram wStringBuffer5
 	text "."
 	done
 
 UnknownText_0x665ad:
-	text "My @"
+	text "Mi @"
 	text_ram wStringBuffer4
-	text "'s"
-	line "adorable, don't"
-
-	para "you think so?"
-	line "I always sleep"
-
-	para "with it--it's so"
-	line "fluffy and warm!"
+	text " es"
+	line "adorable, ¿no"
+	para "crees?"
+	line "Siempre duermo"
+	para "con él, ¡es blando"
+	line "y calentito!"
 	done
 
 UnknownText_0x66605:
-	text "Oh, and we had to"
-	line "battle a wild"
-
-	para "@"
+	text "Oh, y teníamos"
+	line "que luchar contra"
+	para "un @"
 	text_ram wStringBuffer4
-	text " a while"
-	line "ago…"
-
-	para "My CLEFAIRY came"
-	line "close to fainting!"
-
-	para "Isn't that awful?"
-
-	para "I hate those nasty"
+	text " sal-"
+	line "vaje hace un rato…"
+	para "¡Mi CLEFAIRY casi"
+	line "se desmaya!"
+	para "¿No es horrible?"
+	para "¡Odio a los"
 	line "@"
 	text_ram wStringBuffer4
 	text "!"
 	done
 
 UnknownText_0x66688:
-	text "Oh, and we had to"
-	line "battle a wild"
-
+	text "Oh, y teníamos que"
+	line "luchar contra un"
 	para "@"
 	text_ram wStringBuffer4
-	text " a while"
-	line "ago…"
-
-	para "My CLEFAIRY got"
-	line "frightened, so we"
-
-	para "ran away as fast"
-	line "as we could!"
-
-	para "I just can't help"
-	line "feeling protective"
-	cont "of my CLEFAIRY."
+	text " sal-"
+	line "vaje hace un rato…"
+	para "¡Mi CLEFAIRY se"  ; 
+	line "asustó, así que"
+	para "huimos tan rápido"
+	line "como pudimos!"
+	para "No puedo evitar"
+	line "ser protectora"
+	cont "con mi CLEFAIRY." ;
 	done
 
 UnknownText_0x66730:
-	text "I know this might"
-	line "surprise you, but"
-
-	para "would you like to"
-	line "battle?"
-
-	para "I'll be waiting"
-	line "with CLEFAIRY on"
+	text "Sé que esto puede"
+	line "sorprenderte, pero"
+	para "¿querrías luchar"
+	line "conmigo?"
+	para "Te espero con"
+	line "CLEFAIRY en"  ;
 	cont "@"
 	text_ram wStringBuffer5
 	text "."
 	done
 
 TiffanyItsAwfulText:
+	text "¡@"
 	text_ram wStringBuffer4
 	text "!"
-
-	para "It's awful."
-	line "My CLEFAIRY…"
-
-	para "Huh? <PLAY_G>?"
-
-	para "Oh, sorry! I was"
-	line "in a hurry, and I…"
-
-	para "I have to go!"
-	line "Bye-bye!"
+	para "Es horrible."
+	line "Mi CLEFAIRY…" ; 
+	para "¿Eh? ¿<PLAY_G>?"
+	para "¡Oh, lo siento!"
+	line "Tenía prisa y…"
+	para "¡Debo irme!"
+	line "¡Adiós!"
 	done
 
 UnknownText_0x667f7:
-	text "Bye-bye!"
+	text "¡Adiós!"
 	done
 
-UnknownText_0x66801:
-	text "I bought some PINK"
-	line "BOWS at CELADON"
+UnknownText_0x66801: 
+	text "Compré un LAZO"
+	line "ROSA en el CENTRO"
 
-	para "DEPT.STORE for my"
-	line "CLEFAIRY."
+	para "COMERCIAL de"
+	line "CIUDAD AZULONA"
 
-	para "I got too many, so"
-	line "I'll give you one!"
+	para "para mi CLEFAIRY."  ;
 
-	para "Come collect it on"
+	para "Compré demasiados,"
+	line "¡así que te"
+	
+	para "daré uno!"
+
+	para "Ven a recogerlo en"
 	line "@"
 	text_ram wStringBuffer5
 	text "."
 	done
 
 UnknownText_0x66882:
-	text "I love dressing up"
-	line "my CLEFAIRY!"
+	text "¡Me encanta"
+	line "disfrazar a mi"
+	cont "CLEFAIRY!"  ;
 	done
 
 UnknownText_0x668a3:
-	text "What's wrong?"
-	line "Can't you visit?"
-
-	para "CLEFAIRY got tired"
-	line "and fell asleep."
-
-	para "I'm not sure if I"
-	line "can wake it up…"
-
-	para "Please hurry to"
-	line "@"
+	text "¿Qué ocurre?"
+	line "¿No puedes venir?"
+	para "CLEFAIRY se cansó"  ;
+	line "y se durmió."
+	para "No sé si podré"
+	line "despertarle…"
+	para "¡Date prisa en"
+	line "venir a"
+	cont "@"
 	text_ram wStringBuffer5
 	text "!"
 	done
 
 UnknownText_0x6691d:
-	text "What's wrong?"
-	line "Can't you visit?"
-
-	para "I'm sure this will"
-	line "look good on your"
-	cont "CLEFAIRY."
-
-	para "Please hurry to"
-	line "@"
+	text "¿Qué ocurre?"
+	line "¿No puedes venir?"
+	para "Seguro que esto"
+	line "le sienta bien a"
+	cont "tu CLEFAIRY."  ;
+	para "¡Date prisa en"
+	line "venir a"
+	cont "@"
 	text_ram wStringBuffer5
 	text "!"
 	done
 
 VanceLiftoffText:
-	text "My @"
+	text "Mi @"
 	text_ram wStringBuffer4
-	text "'s"
-	line "become tougher."
-
-	para "We've achieved"
-	line "liftoff!"
+	text " está"
+	line "más y más fuerte."
+	para "¡Hemos despegado!"
 	done
 
 UnknownText_0x669b2:
-	text "We can easily beat"
-	line "@"
+	text "¡Podemos derrotar"
+	line "a @"
 	text_ram wStringBuffer4
-	text "!"
-
-	para "…Huh? You too?"
-	line "Isn't that great?"
+	cont "sin problemas!"
+	para "¿Sí? ¿Tú también?"
+	line "¡Estupendo!"
 	done
 
 UnknownText_0x669ed:
-	text "But get this, a"
-	line "wild @"
+	text "Pero oye esto, un"
+	line "@"
 	text_ram wStringBuffer4
 	text_start
-	para "just barely eluded"
-	line "us."
-
-	para "I wanted to FLY"
-	line "after it…"
+	text " salvaje"
+	para "justo acaba de"
+	line "esquivarnos."
+	para "Quería usar VUELO"
+	line "y atraparle…"
 	done
 
 UnknownText_0x66a3a:
-	text "Right now, I'm on"
+	text "Ahora estoy en"
 	line "@"
 	text_ram wStringBuffer5
 	text "."
-
-	para "You know, where I"
-	line "first met you?"
-
-	para "Want to battle?"
-	line "I'll wait here."
+	para "Ya sabes, donde"
+	line "nos conocimos."
+	para "¿Quieres luchar?"
+	line "Te espero aquí."
 	done
 
 UnknownText_0x66a93:
-	text "OK, bye for now!"
+	text "¡Hasta la próxima!"
 	done
 
 VanceLookingForwardText:
-	text "I'll be looking"
-	line "forward to our"
-	cont "next battle!"
+	text "¡Estoy deseando"
+	line "volver a enfren-"
+	cont "tarme contigo!"
 	done
 
 VanceHurryHurryText:
-	text "Oh, <PLAY_G>!"
-	line "Hurry, hurry!"
-
-	para "@"
+	text "¡Oh, <PLAY_G>!"
+	line "¡Date prisa!"
+	para "¡@"
 	text_ram wStringBuffer5
 	text "!"
-	line "FLY over now!"
+	line "¡Usa VUELO!"
 	done
 
 WiltonGrownText:
-	text "My @"
+	text "¡Mi @"
 	text_ram wStringBuffer4
-	text "'s"
-	line "grown impressive!"
-
-	para "My fishing skills"
-	line "have improved too!"
+	text " está"
+	line "impresionante!"
+	para "¡También soy mejor"
+	line "pescador!"
 	done
 
 UnknownText_0x66b3e:
-	text "We beat a wild"
+	text "Derrotamos a un"
 	line "@"
 	text_ram wStringBuffer4
-	text "…"
-
-	para "You know, I have"
-	line "more fun fishing"
-
-	para "than beating wild"
-	line "#MON."
+	cont "salvaje…"
+	para "¿Sabes? Me gusta"
+	line "más pescar que"
+	para "luchar contra"
+	line "#MON salvajes."
 	done
 
 UnknownText_0x66b8f:
-	text "But a while back,"
-	line "we came this close"
-
-	para "to landing a wild"
+	text "Pero, hace nada,"
+	line "estuvimos a punto"
+	para "de darle a un"
 	line "@"
 	text_ram wStringBuffer4
-	text "."
-
-	para "I tell you, it was"
-	line "huge. Believe me."
+	cont "salvaje."
+	para "Te aseguro que era"
+	line "enorme, en serio."
 	done
 
 UnknownText_0x66bf3:
-	text "I'm fishing on"
+	text "Estoy pescando en"
 	line "@"
 	text_ram wStringBuffer5
 	text ","
-
-	para "but nothing's"
-	line "biting today."
-
-	para "Help me while my"
-	line "time away, come"
-	cont "over for a battle."
+	cont "pero hoy no pican."
+	para "Ayúdame a pasar"
+	line "el rato. Ven a"
+	cont "luchar conmigo."
 	done
 
 UnknownText_0x66c58:
-	text "All right, later."
+	text "¡Hasta luego!"
 	done
 
 UnknownText_0x66c6b:
-	text "I snagged an item"
-	line "while fishing."
-
-	para "Come pick it up on"
+	text "Enganché un"
+	line "objeto pescando."
+	para "Recógelo en"
 	line "@"
 	text_ram wStringBuffer5
 	text "."
 	done
 
 WiltonHaventFoundAnythingText:
-	text "Nah, I haven't"
-	line "found anything"
-
-	para "that's worth your"
-	line "time."
-
-	para "You have to have"
-	line "patience."
+	text "Nada, no he"
+	line "encontrado nada"
+	para "que merezca la"
+	line "pena."
+	para "Debes ser"
+	line "paciente."
 	done
 
 WiltonNotBitingText:
-	text "Sigh…"
-	line "They're not biting"
-
-	para "like before on"
-	line "@"
+	text "(Suspiro…)"
+	line "Ya no pican en"
+	para "@"
 	text_ram wStringBuffer5
-	text "…"
-
-	para "You have to come"
-	line "for a battle!"
+	line "como antes…"
+	para "¡Tienes que venir"
+	line "a luchar!"
 	done
 
-WiltonWantThisText:
-	text "Don't you want"
-	line "this item?"
+WiltonWantThisText: 
+	text "¿No quieres"
+	line "este objeto?"
 
-	para "Hah? You don't"
-	line "know where?"
+	para "¿Eh? ¿No sabes"
+	line "dónde está?"
 
 	para "@"
 	text_ram wStringBuffer5
 	text "…"
-	line "Just head from"
+	line "¡Ve desde CIUDAD"
 
-	para "STAND CITY toward"
-	line "BLUE FOREST!" ; he's on route 112
+	para "ENHIESTA hacia"
+	line "el BOSQUE AZUL!"
 	done
 
 UnknownText_0x66dab:
-	text "Anyway, we'll chat"
-	line "again!"
+	text "¡Bueno, volveremos"
+	line "a charlar!"
 	done
 
 UnknownText_0x66dc5:
-	text "Are you still on"
-	line "your journey?"
-
-	para "I remain dedicated"
-	line "to my training."
-
-	para "Oooooaaarrrgh!"
+	text "¿Continúas"
+	line "viajando?"
+	para "Yo sigo entrenán-"
+	line "dome a fondo."
+	para "¡Oooooaaarrrgh!"
 	done
 
 UnknownText_0x66e17:
-	text "I'm in training"
-	line "now. I apologize,"
-
-	para "but call me back"
-	line "another time."
-
-	para "Oooooaaarrrgh!"
+	text "Ahora estoy entre-"
+	line "nándome. Tendrás"
+	para "que llamarme en"
+	line "otro momento."
+	para "¡Oooooaaarrrgh!"
 	done
 
 UnknownText_0x66e67:
-	text "I apologize, but I"
-	line "don't have time to"
-
-	para "chat while I am in"
-	line "training!"
-
-	para "I'll have time to"
-	line "chat tomorrow!"
-
-	para "Yiiihah!"
+	text "¡Lo siento, pero"
+	line "no tengo tiempo"
+	para "para hablar cuan-"
+	line "do me entreno!"
+	para "¡Mañana podremos"
+	line "charlar un rato!"
+	para "¡Yiiija!"
 	done
 
 UnknownText_0x66ed3:
-	text "I plan to take a"
-	line "lunch break, so"
-
-	para "come see me then!"
-	line "Ayiiiyah!"
+	text "Voy a parar para"
+	line "comer, así que…"
+	para "¡Búscame entonces!"
+	line "¡Yiiija!"
 	done
 
-KenjiBreakText:
-	text "I'm taking a break"
-	line "on ROUTE 45!" ; kenji seems to be unused, can't find his location
+KenjiBreakText: ; no usado
+	text "¡Estoy descansando"
+	line "en la RUTA 45!"
 
-	para "Why not drop by if"
-	line "you are free?"
+	para "¿Por qué no te"
+	line "pasas un rato?"
 	done
 
 UnknownText_0x66f52:
-	text "I rested up over"
-	line "my lunch break."
-
-	para "Now it's time to"
-	line "resume training!"
-
-	para "Oooryaah!"
+	text "Descansé durante"
+	line "la hora de comer."
+	para "¡Ahora toca volver"
+	line "a entrenarse!"
+	para "¡Oooriaa!"
 	done
 
 ParryNoMatchText:
-	text "Nothing can match"
-	line "my @"
+	text "No hay nada como"
+	line "mi @"
 	text_ram wStringBuffer4
-	text " now."
+	text "."
 	done
 
 UnknownText_0x66fc0:
-	text "Yeah, we KO'd a"
-	line "wild @"
+	text "¡Noqueamos a un"
+	line "@"
 	text_ram wStringBuffer4
-	text "!"
-
-	para "That was OK, but I"
-	line "wanted to get it…"
+	cont "salvaje!"
+	para "Estuvo bien, pero"
+	line "quería atraparlo…"
 	done
 
 UnknownText_0x67001:
-	text "And yesterday, we"
-	line "spotted a wild"
-
-	para "@"
+	text "Y ayer vimos a"
+	line "un @"
 	text_ram wStringBuffer4
-	text "."
-	line "We were debating"
-
-	para "whether to catch"
-	line "it or beat it."
-
-	para "When along came"
-	line "another guy who"
-
-	para "caught it!"
-	line "How about that!"
+	para "salvaje. Nos pre-"
+	line "guntábamos si de-"
+	cont "bíamos atraparlo"
+	cont "o golpearlo."
+	para "¡Entonces llegó un"
+	line "chico y lo atrapó!"
+	cont "¿Qué te parece?"
 	done
 
 UnknownText_0x67096:
-	text "You're thinking"
-	line "you'd like to"
-
-	para "battle me. Am I"
-	line "right or what?"
-
-	para "Yep! We'll meet on"
+	text "Estás pensando que"
+	line "te gustaría luchar"
+	para "conmigo, ¿no es"
+	line "cierto?"
+	para "¡Sí! ¡Nos vemos en"
 	line "@"
 	text_ram wStringBuffer5
 	text "!"
 	done
 
 UnknownText_0x670eb:
-	text "OK, give me a call"
-	line "again!"
+	text "Vale, ¡vuelve a"
+	line "llamarme!"
 	done
 
 ParryBattleWithMeText:
-	text "You'll battle with"
-	line "me again, right?"
+	text "Volveremos a"
+	line "luchar, ¿verdad?"
 	done
 
 ParryHaventYouGottenToText:
-	text "Haven't you gotten"
-	line "to @"
+	text "¿No has llegado a"
+	line "@"
 	text_ram wStringBuffer5
 	text "?"
-
-	para "Waiting here isn't"
-	line "bad, but I'd sure"
-	cont "like to battle!"
+	para "¡Esperar aquí no"
+	line "está tan mal, pero"
+	cont "preferiría luchar!"
 	done
 
 UnknownText_0x6717a:
+	text "El @"
 	text_ram wStringBuffer3
-	text "'s @"
+	text " de"
+	line "@"
 	text_ram wStringBuffer4
 	text_start
-	line "is much stronger"
-	cont "than before!"
+	text " está"
+	para "mucho más fuerte"
+	line "que antes."
 	done
 
 UnknownText_0x671a4:
-	text "And, and…"
-	line "I just battled and"
-	cont "beat @"
+	text "Y, y…"
+	line "¡Acabo de derrotar"
+	cont "a @"
 	text_ram wStringBuffer4
 	text "!"
-
-	para "I've raised my"
-	line "#MON properly!"
+	para "¡He entrenado bien"
+	line "a mis #MON!"
 	done
 
 UnknownText_0x671eb:
-	text "But, but…"
-
-	para "A wild @"
+	text "Pero, pero…"
+	para "Se me ha vuelto a"
+	line "escapar un"
+	para "@"
 	text_ram wStringBuffer4
 	text_start
-	line "got away from me"
-
-	para "again. It's just"
-	line "not fair!"
+	line "salvaje…"
+	para "¡No es justo!"
 	done
 
 UnknownText_0x6722e:
-	text "I'm ERIN. Want to"
-	line "battle me again?"
-
-	para "I won't lose this"
-	line "time!"
-
-	para "I'll be waiting on"
+	text "¿Luchamos de"
+	line "nuevo?"
+	para "¡Esta vez no"
+	line "perderé!"
+	para "¡Te espero en"
 	line "@"
 	text_ram wStringBuffer5
 	text "!"
 	done
 
 UnknownText_0x67281:
-	text "See you. Bye-bye!"
+	text "¡Hasta la vista!"
 	done
 
 ErinWorkingHardText:
-	text "I'm working hard"
-	line "to raise my"
+	text "¡Trabajo duro para"
+	line "entrenar a mis"
 	cont "#MON!"
-
-	para "Come back for"
-	line "another battle!"
+	para "¡Vuelve para"
+	line "luchar de nuevo!"
 	done
 
 ErinComeBattleText:
-	text "Oh, <PLAY_G>!"
-	line "Come battle ERIN!"
-
-	para "I'll be waiting on"
+	text "¡Oh, <PLAY_G>!"
+	line "¡Lucha con ELISA!"
+	para "¡Te espero en"
 	line "@"
 	text_ram wStringBuffer5
 	text "!"

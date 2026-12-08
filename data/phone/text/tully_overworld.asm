@@ -1,73 +1,70 @@
 TullyAskNumber1Text:
-	text "Hey, you're trying"
-	line "to be the ultimate"
-
-	para "trainer too? Then"
-	line "we're comrades!"
-
-	para "If I find any more"
-	line "items by the"
-
-	para "water, I'll give"
-	line "you some."
-
-	para "Just give me your"
-	line "phone number."
+	text "¿Tú también estás"
+	line "intentando ser el"
+	para "no va más entre-"
+	line "nando #MON?"
+	para "¡Entonces somos"
+	line "camaradas!"
+	para "Si encuentro más"
+	line "objetos en el"
+	para "agua, te daré"
+	line "alguno."
+	para "Sólo debes darme"
+	line "tu número de"
+	cont "teléfono."
 	done
 
 TullyAskNumber2Text:
-	text "If I find any more"
-	line "items by the"
-
-	para "water, I'll give"
-	line "you some."
-
-	para "Just give me your"
-	line "phone number."
+	text "Si encuentro más"
+	line "objetos en el"
+	para "agua, te daré"
+	line "alguno."
+	para "Sólo debes darme"
+	line "tu número de"
+	cont "teléfono."
 	done
 
 TullyNumberAcceptedText:
-	text "You'll be hearing"
-	line "from me if I find"
-	cont "something good."
+	text "Sabrás de mí si"
+	line "encuentro algo"
+	cont "bueno."
 	done
 
 TullyNumberDeclinedText:
-	text "Is that so? Then"
-	line "I'll just have to"
-	cont "use them myself."
+	text "¿Ésas tenemos?"
+	line "Entonces tendré"
+	para "que usarlos yo"
+	line "mismo."
 	done
 
 TullyPhoneFullText:
-	text "Your phone list is"
-	line "all filled up."
-
-	para "Come back if you"
-	line "make room for me."
+	text "Tu agenda de"
+	line "teléfonos está"
+	cont "completa."
+	para "Vuelve si haces"
+	line "hueco para mí."
 	done
 
 TullyRematchText:
-	text "I've been doing"
-	line "more than just"
-
-	para "fishing since we"
-	line "last met."
-
-	para "You're in for a"
-	line "big surprise!"
+	text "No sólo he estado"
+	line "pescando desde la"
+	para "última vez que nos"
+	line "vimos."
+	para "¡Prepárate para"
+	line "una gran sorpresa!"
 	done
 
 TullyGiftText:
-	text "Hey, there you"
-	line "are!"
-
-	para "Here's a gift, as"
-	line "promised!"
+	text "¡Hola!"
+	line "¡Has venido!"
+	para "¡Aquí está el"
+	line "regalo, tal y como"
+	cont "te prometí!"
 	done
 
 TullyPackFullText:
-	text "Your PACK's full?"
-
-	para "Come back later--"
-	line "that'll do it."
+	text "¿Tienes la MOCHILA"
+	line "llena?"
+	para "Vuelve luego."
+	line "Aquí estaré."
 	done

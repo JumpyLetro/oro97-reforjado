@@ -1,61 +1,62 @@
 AnthonyAskNumber1Text:
-	text "By the way, have"
-	line "you heard of the"
+	text "Por cierto, ¿has"
+	line "oído hablar del"
 	
 	cont "#MON EEVEE?"
 	
-	para "They're usually"
-	line "difficult to find"
-	para "in the wild, but"
-	line "I swear there"
-	para "was once a whole"
-	line "colony of them"
-	para "that moved through"
-	line "this route."
+	para "Suele ser difícil"
+	line "de encontrar, pero"
+	cont "te juro que una"
+	
+	para "vez vi una colonia"
+	line "entera de ellos"
+	para "desplazándose por"
+	line "esta ruta."
 	
 	para "I don't know when"
 	line "they'll be back,"
 	
-	para "but I could call"
-	line "you next time I"
-	cont "see them."
+	para "Puedo llamarte la"
+	line "próxima vez que"
+	cont "los vea."
 
-	para "Feel like swapping"
-	line "phone numbers?"
+	para "¿Quieres inter-"
+	line "cambiar números de"
+	cont "teléfono?"
 	done
 
 AnthonyAskNumber2Text:
-	text "I could call you"
-	line "when I see some"
-	cont "EEVEE."
+	text "Puedo llamarte la"
+	line "próxima vez que"
+	cont "vea algún EEVEE."
 
-	para "Feel like swapping"
-	line "phone numbers?"
+	para "¿Quieres inter-"
+	line "cambiar números de"
+	cont "teléfono?"
 	done
 
 AnthonyNumberAcceptedText:
-	text "Be patient. I'll"
-	line "let you know when"
-	para "EEVEE come on"
-	line "though here!"
+	text "Ten paciencia."
+	line "¡Te buscaré"
+	cont "EEVEE!"
 	done
 
 AnthonyNumberDeclinedText:
-	text "You're cold. I may"
-	line "as well head to"
-	cont "the mountains…"
+	text "Yo también debo"
+	line "encaminarme hacia"
+	cont "las montañas…"
 	done
 
 AnthonyPhoneFullText:
-	text "Your phone's full."
-
-	para "It can't register"
-	line "my phone number."
+	text "Tu teléfono está"
+	line "lleno."
+	para "No puede registrar"
+	line "mi número."
 	done
 
 AnthonyRematchText:
-	text "All righty, then!"
-
-	para "My #MON and I"
-	line "are raring to go!"
+	text "¡Vale, de acuerdo!"
+	para "¡Mis #MON y"
+	line "yo estamos"
+	cont "deseando empezar!"
 	done

@@ -1,10 +1,10 @@
-	db "EVOLUTION@" ; species name
-	dw 100, 140 ; height, weight
+	db "EVOLUCIÓN@" ; species name
+	dw 3, 65 ; height, weight
 
-	db   "Its irregularly"
-	next "configured DNA is"
-	next "affected by its"
+	db   "Es capaz de evolu-"
+	next "cionar de muchas"
+	next "maneras para"
 
-	page "surroundings. It"
-	next "evolves if its en-"
-	next "vironment changes.@"
+	page "adaptarse sin"
+	next "problemas a"
+	next "cualquier medio.@"

@@ -1,10 +1,10 @@
-	db "FREEZE@" ; species name
-	dw 507, 1220 ; height, weight
+	db "CONGELAR@" ; species name
+	dw 17, 554 ; height, weight
 
-	db   "One of the legen-"
-	next "dary bird #MON,"
-	next "it chills moisture"
+	db   "Este legendario"
+	next "pájaro #MON es"
+	next "capaz de hacer que"
 
-	page "in the atmosphere"
-	next "to create snow"
-	next "while flying.@"
+	page "nieve. Al volar,"
+	next "llega a helar el"
+	next "aire.@"

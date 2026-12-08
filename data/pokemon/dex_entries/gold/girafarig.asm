@@ -1,10 +1,10 @@
-	db "DUAL SPIRIT@" ; species name
-	dw 411, 910 ; height, weight
+	db "GRANCUELLO@" ; species name
+	dw 15, 415 ; height, weight
 
-	db   "Both psyches share"
-	next "equal control of"
-	next "the body. Despite"
+	db   "Cuando está en"
+	next "peligro, la cola"
+	next "entra en acción."
 
-	page "ethical quarrels,"
-	next "they are forced"
-	next "to work together.@"
+	page "Usa sus poderes"
+	next "y consigue ahuyen-"
+	next "tar al enemigo.@"

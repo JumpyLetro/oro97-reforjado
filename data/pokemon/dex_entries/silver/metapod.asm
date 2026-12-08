@@ -1,10 +1,10 @@
-	db "COCOON@" ; species name
-	dw 204, 220 ; height, weight
+	db "CAPULLO@" ; species name
+	dw 7, 99 ; height, weight
 
-	db   "It prepares for"
-	next "evolution by har-"
-	next "dening its shell"
+	db   "Ésta es la forma"
+	next "pre-evolucionada."
+	next "En este estado,"
 
-	page "as much as possi-"
-	next "ble to protect its"
-	next "soft body.@"
+	page "sólo puede usar"
+	next "FORTALEZA, así que"
+	next "se queda inmóvil.@"

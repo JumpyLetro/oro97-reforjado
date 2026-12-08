@@ -1,10 +1,10 @@
-	db "TADPOLE@" ; species name
-	dw 403, 1190 ; height, weight
+	db "RENACUAJO@" ; species name
+	dw 13, 540 ; height, weight
 
-	db   "This strong and"
-	next "skilled swimmer is"
-	next "even capable of"
+	db   "Puede utilizar sus"
+	next "fornidos brazos y"
+	next "piernas para ir"
 
-	page "crossing the"
-	next "Pacific Ocean just"
-	next "by kicking.@"
+	page "por la superficie"
+	next "del agua durante"
+	next "medio segundo.@"

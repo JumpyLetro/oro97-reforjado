@@ -17,27 +17,29 @@ RyukyuHotel3FCooltrainerM:
 	jumptextfaceplayer RyukyuHotel3FCooltrainerMText
 	
 RyukyuHotel3FCooltrainerMText:
-	text "Hmm…"
-	para "I need to make"
-	line "sure I've packed"
-	para "everything before"
-	line "I return my ROOM"
-	cont "PASS…"
+	text "Mmm…"
+	para "Tengo que asegu-"
+	line "rarme de haber"
+	para "metido todo en las"
+	line "maletas antes de"
+	cont "devolver el PASE"
+	cont "HOTEL…"
 	done
 	
 RyukyuHotel3FCooltrainerF:
 	jumptextfaceplayer RyukyuHotel3FCooltrainerFText
 	
 RyukyuHotel3FCooltrainerFText:
-	text "This place is"
-	line "huge!"
-	para "I forget where my"
-	line "room is…"
+	text "¡Este sitio es"
+	line "enorme!"
+	para "No recuerdo dónde"
+	line "está mi"
+	cont "habitación…"
 	done
 	
 HotelDoorLockedText3F:
-	text "The door is"
-	line "locked…"
+	text "La puerta está"
+	line "cerrada…"
 	done
 
 RyukyuHotel3F_MapEvents:

@@ -1,10 +1,10 @@
-	db "FIRE BEAR@" ; species name
-	dw 305, 720 ; height, weight
-
-	db   "The fur on its"
-	next "back can become"
-	next "alight with flame"
-
-	page "whenever it wills."
-	next "Touching it causes"
-	next "instant burns.@"
+	db "OSO FUEGO@" ; species name
+	dw 6, 100 ; height, weight
+	
+	db   "Cuando se enfada,"
+	next "dispara un fuego"
+	next "infernal por sus"
+	
+	page "orejas. Intimida a"
+	next "sus rivales con"
+	next "las llamaradas.@"

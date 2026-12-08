@@ -151,83 +151,83 @@ MovementData_0x1a88f7:
 	step_end
 
 AlloyCityRivalText:
-	text "<PLAY_G>!"
-	para "It's been a while!"
-	
-	para "You just got"
-	line "through JADE"
-	cont "FOREST, right?"
-
-	para "I'm actually not"
-	line "in the mood to"
-	cont "battle right now."
-	
-	para "I'm headed back"
-	line "out to the FOREST"
-	para "to look for more"
-	line "#MON!"
-	
-	para "By the way,"
-	
-	para "This city's GYM"
-	line "uses the"
-	cont "STEEL-TYPE."
-	
-	para "So you better be"
-	line "strong enough!"
-	
-	para "Anyways, I'm off!"
-	line "See you around!"
+	text "¡<PLAYER>!"
+	para "¡Cuánto tiempo!"
+	para "Acabas de atraves-"
+	line "ar el BOSQUE JADE,"
+	cont "¿verdad?"
+	para "Es un sitio duro."
+	para "¡Pero está lleno"
+	line "de #MON!"
+	para "Ahora mismo no"
+	line "tengo ganas de"
+	cont "combatir."
+	para "Voy a regresar al"
+	line "BOSQUE para seguir"
+	cont "buscando #MON."
+	para "¡No puedo esperar"
+	line "a tener los"
+	para "#MON más fuer-"
+	line "tes de todos en mi"
+	cont "equipo!"
+	para "Por cierto, la"
+	line "ciudad está muy"
+	cont "bien."
+	para "¡Hay una LÍDER de"
+	line "GIMNASIO que usa"
+	cont "el tipo acero!"
+	para "¡Nunca había oído"
+	line "hablar de ese"
+	cont "tipo!"
+	para "¡Bueno, me voy!"
+	line "¡Nos vemos!"
 	done
 
 AlloyCityBetaGirlText:
-	text "I've always had"
-	line "a dream to move"
-	para "farther north"
-	line "where it snows."
+	text "Siempre he soñado"
+	line "con ir más al"
+	cont "norte, donde"
+	cont "nieva."
 	done
 
 AlloyCityYoungsterPokegearText:
-	text "That thing you"
-	line "have--it's a #-"
-	cont "GEAR, right? Wow,"
-	cont "that's cool."
+	text "Eso que tienes es"
+	line "un #GEAR,"
+	para "¿verdad? ¡Uauu!"
+	line "¡Es genial!"
 	done
 
 AlloyCityYoungsterPokedexText:
-	text "Wow, you have a"
+	text "¡Uauu, tienes una"
 	line "#DEX!"
-
-	para "That is just so"
-	line "awesome."
+	para "Es realmente"
+	line "increíble."
 	done
 
 AlloyCityFisherText:
-	text "The canal that"
-	line "runs through this"
-	para "city is a sight"
-	line "to behold at"
-	cont "sunset."
+	text "El canal que pasa"
+	line "a través de la"
+	para "ciudad es precioso"
+	line "contemplarlo al"
+	cont "atardecer."
 	done
 
 AlloyCitySignText:
-	text "ALLOY CITY"
-
-	para "A bustling city"
-	line "by rough waters"
+	text "CIUDAD ALEAR"
+	para "Una ciudad"
+	line "bulliciosa con"
+	cont "aguas bravas"
 	done
 
 AlloyGymSignText:
-	text "ALLOY CITY"
-	line "#MON GYM"
-	cont "LEADER: JASMINE"
-
-	para "The Steel-Clad"
-	line "Defense Girl"
+	text "LÍDER DEL GIMNASIO"
+	line "#MON DE CIUDAD"
+	cont "ALEAR: YASMINA"
+	para "La chica de acero"
 	done
 
 AlloyFightingDojoSignText:
-	text "FIGHTING DOJO"
+	text "DOJO KARATE"
 	done
 
 AlloyCity_MapEvents:

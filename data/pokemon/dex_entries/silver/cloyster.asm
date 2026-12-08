@@ -1,10 +1,10 @@
-	db "BIVALVE@" ; species name
-	dw 411, 2920 ; height, weight
+	db "BIVALVO@" ; species name
+	dw 15, 1325 ; height, weight
 
-	db   "CLOYSTER that live"
-	next "in seas with harsh"
-	next "tidal currents"
+	db   "Ni el misil más"
+	next "devastador podría"
+	next "destrozarle los"
 
-	page "grow large, sharp"
-	next "spikes on their"
-	next "shells.@"
+	page "pinchos que tiene."
+	next "Son aún más duros"
+	next "que la concha.@"

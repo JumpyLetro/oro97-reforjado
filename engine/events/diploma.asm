@@ -36,17 +36,17 @@ PlaceDiplomaOnScreen:
 	ret
 
 .Player:
-	db "PLAYER@"
+	db "JUGADOR@"
 
 .EmptyString:
 	db "@"
 
 .Certification:
-	db   "This certifies"
-	next "that you have"
-	next "completed the"
-	next "new #DEX."
-	next "Congratulations!"
+	db   "Esto certifica"
+	next "que has"
+	next "completado la"
+	next "nueva #DEX."
+	next "¡Enhorabuena!"
 	db   "@"
 
 PrintDiplomaPage2:
@@ -75,7 +75,7 @@ PrintDiplomaPage2:
 	call PrintNum
 	ret
 
-.PlayTime: db "PLAY TIME@"
+.PlayTime: db "TIEMPO J.@"
 .GameFreak: db "GAME FREAK@"
 
 DiplomaGFX:

@@ -1,10 +1,10 @@
-	db "COTTONWEED@" ; species name
-	dw 207, 70 ; height, weight
+	db "ALGADÓN@" ; species name
+	dw 8, 30 ; height, weight
 
-	db   "Once it catches"
-	next "the wind, it deft-"
-	next "ly controls its"
+	db   "Aunque sople el"
+	next "viento más fuerte,"
+	next "es capaz de con-"
 
-	page "cotton-puff spores"
-	next "to float, even"
-	next "around the world.@"
+	page "trolar los pompo-"
+	next "nes y moverse por"
+	next "donde quiera.@"

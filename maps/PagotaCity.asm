@@ -94,108 +94,107 @@ KurtsDoorLocked_Movement:
 
 	
 KurtsDoorLockedText:
-	text "It's locked…"
+	text "Está cerrado…"
 	done
 
 PagotaCityLassText:
-	text "Ghosts are rumored"
-	line "to appear in"
-	cont "BRASS TOWER."
-
-	para "They said normal-"
-	line "type #MON moves"
-
-	para "had no effect on"
-	line "ghosts."
+	text "Dicen que en la"
+	line "TORRE LATÓN hay"
+	cont "fantasmas."
+	para "Y que los #MON"
+	line "de tipo normal no"
+	para "afectan a los"
+	line "fantasmas."
 	done
 
 PagotaCitySuperNerdText:
-	text "Hey, you're a"
-	line "#MON trainer?"
-
-	para "If you beat the"
-	line "GYM LEADER here,"
-
-	para "you'll be ready"
-	line "for prime time!"
+	text "¿Entrenas #MON?"
+	para "¡Si ganas a este"
+	line "LÍDER de GIMNASIO,"
+	para "estarás en el"
+	line "camino del éxito!"
 	done
 
 PagotaCityGrampsText:
-	text "FALKNER is a fine"
-	line "GYM LEADER."
+	text "PEGASO es un buen"
+	line "LÍDER de GIMNASIO."
 
-	para "His FLYING-TYPE"
-	line "bird #MON are"
-	para "trained to perform"
-	line "in parades and"
-	cont "other events."
+	para "Entrena a sus"
+	line "#MON pájaro" 
+	para "de tipo volador"
+	line "para actuar en"
+	cont "desfiles y"
+	cont "otros eventos."
 	done
 	
 PagotaCityGramps2Text:
-	text "I'm sorry…"
-	para "The TOWER is being"
-	line "cleaned right now."
+	text "Lo siento…"
+	para "Estamos limpiando"
+	line "la TORRE ahora."
 
-	para "Please come back"
-	line "later."
+	para "Vuelve más tarde,"
+	line "por favor."
 	done
 	
 PagotaCityGuardText:
-	text "The GYM LEADER"
-	para "is absent right"
-	line "now."
+	text "El LÍDER del"
+	para "GIMNASIO está"
+	line "fuera ahora."
 
-	para "Please come back"
-	line "later."
+	para "Vuelve más tarde,"
+	line "por favor."
 	done
 
 PagotaCityYoungsterText:
-	text "Behind me is the"
-	line "BRASS TOWER!"
+	text "¡Detrás de mí está"
+	line "la TORRE LATÓN!"
+
+	para "Muchos entrena-"
+	line "dores intentan"
 	
-	para "Many trainers try"
-	line "to climb it to get"
-	cont "the ELDER's bles-"
-	cont "sing."
+	para "subirla para reci-"
+	line "bir la bendición"
+	cont "del ANCIANO."
 	
-	para "Without it, you"
-	line "can't challenge"
-	cont "the GYM."
+	para "Sin ella, no"
+	line "podrás desafiar"
+	cont "a este GIMNASIO."
 	done
 
 PagotaCitySignText:
-	text "PAGOTA CITY"
-
-	para "Timeless as the"
-	line "stars above."
+	text "CIUDAD PAGOTA"
+	para "Tan eterna como"
+	line "las estrellas"
+	cont "sobre ella"
 	done
 
 PagotaGymSignText:
-	text "PAGOTA CITY"
-	line "#MON GYM"
-	cont "LEADER: FALKNER"
-
-	para "The Elegant Master"
-	line "of Flying #MON"
+	text "LÍDER DEL GIMNASIO"
+	line "#MON DE CIUDAD"
+	cont "PAGOTA: PEGASO"
+	para "El elegante"
+	line "maestro de los"
+	cont "#MON voladores"
 	done
 
 BrassTowerSignText:
-	text "BRASS TOWER"
-
-	para "Experience the"
-	line "Way of #MON"
+	text "TORRE LATÓN"
+	para "Experimenta el"
+	line "camino de los"
+	cont "#MON"
 	done
 
 EarlsPokemonAcademySignText:
-	text "EARL'S ART HOUSE"
+	text "GALERÍA DE ARTE"
+	line "DE GABRIEL"
 	done
 	
 KurtsHouseSignText:
-	text "KURT'S HOUSE"
+	text "CASA DE CÉSAR"
 	done
 	
 BillsHouseSign2Text:
-	text "BILL'S HOUSE"
+	text "CASA DE BILL"
 	done
 	
 

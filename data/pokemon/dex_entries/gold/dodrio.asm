@@ -1,10 +1,10 @@
-	db "TRIPLEBIRD@" ; species name
-	dw 511, 1880 ; height, weight
+	db "AVE TRIPLE@" ; species name
+	dw 18, 852 ; height, weight
 
-	db   "It collects data "
-	next "and plans three"
-	next "times as wisely,"
+	db   "Más vale no perder"
+	next "de vista ninguna"
+	next "de las 3 cabezas."
 
-	page "but it may think"
-	next "too much and be-"
-	next "come immobilized.@"
+	page "De lo contrario,"
+	next "el número de pico-"
+	next "tazos será enorme.@"

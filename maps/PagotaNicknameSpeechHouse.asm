@@ -3,6 +3,11 @@
 	const PAGOTANICKNAMESPEECHHOUSE_LASS
 	const PAGOTANICKNAMESPEECHHOUSE_BIRD
 
+GetLanguage_PagotaNicknameSpeechHouse:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 PagotaNicknameSpeechHouse_MapScripts:
 	db 0 ; scene scripts
 
@@ -12,34 +17,85 @@ PagotaNicknameSpeechHouseTeacherScript:
 	jumptextfaceplayer PagotaNicknameSpeechHouseTeacherText
 
 PagotaNicknameSpeechHouseLassScript:
-	jumptextfaceplayer PagotaNicknameSpeechHouseLassText
+	faceplayer 	
+	opentext 	
+	callasm GetLanguage_PagotaNicknameSpeechHouse
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext PagotaNicknameSpeechHouseLassText_ENG
+	jump .Continue
+.Spanish:
+	writetext PagotaNicknameSpeechHouseLassText_ESP
+	jump .Continue
+.Japanese:
+	writetext PagotaNicknameSpeechHouseLassText_JPN
+	jump .Continue
+.Continue:
+	waitbutton 	
+	closetext 	
+	end
 
 PagotaNicknameSpeechHouseBirdScript:
 	faceplayer
 	opentext
-	writetext PagotaNicknameSpeechHouseBirdText
+	callasm GetLanguage_PagotaNicknameSpeechHouse
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext PagotaNicknameSpeechHouseBirdText_ENG
+	jump .Continue
+.Spanish:
+	writetext PagotaNicknameSpeechHouseBirdText_ESP
+	jump .Continue
+.Japanese:
+	writetext PagotaNicknameSpeechHouseBirdText_JPN
+	jump .Continue
+
+.Continue:
 	cry PIDGEY
 	waitbutton
 	closetext
 	end
 
 PagotaNicknameSpeechHouseTeacherText:
-	text "She uses the names"
-	line "of her favorite"
-	cont "things to eat."
-
-	para "For the nicknames"
-	line "she gives to her"
-	cont "#MON, I mean."
+	text "Usa los nombres"
+	line "de sus comidas"
+	cont "favoritas."
+	para "Quiero decir,"
+	line "como motes para"
+	cont "sus #MON."
 	done
 
-PagotaNicknameSpeechHouseLassText:
-	text "I call my PIDGEY"
-	line "STRAWBERRY!"
+PagotaNicknameSpeechHouseLassText_ENG:
+	text "¡A mi PIDGEY le"
+	line "llamo FRESITA!"
+	done
+PagotaNicknameSpeechHouseLassText_ESP:
+	text "¡A mi PICHOMINO le"
+	line "llamo FRESITA!"
+	done
+PagotaNicknameSpeechHouseLassText_JPN:
+	text "¡A mi POPPO le"
+	line "llamo FRESITA!"
 	done
 
-PagotaNicknameSpeechHouseBirdText:
-	text "STRAWBERRY: Pijji!"
+PagotaNicknameSpeechHouseBirdText_ENG:
+	text "FRESITA: ¡Pidgey!"
+	done
+
+PagotaNicknameSpeechHouseBirdText_ESP:
+	text "FRESITA: ¡Pichomí!"
+	done
+
+PagotaNicknameSpeechHouseBirdText_JPN:
+	text "FRESITA: ¡Poppo!"
 	done
 
 PagotaNicknameSpeechHouse_MapEvents:

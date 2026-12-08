@@ -1,10 +1,10 @@
-	db "BALL@" ; species name
-	dw 311, 1470 ; height, weight
+	db "BOLA@" ; species name
+	dw 12, 666 ; height, weight
 
-	db   "It is dangerous."
-	next "If it has too much"
-	next "electricity and"
+	db   "Cuanta más energía"
+	next "almacena, mayor"
+	next "velocidad alcanza."
 
-	page "has nothing to do,"
-	next "it amuses itself"
-	next "by exploding.@"
+	page "Aunque, el riesgo"
+	next "de que explote es"
+	next "también mayor.@"

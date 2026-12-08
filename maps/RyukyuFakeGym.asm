@@ -233,7 +233,7 @@ RyukyuFakeGymPokefanMScript:
 	end
 	
 .eggname2
-	db "EGG@"
+	db "HUEVO@"
 	
 TrainerLassLindaGrass:
 	trainer LASS, LINDA1, EVENT_BEAT_LASS_LINDA, LindaSeenText, LindaWinText, 0, .Script	
@@ -335,166 +335,194 @@ RyukyuFakeGymGuyScript:
 	end
 
 GymGuyFakeGymAfterText:
-	text "It's always fun to"
-	line "face off against"
-	para "a GYM, whether or"
-	line "not you actually"
-	cont "get a BADGE."
+	text "Desafiar un"
+	line "GIMNASIO siempre"
+	para "resulta divertido,"
+	line "consigas una"
+	cont "MEDALLA o no."
 	done
 	
 GymGuyText:
-	text "What's this?"
-	para "A #MON GYM?"
-	para "Well, not quite."
-	para "TREVOR here has"
-	line "always wanted to"
-	cont "be a GYM LEADER."
-	para "It's a long and"
-	line "difficult process"
-	para "to make it"
-	line "official, though."
-	para "But we're here,"
-	line "playing the part"
-	para "until he can do it"
-	line "for real!"
+	text "¿Qué es esto?"
+	para "¿Un GIMNASIO"
+	line "#MON?"
+	para "Bueno, no del"
+	line "todo."
+	para "SERGI siempre"
+	line "quiso ser LÍDER de"
+	cont "GIMNASIO."
+	para "Aunque serlo de"
+	line "manera oficial es"
+	cont "un proceso largo y"
+	cont "tedioso."
+	para "¡Pero aquí"
+	line "estamos, haciendo"
+	para "lo que nos toca"
+	line "hasta que pueda"
+	cont "serlo de verdad!"
 	done
 	
 GymGuyGrassText:
-	text "Oh, yeah. He uses"
-	line "GRASS #MON."
-	para "I'm sure you know"
-	line "what you'd need to"
-	cont "do to win."
+	para "Ah, sí. Usa"
+	line "#MON de tipo"
+	cont "planta."
+	para "Seguro que ya"
+	line "sabes qué necesi-"
+	cont "tas para ganar."
 	done
 	
 GymGuyFireText:
-	text "Oh, yeah. He uses"
-	line "FIRE #MON."
-	para "I'm sure you know"
-	line "what you'd need to"
-	cont "do to win."
+	para "Ah, sí. Usa"
+	line "#MON de tipo"
+	cont "fuego."
+	para "Seguro que ya"
+	line "sabes qué necesi-"
+	cont "tas para ganar."
 	done
 	
 GymGuyWaterText:
-	text "Oh, yeah. He uses"
-	line "WATER #MON."
-	para "I'm sure you know"
-	line "what you'd need to"
-	cont "do to win."
+	para "Ah, sí. Usa"
+	line "#MON de tipo"
+	cont "agua."
+	para "Seguro que ya"
+	line "sabes qué necesi-"
+	cont "tas para ganar."
 	done
 
 TakeGoodCareOfStarter2:
-	text "Take good care of"
-	line "that #MON!"
-	para "It's one of my"
-	line "favorite kinds!"
+	text "¡Cuida bien de ese"
+	line "#MON!"
+	para "¡Es uno de mis"
+	line "favoritos!"
 	done
 	
 HaveStarter2Egg:
-	text "Wow! That was a"
-	line "great battle!"
-	para "I feel like a real"
-	line "GYM LEADER, even"
-	cont "though I lost."
-	para "I can't give you"
-	line "a badge, but I've"
-	para "got an EGG of a"
-	line "rare #MON of"
-	cont "my favorite type!"
-	para "Here, have this!"
+	text "¡Guau! ¡Menudo"
+	line "combate!"
+	para "Me siento como"
+	line "todo un LÍDER de"
+	para "GIMNASIO, incluso"
+	line "aunque haya"
+	cont "perdido."
+	para "¡Como no puedo"
+	line "darte una MEDALLA,"
+	para "te daré un HUEVO"
+	line "de un #MON"
+	cont "raro de mi tipo"
+	cont "favorito!"
+	para "¡Esto es para ti!"
 	done
 	
 NoRoomForStarter2:
-	text "Oh, wait! You need"
-	line "to make room!"
+	text "¡Espera!"
+	line "¡Necesitas hacerle"
+	cont "un hueco!"
 	done
 
 
 TrevorLossTextFake:
-	text "I'm good at this!"
+	text "¡Esto se me da"
+	line "bien!"
 	done
 	
 TrevorWinTextFake:
-	text "Bahah! What a good"
-	line "time that was!"
+	text "¡Jaja! ¡Qué buena"
+	line "experiencia!"
 	done
 	
 TrevorBeforeText:
-	text "Hey there!"
-	para "Welcome to my GYM!"
-	para "…Well, it's not"
-	line "an official one."
-	para "But one day!"
-	para "I'm going to be a"
-	line "GYM LEADER!"
-	para "As for now though,"
-	line "I can at least act"
-	cont "the part."
-	para "And there's"
-	line "nothing more I"
-	para "love than a good"
-	line "battle!"
+	text "¡Hola!"
+
+	para "¿Qué te parece mi"
+	line "GIMNASIO?"
+
+	para "Aunque no es uno"
+	line "oficial…"
+
+	para "¡Pero ya verás!"
+
+	para "¡Un día seré LÍDER"
+	line "de GIMNASIO!"
+
+	para "Por ahora, solo"
+	line "puedo actuar como"
+	cont "tal."
+
+	para "¡Y no hay nada que"
+	line "me guste más que"
+	cont "un buen combate!"
 	done
 	
 TrevorGrassText:	
-	text "GRASS type #MON"
-	line "are my favorite!"
-	para "Their vines and"
-	line "leaves will beat"
-	cont "you down!"
-	para "Are you ready?"
+	para "¡Los #MON de"
+	line "tipo planta son"
+	cont "mis favoritos!"
+
+	para "¡Sus hojas y sus"
+	line "cepas acabarán"
+	cont "contigo!"
+
+	para "¿Estás listo?"
 	done
 
 TrevorFireText:	
-	text "FIRE type #MON"
-	line "are my favorite!"
-	para "They'll burn you"
-	line "if you take them"
-	cont "on!"
-	para "Are you ready?"
+	para "¡Los #MON de"
+	line "tipo fuego son mis"
+	cont "favoritos!"
+
+	para "¡Acabarás chamus-"
+	line "cado si los"
+	cont "enfrentas!"
+
+	para "¿Estás listo?"
 	done
 	
 TrevorWaterText:	
-	text "WATER type #MON"
-	line "are my favorite!"
-	para "They'll drench you"
-	line "if you take them"
-	cont "on!"
-	para "Are you ready?"
+	para "¡Los #MON de"
+	line "tipo agua son mis"
+	cont "favoritos!"
+
+	para "¡Te dejarán"
+	line "empapado si los"
+	cont "enfrentas!"
+
+	para "¿Estás listo?"
 	done
 	
 JasonSeenText:
-	text "Can you handle"
-	line "this GYM?"
+	text "¿Puedes soportar"
+	line "este GIMNASIO?"
 	done
 	
 JasonWinText:
-	text "I got scorched!"
+	text "¡Me has"
+	line "chamuscado!"
 	done
 	
 JasonAfterBattleText:
-	text "TREVOR is always"
-	line "trying to be a"
-	cont "GYM LEADER."
-	
-	para "I hope he can"
-	line "become one"
-	cont "someday."
+	text "SERGI siempre"
+	line "quiso ser LÍDER de"
+	cont "GIMNASIO."
+
+	para "Pero es complicado"
+	line "conseguir la"
+	cont "acreditación."
 	done
 	
 LindaSeenText:
-	text "Isn't it fun in"
-	line "here?"
+	text "¿A qué es muy di-"
+	line "vertido esto?"
 	done
 	
 LindaWinText:
-	text "A pretend GYM is"
-	line "so much fun!"
+	text "¡Es muy divertido"
+	line "estar en un"
+	cont "GIMNASIO de pega!"
 	done
 	
 LindaAfterBattleText:
-	text "TREVOR is tough."
-	line "Good luck!"
+	text "SERGI es duro."
+	line "¡Buena suerte!"
 	done
 
 	

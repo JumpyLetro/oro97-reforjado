@@ -41,12 +41,12 @@ MainMenu:
 	dw .Strings
 
 .Strings:
-	db "CONTINUE@"
-	db "NEW GAME@"
-	db "OPTION@"
-	db "MYSTERY GIFT@"
-	db "MOBILE@"
-	db "MOBILE STUDIUM@"
+	db "CONTINUAR@"
+	db "JUEGO NUEVO@"
+	db "OPCIÓN@"
+	db "REGALO MIST@"
+	db "MÓVIL@"
+	db "ESTUDIO MÓVIL@"
 
 .Jumptable:
 	dw MainMenu_Continue
@@ -280,7 +280,7 @@ MainMenu_PrintCurrentTimeAndDay:
 	ret
 
 .TimeNotSet:
-	db "TIME NOT SET@"
+	db "HORA NO FIJADA@"
 
 .UnusedText:
 	; Clock time unknown
@@ -304,17 +304,17 @@ MainMenu_PrintCurrentTimeAndDay:
 	
 	
 .VersionNumberPrint:
-	db "    v6.1e@"
+	db "  v0.8.5@"
 
 
 .Days:
-	db "SUNDAY   @"
-	db "MONDAY   @"
-	db "TUESDAY  @"
-	db "WEDNESDAY@"
-	db "THURSDAY @"
-	db "FRIDAY   @"
-	db "SATURDAY @"
+	db "DOMINGO@"
+	db "LUNES@"
+	db "MARTES@"
+	db "MIÉRCOLES@"
+	db "JUEVES@"
+	db "VIERNES@"
+	db "SÁBADO@"
 .Day:
 	db "@"
 

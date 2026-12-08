@@ -86,52 +86,41 @@ KogasRoom_EnterMovement:
 	step_end
 
 KogaScript_KogaBeforeText:
-	text "Fwahahahaha!"
-
-	para "I am KOGA of the"
-	line "ELITE FOUR."
-
-	para "I live in shadows,"
-	line "a ninja!"
-
-	para "My intricate style"
-	line "will confound and"
-	cont "destroy you!"
-
-	para "Confusion, sleep,"
-	line "poison…"
-
-	para "Prepare to be the"
-	line "victim of my sin-"
-	cont "ister technique!"
-
-	para "Fwahahahaha!"
-
-	para "#MON is not"
-	line "merely about brute"
-
-	para "force--you shall"
-	line "see soon enough!"
+	text "¡Ja, ja, ja!"
+	para "Soy KOGA, del ALTO"
+	line "MANDO. Vivo en las"
+	para "sombras, como un"
+	line "ninja."
+	para "¡Te confundiré y"
+	line "te destruiré con"
+	cont "mi estilo!"
+	para "Confusión, sueño,"
+	line "veneno…"
+	para "¡Prepárate para"
+	line "ser víctima de"
+	cont "mis técnicas!"
+	para "¡Ja, ja, ja!"
+	para "Los #MON no"
+	line "utilizan sólo"
+	para "la fuerza bruta."
+	line "¡Ya lo verás!"
 	done
 
 KogaScript_KogaBeatenText:
-	text "Ah!"
-	line "You have proven"
-	cont "your worth!"
+	text "¡Ah! ¡Has demos-"
+	line "trado tu valor!"
 	done
 
 KogaScript_KogaDefeatText:
-	text "I subjected you to"
-	line "everything I could"
-	cont "muster."
-
-	para "But my efforts"
-	line "failed. I must"
-	cont "hone my skills."
-
-	para "Go on to the next"
-	line "room, and put your"
-	cont "abilities to test!"
+	text "He probado contigo"
+	line "todo lo que sé."
+	para "Pero he fallado."
+	para "Debería entrenarme"
+	line "bastante más."
+	para "¡Entra en la"
+	line "siguiente sala"
+	para "y demuestra tus"
+	line "habilidades!"
 	done
 
 KogasRoom_MapEvents:

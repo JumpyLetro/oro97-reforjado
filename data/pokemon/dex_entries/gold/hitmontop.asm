@@ -1,10 +1,10 @@
-	db "HANDSTAND@" ; species name
-	dw 407, 1060 ; height, weight
+	db "BOCA ABAJO@" ; species name
+	dw 14, 480 ; height, weight
 
-	db   "If you become"
-	next "enchanted by its"
-	next "smooth, elegant,"
+	db   "Tras hacer el pino"
+	next "para despistar a"
+	next "su oponente,"
 
-	page "dance-like kicks,"
-	next "you may get"
-	next "drilled hard.@"
+	page "comienza a repar-"
+	next "tir sus increíbles"
+	next "patadas.@"

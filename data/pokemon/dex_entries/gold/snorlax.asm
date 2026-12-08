@@ -1,10 +1,10 @@
-	db "SLEEPING@" ; species name
-	dw 611, 10140 ; height, weight
+	db "DORMILÓN@" ; species name
+	dw 21, 4600 ; height, weight
 
-	db   "What sounds like"
-	next "its cry may ac-"
-	next "tually be its"
+	db   "Este #MON tiene"
+	next "un estómago a"
+	next "prueba de bomba."
 
-	page "snores or the"
-	next "rumblings of its"
-	next "hungry belly.@"
+	page "Aunque coma algo"
+	next "en mal estado, no"
+	next "le afectará.@"

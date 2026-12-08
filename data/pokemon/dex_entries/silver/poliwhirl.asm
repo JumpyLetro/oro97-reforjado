@@ -1,10 +1,10 @@
-	db "TADPOLE@" ; species name
-	dw 303, 440 ; height, weight
+	db "RENACUAJO@" ; species name
+	dw 10, 200 ; height, weight
 
-	db   "The skin on most"
-	next "of its body is"
-	next "moist. However,"
+	db   "Aunque es hábil en"
+	next "tierra, prefiere"
+	next "vivir bajo el"
 
-	page "the skin on its"
-	next "belly spiral feels"
-	next "smooth.@"
+	page "agua, pues hay"
+	next "menos peligros al"
+	next "acecho.@"

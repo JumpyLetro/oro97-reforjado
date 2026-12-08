@@ -76,7 +76,15 @@ ImposterAndCaptainScript:
 	turnobject SHIP_IMPOSTER, UP
 	pause 15
 	opentext
+	checkflag ENGINE_PLAYER_IS_FEMALE
+	iftrue .Female
 	writetext ImposterTellsCaptainText
+	jump ImposterAndCaptainScript2	
+.Female:
+	writetext ImposterTellsCaptainTextF
+	jump ImposterAndCaptainScript2	
+
+ImposterAndCaptainScript2:
 	waitbutton
 	closetext
 	pause 15
@@ -87,8 +95,8 @@ ImposterAndCaptainScript:
 	closetext
 	pause 15
 	applymovement PLAYER, PlayerWalksToCaptain
-	jump CaptainRocketScript
-	
+	jump CaptainRocketScript	
+
 
 BasementDoorScript::
 	opentext
@@ -320,343 +328,330 @@ ImposterLeavesRoom:
 	step_end
 	
 TrashCanBoatText:
-	text "There's nothing in"
-	line "here…"
+	text "Aquí dentro no"
+	line "hay nada…"
 	done
 
 GruntM22SeenText:
-	text "You're pretty far"
-	line "into the ship."
-	para "But you'll go no"
-	line "further!"
+	text "Te has adentrado"
+	line "mucho en el barco."
+	para "¡Pero no llegarás"
+	line "más lejos!"
 	done
 
 GruntM22BeatenText:
-	text "The CAPTAIN won't"
-	line "like this…"
+	text "Al CAPITÁN no le"
+	line "va a gustar esto…"
 	done
 
 GruntM22AfterBattleText:
-	text "You may have won."
+	text "Has ganado, vale."
 	
-	para "But you can't get"
-	line "into the CAPTAIN's"
-	cont "cabin without the"
-	cont "SHIP KEY!"
+	para "¡Pero no podrás"
+	line "entrar en la"
+	cont "cabina del CAPITÁN"
 
-	para "Some other grunt"
-	line "probably has it."
+	para "sin la LLAVE del"
+	line "del BARCO!"
+
+	para "Algún recluta"
+	line "la debe de tener."
 	
-	para "Maybe here on the"
-	line "on the SHIP…"
-	cont "or not…"
-	cont "…who knows?"
+	para "Puede que esté"
+	line "dentro del BARCO…"
+	cont "o no…"
+	cont "… ¿quién sabe?"
 	
-	para "Once the rest of"
-	line "the crew return"
-	cont "from the SANSKRIT"
-	cont "post, we are outta"
-	cont "here!"
+	para "Cuando el resto"
+	line "de la banda en"
+	cont "PUEBLO SÁNSCRITO"
+	cont "vuelva, ¡nos"
+	cont "largamos de aquí!"
 	done
 
 GruntM11SeenText:
-	text "What are you doing"
-	line "here?"
-	para "Don't get in my"
-	line "way!"
+	text "¿Qué haces aquí?"
+	para "¡Fuera de mi"
+	line "camino!"
 	done
 
 GruntM11BeatenText:
-	text "You're getting in"
-	line "my way!"
+	text "¡Estás en mi"
+	line "camino!"
 	done
 
 GruntM11AfterBattleText:
-	text "Really, I'm not up"
-	line "to anything"
-	cont "important."
-	
-	para "I just like to"
-	line "ride on a ship!"
+	text "En serio, no me"
+	line "traigo nada entre"
+	cont "manos."
+	para "Es solo que me"
+	line "gusta ser parte de"
+	para "la tripulación"
+	line "porque así puedo"
+	cont "ir en barco."
 	done
 
 GruntM25SeenText:
-	text "Ha! I bet you"
-	line "weren't expecting"
-	cont "me here!"
-	para "Too bad, cause"
-	line "here I am!"
+	text "¡Ja! ¡Apuesto a"
+	line "que no me espera-"
+	cont "bas aquí!"
+	para "¡Muy mal, porque"
+	line "aquí estoy!"
 	done
 
 GruntM25BeatenText:
-	text "I think I'll stay"
-	line "in this closet…"
+	text "Creo que seguiré"
+	line "en este armario…"
 	done
 
 GruntM25AfterBattleText:
-	text "No one bothers"
-	line "me back here."
+	text "Aquí dentro nadie"
+	line "me molesta."
 	done
 
 GruntM13SeenText:
-	text "I don't care if"
-	line "you're lost."
-
-	para "You show up here,"
-	line "you're nothing but"
-	cont "a victim!"
+	text "¡Qué me importa si"
+	line "te has perdido!"
+	para "Apareciste aquí,"
+	line "¡eres sólo una"
+	cont "víctima!"
 	done
 
 GruntM13BeatenText:
-	text "Urk! Yeah, think"
-	line "you're cool, huh?"
+	text "¡Seguro! Te crees"
+	line "genial, ¿verdad?"
 	done
 
 GruntM13AfterBattleText:
-	text "You must have ice"
-	line "in your veins to"
-	cont "diss TEAM ROCKET."
+	text "Debes de tener"
+	line "hielo en las venas"
+	para "para enfrentarte"
+	line "al TEAM ROCKET."
 	done
 
 UnknownText_0x7c5b0:
-	text "The door's locked…"
+	text "Puerta cerrada…"
 	done
 
 UnknownText_0x7c5c3:
-	text "The door is open."
+	text "Puerta abierta."
 	done
 
 UnknownText_0x7c5d6:
-	text "The SHIP KEY"
-	line "opened the door."
+	text "Puerta abierta con"
+	line "LLAVE del BARCO."
 	done
 
 CaptainRBeforeText:
-	text "I'm impressed that"
-	line "you've reached me."
-	
-	para "It seems my crew"
-	line "couldn't stop you."
-	
-	para "Useless grunts…"
-	
-	para "But our operations"
-	line "here are finished."
+	text "Me impresiona que"
+	line "hayas llegado"
+	cont "hasta mí."
 
-	para "Our plan will"
-	line "continue as"
-	cont "scheduled."
+	para "Parece que mi"
+	line "equipo no pudo"
+	cont "detenerte."
+
+	para "Soldados inútiles…"
+
+	para "Pero nuestras"
+	line "operaciones aquí"
+	cont "han terminado."
+
+	para "Nuestro plan"
+	line "seguirá según"
+	cont "lo previsto."
 	done
 	
 CaptainRTellsImposterOff:
-	text "PROF. OAK!"
+	text "¡PROF. OAK!"
 	done
 	
 ImposterOakIsShocked:
-	text "IMPOSTER OAK: Yes,"
-	line "sir!"
+	text "OAK IMPOSTOR: ¡Sí,"
+	line "señor!"
 	done
 	
 CaptainRTellsImposterOff2:
-	text "CAPTAIN: You have"
-	line "your orders."
-	para "Leave us."
+	text "CAPITÁN: Sabes tu"
+	line "misión."
+	para "Ahora déjanos."
 	done
 	
 ImposterOakIsShocked2:
-	text "IMPOSTER OAK: Yes,"
-	line "sir!"
+	text "OAK IMPOSTOR: ¡Sí,"
+	line "CAPITÁN!"
 	done
 	
 CaptainRFinishesSpeech:
 	text "…"
-	para "I see you've"
-	line "met our IMPOSTER"
-	cont "OAK."
-
-	para "I wouldn't expect"
-	line "you to be fooled."
-	
-	para "But it's not you"
-	line "we need to"
-	cont "convince."
-	
-	para "Our plans are none"
-	line "of your business."
-	
-	para "Nosey children"
-	line "need to be"
-	cont "punished!"
+	para "Veo que has"
+	line "conocido a nuestro"
+	cont "OAK IMPOSTOR."
+	para "Sé que no pudo"
+	line "engañarte."
+	para "No esperaba que lo"
+	line "lograse."
+	para "Pero no es a ti"
+	line "a quien debo"
+	cont "convencer."
+	para "Nuestros planes no"
+	line "te incumben."
+	para "¡Los niños tan"
+	line "metomentodos deben"
+	cont "ser castigados!"
 	done
 
 CaptainRWinText:
-	text "Hmm…"
-	para "Impressive for a"
-	line "child."
+	text "Mmm…"
+	para "Impresionante para"
+	line "ser tan joven."
 	done
 	
 CaptainRLossText:
-	text "Ha!"
+	text "¡Ja!"
 	done
 	
 CaptainRAfterText:
-	text "Your #MON are"
-	line "quite strong…"
+	text "Tus #MON son"
+	line "bastante fuertes…"
 
-	para "But our shipments"
-	line "are complete."
-	
-	para "We have the"
-	line "materials we need"
-	cont "for our ultimate"
-	cont "weapon!"
+	para "Pero nuestros"
+	line "envíos ya se"
+	cont "han completado."
 
-	para "Soon, we will have"
-	line "total control of"
-	cont "all #MON"
-	cont "globally!"
+	para "¡Tenemos los"
+	line "materiales que"
+	cont "necesitamos para"
+	cont "nuestra arma"
+	cont "definitiva!"
 
-	para "Farewell child."
-	
-	para "I'm sure our paths"
-	line "will cross again."
+	para "¡Pronto tendremos"
+	line "el control total"
+	cont "de todos los"
+	cont "#MON del mundo!"
+
+	para "Adiós, estorbo."
+
+	para "Estoy seguro de"
+	line "que volveremos a"
+	cont "encontrarnos."
 	done
 
 
 NotGonnaStandByText:
-	text "I see you scared"
-	line "off our guard."
-	para "But you're dumber"
-	line "than you look if"
-	para "you think I'm"
-	line "just gonna let you"
-	para "walk right on in"
-	line "here!"
-	para "Just try to get"
-	line "past me!"
+	text "Veo que has"
+	line "asustado a nuestro"
+	cont "guarda."
+	para "¡Pero no debes de"
+	line "tener dos luces"
+	para "si de verdad"
+	line "crees que te voy"
+	para "a dejar pasar así"
+	line "sin más!"
+	para "¡Inténtalo si es"
+	line "que puedes!"
 	done
 	
 RocketEntranceShip_WinText:
-	text "You're tougher"
-	line "than you look!"
+	text "¡Eres más fuerte"
+	line "de lo que pensaba!"
 	done
 	
 RocketEntranceShip_LossText:
-	text "Ha!"
+	text "¡Ja!"
 	done
 	
 RocketEntranceShip_AfterText:
-	text "Argh!"
-	para "I better go warn"
-	line "the CAPTAIN about"
-	cont "you."
-	para "He'll take care"
-	line "of your meddling"
-	cont "ways!"
+	text "¡Agh!"
+	para "Mejor advierto al"
+	line "CAPITÁN sobre ti."
+	para "¡Él se hará cargo"
+	line "de tu intrusión!"
 	done
 
 GruntF3SeenText:
-	text "What do you have"
-	line "against TEAM"
-	cont "ROCKET?"
+	text "¿Qué tienes contra"
+	line "el TEAM ROCKET?"
 	done
 
 GruntF3BeatenText:
-	text "Our plans are"
-	line "still bigger than"
-	cont "you know!"
+	text "¡Nuestros planes"
+	line "siguen siendo más"
+	cont "grandes de lo que"
+	cont "crees!"
 	done
 
 GruntF3AfterBattleText:
-	text "We're getting"
-	line "ready to head out"
-	cont "of here anyways."
+	text "Ya estamos a punto"
+	line "de irnos de todos"
+	cont "modos."
 	done
 
 
 BurglarEddieSeenText:
-	text "Shh! I'm not a"
-	line "part of TEAM"
-	cont "ROCKET!"
-
-	para "I'm searching for"
-	line "loot."
+	text "¡Ssh! ¡No soy del"
+	line "TEAM ROCKET!"
+	para "Estoy en busca del"
+	line "botín."
 	done
 
 BurglarEddieBeatenText:
-	text "Over the top!"
+	text "¡Impresionante!"
 	done
 
 BurglarEddieAfterBattleText:
-	text "Does stealing from"
-	line "bad guys make me"
-	cont "a good guy?"
+	text "¿Robar a los malos"
+	line "me convierte en"
+	cont "alguien bueno?"
 	done
 	
-Text_EndDemo:
-	text "Also, thanks a ton"
-	line "for playing!"
-	para "This point is"
-	line "where the demo"
-	cont "ends."
-	para "You've completed"
-	line "what's available"
-	cont "of the story."
-	para "But feel free to"
-	line "spend time"
-	para "exploring and"
-	line "catching #MON!"
-	para "I've got a few"
-	line "things for you"
-	para "that will make"
-	line "exploring easier."
-	para "HM02 FLY and the"
-	line "badge you need to"
-	cont "use it!"
-	done
-	
-Text_ReceivedMineralBadgeDemo:
-	text "<PLAYER> received"
-	line "MINERALBADGE."
-	done
-	
-Text_EndDemo2:
-	text "Alright, see ya!"
-	done
 	
 GruntM22HowdGetKey:
-	text "How'd you get that"
-	line "key!?"
+	text "¡¿Cómo has conse-"
+	line "guido esa llave?!"
 	done
 	
 ImposterGreetingText:
-	text "Well, who do we"
-	line "have here?"
+	text "¿Pero a quién"
+	line "tenemos aquí?"
 	done
 	
 ImposterGreetingText2:
-	text "Don't you"
-	line "recognize me?"
-	para "It's me, PROF.OAK!"
-	para "I'm working with"
-	line "TEAM ROCKET now!"
-	para "…Nah, I know"
-	line "you're not buying"
-	cont "it."
+	text "¿No me reconoces?"
+	para "¡Soy yo, el PROF."
+	line "OAK!"
+	para "¡Ahora trabajo"
+	line "para el TEAM"
+	cont "ROCKET!"
+
+	para "…"
+
+	para "Debí suponer"
+	line "que no te lo"
+	cont "tragarías…"
 	done
 	
 ImposterTellsCaptainText:
-	text "Hey, CAPTAIN!"
-	line "We got some kid"
-	cont "here!"
-	para "I bet it's the one"
-	line "we've been hearing"
-	cont "about!"
+	text "¡Eh, CAPITÁN!"
+	line "¡Tenemos un niño"
+	cont "a bordo!"
+	para "¡Será el mismo"
+	line "del que hemos"
+	cont "oído hablar!"
 	done
-	
+
+ImposterTellsCaptainTextF:
+	text "¡Eh, CAPITÁN!"
+	line "¡Tenemos una niña"
+	cont "a bordo!"
+	para "¡Será la misma"
+	line "de la que hemos"
+	cont "oído hablar!"
+	done
+
 CaptainBeckons:
-	text "CAPTAIN: Come"
-	line "here, kid!"
+	text "CAPITÁN: ¡Ven"
+	line "aquí, tú!"
 	done
 
 RocketShipBase_MapEvents:

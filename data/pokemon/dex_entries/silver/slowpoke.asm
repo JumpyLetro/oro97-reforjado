@@ -1,10 +1,10 @@
-	db "DOPEY@" ; species name
-	dw 311, 790 ; height, weight
+	db "ATONTADO@" ; species name
+	dw 12, 360 ; height, weight
 
-	db   "A sweet sap leaks"
-	next "from its tail's"
-	next "tip. Although not"
+	db   "Está siempre tan"
+	next "ensimismado que,"
+	next "aunque le muerdan"
 
-	page "nutritious, the"
-	next "tail is pleasant"
-	next "to chew on.@"
+	page "la cola tan apeti-"
+	next "tosa que tiene, ni"
+	next "se inmutará.@"

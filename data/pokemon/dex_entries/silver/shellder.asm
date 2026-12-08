@@ -1,10 +1,10 @@
-	db "BIVALVE@" ; species name
-	dw 100, 90 ; height, weight
+	db "BIVALVO@" ; species name
+	dw 3, 40 ; height, weight
 
-	db   "Grains of sand"
-	next "trapped in its"
-	next "shells mix with"
+	db   "Cuando utiliza la"
+	next "TENAZA en combate,"
+	next "se vuelve vulnera-"
 
-	page "its body fluids to"
-	next "form beautiful"
-	next "pearls.@"
+	page "ble. Por eso sólo"
+	next "la usa como último"
+	next "recurso.@"

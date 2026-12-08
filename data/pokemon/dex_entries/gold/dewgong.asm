@@ -1,10 +1,10 @@
-	db "SEA LION@" ; species name
-	dw 507, 2650 ; height, weight
+	db "LEÓN MAR.@" ; species name
+	dw 17, 1200 ; height, weight
 
-	db   "Its streamlined"
-	next "body has little"
-	next "drag in water."
+	db   "Duerme en aguas"
+	next "poco profundas"
+	next "durante el día"
 
-	page "The colder the"
-	next "temperature, the"
-	next "friskier it gets.@"
+	page "y por la noche,"
+	next "cuando hace frío,"
+	next "busca comida.@"

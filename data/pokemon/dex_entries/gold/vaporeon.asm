@@ -1,10 +1,10 @@
-	db "BUBBLE JET@" ; species name
-	dw 303, 640 ; height, weight
+	db "BURBUJA@" ; species name
+	dw 10, 290 ; height, weight
 
-	db   "When VAPOREON's"
-	next "fins begin to vi-"
-	next "brate, it is a"
+	db   "Como puede usar"
+	next "las aletas que"
+	next "tiene en la punta"
 
-	page "sign that rain"
-	next "will come within a"
-	next "few hours.@"
+	page "de la cola, sinto-"
+	next "niza muy bien con"
+	next "el medio acuático.@"

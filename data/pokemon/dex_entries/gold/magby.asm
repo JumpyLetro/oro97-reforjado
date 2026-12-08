@@ -1,10 +1,10 @@
-	db "LIVE COAL@" ; species name
-	dw 204, 470 ; height, weight
+	db "ASCUAS@" ; species name
+	dw 7, 214 ; height, weight
 
-	db   "Each and every"
-	next "time it inhales"
-	next "and exhales, hot"
+	db   "Su naturaleza le"
+	next "permite lanzar"
+	next "llamas a 600°. Se"
 
-	page "embers dribble out"
-	next "of its mouth and"
-	next "nostrils.@"
+	page "dice que si hay"
+	next "muchos, un volcán"
+	next "hará erupción.@"

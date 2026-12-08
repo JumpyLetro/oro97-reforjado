@@ -106,13 +106,13 @@ LoadFontsBattleExtra::
 	ret
 
 LoadFontsExtra::
-	farcall _LoadFontsExtra1
-	farcall _LoadFontsExtra2
+	farcall _LoadFontsExtra
 	ret
 
-LoadFontsExtra2::
-	farcall _LoadFontsExtra2
-	ret
+;LoadFontsExtra2::
+;	farcall _LoadFontsExtra1
+;	farcall _LoadFontsExtra2
+;	ret
 
 DecompressRequest2bpp::
 	push de

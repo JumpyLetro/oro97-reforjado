@@ -1,10 +1,10 @@
-	db "SEA LION@" ; species name
-	dw 307, 1980 ; height, weight
+	db "LEÓN MAR.@" ; species name
+	dw 11, 900 ; height, weight
 
-	db   "In daytime, it is"
-	next "often found asleep"
-	next "on the seabed in"
+	db   "Está cubierto de"
+	next "un pelaje de color"
+	next "azul que le sirve"
 
-	page "shallow waters."
-	next "Its nostrils close"
-	next "while it swims.@"
+	page "de protección para"
+	next "el frío. Adora los"
+	next "océanos helados.@"

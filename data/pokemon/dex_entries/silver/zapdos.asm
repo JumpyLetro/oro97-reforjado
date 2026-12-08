@@ -1,10 +1,10 @@
-	db "ELECTRIC@" ; species name
-	dw 503, 1160 ; height, weight
+	db "ELÉCTRICO@" ; species name
+	dw 16, 526 ; height, weight
 
-	db   "This legendary"
-	next "bird #MON is"
-	next "said to appear"
+	db   "Dicen que este"
+	next "legendario #MON"
+	next "provoca tormentas"
 
-	page "only when a thun-"
-	next "dercloud parts"
-	next "into two halves.@"
+	page "de verano con el"
+	next "destello que forma"
+	next "al batir las alas.@"

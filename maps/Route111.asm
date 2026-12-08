@@ -62,91 +62,95 @@ Route111HiddenMaxEther:
 	hiddenitem MAX_ETHER, EVENT_ROUTE_41_HIDDEN_MAX_ETHER
 
 Route111WhirlIslandSignText:
-	text "WHIRL ISLAND"
-	line "ENTRANCE"
+	text "ENTRADA A LA"
+	line "ISLA REMOLINO"
 	done
 
 SwimmerfKayleeSeenText:
-	text "I bet you're only"
-	line "riding on a"
-	para "#MON because"
-	line "you can't handle"
-	cont "the cold water!"
+	text "¡Seguro que solo"
+	line "vas montado en un"
+	para "#MON porque no"
+	line "puedes soportar el"
+	cont "agua fría!"
 	done
 
 SwimmerfKayleeBeatenText:
-	text "Is that how you do"
-	line "it?"
+	text "¿Así es como lo"
+	line "haces?"
 	done
 
 SwimmerfKayleeAfterBattleText:
-	text "It honestly might"
-	line "be dangerous to"
-	para "stay in this water"
-	line "for too long."
+	text "Creo que es algo"
+	line "peligroso estar"
+	para "mucho tiempo en"
+	line "estas aguas."
 	done
 	
 SwimmermMathewSeenText:
-	text "Brr!"
-	para "The cold water"
-	line "builds character!"
+	text "¡Brr!"
+	para "¡El agua fría"
+	line "fortalece el"
+	cont "carácter!"
 	done
 
 SwimmermMathewBeatenText:
-	text "Ooh, you've got"
-	line "great endurance!"
+	text "¡Ooh, tienes una"
+	line "gran resistencia!"
 	done
 
 SwimmermMathewAfterBattleText:
-	text "I can't swim any"
-	line "farther north."
-	para "The waters get too"
-	line "dangerous."
+	text "No puedo nadar más"
+	line "al norte."
+	para "El agua se vuelve"
+	line "demasiado"
+	cont "peligrosa."
 	done
 	
 SwimmermGeorgeSeenText:
-	text "I'm a bit tired."
-	line "If I win, lend me"
-	cont "your #MON."
+	text "Estoy cansado."
+
+	para "Si gano, préstame"
+	line "uno de tus"
+	cont "#MON."
 	done
 
 SwimmermGeorgeBeatenText:
-	text "Pant, pant…"
+	text "(Jadeo)… (Jadeo)…"
 	done
 
 SwimmermGeorgeAfterBattleText:
-	text "It's so far to"
-	line "FROSTPOINT TOWN."
+	text "PUEBLO ESCARCHA"
+	line "queda lejísimos."
 
-	para "But it's no easy"
-	line "return trip to"
-	cont "BLUE FOREST"
-	cont "either."
+	para "Pero tampoco es"
+	line "fácil volver al"
+	cont "BOSQUE AZUL."
 
-	para "What should I do?"
+	para "¿Qué debería"
+	line "hacer?"
 	done
 
 SwimmerfKaraSeenText:
-	text "If you need to"
-	line "rest, just tread"
-	cont "water."
+	text "Si necesitas"
+	line "descansar, quédate"
+	cont "a flote."
 
-	para "You'll get your"
-	line "wind back, so you"
+	para "Recobrarás el"
+	line "aliento y podrás"
 
-	para "can keep on going"
-	line "strong."
+	para "seguir nadando"
+	line "con fuerza."
 	done
 
 SwimmerfKaraBeatenText:
-	text "Oh! You have more"
-	line "energy than I do."
+	text "¡Oh! Tienes más"
+	line "energía que yo."
 	done
 
 SwimmerfKaraAfterBattleText:
-	text "I heard roars from"
-	line "deep inside the"
-	cont "ISLANDS."
+	text "Se oyen rugidos de"
+	line "las profundidades"
+	cont "de las ISLAS."
 	done
 
 Route111_MapEvents:

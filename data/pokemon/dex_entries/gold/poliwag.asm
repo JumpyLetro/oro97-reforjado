@@ -1,10 +1,10 @@
-	db "TADPOLE@" ; species name
-	dw 200, 270 ; height, weight
+	db "RENACUAJO@" ; species name
+	dw 6, 124 ; height, weight
 
-	db   "Because it is in-"
-	next "ept at walking on"
-	next "its newly grown"
+	db   "La espiral que"
+	next "tiene en la panza"
+	next "es el dibujo de"
 
-	page "legs, it always "
-	next "swims around in"
-	next "water.@"
+	page "sus tripas. Es más"
+	next "nítido cuando"
+	next "acaba de comer.@"

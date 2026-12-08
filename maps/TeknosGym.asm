@@ -4,6 +4,10 @@
 	const GOLDENRODGYM_LASS2
 	const GOLDENRODGYM_BUENA1
 	const GOLDENRODGYM_GYM_GUY
+GetLanguage_TeknosGym:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 TeknosGym_MapScripts:
 	db 0 ; scene scripts
@@ -98,34 +102,30 @@ postrematchscriptWhitney:
 	end
 
 WhitneyRematchText:
-	text "Did you come all"
-	line "the way back here"
-	cont "just to see me?"
-	
-	para "Or did you come"
-	line "here for another"
-	cont "battle?"
-	
-	para "Either way, you"
-	line "can have both!"
+	text "¿Has venido hasta"
+	line "aquí solo para"
+	cont "verme?"
+	para "¿O has venido para"
+	line "combatir de nuevo?"
+	para "¡Sea lo que sea,"
+	line "aquí me tienes!"
 	done
 
 WhitneyRematchWinText:
-	text "Waah! No wonder"
-	line "you beat me"
-	cont "before!"
+	text "¡Hala! ¡No me"
+	line "extraña que me"
+	cont "ganases antes!"
 	done
 
 WhitneyAfterRematchText:
-	text "I heard that you"
-	line "got rid of TEAM"
-	cont "ROCKET for good!"
-	
-	para "I'm glad! I"
-	line "haven't seen a"
-	cont "single ROCKET"
-	cont "since they were"
-	cont "at the AQUARIUM."
+	text "¡Oí que te"
+	line "encargaste del"
+	cont "TEAM ROCKET!"
+	para "¡Me alegro! No he"
+	line "vuelto a ver a un"
+	para "solo ROCKET desde"
+	line "que pasó lo del"
+	cont "ACUARIO."
 	done
 
 
@@ -173,12 +173,22 @@ TrainerBeautySamantha:
 .Script:
 	endifjustbattled
 	opentext
-	writetext BeautySamanthaAfterBattleText
+	callasm GetLanguage_TeknosGym
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext BeautySamanthaAfterBattleText_ENG
+	jump .Done
+.Spanish:
+	writetext BeautySamanthaAfterBattleText_ESP
+	jump .Done
+.Japanese:
+	writetext BeautySamanthaAfterBattleText_JPN
+.Done:
 	waitbutton
 	closetext
 	end
-
-
 
 TeknosGymGuyScript:
 	faceplayer
@@ -225,182 +235,211 @@ BridgetWalksAwayMovement:
 	step_end
 
 Whitney_GoodLuck:
-	text "Good luck on your"
-	line "LEAGUE challenge!"
+	text "¡Buena suerte"
+	line "con el desafío de"
+	cont "la LIGA!"
 	done
 
 WhitneyBeforeText:
-	text "Yay!"
+	text "¡Guay!"
 
-	para "You came after"
-	line "all!"
+	para "¡Has venido"
+	line "por fin!"
 
-	para "Thanks again for"
-	line "help at the"
-	cont "AQUARIUM."
+	para "Gracias de nuevo"
+	line "por tu ayuda en"
+	cont "el ACUARIO."
 	
-	para "But now it's"
-	line "different!"
+	para "¡Pero esto es"
+	line "distinto!"
 	
-	para "So…"
+	para "Así que…"
 	
-	para "Ahem…"
+	para "Ejem…"
 	
-	para "I am WHITNEY."
+	para "Soy BLANCA."
 	
-	para "Everyone was into"
-	line "#MON so I"
-	cont "got into them too!"
-	
-	para "My cute #MON"
-	line "will stomp you"
-	cont "flat!"
-	
-	para "…giggle…"
+	para "Todo el mundo"
+	line "estaba enganchado"
+	cont "a los #MON,"
+	cont "¡así que yo"
+	cont "también!"
 
-	para "Think you can"
-	line "beat me?"
+	para "¡Mis adorables"
+	line "#MON te harán"
+	cont "papilla!"
+
+	para "…Je, je…"
+
+	para "¿Crees que puedes"
+	line "vencerme?"
 	done
 
 WhitneyShouldntBeSoSeriousText:
-	text "Wowie!"
-	para "You're even"
-	line "stronger than I"
-	cont "thought!"
+	text "¡Ja!"
+	para "¡Veo que también"
+	line "se te da bien"
+	cont "combatir!"
 	done
 
 PlayerReceivedPlainBadgeText:
-	text "<PLAYER> received"
-	line "PLAINBADGE."
+	text "<PLAYER> recibió la"
+	line "MEDALLA PLANICIE."
 	done
 
 Whitney_BadgeSpeech:
-	text "PLAINBADGE boosts"
-	line "your #MON's"
-	cont "SPEED."
-
-	para "Oh, you can have"
-	line "this too!"
+	text "La MEDALLA"
+	line "PLANICIE aumenta"
+	cont "la VELOCIDAD de"
+	cont "tus #MON."
+	para "¡Ah, toma esto"
+	line "también!"
 	done
 
 WhitneyAttractText:
-	text "It's ATTRACT!"
-	line "It makes full use"
-
-	para "of a #MON's"
-	line "charm."
-
-	para "Isn't it just per-"
-	line "fect for a cutie"
-	cont "like me?"
+	text "¡Es ATRACCIÓN!"
+	line "Utiliza todo el"
+	para "encanto de un"
+	line "#MON."
+	para "¿No es perfecto"
+	line "para una monada"
+	cont "como yo?"
 	done
 
 LassCarrieSeenText:
-	text "Don't let my"
-	line "#MON's cute"
-
-	para "looks fool you."
-	line "They can whip you!"
+	text "No dejes que te"
+	line "impresione la"
+	para "belleza de mis"
+	line "#MON."
+	cont "¡Son muy fuertes!"
 	done
 
 LassCarrieBeatenText:
-	text "Darn… I thought"
-	line "you were weak…"
+	text "¡Vaya…! Pensaba"
+	line "que eras débil…"
 	done
 
 LassCarrieAfterBattleText:
-	text "Do my #MON"
-	line "think I'm cute?"
+	text "¿Creen mis #MON"
+	line "que soy guapa?"
 	done
 
 LassBridgetSeenText:
-	text "I like cute #-"
-	line "MON better than"
-	cont "strong #MON."
-
-	para "But I have strong"
-	line "and cute #MON!"
+	text "Prefiero un"
+	line "#MON mono a un"
+	cont "#MON fuerte."
+	para "¡Mis #MON son"
+	line "monos y fuertes!"
 	done
 
 LassBridgetBeatenText:
-	text "Oh, no, no, no!"
+	text "¡Oh, no, no, no!"
 	done
 
 LassBridgetAfterBattleText:
-	text "I'm trying to beat"
-	line "WHITNEY, but…"
-	cont "It's depressing."
-
-	para "I'm okay! If I"
-	line "lose, I'll just"
-
-	para "try harder next"
-	line "time!"
+	text "Intento vencer a"
+	line "BLANCA, pero…"
+	cont "Es deprimente."
+	para "¡De acuerdo! ¡Si"
+	line "pierdo, volveré"
+	para "a intentarlo"
+	line "otra vez!"
 	done
-
-BridgetWhitneyCriesText:
-	text "Oh, no. You made"
-	line "WHITNEY cry."
-
-	para "It's OK. She'll"
-	line "stop soon. She"
-
-	para "always cries when"
-	line "she loses."
-	done
-
-
 
 BeautySamanthaSeenText:
-	text "Give it your best"
-	line "shot, or I'll take"
-	cont "you down!"
+	text "¡Hazlo lo mejor"
+	line "que puedas o"
+	cont "acabaré contigo!"
 	done
 
 BeautySamanthaBeatenText:
-	text "No! Oh, MEOWTH,"
-	line "I'm so sorry!"
+	text_asm
+	ld a, [wGBPrinter]
+	cp GBPRINTER_NORMAL
+	jr z, .Spanish
+	cp GBPRINTER_DARKER
+	jr z, .Spanish
+	cp GBPRINTER_DARKEST
+	jr z, .Japanese
+.English:
+	ld hl, BeautySamanthaBeatenText_ENG
+	ret
+.Spanish:
+	ld hl, BeautySamanthaBeatenText_ESP
+	ret
+.Japanese:
+	ld hl, BeautySamanthaBeatenText_JPN
+	ret
+
+BeautySamanthaBeatenText_ENG:
+	text "¡No! ¡Oh, MEOWTH,"
+	line "lo siento mucho!"
 	done
 
-BeautySamanthaAfterBattleText:
-	text "I taught MEOWTH"
-	line "moves for taking"
-	cont "on any type…"
+BeautySamanthaBeatenText_ESP:
+	text "¡No! ¡Oh, MIAUZ,"
+	line "lo siento mucho!"
+	done
+
+BeautySamanthaBeatenText_JPN:
+	text "¡No! ¡Oh, NYARTH,"
+	line "lo siento mucho!"
+	done
+
+BeautySamanthaAfterBattleText_ENG:
+	text "Le había enseñado"
+	line "a MEOWTH todo tipo"
+	cont "de ataques…"
+	done
+
+BeautySamanthaAfterBattleText_ESP:
+	text "Le había enseñado"
+	line "a MIAUZ todo tipo"
+	cont "de ataques…"
+	done
+
+BeautySamanthaAfterBattleText_JPN:
+	text "Le había enseñado"
+	line "a NYARTH todo tipo"
+	cont "de ataques…"
 	done
 	
 TeknosGymGuyTextNotHere:
-	text "Yo! CHAMP in"
-	line "making!"
+	text "¡Hola! ¿Vas a"
+	line "combatir?"
 	
-	para "WHITNEY isn't here"
-	line "right now."
+	para "BLANCA no está"
+	line "ahora mismo."
 	
-	para "She's always busy"
-	line "helping with local"
-	cont "issues."
+	para "BLANCA suele"
+	line "estar ocupada"
 
-	para "Something must be"
-	line "going down around"
-	cont "town."
+	para "implicándose en"
+	line "los problemas"
+	cont "locales."
+
+	para "Algo debe de estar"
+	line "sucediendo en la"
+	cont "ciudad."
 	done
 
 TeknosGymGuyText:
-	text "Yo! CHAMP in"
-	line "making!"
-
-	para "This GYM is home"
-	line "to normal-type"
-	cont "#MON trainers."
-
-	para "I recommend you"
-	line "use fighting-type"
-	cont "#MON."
+	text "¡Hola! ¿Vas a"
+	line "combatir?"
+	para "Este GIMNASIO es"
+	line "para entrenadores"
+	para "que usan #MON"
+	line "de tipo normal."
+	para "Te recomiendo usar"
+	line "los #MON de"
+	cont "tipo lucha."
 	done
 
 TeknosGymGuyWinText:
-	text "You won? Great! I"
-	line "was busy admiring"
-	cont "the ladies here."
+	text "¿Has ganado?"
+	line "¡Genial! Yo estaba"
+	para "ocupado mirando a"
+	line "las chicas."
 	done
 
 TeknosGym_MapEvents:

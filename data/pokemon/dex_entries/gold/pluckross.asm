@@ -1,10 +1,10 @@
-	db "BIG HORN@" ; species name
-	dw 503, 1540 ; height, weight
-
-	db   "It flips its"
-	next "gripped enemies"
-	next "over."
-
-	page "Its long extended"
-	next "horns are made"
-	next "of steel.@"
+	db "ESCARABAJO@" ; species name
+	dw 16, 699 ; height, weight
+	
+	db   "Las pinzas sobre"
+	next "su cabeza le"
+	next "permiten un firme"
+	
+	page "agarre con el que"
+	next "poder golpear"
+	next "usando su cuerno.@"

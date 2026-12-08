@@ -1,10 +1,10 @@
-	db "PUNCHING@" ; species name
-	dw 407, 1110 ; height, weight
+	db "PUÑETAZO@" ; species name
+	dw 14, 502 ; height, weight
 
-	db   "Its punches slice"
-	next "the air. They are"
-	next "launched at such"
+	db   "Gira los brazos"
+	next "con rapidez para"
+	next "coger fuerza antes"
 
-	page "high speed, even a"
-	next "slight graze could"
-	next "cause a burn.@"
+	page "de golpear. Los"
+	next "ataques con PUÑO"
+	next "son su fuerte.@"

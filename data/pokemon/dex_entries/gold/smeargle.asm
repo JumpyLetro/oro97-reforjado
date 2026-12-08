@@ -1,10 +1,10 @@
-	db "PAINTER@" ; species name
-	dw 311, 1280 ; height, weight
+	db "PINTOR@" ; species name
+	dw 12, 580 ; height, weight
 
-	db   "A special fluid"
-	next "oozes from the tip"
-	next "of its tail. It"
+	db   "El color del"
+	next "misterioso fluido"
+	next "que segrega por la"
 
-	page "paints the fluid"
-	next "everywhere to mark"
-	next "its territory.@"
+	page "cola, varía"
+	next "dependiendo de"
+	next "cada SMEARGLE.@"

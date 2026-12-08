@@ -1,10 +1,10 @@
-	db "DARKNESS@" ; species name
-	dw 108, 50 ; height, weight
+	db "OSCURIDAD@" ; species name
+	dw 5, 21 ; height, weight
 
-	db   "It is said that"
-	next "when chased, it"
-	next "lures its attacker"
+	db   "Esconde objetos"
+	next "brillantes en un"
+	next "lugar secreto."
 
-	page "onto dark mountain"
-	next "trails where the"
-	next "foe will get lost.@"
+	page "MEOWTH y MURKROW"
+	next "suelen saquear su"
+	next "escondite.@"

@@ -1,10 +1,10 @@
-	db "ROCK SNAKE@" ; species name
-	dw 2810, 4630 ; height, weight
+	db "SERP. ROCA@" ; species name
+	dw 88, 2100 ; height, weight
 
-	db   "It twists and"
-	next "squirms through"
-	next "the ground. The"
+	db   "Al abrirse paso"
+	next "bajo tierra, va"
+	next "absorbiendo todo"
 
-	page "thunderous roar of"
-	next "its tunneling"
-	next "echoes a long way.@"
+	page "lo que encuentra."
+	next "Eso hace que su"
+	next "cuerpo sea sólido.@"

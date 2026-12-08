@@ -1,10 +1,10 @@
-	db "SLUDGE@" ; species name
-	dw 211, 660 ; height, weight
+	db "LODO@" ; species name
+	dw 9, 300 ; height, weight
 
-	db   "Wherever GRIMER"
-	next "has passed, so"
-	next "many germs are"
+	db   "Cuando se une"
+	next "a otro compañero"
+	next "de su especie,"
 
-	page "left behind that"
-	next "no plants will"
-	next "ever grow again.@"
+	page "se generan nuevos"
+	next "tipos de sustancia"
+	next "venenosa.@"

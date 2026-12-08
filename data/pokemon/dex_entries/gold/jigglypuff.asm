@@ -1,10 +1,10 @@
-	db "BALLOON@" ; species name
-	dw 108, 120 ; height, weight
+	db "GLOBO@" ; species name
+	dw 5, 55 ; height, weight
 
-	db   "If it inflates to"
-	next "SING a lullaby, it"
-	next "can perform longer"
+	db   "Cierra los ojitos"
+	next "y usa su CANTO"
+	next "para deleitar a"
 
-	page "and cause sure"
-	next "drowsiness in its"
-	next "audience.@"
+	page "quien le oye con"
+	next "una nana que"
+	next "invita a dormir.@"

@@ -1,10 +1,10 @@
-	db "MYSTIC@" ; species name
-	dw 411, 330 ; height, weight
+	db "MÍSTICO@" ; species name
+	dw 15, 150 ; height, weight
 
-	db   "They say that it"
-	next "stays still and"
-	next "quiet because it"
+	db   "Cuando se pone a"
+	next "meditar al ama-"
+	next "necer, pierde la"
 
-	page "is seeing both the"
-	next "past and future at"
-	next "the same time.@"
+	page "noción del tiempo."
+	next "Puede pasarse así"
+	next "todo el día.@"

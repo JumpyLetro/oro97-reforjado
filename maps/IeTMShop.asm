@@ -26,30 +26,29 @@ IeShopNPC1Script:
 	jumptextfaceplayer IeShopNPC1Text
 
 IeShopNPC1Text:
-	text "The TMs sold here"
-	line "are the most"
-	cont "popular for use"
-	cont "at the BATTLE"
-	cont "TOWER!"
-	
-	para "Any trainer worth"
-	line "their salt should"
-	cont "know how to use"
-	cont "these moves!"
-	done
+	text "¡Las MT que"
+	line "vendemos aquí"
+	cont "son las más"
+	cont "populares en la"
+	cont "TORRE BATALLA!"
 
+	para "¡Todo entrenador"
+	line "que se precie"
+	cont "debe saber usar"
+	cont "estos movimientos!"
+	done
 IeShopNPC2Script:
 	jumptextfaceplayer IeShopNPC2Text
 	
 IeShopNPC2Text:
-	text "REST and SLEEP"
-	line "TALK are a common"
-	cont "pair of moves to"
-	cont "carry on a"
-	cont "#MON that you"
-	cont "want to keep"
-	cont "both healthy and"
-	cont "attacking."
+	text "DESCANSO y"
+	line "SONÁMBULO son"
+	cont "una combinación"
+	cont "muy común para"
+	cont "un #MON que"
+	cont "quieres mantener"
+	cont "sano y atacando"
+	cont "a la vez."
 	done
 	
 	
@@ -57,15 +56,16 @@ IeShopNPC3Script:
 	jumptextfaceplayer IeShopNPC3Text
 
 IeShopNPC3Text:
-	text "CURSE is a very"
-	line "pecuiliar move"
-	cont "that's great for"
-	cont "slow #MON."
-	
-	para "They won't have"
-	line "anything but a"
-	cont "net gain from"
-	cont "using it!"
+	text "MALDICIÓN es un"
+	line "movimiento muy"
+	cont "peculiar, ideal"
+	cont "para #MON"
+	cont "lentos."
+
+	para "¡No tienen nada"
+	line "que perder y sí"
+	cont "mucho que ganar"
+	cont "al usarlo!"
 	done
 
 

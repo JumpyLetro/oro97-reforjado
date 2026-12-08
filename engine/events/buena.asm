@@ -211,7 +211,7 @@ PrintBlueCardBalance:
 	ret
 
 .Points_string:
-	db "Points@"
+	db "Puntos@"
 
 BlueCardBalanceMenuHeader:
 	db MENU_BACKUP_TILES ; flags

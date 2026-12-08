@@ -671,16 +671,16 @@ UnknownText_0x16694:
 	text_end
 
 Mom_SavedString:
-	db "SAVED@"
+	db "GUARDADO@"
 
 Mon_WithdrawString:
-	db "WITHDRAW@"
+	db "SACAR@"
 
 Mom_DepositString:
-	db "DEPOSIT@"
+	db "DEJAR@"
 
 Mom_HeldString:
-	db "HELD@"
+	db "TIENES@"
 
 MenuHeader_0x166b5:
 	db MENU_BACKUP_TILES ; flags
@@ -691,7 +691,7 @@ MenuHeader_0x166b5:
 MenuData_0x166bd:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "GET@"
-	db "SAVE@"
-	db "CHANGE@"
-	db "CANCEL@"
+	db "COGER@"
+	db "GUARDA@"
+	db "CAMBIO@"
+	db "SALIR@"

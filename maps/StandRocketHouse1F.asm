@@ -261,70 +261,73 @@ ShockedRocket1Step:
 	step_end
 	
 StandRocketHouse1F1FTVText:
-	text "It's not turned"
-	line "on…"
+	text "No está encendido…"
 	done
 	
 StandRocketHouse1F1FPosterText:
-	text "All #MON are"
-	line "for the profit of"
-	cont "TEAM ROCKET!"
+	text "¡Todo #MON"
+	line "existe para el"
+	cont "beneficio del TEAM"
+	cont "ROCKET!"
 	done
 	
 SilverLetsGoDownThere:
-	text "We have to go"
-	line "check it out!"
+	text "¡Debemos ir a"
+	line "comprobarlo!"
 	done
 	
 SilverTellsYouAboutHiddenStairs2:
-	text "Right here!"
-	para "TEAM ROCKET isn't"
-	line "leaving, they're"
-	cont "hiding down here!"
+	text "¡Aquí!"
+	para "¡El TEAM ROCKET se"
+	line "esconde aquí"
+	cont "abajo!"
 	done
 	
 SilverShowsUpInBase:
-	text "<RIVAL>: <PLAY_G>!"
-	para "Wait, don't leave!"
+	text "<RIVAL>: ¡<PLAYER>!"
+	para "¡Espera, no te"
+	line "vayas!"
 	done
 	
 SilverTellsYouAboutHiddenStairs:
-	text "I think there's"
-	line "more happening"
-	cont "here!"
-	para "I heard some TEAM"
-	line "ROCKET members"
-	para "outside talking"
-	line "about a basement"
-	cont "in this building!"
+	text "¡Creo que el TEAM"
+	line "ROCKET está"
+	cont "cociendo algo más"
+	cont "aquí dentro!"
+
+	para "Le escuché decir a"
+	line "uno de ellos que"
+	para "tienen una base"
+	line "secreta en este"
+	cont "edificio."
 	done
 	
 ShockedRocketWinText:
-	text "Argh!"
+	text "¡Argh!"
 	done
 
 ShockedRocketLossText:
-	text "Argh?"
+	text "¿Argh?"
 	done
 
 RocketShockedText:
-	text "And who are you?"
-	para "I hope you didn't"
-	line "think you could"
-	cont "sneak past me!"
-	para "No one sneaks past"
-	line "me!"
+	text "¿Y tú quién eres?"
+	para "¡Espero que no"
+	line "pensases que"
+	para "podrías pasar a"
+	line "través de mí!"
+	para "¡Nadie puede"
+	line "hacerlo!"
 	done
 	
 WardensGranddaughterText1:
-	text "You might not be"
-	line "able to sneak"
-	cont "past me,"
-	para "but you sure can"
-	line "just walk on by"
-	para "if you've got"
-	line "#MON that"
-	cont "strong…"
+	text "Puede que no seas"
+	line "capaz de pasar a"
+	para "través de mí, pero"
+	line "desde luego puedes"
+	para "seguir si tienes"
+	line "#MON tan"
+	cont "fuertes…"
 	done
 
 

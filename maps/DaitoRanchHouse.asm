@@ -8,12 +8,30 @@ DaitoRanchHouse_MapScripts:
 
 	db 0 ; callbacks
 
+GetLanguage_DaitoRanchHouse:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
+
 DaitoRanchero_DairyFarmer:
 	faceplayer
 	opentext
 	checkevent EVENT_HEALED_MOOMOO
 	iftrue DaitoRancheroScript_SellMilk
-	writetext DaitoRancheroText_SickCow
+	callasm GetLanguage_DaitoRanchHouse
+	ifequal GBPRINTER_LIGHTEST, .EnglishSickCow
+	ifequal GBPRINTER_LIGHTER, .EnglishSickCow
+	ifequal GBPRINTER_NORMAL, .SpanishSickCow
+	ifequal GBPRINTER_DARKER, .SpanishSickCow
+	ifequal GBPRINTER_DARKEST, .EnglishSickCow
+.EnglishSickCow:
+	writetext DaitoRancheroText_SickCow_ENG
+	jump .SickCowDone
+.SpanishSickCow:
+	writetext DaitoRancheroText_SickCow_ESP
+	jump .SickCowDone
+.SickCowDone:
 	waitbutton
 	closetext
 	setevent EVENT_TALKED_TO_FARMER_ABOUT_MOOMOO
@@ -64,61 +82,72 @@ DaitoRancheroScript_Milking:
 	closetext
 	end
 
-DaitoRancheroText_SickCow:
-	text "My MILTANK ain't"
-	line "givin' me milk"
-	cont "n'more."
+DaitoRancheroText_SickCow_ENG:
+	text "Mi MILTANK ya no"
+	line "da leche."
+	para "La leche de esta"
+	line "GRANJA es famosa."
+	para "Casi todo el mundo"
+	line "la quiere."
+	para "Seguro que si le"
+	line "doy de comer"
+	para "muchas MANZANAS,"
+	line "me dará mucha"
+	cont "leche."
+	done
 
-	para "This here FARM's"
-	line "got famous milk."
 
-	para "Most everyone"
-	line "wants a drink."
-
-	para "It'll give me lots"
-	line "o' milk if'n I"
-
-	para "feed it lots o'"
-	line "APPLES, I reckon."
+DaitoRancheroText_SickCow_ESP:
+	text "Mi LACTANQUE ya no"
+	line "da leche."
+	para "La leche de esta"
+	line "GRANJA es famosa."
+	para "Casi todo el mundo"
+	line "la quiere."
+	para "Seguro que si le"
+	line "doy de comer"
+	para "muchas MANZANAS,"
+	line "me dará mucha"
+	cont "leche."
 	done
 
 DaitoRancheroText_BuyMilk:
-	text "How'd you like my"
-	line "MOOMOO MILK?"
-
-	para "It's my pride and"
-	line "joy, there."
-
-	para "Give it to #MON"
-	line "to restore HP!"
-
-	para "I'll give it to ya"
-	line "fer just ¥500."
+	text "¿Qué te parece mi"
+	line "LECHE MU-MU?"
+	para "Es la flor y nata"
+	line "de este lugar."
+	para "¡Dásela a tus"
+	line "#MON para"
+	cont "restaurar sus PS!"
+	para "Es toda tuya por"
+	line "solo 500¥."
 	done
 
 DaitoRancheroText_GotMilk:
-	text "Here ya go!"
-	line "Drink up'n enjoy!"
+	text "¡Aquí tienes!"
+	line "¡Que aproveche!"
 	done
 
 DaitoRancheroText_NoMoney:
-	text "Sorry, there."
-	line "No cash, no sale!"
+	text "Lo siento. ¡Sin"
+	line "dinero, no hay"
+	cont "leche!"
 	done
 
 DaitoRancheroText_NoRoom:
-	text "I reckon yer"
-	line "PACK's full."
+	text "Creo que tu"
+	line "MOCHILA está"
+	cont "llena."
 	done
 
 DaitoRancheroText_NoSale:
-	text "You don't want it?"
-	line "Come again, hear?"
+	text "¿No la quieres?"
+	line "¿He oído bien?"
 	done
 
 DaitoRancheroText_Milking:
-	text "I best go do my"
-	line "milkin'."
+	text "Será mejor que me"
+	line "vaya a ordeñar."
 	done
 
 DaitoHouseWifeScript:
@@ -142,20 +171,17 @@ DaitoHouseWifeScript:
 	end
 	
 Route26HealHouseRestAWhileText:
-	text "Your #MON look"
-	line "a little tired."
-
-	para "You should rest"
-	line "them a while."
+	text "Tus #MON"
+	line "parecen cansados."
+	para "Deberías dejarlos"
+	line "descansar un poco."
 	done
 
 Route26HealHouseKeepAtItText:
-	text "There!"
-
-	para "Your #MON are"
-	line "looking good!"
-
-	para "Keep at it!"
+	text "¡Vaya! ¡Tus"
+	line "#MON tienen"
+	cont "buen aspecto!"
+	para "¡Sigue así!"
 	done
 
 

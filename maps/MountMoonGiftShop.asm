@@ -4,6 +4,11 @@
 	const MOUNTMOONGIFTSHOP_LASS1 ; morning only
 	const MOUNTMOONGIFTSHOP_LASS2 ; day only
 
+GetLanguage_MountMoonGiftShop:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 MountMoonGiftShop_MapScripts:
 	db 0 ; scene scripts
 
@@ -17,12 +22,37 @@ MountMoonGiftShopClerkScript:
 	end
 
 MountMoonGiftShopLassScript:
-	jumptextfaceplayer MountMoonGiftShopLassText
-
-MountMoonGiftShopLassText:
-	text "When the sun goes"
-	line "down, CLEFAIRY"
-	cont "come out to play."
+	faceplayer
+	opentext
+	callasm GetLanguage_MountMoonGiftShop
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext MountMoonGiftShopLassText_ENG
+	return
+.Spanish:
+	writetext MountMoonGiftShopLassText_ESP
+	return
+.Japanese:
+	writetext MountMoonGiftShopLassText_JPN
+	return
+MountMoonGiftShopLassText_ENG:
+	text "Cuando el sol se"
+	line "pone, CLEFAIRY"
+	cont "sale a jugar."
+	done
+MountMoonGiftShopLassText_ESP:
+	text "Cuando el sol se"
+	line "pone, CLAVADA"
+	cont "sale a jugar."
+	done
+MountMoonGiftShopLassText_JPN:
+	text "Cuando el sol se"
+	line "pone, PIPPI"
+	cont "sale a jugar."
 	done
 
 MountMoonGiftShop_MapEvents:

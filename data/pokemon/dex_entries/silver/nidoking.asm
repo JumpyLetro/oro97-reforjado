@@ -1,10 +1,10 @@
-	db "DRILL@" ; species name
-	dw 407, 1370 ; height, weight
+	db "TALADRO@" ; species name
+	dw 14, 620 ; height, weight
 
-	db   "Its tail is thick"
-	next "and powerful. If"
-	next "it binds an enemy,"
+	db   "Está dotado de"
+	next "fornidas extremi-"
+	next "dades y gruesa"
 
-	page "it can snap the"
-	next "victim's spine"
-	next "quite easily.@"
+	page "cola. Fulmina a su"
+	next "enemigo arreme-"
+	next "tiendo contra él.@"

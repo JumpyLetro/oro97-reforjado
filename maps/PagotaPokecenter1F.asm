@@ -53,7 +53,7 @@ PagotaPokecenter1F_ElmsAideScript:
 	end
 
 .eggname
-	db "EGG@"
+	db "HUEVO@"
 
 .AideGivesEgg:
 	jumpstd receivetogepiegg
@@ -107,124 +107,123 @@ MovementData_AideFinishesLeavingPokecenter:
 	step_end
 
 UnknownText_0x69555:
-	text "<PLAY_G>, long"
-	line "time, no see."
-
-	para "PROF.OAK asked me"
-	line "to find you."
-	
-	para "It would help our"
-	line "research to learn"
-	
-	para "more about how"
-	line "baby #MON"
-	
-	para "learn and grow"
-	line "under the care of"
-	cont "a trainer."
-	
-	para "So could you keep"
-	line "this EGG with you?"
+	text "<PLAYER>, cuánto"
+	line "tiempo sin vernos."
+	para "El PROF. OAK me ha"
+	line "pedido que te"
+	cont "encontrase."
+	para "Tiene otro favor"
+	line "que pedirte."
+	para "¿Podrías quedarte"
+	line "con este HUEVO"
+	cont "#MON?"
+	para "Saber un poco más"
+	line "sobre cómo se"
+	para "relacionan los"
+	line "bebés #MON con"
+	para "otros #MON y"
+	line "cómo puede influir"
+	para "en su desarrollo"
+	line "sería de ayuda"
+	cont "para nuestra"
+	cont "investigación."
+	para "Así que, ¿podrías"
+	line "encargarte del"
+	cont "HUEVO?"
 	done
 
 UnknownText_0x695c5:
-	text "Thank you,"
+	text "Gracias,"
 	line "<PLAY_G>."
 	
-	para "I'm sure it could"
-	line "be a helpful add-"
-	cont "ition to your"
-	cont "party!"
+	para "¡Seguro que será"
+	line "una incorporación"
+	cont "de gran ayuda para"
+	cont "tu equipo!"
 	
-	para "Also, I heard that"
-	line "BILL is in town!"
+	para "¡Además, he oído"
+	line "que BILL está en"
+	cont "la ciudad!"
 	
-	para "If you don't know,"
-	line "BILL created the"
-	cont "PC storage system!"
+	para "Si no lo conoces,"
+	line "BILL creó el"
+	cont "sistema de almace-"
+	cont "namiento #MON."
 	
-	para "You should pay him"
-	line "a visit if you've"
-	cont "got a chance."
+	para "Deberías ir a ver-"
+	line "lo cuando puedas."
 	
-	para "Well, I'm off,"
-	line "Good luck!"
+	para "Bueno, me voy,"
+	line "¡Buena suerte!"
 	done
 
 UnknownText_0x69693:
-	text "Oh, no. You can't"
-	line "carry any more"
-	cont "#MON with you."
-
-	para "I'll wait here"
-	line "while you make"
-	cont "room for the EGG."
+	text "¡Oh, no! No puedes"
+	line "llevar más"
+	cont "#MON."
+	para "Esperaré aquí a"
+	line "que le hagas"
+	cont "sitio al HUEVO."
 	done
 
 UnknownText_0x696f2:
-	text "B-but… PROF.OAK"
-	line "asked for you…"
+	text "Pero…"
+	line "El PROF. OAK"
+	cont "preguntó por ti."
 	done
 
 UnknownText_0x69712:
-	text "<PLAY_G>, will you"
-	line "take the EGG?"
+	text "<PLAYER>, ¿tomas"
+	line "el HUEVO?"
 	done
 
 UnknownText_0x6972d:
-	text "I've been thinking"
-	line "it'd be great to"
-
-	para "be able to link up"
-	line "and battle with my"
-
-	para "friends who live"
-	line "far away."
+	text "He pensado que"
+	line "sería genial co-"
+	cont "nectarme y luchar"
+	cont "con mis amigos que"
+	cont "viven lejos."
 	done
 
 UnknownText_0x69791:
-	text "I just battled a"
-	line "friend in CIANWOOD"
-	cont "over a link."
-
-	para "If you connect a"
-	line "MOBILE ADAPTER,"
-
-	para "you can link with"
-	line "a friend far away."
+	text "Combatí con un"
+	line "amigo de CALORINA"
+	para "mediante un enlace"
+	line "móvil."
+	para "Si conectas un"
+	line "ADAPTADOR DE MÓVIL"
+	para "puedes enlazar con"
+	line "un amigo"
+	cont "lejano."
 	done
 
 PagotaPokecenter1FGameboyKidText:
-	text "A guy named BILL"
-	line "made the #MON"
-	cont "PC storage system."
+	text "Un tal BILL creó"
+	line "el Sistema de"
+	para "Almacenamiento"
+	line "de #MON."
 	done
 
 PagotaPokecenter1FGentlemanText:
-	text "It was around"
-	line "a year or so ago."
-
-	para "TEAM ROCKET was up"
-	line "to no good with"
-	cont "#MON."
-
-	para "But justice pre-"
-	line "vailed--a young"
-	cont "kid broke 'em up."
+	text "Fue hace un año"
+	line "más o menos."
+	para "El TEAM ROCKET"
+	line "quería hacer daño"
+	cont "a los #MON."
+	para "Pero prevaleció la"
+	line "justicia y un niño"
+	cont "acabó con ellos."
 	done
 
 PagotaPokecenter1FYoungsterText:
-	text "#MON are smart."
-	line "They won't obey a"
-
-	para "trainer they don't"
-	line "respect."
-
-	para "Without the right"
-	line "GYM BADGES, they"
-
-	para "will just do as"
-	line "they please."
+	text "Los #MON son"
+	line "listos y no"
+	para "obedecen a quien"
+	line "no respetan."
+	para "Sin las MEDALLAS"
+	line "necesarias, harán"
+	cont "lo que ellos"
+	cont "quieran."
 	done
 
 PagotaPokecenter1F_MapEvents:

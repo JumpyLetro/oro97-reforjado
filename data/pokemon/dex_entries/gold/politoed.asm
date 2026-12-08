@@ -1,10 +1,10 @@
-	db "FROG@" ; species name
-	dw 307, 750 ; height, weight
+	db "RANA@" ; species name
+	dw 11, 339 ; height, weight
 
-	db   "If POLIWAG and"
-	next "POLIWHIRL hear its"
-	next "echoing cry, they"
+	db   "Cuando hincha el"
+	next "buche para croar,"
+	next "si hay cerca algún"
 
-	page "respond by gather-"
-	next "ing from far and"
-	next "wide.@"
+	page "POLIWAG o algún"
+	next "POLIWHIRL, no tar-"
+	next "darán en llegar.@"

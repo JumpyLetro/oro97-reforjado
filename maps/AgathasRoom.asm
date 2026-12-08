@@ -87,58 +87,55 @@ AgathasRoom_EnterMovement:
 	step_end
 
 AgathaScript_AgathaBeforeText:
-	text "Oho!"
-
-	para "So, old OAK has"
-	line "sent another child"
-	cont "on one of his"
-	cont "foolish errands…"
-
-	para "I am AGATHA of"
-	line "the ELITE FOUR."
+	text "¡Jo, jo!"
 	
-	para "My years have seen"
-	line "many travels and"
-	cont "turmoil."
+	para "Así que el viejo"
+	line "OAK te ha encar-"
 	
-	para "That old fool OAK"
-	line "just lives in his"
-	cont "childhood dreams."
+	para "gado uno de sus"
+	line "inútiles recados…"
 	
-	para "#MON have"
-	line "always been for"
-	cont "battling!"
-
-	para "Tell me, child."
-
-	para "How far will your"
-	line "resolve take you"
-	cont "in your journey"
-	cont "to complete the"
+	para "Yo soy AGATHA del"
+	line "ALTO MANDO."
+	para "He visto muchos"
+	line "viajes y tumultos"
+	cont "a lo largo de los"
+	cont "años."
+	para "Ese necio vejesto-"
+	line "rio de OAK solo"
+	cont "vive en sus sueños"
+	cont "infantiles."
+	para "¡Los #MON"
+	line "siempre han sido"
+	cont "para combatir!"
+	para "Dime, joven."
+	para "¿Hasta dónde te"
+	line "llevará tu"
+	para "determinación en"
+	line "tu viaje para"
+	cont "completar la"
 	cont "#DEX?"
-	
-	para "Let's find out."
-    line "Fufufufu…"
+	para "Vamos a averiguar-"
+	line "lo. Jujujuju…"
 	done
 
 AgathaScript_AgathaBeatenText:
-	text "My gracious!"
+	text "¡Inaudito!"
 	
-	para "You certainly have"
-	line "it, my child."
+	para "Desde luego,"
+	line "tienes determina-"
+	cont "ción, joven."
 	done
 
 AgathaScript_AgathaDefeatText:
-	text "Hmm…"
-	
-	para "Perhaps that old"
-	line "fool does know"
-	cont "your potential."
-	
-	para "Run along now."
-	
-	para "Your journey is"
-	line "not yet over."
+	text "Mmm…"
+	para "A lo mejor ese"
+	line "viejo inútil"
+	cont "conoce tu"
+	cont "potencial."
+	para "Sigue adelante."
+	para "Tu viaje aún no"
+	line "termina."
 	done
 
 AgathasRoom_MapEvents:

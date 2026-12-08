@@ -13,6 +13,10 @@
 	const NATIONALPARK_POKE_BALL1
 	const NATIONALPARK_GAMEBOY_KID
 	const NATIONALPARK_POKE_BALL2
+GetLanguage_NationalPark:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 NationalPark_MapScripts:
 	db 0 ; scene scripts
@@ -46,7 +50,26 @@ NationalParkYoungster1Script:
 	jumptextfaceplayer NationalParkYoungster1Text
 
 NationalParkYoungster2Script:
-	jumptextfaceplayer NationalParkYoungster2Text
+	faceplayer
+	opentext
+	callasm GetLanguage_NationalPark
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext NationalParkYoungster2Text_ENG
+	jump .Continued
+.Spanish:
+	writetext NationalParkYoungster2Text_ESP
+	jump .Continued
+.Japanese:
+	writetext NationalParkYoungster2Text_JPN
+.Continued:
+	waitbutton
+	writetext NationalParkYoungster2Text_End
+	waitbutton
+	closetext
+	end
 
 NationalParkTeacher2Script:
 	jumptextfaceplayer NationalParkTeacher2Text
@@ -54,7 +77,15 @@ NationalParkTeacher2Script:
 NationalParkPersian:
 	faceplayer
 	opentext
-	writetext NationalParkPersianText
+	callasm GetLanguage_NationalPark
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+.English:
+	writetext NationalParkPersianText_ENG
+	jump .Done
+.Spanish:
+	writetext NationalParkPersianText_ESP
+.Done:
 	cry PERSIAN
 	waitbutton
 	closetext
@@ -132,205 +163,194 @@ NationalParkHiddenFullHeal:
 	hiddenitem FULL_HEAL, EVENT_NATIONAL_PARK_HIDDEN_FULL_HEAL
 
 NationalParkLassText:
-	text "How many #MON"
-	line "are there?"
-	para "There has to be"
-	line "at least 200."
+	text "¿Cuántos #MON"
+	line "existen?"
+	para "Tiene que haber"
+	line "por lo menos 200."
 	done
 
 NationalParkPokefanFText:
-	text "My daughter calls"
-	line "me from her #-"
-	cont "GEAR."
-	para "It cheers me up."
+	text "Mi hija me llama"
+	line "desde su #GEAR."
+	para "¡Me da ánimos!"
 	done
 
 NationalParkTeacher1Text:
-	text "Pay attention,"
-	line "please!"
-
-	para "…Oops, I have to"
-	line "quit thinking like"
-
-	para "a teacher all the"
-	line "time."
-
-	para "You must be a"
-	line "#MON trainer."
-
-	para "Since you're work-"
-	line "ing so hard, I"
-
-	para "want you to have"
-	line "this."
+	text "¡Presta atención,"
+	line "por favor!"
+	para "¡Ups! A ver si"
+	line "dejo de hablar"
+	para "como si fuera una"
+	line "maestra."
+	para "Parece que"
+	line "entrenas #MON."
+	para "Como estás"
+	line "trabajando tanto,"
+	cont "he pensado darte"
+	cont "esto."
 	done
 
 NationalParkTeacher1Text_GotQuickClaw:
-	text "Let a #MON hold"
-	line "that QUICK CLAW."
-
-	para "Sometimes it will"
-	line "strike first"
-	cont "during battle."
+	text "Dale a un #MON"
+	line "esa GARRA RÁPIDA."
+	para "A veces, atacará"
+	line "el primero en"
+	cont "combate."
 	done
 
 NationalParkYoungster1Text:
-	text "I'm playing with"
-	line "stickers of my"
-	cont "#MON!"
+	text "¡Estoy jugando con"
+	line "pegatinas de"
+	cont "mis #MON!"
 	done
 
-NationalParkYoungster2Text:
-	text "I get the other"
-	line "guy's BOMSHEAL"
-	cont "sticker if I win."
+NationalParkYoungster2Text_ENG:
+	text "La pegatina de"
+	line "BOMSHEAL"
+	done
+
+NationalParkYoungster2Text_ESP:
+	text "La pegatina de"
+	line "EXPLOTARIA"
+	done
+
+NationalParkYoungster2Text_JPN:
+	text "La pegatina de"
+	line "BOMSHIKER"
+	done
+
+NationalParkYoungster2Text_End:
+	text "del otro chico"
+	line "será mía si gano."
 	done
 
 NationalParkTeacher2Text:
-	text "I take walks in"
-	line "the PARK, but I"
-
-	para "never go into the"
-	line "grass."
-
-	para "Trainers always"
-	line "want to battle…"
+	text "Doy paseos por el"
+	line "PARQUE, pero nunca"
+	para "entro en la"
+	line "hierba."
+	para "Los entrenadores"
+	line "adoran luchar…"
 	done
 
-NationalParkPersianText:
-	text "PERSIAN: Fufushaa!"
+NationalParkPersianText_ENG:
+	text "PERSIAN: ¡Persiia!"
+	done
+
+NationalParkPersianText_ESP:
+	text "PERZA: ¡Perzaa!"
 	done
 
 NationalParkGameboyKidText:
-	text "I'm playing #MON"
-	line "RED!"
-	para "Did you know that"
-	line "you can connect"
-	para "to previous games"
-	line "to trade?"
+	text "¡Estoy jugando a"
+	line "#MON ROJO!"
+	para "¿Sabías que puedes"
+	line "conectarte a"
+	para "juegos anteriores"
+	line "para intercambiar?"
 	done
 
 SchoolboyJack1SeenText:
-	text "The world of"
-	line "#MON is deep."
-
-	para "There are still"
-	line "lots of things we"
-	cont "don't know."
-
-	para "But I know more"
-	line "than you do!"
+	text "El mundo #MON"
+	line "es muy amplio."
+	para "Y sigue habiendo"
+	line "muchas cosas que"
+	cont "ignoramos."
+	para "¡Pero yo sé más"
+	line "que tú!"
 	done
 
 SchoolboyJack1BeatenText:
-	text "Wha-wha-what?"
+	text "¿Qué, qué, qué?"
 	done
 
 UnknownText_0x5c4f3:
-	text "There is a lot"
-	line "to learn."
-
-	para "For example…"
-
-	para "There are 50 kinds"
-	line "of TMs."
-
-	para "Traded #MON"
-	line "level up faster."
+	text "Hay muchas cosas"
+	line "que aprender."
+	para "Por ejemplo…"
+	para "Hay 50 tipos de"
+	line "MT."
+	para "Los #MON"
+	line "intercambiados"
+	cont "suben antes de"
+	cont "nivel."
 	done
 
 PokefanfBeverly1SeenText:
-	text "My #MON are"
-	line "simply darling."
-
-	para "Let me tell you"
-	line "how proud my"
-	cont "darlings make me."
+	text "Mis #MON son"
+	line "encantadores."
+	para "Déjame mostrarte"
+	line "lo orgullosa que"
+	cont "estoy de ellos."
 	done
 
 PokefanfBeverly1BeatenText:
-	text "I can beat you in"
-	line "pride, but…"
+	text "Puedo derrotarte,"
+	line "pero…"
 	done
 
 UnknownText_0x5c5bd:
-	text "I must say, your"
-	line "#MON are quite"
-	cont "cute, too."
+	text "Debo decirte que"
+	line "tus #MON son"
+	cont "bonitos también."
 	done
 
 PokefanmWilliamSeenText:
-	text "We adore our #-"
-	line "MON, even if they"
-	cont "dislike us."
-
-	para "That's what being"
-	line "a FAN is about."
+	text "Queremos a"
+	line "nuestros #MON,"
+	para "aunque ellos no"
+	line "nos quieran."
+	para "Eso significa ser"
+	line "un FAN #MON."
 	done
 
 PokefanmWilliamBeatenText:
-	text "M-my #MON!"
+	text "Mi… ¡Mi #MON!"
 	done
 
 PokefanmWilliamAfterBattleText:
-	text "I lost the battle,"
-	line "but my #MON win"
-
-	para "the prize for"
-	line "being most lovely."
-	done
-
-UnknownText_0x5c68a:
-	text "My friend keeps a"
-	line "MARILL!"
-
-	para "I find them very"
-	line "endearing."
-
-	para "Oh, I wish for a"
-	line "MARILL of my own…"
+	text "Perdí el combate,"
+	line "pero mis #MON"
+	para "son más adorables"
+	line "que los tuyos."
 	done
 
 LassKriseSeenText:
-	text "Hello? Why are you"
-	line "staring at me?"
-
-	para "Oh, a battle?"
+	text "¿Eh?"
+	line "¿Y tú qué miras?"
+	para "¿Quieres luchar?"
 	done
 
 LassKriseBeatenText:
-	text "…Hmmm…"
+	text "¡Mmmm…!"
 	done
 
 LassKriseAfterBattleText:
-	text "I thought you were"
-	line "staring at me"
-	cont "because I'm cute!"
+	text "¡Pensaba que me"
+	line "estabas mirando"
+	cont "porque soy bonita!"
 	done
 
 NationalParkRelaxationSquareText:
-	text "RELAXATION SQUARE"
-	line "NATIONAL PARK"
+	text "PLAZA DEL DESCANSO"
+	line "PARQUE NACIONAL"
 	done
 
 NationalParkBattleNoticeText:
-	text "What is this"
-	line "notice?"
-
-	para "Please battle only"
-	line "in the grass."
-
-	para "NATIONAL PARK"
-	line "WARDEN'S OFFICE"
+	text "¿Qué dice este"
+	line "cartel?"
+	para "Por favor, lucha"
+	line "sólo en la hierba."
+	para "PUESTO DEL GUARDA"
+	line "PARQUE NACIONAL"
 	done
 
 NationalParkTrainerTipsText:
-	text "TRAINER TIPS"
-
-	para "Different #MON"
-	line "appear during"
-	para "different times of"
-	line "the day."
+	text "PISTAS ENTRENADOR"
+	para "Diferentes #MON"
+	line "aparecen a"
+	para "distintas horas"
+	line "del día."
 	done
 
 NationalPark_MapEvents:

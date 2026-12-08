@@ -1,6 +1,11 @@
 	const_def 2 ; object constants
 	const TEKNOSPORTPASSAGE_CLERK
 
+GetLanguage_TeknosPortPassage:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 TeknosPortPassage_MapScripts:
 	db 0 ; scene scripts
 
@@ -19,7 +24,7 @@ TeknosPortPassage_MapScripts:
 
 
 ;-------------
-	
+
 TravelingDollSalesmanThursday:
 	faceplayer
 	opentext
@@ -28,7 +33,19 @@ TravelingDollSalesmanThursday:
 DollSalesmanThursday_LoopScript:
 	writetext DollSalesmanTextThursday_AskWhichPrizeText
 	special PlaceMoneyTopRight
-	loadmenu DollSalesmanThursdayMenu
+	callasm GetLanguage_TeknosPortPassage
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	loadmenu DollSalesmanThursdayMenu_ENG
+	jump .Menu
+.Spanish:
+	loadmenu DollSalesmanThursdayMenu_ESP
+	jump .Menu
+.Japanese:
+	loadmenu DollSalesmanThursdayMenu_JPN
+.Menu:
 	verticalmenu
 	closewindow
 	ifequal 1, .Doll1
@@ -81,7 +98,7 @@ DollSalesmanThursday_LoopScript:
 	jump DollSalesmanThursday_LoopScript
 
 	
-DollSalesmanThursdayMenu:
+DollSalesmanThursdayMenu_ENG:
 	db MENU_BACKUP_TILES ; flags
 	menu_coords 0, 2, 19, TEXTBOX_Y - 1
 	dw .MenuData
@@ -90,10 +107,38 @@ DollSalesmanThursdayMenu:
 .MenuData:
 	db STATICMENU_CURSOR ; flags
 	db 4 ; items
-	db "GENGAR      ¥5000@"
-	db "SHELLDER    ¥5000@"
-	db "GRIMER      ¥5000@"
-	db "CANCEL@"
+	db "GENGAR      5000¥@"
+	db "SHELLDER    5000¥@"
+	db "GRIMER      5000¥@"
+	db "SALIR@"
+
+DollSalesmanThursdayMenu_ESP:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 19, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1 ; default option
+
+.MenuData:
+	db STATICMENU_CURSOR ; flags
+	db 4 ; items
+	db "ECTOFASMA   5000¥@"
+	db "CONCHAZÓN   5000¥@"
+	db "PEGASCOSO   5000¥@"
+	db "SALIR@"
+
+DollSalesmanThursdayMenu_JPN:
+	db MENU_BACKUP_TILES ; flags
+	menu_coords 0, 2, 19, TEXTBOX_Y - 1
+	dw .MenuData
+	db 1 ; default option
+
+.MenuData:
+	db STATICMENU_CURSOR ; flags
+	db 4 ; items
+	db "GANGAR      5000¥@"
+	db "SHELLDER    5000¥@"
+	db "BETBETER    5000¥@"
+	db "SALIR@"
 	
 DollSalesmanThursday_FinishScript:
 	waitsfx
@@ -116,49 +161,52 @@ DollSalesmanThursdayNoMoney:
 	end
 	
 SendItemToPCTextDollThursday:
-	text "Send this DOLL to"
-	line "your bedroom PC?"
+	text "¿Quieres enviar"
+	line "este MUÑECO al PC"
+	cont "de tu habitación?"
 	done
 
 AlreadyHaveDecorItemTextSalesmanThursday:
-	text "You already have"
-	line "this DOLL!"
+	text "¡Ya tienes este"
+	line "MUÑECO!"
 	done
 
 DollSalesmanThursday_HereYouGoText:
-	text "Here you go!"
+	text "¡Listo!"
 	done
 	
 DollSalesmanThursdayComeAgain:
-	text "Hope to see you"
-	line "again somewhere!"
+	text "¡Espero que"
+	line "volvamos a vernos!"
 	done
 	
 DollSalesmanThursdayNoMoneyText:
-	text "Sorry, you'll"
-	line "need more money!"
+	text "¡Lo siento, no"
+	line "tienes suficiente"
+	cont "dinero!"
 	done
 	
 DollSalesmanTextThursday:
-	text "Hiya!"
-	para "I'm a traveling"
-	line "DOLL salesman!"
-	para "What does that"
-	line "mean?"
-	para "It means that I'm"
-	line "who you talk to"
-	para "if you want to"
-	line "deck out your"
-	cont "bedroom!"
-	para "My stock and my"
-	line "location change"
-	para "daily, so keep an"
-	line "eye out for me!"
+	text "¡Hola!"
+	para "¡Soy un vendedor"
+	line "de MUÑECOS"
+	cont "ambulante!"
+	para "¿Sabes lo que"
+	line "significa?"
+	para "¡Que soy la"
+	line "persona que buscas"
+	para "si quieres decorar"
+	line "tu habitación!"
+	para "¡Mi ubicación y lo"
+	line "que vendo cambia a"
+	para "diario, así que no"
+	line "me pierdas de"
+	cont "vista!"
 	done
 	
 DollSalesmanTextThursday_AskWhichPrizeText:
-	text "Now which DOLL"
-	line "would you like?"
+	text "¿Qué MUÑECO"
+	line "quieres?"
 	done
 	
 ;---------------------------------

@@ -1,10 +1,10 @@
-	db "BARRIER@" ; species name
-	dw 403, 1200 ; height, weight
+	db "BARRERA@" ; species name
+	dw 13, 545 ; height, weight
 
-	db   "A skilled mime"
-	next "from birth, it"
-	next "gains the ability"
+	db   "Tiene una rara"
+	next "habilidad: puede"
+	next "solidificar el"
 
-	page "to create invisi-"
-	next "ble objects as it"
-	next "matures.@"
+	page "aire con los dedos"
+	next "y crear un muro"
+	next "invisible.@"

@@ -61,59 +61,59 @@ Route116FruitTree:
 
 
 BugCatcherDougSeenText:
-	text "Why don't girls"
-	line "like bug #MON?"
+	text "¿Por qué a las"
+	line "chicas no les"
+	para "gustan los"
+	line "#MON bicho?"
 	done
 
 BugCatcherDougBeatenText:
-	text "No good!"
+	text "¡Muy mal!"
 	done
 
 BugCatcherDougAfterBattleText:
-	text "Bug #MON squish"
-	line "like plush toys"
-
-	para "when you squeeze"
-	line "their bellies."
-
-	para "I love how they"
-	line "feel!"
+	text "Los #MON bicho"
+	line "parecen muñecos de"
+	para "goma cuando les"
+	line "aprietas la tripa."
+	para "¡Me encanta"
+	line "tocarlos!"
 	done
 
 HikerRussellSeenText:
-	text "I'm trying to walk"
-	line "all of NIHON!"
+	text "¡Intento cruzar"
+	line "todo NIHON!"
 	done
 
 HikerRussellBeatenText:
-	text "I'm tired!"
+	text "¡Estoy agotado!"
 	done
 
 HikerRussellAfterBattleText:
-	text "I think I'll stick"
-	line "around here and"
-	cont "rest for a while."
+	text "Creo que me pararé"
+	line "por aquí a"
+	cont "descansar un rato."
 	done
 	
 JugglerDwayneSeenText:
-	text "Can you keep your"
-	line "eyes on the BALL?"
+	text "¿Puedes mantener"
+	line "la mirada en la"
+	cont "# BALL?"
 	done
 
 JugglerDwayneBeatenText:
-	text "I tripped!"
+	text "¡Metí la pata!"
 	done
 
 JugglerDwayneAfterBattleText:
-	text "Juggling is a"
-	line "difficult task."
+	text "El malabarismo es"
+	line "una ardua tarea."
 	done
 
 Route116SignText:
-	text "ROUTE 116"
-
-	para "BIRDON TOWN -"
-	line "SANSKRIT TOWN"
+	text "RUTA 116"
+	para "PUEBLO ERIAL -"
+	line "PUEBLO SÁNSCRITO"
 	done
 
 

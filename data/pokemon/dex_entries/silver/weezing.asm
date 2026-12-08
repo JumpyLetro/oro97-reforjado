@@ -1,10 +1,10 @@
-	db "POISON GAS@" ; species name
-	dw 311, 210 ; height, weight
+	db "GAS VENENO@" ; species name
+	dw 12, 95 ; height, weight
 
-	db   "Top-grade perfume"
-	next "is made using its"
-	next "internal poison"
+	db   "Al inhalar los"
+	next "gases tóxicos que"
+	next "se desprenden de"
 
-	page "gases by diluting"
-	next "them to the high-"
-	next "est level.@"
+	page "la basura, se hin-"
+	next "cha y el hedor que"
+	next "emite es horrible.@"

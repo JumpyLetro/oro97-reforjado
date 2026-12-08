@@ -334,184 +334,192 @@ FalknerLeaves:
 	step_end
 
 UnknownText_0x18e6c9:
-	text "KURT: I make BALLS"
-	line "from APRICORNS."
+	text "CÉSAR: Fabrico las"
+	line "BALL de los"
+	cont "BONGURI."
 
-	para "Collect them from"
-	line "trees and bring"
-	cont "'em to me."
+	para "Recógelos de los"
+	line "árboles y"
+	cont "tráemelos."
 
-	para "I'll make BALLS"
-	line "out of them."
+	para "Los usaré para"
+	line "hacer las BALL."
 	done
 
 UnknownText_0x18e736:
-	text "KURT: You have an"
-	line "APRICORN for me?"
+	text "CÉSAR: ¿Tienes"
+	line "un BONGURI?"
 
-	para "Fine! I'll turn it"
-	line "into a BALL."
+	para "¡Vale! Te haré"
+	line "una BALL."
 	done
 
 UnknownText_0x18e779:
-	text "KURT: Splendid!"
+	text "KURT: ¡Espléndido!"
 
-	para "I'll start working"
-	line "right away."
+	para "Voy a comenzar"
+	line "ahora mismo."
 	done
 
 UnknownText_0x18e7bc:
-	text "KURT: Oh…"
-	line "That's a letdown."
+	text "CÉSAR: ¡Oh…!"
+	line "¡Qué decepción!"
 	done
 
 UnknownText_0x18e7fb:
-	text "KURT: Ah, <PLAYER>!"
-	line "I just finished"
-	cont "your BALL. Here!"
+	text "CÉSAR: ¡<PLAYER>!"
+	line "Acabo de terminar"
+	cont "tu BALL. Tuya es."
 	done
 
 UnknownText_0x18e82a:
-	text "KURT: That turned"
-	line "out great."
+	text "CÉSAR: Ha salido"
+	line "muy bien."
 
-	para "Try catching"
-	line "#MON with it."
+	para "Intenta capturar"
+	line "#MON con ella."
 	done
 
 
 KurtsHouseOakPhotoText:
-	text "It's KURT standing"
-	line "in the tower with"
-	para "a SAGE and a man"
-	line "in a CAPTAIN's"
-	cont "hat."
+	text "Es CÉSAR en la"
+	line "TORRE LATÓN con un"
+	para "SABIO y un hombre"
+	line "con gorra de"
+	cont "CAPITÁN."
 	done
 
 KurtsHouseLeafeonStatueText:
-	text "It's a statue of"
-	line "the forest's pro-"
-	cont "tector."
+	text "Es una estatua del"
+	line "guardián del"
+	cont "bosque."
 	done
 	
 FalknerNotDoneTower:
-	text "Receive the"
-	line "ELDER's blessing"
-	cont "and then I will"
-	cont "accept your"
-	cont "challenge."	
+	text "Solo cuando el"
+	line "ANCIANO te dé"
+	cont "su bendición,"
+
+	para "aceptaré tu"
+	line "desafío."	
 	done
 	
 KurtTalks:
-	text "KURT: Hmm?"
-	para "<PLAY_G>,"
-	line "I presume?"
-	
-	para "PROF.OAK told me"
-	line "you would be"
-	cont "coming."
-		
-	para "That old coot"
-	line "always acts before"
-	cont "he thinks…"
-	
-	para "Anyhow, OAK has"
-	line "said good things"
-	cont "about you…"
-	cont "So that's all I"
-	cont "need to know."
-	
-	para "The best way to"
-	line "complete the"
-	cont "#DEX would be"
-	cont "to take the"
-	cont "#MON LEAGUE"
-	cont "challenge."
-	
-	para "There are many"
-	line "GYMS across NIHON"
+	text "CÉSAR: ¿Mmm?"
 
-	para "and taking on each"
-	line "one will be a"
-	cont "difficult task."
+	para "Debes de ser,"
+	line "<PLAYER>, ¿no?"
+	
+	para "El PROF. OAK me"
+	line "dijo que vendrías."
+		
+	para "Ese vejete siempre"
+	line "siempre hace las"
+	cont "cosas sin pensar…"
+	
+	para "En fin, OAK habla"
+	line "muy bien de ti…"
+	
+	para "Eso es todo lo que"
+	line "necesito saber."
+	
+	para "La mejor forma de"
+	line "completar la"
+	cont "#DEX es…"
+
+	para "¡Superar el"
+	line "desafío de la"
+	cont "LIGA #MON!"
+	
+	para "Hay muchos"
+	line "GIMNASIOS por"
+	cont "todo NIHON."
+	
+	para "Superarlos todos"
+	line "será una ardua"
+	cont "tarea, te aviso."
 	done
 	
 KurttoFalkner:
-	text "FALKNER here"
-	line "happens to own the"
-	cont "GYM in this town."
+	text "PEGASO es el"
+	line "LÍDER del GIMNASIO"
+	cont "de esta ciudad."
 	done
-	
+
 FalknerTalks:	
-	text "FALKNER: Well who"
-	line "might you be?"
+	text "PEGASO: Vaya, ¿y"
+	line "tú quién eres?"
 	
-	para "<PLAY_G>, hm?"
-	line "What brings you"
-	cont "here?"
+	para "<PLAYER>,"
+	line "¿eh? ¿Qué te"
+	cont "trae por aquí?"
 	
 	para "…"
 	
-	para "Ah, so you're tak-"
-	line "ing the #MON"
-	cont "League challenge."
+	para "Ya veo. Así que"
+	line "aspiras a la"
+	cont "LIGA #MON."
 	
-	para "My name is"
-	line "FALKNER."
+	para "Mi nombre es"
+	line "PEGASO."
 	
-	para "I'm the GYM LEADER"
-	line "of this town."
+	para "Soy el LÍDER"
+	line "de GIMNASIO"
+	cont "de esta ciudad."
 	
-	para "If you wish to"
-	line "challenge me, you"
-	cont "must first prove"
-	cont "yourself at the"
-	cont "BRASS TOWER."
+	para "Si deseas desa-"
+	line "fiarme, primero"
+	cont "deberás demostrar"
+	cont "tu valía en la"
+	cont "TORRE LATÓN."
 	
-	para "If you receive the"
-	line "ELDER's blessing,"
-	cont "I will accept your"
-	cont "challenge."	
+	para "Solo cuando el"
+	line "ANCIANO te dé"
+	cont "su bendición,"
+
+	para "aceptaré tu"
+	line "desafío."	
 	done
 	
 FalknerTalks2:
-	text "FALKNER: Oh good,"
-	line "The ELDER has"
-	cont "given you his"
-	cont "blessing."
+	text "PEGASO: Bien."
+	line "Veo que el ANCIANO"
+	cont "te ha dado su"
+	cont "bendición."
 	
-	para "Very well, I"
-	line "accept your chal-"
-	cont "lenge."
+	para "Muy bien."
+	line "Acepto tu"
+	cont "desafío."
 	
-	para "I shall return to"
-	line "the GYM and await"
-	cont "for your arrival."
+	para "Regresaré al"
+	line "GIMNASIO."
+	cont "Te esperaré allí."
+
 	done
-	
 KurtHeadToTower:
-	text "Head to the"
-	line "TOWER."
+	text "Ve a la TORRE."
 	
-	para "It is north"
-	line "from here."
+	para "Está al norte de"
+	line "aquí."
 	done
 
 	
 KurtICanMakeBalls:
-	text "Well done com-"
-	line "pleting the tower."
+	text "CÉSAR: Bien hecho."
+	line "Has superado la"
+	cont "TORRE."
 	
-	para "OAK was right"
-	line "about you…"
+	para "OAK tenía razón"
+	line "acerca de ti"
+	cont "ti…"
 	
-	para "So I will make"
-	line "special #BALLS"
-	cont "for you if you"
-	cont "bring me APRICORN."
+	para "Te fabricaré"
+	line "# BALLS especi-"
+	cont "ales si me traes"
+	cont "BONGURIS."
 	
-	para "Here, I'll give"
-	line "one to you now."
+	para "Toma, te daré"
+	line "esta ahora."
 	done
 
 KurtsHouse_MapEvents:

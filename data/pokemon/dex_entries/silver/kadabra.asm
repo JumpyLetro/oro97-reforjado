@@ -1,10 +1,10 @@
 	db "PSI@" ; species name
-	dw 403, 1250 ; height, weight
+	dw 13, 565 ; height, weight
 
-	db   "If it uses its"
-	next "abilities, it"
-	next "emits special"
+	db   "Cuando cierra los"
+	next "ojos, el número de"
+	next "partículas alfa"
 
-	page "alpha waves that"
-	next "cause machines to"
-	next "malfunction.@"
+	page "que desprende su"
+	next "cuerpo llega a"
+	next "duplicarse.@"

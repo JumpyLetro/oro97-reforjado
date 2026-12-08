@@ -1,10 +1,10 @@
-	db "SCUFFLE@" ; species name
-	dw 204, 460 ; height, weight
+	db "PELEÓN@" ; species name
+	dw 7, 210 ; height, weight
 
-	db   "It is always"
-	next "bursting with en-"
-	next "ergy. To make it-"
+	db   "Para mejorar sus"
+	next "técnicas de lucha,"
+	next "desafiará a"
 
-	page "self stronger, it"
-	next "keeps on fighting"
-	next "even if it loses.@"
+	page "cualquiera. Tiene"
+	next "un espíritu muy"
+	next "competitivo.@"

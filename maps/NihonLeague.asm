@@ -12,12 +12,12 @@ NihonLeagueSign:
 	jumptext NihonLeagueSignText
 
 NihonLeagueSignText:
-	text "MT.FUJI"
+	text "MT. FUJI"
 
-	para "The Ultimate Goal"
-	line "for Trainers!"
+	para "¡La meta final de"
+	line "todo entrenador!"
 
-	para "NIHON LEAGUE HQ"
+	para "CG. LIGA DE NIHON"
 	done
 
 NihonLeague_MapEvents:

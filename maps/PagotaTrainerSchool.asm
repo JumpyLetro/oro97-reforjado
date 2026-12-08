@@ -14,7 +14,15 @@ PagotaTrainerSchool_MapScripts:
 AcademyEarl:
 	faceplayer
 	opentext
+	checkflag ENGINE_PLAYER_IS_FEMALE
+	iftrue .IntroFemale
 	writetext AcademyEarlIntroText
+	jump .Continue
+
+.IntroFemale:
+	writetext AcademyEarlIntroTextF
+
+.Continue:
 	yesorno
 	iffalse .Part1
 	writetext AcademyEarlTeachHowToWinText
@@ -30,7 +38,14 @@ AcademyEarl:
 	end
 
 .Done:
+	checkflag ENGINE_PLAYER_IS_FEMALE
+	iftrue .Female
 	writetext AcademyEarlNoMoreToTeachText
+	waitbutton
+	closetext
+	end
+.Female:
+	writetext AcademyEarlNoMoreToTeachTextF
 	waitbutton
 	closetext
 	end
@@ -119,12 +134,12 @@ AcademyBlackboard:
 	dbw BANK(AcademyBlackboard), 0
 
 .Text:
-	db "PSN@"
+	db "ENV@"
 	db "PAR@"
-	db "SLP@"
-	db "BRN@"
-	db "FRZ@"
-	db "QUIT@"
+	db "DOR@"
+	db "QUE@"
+	db "CON@"
+	db "SALIR@"
 
 AcademyNotebook:
 	opentext
@@ -171,248 +186,236 @@ AcademyEarlSpinMovement:
 	step_end
 
 AcademyEarlIntroText:
-	text "Hello!"
+	text "¡Hola!"
+	para "Bienvenido a la"
+	line "escuela de"
+	para "entrenadores de"
+	line "CIUDAD PAGOTA."
+	para "¿Quieres aprender"
+	line "cómo funcionan los"
+	cont "combates?"
+	done
 
-	para "Welcome to the"
-	line "PAGOTA CITY"
-	cont "trainer's school."
-	
-	para "Want to learn"
-	line "how battles work?"
+AcademyEarlIntroTextF:
+	text "¡Hola!"
+	para "Bienvenida a la"
+	line "escuela de"
+	para "entrenadores de"
+	line "CIUDAD PAGOTA."
+	para "¿Quieres aprender"
+	line "cómo funcionan los"
+	cont "combates?"
 	done
 
 AcademyEarlTeachHowToWinText:
-	text "In battle, the"
-	line "#MON at the top"
-	para "of the list is"
-	line "sent out first!"
-
-	para "It's a good"
-	line "strategy to put"
-	para "some thought into"
-	line "which #MON you"
-	cont "keep at the top."
-
-	para "Wanna learn more?"
+	text "¡En un combate, el"
+	line "primer #MON de"
+	para "tu equipo es el"
+	line "que sale a luchar!"
+	para "Pensar en qué"
+	line "#MON mantienes"
+	para "el primero es una"
+	line "buena estrategia."
+	para "¿Quieres saber"
+	line "más?"
 	done
 
 AcademyEarlTeachMoreText:
-	text "Do you want to"
-	line "know how to raise"
-	cont "#MON well?"
+	text "¿Quieres aprender"
+	line "cómo criar bien a"
+	cont "tus #MON?"
 	done
 
 AcademyEarlTeachHowToRaiseWellText:
-	text "If #MON come"
-	line "out in battle even"
-
-	para "briefly, it will"
-	line "get EXP. Points."
-
-	para "You can send out"
-	line "a weak #MON"
-	para "into battle, then"
-	line "immediately switch"
-	para "it out for a"
-	line "stronger #MON."
-	para "This way, it still"
-	line "can gain EXP."
+	text "Si un #MON sale"
+	line "a combatir, aunque"
+	para "sea un solo turno,"
+	line "recibirá Puntos"
+	cont "EXP."
+	para "Puedes sacar"
+	line "primero a un"
+	para "#MON débil y"
+	line "luego cambiarlo"
+	para "por un #MON más"
+	line "fuerte."
+	para "Así, podrá ganar"
+	line "experiencia."
 	done
 
 AcademyEarlNoMoreToTeachText:
-	text "You must already"
-	line "be an expert on"
+	text "¡Ya debes ser un"
+	line "experto en"
+	cont "#MON!"
+	done
+
+AcademyEarlNoMoreToTeachTextF:
+	text "¡Ya debes ser una"
+	line "experta en"
 	cont "#MON!"
 	done
 
 PagotaTrainerSchoolYoungster1Text:
-	text "I'm taking notes"
-	line "of the teacher's"
-	cont "lecture."
-
-	para "I'd better copy"
-	line "the stuff on the"
-	cont "blackboard too."
+	text "Estoy tomando"
+	line "apuntes de lo que"
+	cont "dice el profesor."
+	para "Y debería copiar"
+	line "también lo escrito"
+	cont "en la pizarra."
 	done
 
 PagotaTrainerSchoolGameboyKid1Text:
-	text "I traded my best"
-	line "#MON to the"
-	cont "guy beside me."
+	text "He cambiado a mis"
+	line "mejores #MON"
+	cont "con mi compañero."
 	done
 
 PagotaTrainerSchoolGameboyKid2Text:
-	text "A #MON you get"
-	line "in a trade grows"
-	cont "quickly."
-
-	para "But if you don't"
-	line "have the right GYM"
-
-	para "BADGE, they may"
-	line "disobey you."
+	text "Los #MON que"
+	line "se intercambian"
+	cont "crecen rápido."
+	para "Pero, si no tienes"
+	line "la MEDALLA"
+	para "adecuada, podrían"
+	line "desobedecerte."
 	done
 
 PagotaTrainerSchoolYoungster2Text:
-	text "A #MON holding"
-	line "a BERRY will heal"
-	cont "itself in battle."
-
-	para "Many other items"
-	line "can be held by"
-	cont "#MON…"
-
-	para "It sure is tough"
-	line "taking notes…"
+	text "Si un #MON va"
+	line "equipado con una"
+	para "BAYA, se curará él"
+	line "solo en combate."
+	para "Los #MON pueden"
+	line "ir equipados con"
+	cont "muchos objetos…"
+	para "Es muy duro tomar"
+	line "apuntes…"
 	done
 
 AcademyBlackboardText:
-	text "The blackboard"
-	line "describes #MON"
-
-	para "status changes in"
-	line "battle."
+	text "La pizarra indica"
+	line "cómo cambian de"
+	para "estado los #MON"
+	line "en combate."
 	done
 
 AcademyBlackboardText2:
-; unused
-	text "Read which topic?"
+	text "¿Qué tema quieres"
+	line "leer?"
 	done
 
 AcademyPoisonText:
-	text "If poisoned, a"
-	line "#MON steadily"
-	cont "loses HP."
-
-	para "Poison lingers"
-	line "after the battle,"
-
-	para "and HP is lost as"
-	line "you walk."
-
-	para "To cure it, use an"
-	line "ANTIDOTE."
+	text "Si un #MON es"
+	line "envenenado,"
+	cont "perderá PS."
+	para "El envenenamiento"
+	line "continúa tras el"
+	para "combate y al"
+	line "caminar seguirá"
+	cont "perdiendo PS."
+	para "Para curarlo, usa"
+	line "ANTÍDOTO."
 	done
 
 AcademyParalysisText:
-	text "Paralysis reduces"
-	line "speed and may"
-	cont "prevent movement."
-
-	para "It remains after"
-	line "battle, so use"
-	cont "a PARLYZ HEAL."
+	text "La parálisis baja"
+	line "la VELOCIDAD y"
+	para "puede impedir el"
+	line "movimiento."
+	para "Permanece tras el"
+	line "combate, así que"
+	cont "usa ANTIPARALIZ."
 	done
 
 AcademySleepText:
-	text "If asleep, your"
-	line "#MON can't make"
-	cont "a move."
-
-	para "A sleeping #MON"
-	line "doesn't wake up"
-	cont "after battle."
-
-	para "Wake it up with"
-	line "an AWAKENING."
+	text "Si tu #MON"
+	line "se queda dormido"
+	para "no podrá realizar"
+	line "ningún movimiento."
+	para "Un #MON dormido"
+	line "no se despierta"
+	cont "tras el combate."
+	para "Despiértalo con"
+	line "DESPERTAR."
 	done
 
 AcademyBurnText:
-	text "A burn steadily"
-	line "consumes HP."
-
-	para "It also reduces"
-	line "attack power."
-
-	para "A burn lingers"
-	line "after battle."
-
-	para "Use a BURN HEAL as"
-	line "the cure."
+	text "Las quemaduras"
+	line "consumen PS,"
+	para "reducen el poder"
+	line "del ataque y"
+	para "permanecen tras"
+	line "el combate."
+	para "Usa ANTIQUEMAR"
+	line "como cura."
 	done
 
 AcademyFreezeText:
-	text "If your #MON is"
-	line "frozen, it can't"
-	cont "do a thing."
-
-	para "It remains frozen"
-	line "after battle."
-
-	para "Thaw it out with"
-	line "an ICE HEAL."
+	text "Si tu #MON está"
+	line "congelado, no"
+	cont "podrá hacer nada."
+	para "Seguirá congelado"
+	line "tras el combate."
+	para "Descongélalo con"
+	line "ANTIHIELO."
 	done
 
 AcademyNotebookText:
-	text "It's this kid's"
-	line "notebook…"
-
-	para "Catch #MON"
-	line "using # BALLS."
-
-	para "Up to six can be"
-	line "in your party."
-
-	para "Keep reading?"
+	text "Es el cuaderno de"
+	line "este niño…"
+	para "Captura #MON"
+	line "usando # BALL."
+	para "Tu equipo puede"
+	line "tener hasta seis."
+	para "¿Sigues leyendo?"
 	done
 
 AcademyNotebookText1:
-	text "Before throwing a"
-	line "# BALL, weaken"
-	cont "the target first."
-
-	para "A poisoned or"
-	line "burned #MON is"
-	cont "easier to catch."
-
-	para "Keep reading?"
+	text "Antes de lanzar la"
+	line "# BALL, debes"
+	cont "debilitarlo."
+	para "Atrapar un #MON"
+	line "quemado o envene-"
+	cont "nado es mucho más"
+	cont "fácil."
+	para "¿Sigues leyendo?"
 	done
 
 AcademyNotebookText2:
-	text "Some moves may"
-	line "cause confusion."
-
-	para "Confusion may make"
-	line "a #MON attack"
-	cont "itself."
-
-	para "Leaving battle"
-	line "clears up any"
-	cont "confusion."
-
-	para "Keep reading?"
+	text "Algunos ataques"
+	line "causan confusión."
+	para "Un #MON confuso"
+	line "puede atacarse a"
+	cont "sí mismo."
+	para "Retirarlo del"
+	line "combate, eliminará"
+	cont "su confusión."
+	para "¿Sigues leyendo?"
 	done
 
 AcademyNotebookText3:
-	text "People who catch"
-	line "and use #MON"
-
-	para "in battle are"
-	line "#MON trainers."
-
-	para "They are expected"
-	line "to visit #MON"
-
-	para "GYMS and defeat"
-	line "other trainers."
-
-	para "The next page"
-	line "is… Blank!"
+	text "Quienes atrapan"
+	line "#MON y los usan"
+	para "para luchar son"
+	line "entrenadores."
+	para "Su misión es ir"
+	line "a los GIMNASIOS"
+	para "y vencer a otros"
+	line "entrenadores."
+	para "La hoja siguiente"
+	line "está… ¡vacía!"
 	done
 	
 AcademyGirlText_Book:
-	text "Girl: E-he-he…"
-
-	para "I haven't written"
-	line "anymore…"
+	para "Niña: Eh, eh…"
+	para "¡Eso es todo lo"
+	line "que escribí!"
 	done
 	
 
 AcademyStickerMachineText:
-	text "This super machine"
-	line "prints data out as"
-
-	para "stickers!"
+	text "¡Esta supermáquina"
+	line "imprime los datos"
+	cont "como pegatinas!"
 	done
 
 PagotaTrainerSchool_MapEvents:

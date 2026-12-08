@@ -1,10 +1,10 @@
-	db "ELECTRIC@" ; species name
-	dw 307, 660 ; height, weight
+	db "ELÉCTRICO@" ; species name
+	dw 11, 300 ; height, weight
 
-	db   "Electricity runs"
-	next "across the surface"
-	next "of its body. In"
+	db   "Al rozarse con"
+	next "otro ELECTABUZZ,"
+	next "controla las co-"
 
-	page "darkness, its en-"
-	next "tire body glows a"
-	next "whitish-blue.@"
+	page "rrientes eléctri-"
+	next "cas que comunican"
+	next "sus sentimientos.@"

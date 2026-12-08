@@ -1,61 +1,56 @@
 DerekAskNumber1Text:
-	text "Oh, wow! PIKACHU!"
-	line "It's so soft and"
-	cont "furry! How cute!"
-
-	para "Let's be friends!"
-	line "PIKACHU-lovers are"
-	cont "never bad people!"
-
-	para "Let's chat about"
-	line "PIKACHU!"
-
-	para "Can I get your"
-	line "phone number?"
+	text "¡Oh, guau! ¡Es"
+	line "PIKACHU! ¡Es tan"
+	para "suave y peludo!"
+	line "¡Cómo mola!"
+	para "¡Seamos amigos!"
+	line "¡Si te gusta"
+	para "PIKACHU, no puedes"
+	line "ser mala gente!"
+	para "¡Hablemos acerca"
+	line "de PIKACHU!"
+	para "¿Me das tu número"
+	line "de teléfono?"
 	done
 
 DerekAskNumber2Text:
-	text "Let's chat about"
-	line "PIKACHU!"
-
-	para "Can I get your"
-	line "phone number?"
+	text "¡Hablemos acerca"
+	line "de PIKACHU!"
+	para "¿Me das tu número"
+	line "de teléfono?"
 	done
 
 DerekNumberAcceptedText:
-	text "PIKACHU is the"
-	line "one! If anything"
-
-	para "comes up, I'll"
-	line "give you a jingle."
+	text "¡PIKACHU es el"
+	line "número uno!"
+	para "Si pasa algo, te"
+	line "llamaré."
 	done
 
 DerekNumberDeclinedText:
-	text "You…"
-
-	para "I bet you don't"
-	line "even like PIKACHU…"
+	text "A ti…"
+	para "A ti no debe de"
+	line "gustarte PIKACHU…"
 	done
 
 DerekPhoneFullText:
-	text "Wait a sec! Your"
-	line "phone list's full!"
+	text "¡Espera! ¡Tu"
+	line "agenda está llena!"
 	done
 
 DerekGiftText:
-	text "I've been looking"
-	line "for you! Here, see"
-	cont "this? This is it!"
-
-	para "I'm certain your"
-	line "PIKACHU will love"
-	cont "my gift too!"
+	text "¡Te estaba"
+	line "buscando! Mira…"
+	cont "¿Lo ves? ¡Eso es!"
+	para "¡Estoy seguro de"
+	line "que a PIKACHU"
+	para "también le gustará"
+	line "mi regalo!"
 	done
 
 DerekPackFullText:
-	text "Uh-oh, too bad."
-	line "You don't have any"
-
-	para "room. Be sure to"
-	line "get it later."
+	text "Oh, oh. Qué mal."
+	line "No tienes espacio."
+	para "Asegúrate de"
+	line "recogerlo luego."
 	done

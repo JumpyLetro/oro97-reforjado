@@ -1,10 +1,10 @@
-	db "COCOON@" ; species name
-	dw 200, 220 ; height, weight
+	db "CAPULLO@" ; species name
+	dw 6, 100 ; height, weight
 
-	db   "From this form,"
-	next "it will grow into"
-	next "an adult. As its"
+	db   "Casi incapaz de"
+	next "moverse, descansa"
+	next "apoyado en"
 
-	page "body becomes soft-"
-	next "er, the external"
-	next "shell hardens.@"
+	page "robustos árboles"
+	next "a la espera de"
+	next "su evolución.@"

@@ -1,10 +1,10 @@
-	db "KICKING@" ; species name
-	dw 411, 1100 ; height, weight
+	db "PATADA@" ; species name
+	dw 15, 498 ; height, weight
 
-	db   "This amazing #-"
-	next "MON has an awesome"
-	next "sense of balance."
+	db   "Se le conoce como"
+	next "el Maestro de las"
+	next "Patadas. Utiliza"
 
-	page "It can kick in"
-	next "succession from"
-	next "any position.@"
+	page "la elasticidad que"
+	next "tiene para dar sus"
+	next "famosas patadas.@"

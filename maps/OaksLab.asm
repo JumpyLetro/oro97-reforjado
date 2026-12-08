@@ -188,6 +188,11 @@ OakAfterLeagueInPerson:
 	closetext
 	end
 
+GetLanguage_OaksLab:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 FlambearPokeBallScript:
 	checkevent EVENT_GOT_A_POKEMON_FROM_OAK
 	iftrue LookAtOakPokeBallScript
@@ -198,7 +203,25 @@ FlambearPokeBallScript:
 	waitbutton
 	closepokepic
 	opentext
-	writetext TakeFlambearText
+    callasm GetLanguage_OaksLab
+    ifequal GBPRINTER_LIGHTEST, .English
+    ifequal GBPRINTER_LIGHTER, .English
+    ifequal GBPRINTER_NORMAL, .Spanish
+    ifequal GBPRINTER_DARKER, .Spanish
+    ifequal GBPRINTER_DARKEST, .Japanese
+
+.English:
+    writetext TakeFlambearText_ENG
+    jump .Continue
+
+.Spanish:
+    writetext TakeFlambearText_ESP
+    jump .Continue
+
+.Japanese:
+    writetext TakeFlambearText_JPN
+
+.Continue:
 	yesorno
 	iffalse DidntChooseStarterScript
 	disappear OAKSLAB_POKE_BALL1
@@ -220,7 +243,25 @@ FlambearPokeBallScript:
 	closetext
 	disappear OAKSLAB_POKE_BALL2
 	opentext
-	writetext Text_SilverGetCruise
+    callasm GetLanguage_OaksLab
+    ifequal GBPRINTER_LIGHTEST, .English2
+    ifequal GBPRINTER_LIGHTER, .English2
+    ifequal GBPRINTER_NORMAL, .Spanish2
+    ifequal GBPRINTER_DARKER, .Spanish2
+    ifequal GBPRINTER_DARKEST, .Japanese2
+
+.English2:
+	writetext Text_SilverGetCruise_ENG
+    jump .Continue2
+
+.Spanish2:
+	writetext Text_SilverGetCruise_ESP
+    jump .Continue2
+
+.Japanese2:
+	writetext Text_SilverGetCruise_JPN
+
+.Continue2:		
 	playsound SFX_CAUGHT_MON
 	waitsfx
 	buttonsound
@@ -229,6 +270,9 @@ FlambearPokeBallScript:
 	setevent EVENT_PLAYERS_HOUSE_1F_NEIGHBOR
 	clearevent EVENT_PLAYERS_NEIGHBORS_HOUSE_NEIGHBOR
 	jump OakDirectionsScript
+
+
+
 
 CruisePokeBallScript:
 	checkevent EVENT_GOT_A_POKEMON_FROM_OAK
@@ -240,7 +284,25 @@ CruisePokeBallScript:
 	waitbutton
 	closepokepic
 	opentext
-	writetext TakeCruiseText
+    callasm GetLanguage_OaksLab
+    ifequal GBPRINTER_LIGHTEST, .English
+    ifequal GBPRINTER_LIGHTER, .English
+    ifequal GBPRINTER_NORMAL, .Spanish
+    ifequal GBPRINTER_DARKER, .Spanish
+    ifequal GBPRINTER_DARKEST, .Japanese
+
+.English:
+    writetext TakeCruizeText_ENG
+    jump .Continue
+
+.Spanish:
+    writetext TakeCruizeText_ESP
+    jump .Continue
+
+.Japanese:
+    writetext TakeCruizeText_JPN
+
+.Continue:
 	yesorno
 	iffalse DidntChooseStarterScript
 	disappear OAKSLAB_POKE_BALL2
@@ -262,7 +324,25 @@ CruisePokeBallScript:
 	closetext
 	disappear OAKSLAB_POKE_BALL3
 	opentext
-	writetext Text_SilverGetCHIKORITA
+    callasm GetLanguage_OaksLab
+    ifequal GBPRINTER_LIGHTEST, .English2
+    ifequal GBPRINTER_LIGHTER, .English2
+    ifequal GBPRINTER_NORMAL, .Spanish2
+    ifequal GBPRINTER_DARKER, .Spanish2
+    ifequal GBPRINTER_DARKEST, .Japanese2
+
+.English2:
+	writetext Text_SilverGetCHIKORITA_ENG
+    jump .Continue2
+
+.Spanish2:
+	writetext Text_SilverGetCHIKORITA_ESP
+    jump .Continue2
+
+.Japanese2:
+	writetext Text_SilverGetCHIKORITA_JPN
+
+.Continue2:	
 	playsound SFX_CAUGHT_MON
 	waitsfx
 	buttonsound
@@ -282,7 +362,25 @@ CHIKORITAPokeBallScript:
 	waitbutton
 	closepokepic
 	opentext
-	writetext TakeCHIKORITAText
+    callasm GetLanguage_OaksLab
+    ifequal GBPRINTER_LIGHTEST, .English
+    ifequal GBPRINTER_LIGHTER, .English
+    ifequal GBPRINTER_NORMAL, .Spanish
+    ifequal GBPRINTER_DARKER, .Spanish
+    ifequal GBPRINTER_DARKEST, .Japanese
+
+.English:
+    writetext TakeCHIKORITAText_ENG
+    jump .Continue
+
+.Spanish:
+    writetext TakeCHIKORITAText_ESP
+    jump .Continue
+
+.Japanese:
+    writetext TakeCHIKORITAText_JPN
+
+.Continue:
 	yesorno
 	iffalse DidntChooseStarterScript
 	disappear OAKSLAB_POKE_BALL3
@@ -304,7 +402,25 @@ CHIKORITAPokeBallScript:
 	closetext
 	disappear OAKSLAB_POKE_BALL1
 	opentext
-	writetext Text_SilverGetFlambear
+    callasm GetLanguage_OaksLab
+    ifequal GBPRINTER_LIGHTEST, .English2
+    ifequal GBPRINTER_LIGHTER, .English2
+    ifequal GBPRINTER_NORMAL, .Spanish2
+    ifequal GBPRINTER_DARKER, .Spanish2
+    ifequal GBPRINTER_DARKEST, .Japanese2
+
+.English2:
+	writetext Text_SilverGetFlambear_ENG
+    jump .Continue2
+
+.Spanish2:
+	writetext Text_SilverGetFlambear_ESP
+    jump .Continue2
+
+.Japanese2:
+	writetext Text_SilverGetFlambear_JPN
+
+.Continue2:	
 	playsound SFX_CAUGHT_MON
 	waitsfx
 	buttonsound
@@ -467,389 +583,446 @@ BlueGivesDex3:
 	step_end
 	
 BlueText_Accepted2:
-	text "How are things"
-	line "now that you've"
-	cont "beat the LEAGUE?"
-	para "I hope they're"
-	line "going well."
-	para "Have you seen"
-	line "<RIVAL> lately?"
-	para "I know he's out"
-	line "training with his"
-	cont "#MON."
-	para "I think he's"
-	line "learned how to"
-	para "work together with"
-	line "them as a team."
+	text "¿Cómo va todo"
+	line "ahora que has"
+	cont "ganado la LIGA?"
+	para "Espero que bien."
+	para "¿Has visto"
+	line "últimamente a"
+	cont "<RIVAL>?"
+	para "Sé que está en"
+	line "alguna parte,"
+	para "entrenando con"
+	line "sus #MON."
+	para "Creo que ha"
+	line "aprendido cómo"
+	para "trabajar en equipo"
+	line "con ellos."
 	done
 	
 Text_SilverTakeThisOne:
-	text "This #MON looks"
-	line "strong!"
-	
-	para "I will take this"
-	line "one."
+	text "¿Seguro que"
+	line "quieres este,"
+	cont "<PLAYER>?"
+	para "¡Este #MON"
+	line "parece mucho más"
+	cont "fuerte!"
 	done
 	
-Text_SilverGetCruise:
-	text "<RIVAL> received"
-	line "CRUIZE!"
+Text_SilverGetCruise_ENG:
+	text "¡<RIVAL> recibió"
+	line "a CRUIZE!"
 	done
 	
-Text_SilverGetFlambear:
-	text "<RIVAL> received"
-	line "FLAMBEAR!"
+Text_SilverGetFlambear_ENG:
+	text "¡<RIVAL> recibió"
+	line "a FLAMBEAR!"
 	done
 	
-Text_SilverGetCHIKORITA:
-	text "<RIVAL> received"
-	line "CHIKORITA!"
+Text_SilverGetCHIKORITA_ENG:
+	text "¡<RIVAL> recibió"
+	line "a CHIKORITA!"
+	done
+
+Text_SilverGetCruise_ESP:
+	text "¡<RIVAL> recibió"
+	line "a DIMINAO!"
+	done
+	
+Text_SilverGetFlambear_ESP:
+	text "¡<RIVAL> recibió"
+	line "a FOGOSEZNO!"
+	done
+	
+Text_SilverGetCHIKORITA_ESP:
+	text "¡<RIVAL> recibió"
+	line "a CHICORITA!"
+	done
+
+Text_SilverGetCruise_JPN:
+	text "¡<RIVAL> recibió"
+	line "a CRUISE!"
+	done
+	
+Text_SilverGetFlambear_JPN:
+	text "¡<RIVAL> recibió"
+	line "a HONOOGUMA!"
+	done
+	
+Text_SilverGetCHIKORITA_JPN:
+	text "¡<RIVAL> recibió"
+	line "a CHICORITA!"
 	done
 		
 Text_Best:
-	text "My #MON is"
-	line "gonna be the best"
-	cont "one!"
+	text "¡Mi #MON va a"
+	line "ser el mejor!"
 	done
 
 Lab_GetDexText:
-	text "<PLAYER> received"
-	line "#DEX!"
+	text "¡<PLAYER> recibió"
+	line "una #DEX!"
 	done
 	
 OakText_Intro:
-	text "OAK: <PLAY_G>!"
-	line "There you are!"
-
+	text "OAK: ¡Buen"
+	line "trabajo!"
 	done
 	
 Text_OakIsOld:
-	text "<RIVAL>: I can't"
-	line "believe this old"
-	para "geezer is PROF."
-	line "OAK…"
+	text "<RIVAL>: No me"
+	line "puedo creer que"
+	para "este vejestorio"
+	line "sea el PROF. OAK…"
 	done
 	
 Text_OakSpeech:
-	text "OAK: Haha!"
+	text "OAK: ¡Ja, ja!"
 	
-	para "Indeed young man,"
-	line "but I'm not that"
-	cont "old yet!"
+	para "En efecto, joven"
+	line "¡pero aún no soy"
+	cont "tan viejo!"
 	
-	para "I have called you"
-	line "both here for an"
-	cont "important task…"
+	para "Os he llamado a"
+	line "los dos aquí por"
+	cont "un motivo crucial…"
 
-	para "Since I was a "
-	line "young boy, I have"
-	cont "dreamed of having"
-	cont "a complete guide"
-	cont "on every species"
-	cont "of #MON."
+	para "Desde que era un"
+	line "un chaval, he so-"
+	cont "ñado con crear una"
+	cont "guía completa de"
+	cont "cada especie"
+	cont "de #MON."
 	
-	para "However…"
-	para "More and more are"
-	line "being discovered"
-	cont "every day!"
+	para "Sin embargo, ¡se"
+	line "están encontrando"
+	para "aún más especies"
+	line "cada día!"
 	
-	para "…and my age is"
-	line "catching on me…"
+	para "…y me estoy"
+	line "haciendo mayor…"
 	
-	para "So!"
+	para "¡Por eso!"
 	
-	para "I would like you"
-	line "two to carry out"
-	cont "my research."
+	para "¡Os ruego que me"
+	line "ayudéis a seguir"
+	cont "mi investigación!"
 	done
 
 Text_Interesting:
-	text "<RIVAL>: Wow!"
+	text "<RIVAL>: ¡Uau!"
 
-	para "You want us to"
-	line "find and catch a"
-	cont "bunch of #MON"
-	cont "for you!?"
+	para "¿¡Quieres que"
+	line "busquemos y captu-"
+	cont "remos un montón de"
+	cont "#MON por ti!?"
 	
-	para "As many as we"
-	line "want?"
+	para "¿Tantos como"
+	line "queramos?"
 	done
 	
 BlueText_Pokedex:
-	text "BLUE: That's"
-	line "right!"
+	text "AZUL: ¡Eso es!"
 	
-	para "It won't be easy"
-	line "however."
+	para "Pero no será una"
+	line "tarea fácil."
 	
-	para "I tried to com-"
-	line "plete the #DEX"
-	cont "once…"
-	
-	para "But I got too"
-	line "arrogant…"
-	
-	para "I focused too much"
-	line "being the best"
-	cont "trainer, I lost"
-	cont "sight of my goal."
-	
-	para "So I help Gramps"
-	line "with his research"
-	cont "now."
-	
-	para "Here! Take this"
-	line "#DEX!"
+	para "AZUL: Quería"
+	line "ser el mejor"
+	para "entrenador #MON"
+	line "del mundo."
 
-	para "It automatically"
-	line "records data on"
-	para "#MON you've"
-	line "seen or caught!"
+	para "Pero cuando me"
+	line "pasé de arrogante…"
+	para "Hubo alguien que"
+	line "me enseñó"
+	cont "humildad."
+
+	para "Me recuerdas a él,"
+	line "<PLAYER>."
+
+	para "¡Y tú, <RIVAL>,"
+	line "me recuerdas a mí!"
+
+	para "¡En fin!"
+
+	para "¡Aquí tenéis"
+	line "vuestras #DEX!"
+
+	para "¡Guarda"
+	line "automáticamente"
+	para "datos de los"
+	line "#MON que hayáis"
+	cont "visto o capturado!"
 	done
 	
 Text_OakDream:
-	text "OAK: Now all you"
-	line "need is a partner"
-	cont "#MON for your"
-	cont "journey."
+	text "OAK: Ahoro solo"
+	line "os falta un compa-"
+	cont "ñero #MON para"
+	cont "vuestro viaje."
 	
-	para "There are three"
-	line "#BALLS on the"
-	cont "table."
-	
-	para "Both of you can"
-	line "choose one to be"
-	cont "your companion!"	
+	para "Sobre la mesa hay"
+	line "tres # BALLS."
+
+	para "¡Elegid cada"
+	line "uno al que será"
+	cont "vuestro compañero"
+	cont "#MON!"	
 	done
 	
 Text_RivalGenerous:
-	text "<RIVAL>: You"
-	line "can choose first"
-	cont "<PLAY_G>…"
+	text "<RIVAL>: Puedes"
+	line "escoger primero,"
+	cont "<PLAYER>…"
 	
-	para "I want some time"
-	line "to decide."
+	para "Necesito un rato"
+	line "para decidirme."
 	done
 
 BlueText_Accepted:
-	text "Thanks, <PLAY_G>!"
-
-	para "I appreciate you"
-	line "helping out"
-	cont "gramps."
+	text "¡Gracias, <PLAYER>!"
+	para "Aprecio que estés"
+	line "ayudando a mi"
+	cont "abuelo."
 	done
 
 OakText_ChooseAPokemon:
-	text "I want you to"
-	line "raise one of the"
+	text "Quiero que crieis"
+	line "a uno de los"
 
-	para "#MON contained"
-	line "in these BALLS."
+	para "#MON dentro de"
+	line "estas BALLS."
 
-	para "You'll be that"
-	line "#MON's first"
-	cont "partner, <PLAY_G>!"
+	para "¡Serás el primer"
+	line "compañero de este"
+	cont "#MON, <PLAYER>!"
 
-	para "Go on. Pick one!"
+	para "Adelante. ¡Escoge!"
 	done
 
 OakText_LetYourMonBattleIt:
-	text "If a wild #MON"
-	line "appears, let your"
-	cont "#MON battle it!"
+	text "Si aparece un"
+	line "#MON salvaje,"
+	para "¡dejad que vuestro"
+	line "#MON luche!"
 	done
 
 LabWhereGoingText:
-	text "OAK: Wait! Where"
-	line "are you going?"
+	text "OAK: ¡Espera!"
+	line "¿Dónde vas?"
 	done
 
-TakeFlambearText:
-	text "OAK: You'll take"
-	line "FLAMBEAR, the"
-	cont "fire #MON?"
+TakeFlambearText_ENG:
+	text "OAK: ¿Escoges a"
+	line "FLAMBEAR, el"
+	cont "#MON de fuego?"
 	done
 
-TakeCruiseText:
-	text "OAK: Do you want"
-	line "CRUIZE, the"
-	cont "water #MON?"
+TakeCruizeText_ENG:
+	text "OAK: ¿Te gusta"
+	line "CRUIZE, el"
+	cont "#MON de agua?"
 	done
 
-TakeCHIKORITAText:
-	text "OAK: So, you like"
-	line "CHIKORITA, the"
-	cont "grass #MON?"
+TakeCHIKORITAText_ENG:
+	text "OAK: ¿Quieres a"
+	line "CHIKORITA, el"
+	cont "#MON de planta?"
+	done
+
+TakeFlambearText_ESP:
+	text "OAK: ¿Escoges a"
+	line "FOGOSEZNO, el"
+	cont "#MON de fuego?"
+	done
+
+TakeCruizeText_ESP:
+	text "OAK: ¿Te gusta"
+	line "DIMINAO, el"
+	cont "#MON de agua?"
+	done
+
+TakeCHIKORITAText_ESP:
+	text "OAK: ¿Quieres a"
+	line "CHICORITA, el"
+	cont "#MON de planta?"
+	done
+
+TakeFlambearText_JPN:
+	text "OAK: ¿Escoges a"
+	line "HONOOGUMA, el"
+	cont "#MON de fuego?"
+	done
+
+TakeCruizeText_JPN:
+	text "OAK: ¿Te gusta"
+	line "CRUISE, el"
+	cont "#MON de agua?"
+	done
+
+TakeCHIKORITAText_JPN:
+	text "OAK: ¿Quieres a"
+	line "CHICORITA, el"
+	cont "#MON de planta?"
 	done
 
 DidntChooseStarterText:
-	text "OAK: Think it over"
-	line "carefully."
-
-	para "Your partner is"
-	line "important."
+	text "OAK: Piénsalo"
+	line "con cuidado."
+	para "Tu compañero es"
+	line "importante."
 	done
 
 ChoseStarterText:
-	text "OAK: I think"
-	line "that's a great"
-	cont "#MON too!"
+	text "OAK: ¡Yo también"
+	line "creo que es un"
+	cont "#MON genial!"
 	done
 
 ReceivedStarterText:
-	text "<PLAYER> received"
-	line "@"
+	text "¡<PLAYER>"
+	line "recibió a"
+	cont "@"
 	text_ram wStringBuffer3
 	text "!"
 	done
 
 OakDirectionsText1:
-	text "ROUTE 101 and"
-	line "SILENT HILLS would"	
-	cont "be great places to"
-	cont "start looking for"
-	cont "#MON."
+	text "La RUTA 101 y las"
+	line "COLINAS SILENTES"
+	para "son buenos sitios"
+	line "para empezar a"
+	cont "capturar #MON."
 	
-	para "I'm sure you'll do"
-	line "great!"
+	para "¡Estoy seguro que"
+	line "lo haréis genial!"
 
-	para "But just in case,"
-	line "here's my phone"
-	cont "number."
-	para "Call me if any-"
-	line "thing comes up!"
+	para "Pero por si acaso,"
+	line "aquí tenéis mi"
+	para "número de"
+	line "teléfono."
 	done
 
 OakDirectionsText3:
-	text "<PLAY_G>."
+	text "<PLAYER>."
 	para "<RIVAL>."
-	para "I'm counting on"
-	line "you both!"
+	para "¡Cuento con"
+	line "vosotros!"
 	done
 
 GotOaksNumberText:
-	text "<PLAYER> got OAK's"
-	line "phone number."
+	text "<PLAYER> registró"
+	line "el número de OAK."
 	done
 
 OakOpportunityText:
-	text "This is such an"
-	line "exciting"
-	cont "opportunity!"
+	text "¡Es una"
+	line "oportunidad única!"
 	done
 
 OakPokeBallText:
-	text "It contains a"
-	line "#MON caught by"
-	cont "PROF.OAK."
+	text "Contiene un"
+	line "#MON atrapado"
+	cont "por el PROF. OAK."
 	done
 
 OakHearAboutLeagueHatchText:
-	text "So, I hear you're"
-	line "taking the NIHON"
-	para "#MON LEAGUE"
-	line "challenge."
-	para "That's great!"
-	line "I'm sure you've"
-	para "got a fighting"
-	line "chance to do"
-	cont "great things!"
+	text "He oído que"
+	line "afrontarás el"
+	para "desafío de la LIGA"
+	line "#MON de NIHON."
+	para "¡Estupendo!"
+	line "¡Estoy seguro que"
+	cont "lograrás grandes"
+	cont "cosas!"
 	done
 
 
 OakGiveMasterBallText1:
-	text "OAK: Hi, <PLAY_G>!"
-	line "Thanks to you, my"
-
-	para "research is going"
-	line "great!"
-
-	para "Take this as a"
-	line "token of my"
-	cont "appreciation."
+	text "¡Hola, <PLAYER>!"
+	line "¡Gracias a ti, mi"
+	para "investigación va"
+	line "como la seda!"
+	para "Toma esto como"
+	line "muestra de mi"
+	cont "agradecimiento."
 	done
 
 OakGiveMasterBallText2:
-	text "The MASTER BALL is"
-	line "the best!"
-
-	para "It's the ultimate"
-	line "BALL! It'll catch"
-
-	para "any #MON with-"
-	line "out fail."
-
-	para "It's given only to"
-	line "recognized #MON"
-	cont "researchers."
-
-	para "I think you can"
-	line "make much better"
-
-	para "use of it than I"
-	line "can, <PLAY_G>!"
+	text "¡La MASTER BALL"
+	line "es la mejor!"
+	para "¡Es la BALL"
+	line "definitiva!"
+	para "Captura cualquier"
+	line "#MON sin"
+	cont "fallar."
+	para "Se le entrega a"
+	line "los grandes"
+	para "investigadores"
+	line "#MON."
+	para "¡Creo que tú harás"
+	line "un mejor uso de"
+	cont "ella que yo,"
+	cont "<PLAYER>!"
 	done
-
 OakGiveTicketText:
-	text "The docks in"
-	line "WESTPORT CITY take"
-	para "boats down to the"
-	line "SOUTHWEST ISLANDS."
-	para "There are lots of"
-	line "rare #MON there"
-	para "that can't be"
-	line "found on the"
-	cont "mainland."
-	para "You should head on"
-	line "down there when"
-	cont "you get a chance."
+	text "El PUERTO de"
+	line "CIUDAD PONIENTE"
+	cont "tiene barcos que"
+	
+	para "van a las ISLAS"
+	line "DEL SUROESTE."
+	
+	para "Allí viven muchos"
+	line "pokeMON raros que"
+	cont "no se encuentran"
+	cont "en el continente."
+	
+	para "Deberías ir cuando"
+	line "tengas la ocasión."
 	done
-
 AideText_AlwaysBusy:
-	text "We appreciate"
-	line "your assistance!"
+	text "¡Gracias por"
+	line "tu ayuda!"
 	done
 
 OaksLabTrashcanText:
-	text "The wrapper from"
-	line "the snack PROF.OAK"
-	cont "ate is in there…"
+	text "El PROF. OAK tiró"
+	line "aquí el envoltorio"
+	cont "de su bocadillo…"
 	done
 
 OakRocketsReturnedText:
-	text "I worry that TEAM"
-	line "ROCKET is planning"
-	para "something truly"
+	text "Me temo que el"
+	line "TEAM ROCKET trama"
+	para "algo realmente"
 	line "terrible…"
 	done
 	
 OakYoureBasicallyAHeroText:
-	text "It's incredible you"
-	line "and <RIVAL>"
-	para "took on TEAM"
-	line "ROCKET!"
-	para "You both are"
-	line "heroes to all"
-	cont "#MON!"
-	para "Keep up the great"
-	line "work, and aim for"
-	cont "MT.FUJI!"
+	text "¡Es increíble que"
+	line "<RIVAL> y tú"
+	para "hayáis vencido al"
+	line "TEAM ROCKET!"
+	para "¡Sois unos héroes"
+	line "para los #MON!"
+	para "¡Seguid así, e id"
+	line "hacia el MT. FUJI!"
 	done
 	
 OakAfterLeagueInPersonText:
-	text "Congratulations on"
-	line "defeating the"
-	cont "LEAGUE!"
-	para "That's a huge"
-	line "accomplishment!"
-	para "And thanks again"
-	line "for helping me"
-	cont "with my research."
-	para "If this is what"
-	line "you've been able"
-	para "to do already,"
-	line "you've got a great"
-	cont "future ahead!"
+	text "¡Enhorabuena por"
+	line "superar la LIGA!"
+	para "¡Es todo un logro!"
+	para "Una vez más,"
+	line "gracias por"
+	para "ayudarme con mi"
+	line "investigación."
+	para "Si has llegado tan"
+	line "lejos en tan poco"
+	para "tiempo, ¡te espera"
+	line "un gran futuro!"
 	done
 
 OaksLab_MapEvents:

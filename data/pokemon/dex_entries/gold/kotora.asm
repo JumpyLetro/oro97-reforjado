@@ -1,10 +1,10 @@
-	db "ROTUND@" ; species name
-	dw 203, 470 ; height, weight
-
-	db   "When charged up"
-	next "its fur crackles"
-	next "like lightning."
-
-	page "If its tail is"
-	next "standing on end,"
-	next "it's about to zap.@"
+	db "RECHONCHO@" ; species name
+	dw 7, 213 ; height, weight
+	
+	db   "Sus bigotes han"
+	next "sido usados para"
+	next "generar voltaje"
+	
+	page "a través de"
+	next "circuitos en casos"
+	next "de emergencia.@"

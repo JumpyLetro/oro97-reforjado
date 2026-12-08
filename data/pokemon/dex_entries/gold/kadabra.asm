@@ -1,10 +1,10 @@
 	db "PSI@" ; species name
-	dw 403, 1250 ; height, weight
+	dw 13, 565 ; height, weight
 
-	db   "It possesses"
-	next "strong spiritual"
-	next "power. The more"
+	db   "Cuando cierra los"
+	next "ojos, el número de"
+	next "partículas alfa"
 
-	page "danger it faces,"
-	next "the stronger its"
-	next "psychic power.@"
+	page "que desprende su"
+	next "cuerpo llega a"
+	next "duplicarse.@"

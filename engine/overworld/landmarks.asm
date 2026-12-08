@@ -19,6 +19,19 @@ GetLandmarkName::
 	push de
 	push bc
 
+	ld a, e
+	cp SLOWPOKE_WELL
+	jr nz, .DefaultName
+
+	ld a, [wGBPrinter]
+	cp GBPRINTER_NORMAL
+	jr z, .Spanish
+	cp GBPRINTER_DARKER
+	jr z, .Spanish
+	cp GBPRINTER_DARKEST
+	jr z, .Japanese
+
+.DefaultName:
 	ld l, e
 	ld h, 0
 	add hl, hl
@@ -28,7 +41,16 @@ GetLandmarkName::
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
+	jr .CopyName
 
+.Spanish:
+	ld hl, SlowpokeWellName_ESP
+	jr .CopyName
+
+.Japanese:
+	ld hl, SlowpokeWellName_JPN
+
+.CopyName:
 	ld de, wStringBuffer1
 	ld c, 18
 .copy

@@ -3,6 +3,10 @@
 	const VIRIDIANPOKECENTER1F_COOLTRAINER_M
 	const VIRIDIANPOKECENTER1F_COOLTRAINER_F
 	const VIRIDIANPOKECENTER1F_BUG_CATCHER
+GetLanguage_SilentPokecenter1F:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 SilentPokecenter1F_MapScripts:
 	db 0 ; scene scripts
@@ -43,70 +47,117 @@ SilentPokecenter1FCooltrainerFScript:
 	jumptextfaceplayer SilentPokecenter1FCooltrainerFText
 
 SilentPokecenter1FBugCatcherScript:
-	jumptextfaceplayer SilentPokecenter1FBugCatcherText
+	callasm GetLanguage_SilentPokecenter1F
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	jumptextfaceplayer SilentPokecenter1FBugCatcherText_ENG
+.Spanish:
+	jumptextfaceplayer SilentPokecenter1FBugCatcherText_ESP
+.Japanese:
+	jumptextfaceplayer SilentPokecenter1FBugCatcherText_JPN
 	
 ViridianPokecenterMonScript:
 	faceplayer
 	opentext
-	writetext ViridianPokecenterMonText
+	callasm GetLanguage_SilentPokecenter1F
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext ViridianPokecenterMonText_ENG
+	jump .Done
+.Spanish:
+	writetext ViridianPokecenterMonText_ESP
+	jump .Done
+.Japanese:
+	writetext ViridianPokecenterMonText_JPN
+.Done:
 	cry HOUNDOUR
 	waitbutton
 	closetext
 	end
 	
 NoPokemonText:
-	text "Hello!"
-	para "In order to use a"
-	line "#MON CENTER,"
-	para "you need at least"
-	line "one #MON."
+	text "Lo sentimos mucho,"
+	line "pero estamos"
+	para "realizando tareas"
+	line "de mantenimiento y"
+	para "no podemos curar"
+	line "a tus #MON en"
+	cont "este momento."
+	para "Ten mucho cuidado"
+	line "al salir del"
+	cont "pueblo."
 	done
 	
-ViridianPokecenterMonText:
-	text "HOUNDOUR:"
-	line "GRUFFF!"
+ViridianPokecenterMonText_ENG:
+	text "HOUNDOOM: ¡Hound!"
+	done
+ViridianPokecenterMonText_ESP:
+	text "DIABOLICÁN: ¡Diá!"
+	done
+ViridianPokecenterMonText_JPN:
+	text "HELLGAR: ¡Gaar!"
 	done
 	
 SilentPokecenter1FCooltrainerMText:
-	text "It's true!"
-	para "The TIME CAPSULE"
-	line "upstairs allows"
-	para "you to trade"
-	line "#MON with the"
-	cont "past!"
+	text "¡Es cierto!"
+	para "¡La CÁPSULA DEL"
+	line "TIEMPO del piso de"
+	para "arriba te permite"
+	line "intercambiar"
+	cont "#MON con el"
+	cont "pasado!"
 	done
 
 SilentPokecenter1FCooltrainerMText2:
-	text "I heard the"
-	line "machine they're"
-	
-	para "in the middle of"
-	line "setting up is"
-	cont "really amazing!"
-	
-	para "Apparently it can"
-	line "leap through time"
-	cont "to trade #MON!"
-	para "I wonder if it's"
-	line "true?"
+	text "¡He oído que la"
+	line "máquina en la que"
+	para "están trabajando"
+	line "es sorprendente!"
+	para "¡Al parecer, per-"
+	line "mite intercambiar"
+	para "#MON viajando"
+	line "en el tiempo!"
+	para "¿Será verdad?"
 	done
 
 SilentPokecenter1FCooltrainerFText:
-	text "If you're a"
-	line "trainer, you can"
-	para "use that PC over"
-	line "there anytime for"
-	cont "free!"
-	para "Thoughtful of"
-	line "them, isn't it?"
+	text "Si eres un"
+	line "entrenador, puedes"
+	para "usar ese PC de"
+	line "allí cuando"
+	cont "quieras, ¡gratis!"
+	para "Muy amable por su"
+	line "parte, ¿verdad?"
 	done
 
 
-SilentPokecenter1FBugCatcherText:
-	text "This is HOUNDOUR!"
-	para "It's a #MON"
-	line "of a completely"
-	cont "new type."
+SilentPokecenter1FBugCatcherText_ENG:
+	text "¡Este es HOUNDOOM!"
+
+	para "Es un #MON de"
+	line "un tipo totalmente"
+	cont "nuevo."
+	done
+
+SilentPokecenter1FBugCatcherText_ESP:
+	text "¡Este es"
+	line "DIABOLICÁN!"
+
+	para "Es un #MON de"
+	line "un tipo totalmente"
+	cont "nuevo."
+	done
+
+SilentPokecenter1FBugCatcherText_JPN:
+	text "¡Este es HELLGAR!"
+
+	para "Es un #MON de"
+	line "un tipo totalmente"
+	cont "nuevo."
 	done
 
 SilentPokecenter1F_MapEvents:
@@ -127,3 +178,4 @@ SilentPokecenter1F_MapEvents:
 	object_event  12, 7, SPRITE_GENTLEMAN, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, SilentPokecenter1FCooltrainerFScript, -1
 	object_event  9,  1, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, SilentPokecenter1FBugCatcherScript, -1
 	object_event  10, 1, SPRITE_GROWLITHE, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ViridianPokecenterMonScript, -1
+

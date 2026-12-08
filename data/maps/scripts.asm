@@ -15,7 +15,6 @@ INCLUDE "maps/WestportDeptStore5F.asm"
 INCLUDE "maps/WestportDeptStore6F.asm"
 INCLUDE "maps/WestportDeptStoreElevator.asm"
 INCLUDE "maps/WestportDeptStoreRoof.asm"
-INCLUDE "maps/BoardwalkGameCorner.asm"
 INCLUDE "maps/KantoDock.asm"
 
 
@@ -32,12 +31,8 @@ INCLUDE "maps/RuinsOfAlphResearchCenter.asm"
 INCLUDE "maps/BoulderMines1F.asm"
 INCLUDE "maps/BoulderMinesB1F.asm"
 INCLUDE "maps/BoulderMinesB5F.asm"
-INCLUDE "maps/SlowpokeWellB1F.asm"
-INCLUDE "maps/SlowpokeWellB2F.asm"
-INCLUDE "maps/TeknosAquarium2F.asm"
 INCLUDE "maps/EndonCaveB1F.asm"
 INCLUDE "maps/RadioTower6F.asm"
-INCLUDE "maps/KantoBattleClub1F.asm"
 INCLUDE "maps/KikaiPokecenter1F.asm"
 INCLUDE "maps/KikaiMart.asm"
 
@@ -50,12 +45,10 @@ INCLUDE "maps/RadioTower2F.asm"
 INCLUDE "maps/RadioTower3F.asm"
 INCLUDE "maps/RadioTower4F.asm"
 INCLUDE "maps/KantoPokecenter1F.asm"
-INCLUDE "maps/TeknosAquarium1F.asm"
 INCLUDE "maps/KikaiVillage.asm"
 INCLUDE "maps/KikaiHouse1.asm"
 INCLUDE "maps/KikaiHouse2.asm"
 INCLUDE "maps/AmamiBattleTowerGate.asm"
-
 
 SECTION "Map Scripts 4", ROMX; removed 0
 
@@ -93,7 +86,6 @@ INCLUDE "maps/TropicalIslandJungle.asm"
 SECTION "Map Scripts 6", ROMX
 
 INCLUDE "maps/Route120.asm"
-INCLUDE "maps/TeamRocketBaseB2FOffice.asm"
 INCLUDE "maps/TeamRocketBaseB1F.asm"
 INCLUDE "maps/TeamRocketBaseB2F.asm"
 INCLUDE "maps/VictoryRoad2F.asm"
@@ -126,12 +118,10 @@ INCLUDE "maps/CrownCityTrainerHouse.asm"
 INCLUDE "maps/Route118SunpointGate.asm"
 INCLUDE "maps/IsenStraitSeasidePathGate.asm"
 INCLUDE "maps/PagotaGym.asm"
-INCLUDE "maps/JadeForest.asm"
 
 
 SECTION "Map Scripts 8", ROMX
 
-INCLUDE "maps/EndonCave1F.asm"
 INCLUDE "maps/BoulderMinesB4F.asm"
 INCLUDE "maps/CrownPass.asm"
 INCLUDE "maps/BoulderMinesB2F.asm"
@@ -160,6 +150,7 @@ INCLUDE "maps/AmamiPortPassage.asm"
 INCLUDE "maps/GreatEastStrait.asm"
 INCLUDE "maps/DaitoRanch.asm"
 INCLUDE "maps/DaitoAppleOrchard.asm"
+INCLUDE "maps/JadeForest.asm"
 
 
 SECTION "Map Scripts 10", ROMX
@@ -219,7 +210,6 @@ INCLUDE "maps/AlloyGoodRodHouse.asm"
 INCLUDE "maps/AlloyCafe.asm"
 INCLUDE "maps/AlloyMart.asm"
 INCLUDE "maps/Route109Route110Gate.asm"
-INCLUDE "maps/StandGym.asm"
 INCLUDE "maps/SunpointPokecenter1F.asm"
 INCLUDE "maps/CrownCitySpeechHouse.asm"
 INCLUDE "maps/SunpointPhotoStudio.asm"
@@ -257,6 +247,11 @@ INCLUDE "maps/BrassTower5F.asm"
 INCLUDE "maps/DaitoGardenerGeoffHouse.asm"
 INCLUDE "maps/RyukyuRestaurant.asm"
 INCLUDE "maps/RyukyuHotelRooms.asm"
+INCLUDE "maps/TeamRocketBaseB2FOffice.asm"
+INCLUDE "maps/EndonCave1F.asm"
+INCLUDE "maps/KantoBattleClub1F.asm"
+
+
 
 
 SECTION "Map Scripts 15", ROMX
@@ -383,19 +378,13 @@ INCLUDE "maps/SafariZoneBeta.asm"
 INCLUDE "maps/KantoPowerPlant.asm"
 INCLUDE "maps/SeafoamIslands1F.asm"
 INCLUDE "maps/SeafoamIslandsB1F.asm"
-INCLUDE "maps/KantoMuseum1F.asm"
-INCLUDE "maps/KantoMuseum2F.asm"
 
 SECTION "Map Scripts 21", ROMX
 
-INCLUDE "maps/SunpointCity.asm"
-INCLUDE "maps/Route115.asm"
-INCLUDE "maps/Route101.asm"
 INCLUDE "maps/Route105.asm"
 INCLUDE "maps/Route108.asm"
 INCLUDE "maps/KumePartsShop.asm"
 INCLUDE "maps/KumeSocialHouse.asm"
-INCLUDE "maps/SunpointMart.asm"
 INCLUDE "maps/KumePokecenter1F.asm"
 INCLUDE "maps/KumeSnoozeSpeechHouse.asm"
 INCLUDE "maps/CastleMountain1F.asm"
@@ -425,6 +414,7 @@ INCLUDE "maps/PokemonTower3F.asm"
 INCLUDE "maps/TrainerHouse1F.asm"
 INCLUDE "maps/TrainerHouseB1F.asm"
 INCLUDE "maps/KantoFujiHouse.asm"
+
 
 
 SECTION "Map Scripts 23", ROMX
@@ -478,3 +468,21 @@ INCLUDE "maps/BlueForestNightmareHouse.asm"
 INCLUDE "maps/StandZooInfirmary.asm"
 INCLUDE "maps/TidalGrotto1F.asm"
 INCLUDE "maps/TidalGrottoB1F.asm"
+
+SECTION "Map Scripts 26", ROMX
+
+INCLUDE "maps/SlowpokeWellB1F.asm"
+INCLUDE "maps/SlowpokeWellB2F.asm"
+INCLUDE "maps/TeknosAquarium1F.asm"
+INCLUDE "maps/TeknosAquarium2F.asm"
+INCLUDE "maps/BoardwalkGameCorner.asm"
+INCLUDE "maps/StandGym.asm"
+INCLUDE "maps/SunpointCity.asm"
+
+SECTION "Map Scripts 27", ROMX
+
+INCLUDE "maps/KantoMuseum1F.asm"
+INCLUDE "maps/KantoMuseum2F.asm"
+INCLUDE "maps/Route115.asm"
+INCLUDE "maps/Route101.asm"
+INCLUDE "maps/SunpointMart.asm"

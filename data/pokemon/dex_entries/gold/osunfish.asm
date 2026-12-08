@@ -1,10 +1,10 @@
-	db "TOUGH FISH@" ; species name
-	dw 305, 270 ; height, weight
-
-	db   "Its tough hide is"
-	next "a cover for its"
-	next "general lack of"
-
-	page "intelligence and"
-	next "maneuverability in"
-	next "the water.@"
+	db "PEZ DURO@" ; species name
+	dw 11, 122 ; height, weight
+	
+	db   "Su piel es muy"
+	next "dura y escamosa."
+	next "Este #MON se"
+	
+	page "suele encontrar en"
+	next "aguas abiertas y"
+	next "en el mar.@"

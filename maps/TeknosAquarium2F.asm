@@ -4,6 +4,10 @@
 	const AQUA2F_POKEFAN_M
 	const AQUA2F_POKEFAN_F
 	const AQUA2F_WHITNEY
+GetLanguage_TeknosAquarium2F:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
 
 TeknosAquarium2F_MapScripts:
 	db 0 ; scene scripts
@@ -107,147 +111,190 @@ AquaPokefanFScript:
 	end
 	
 Aqua2FExhibit1Script:
-	jumptext Aqua2FExhibit1Text
+	opentext
+	callasm GetLanguage_TeknosAquarium2F
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext Aqua2FExhibit1Text_ENG
+	jump .Continue
+.Spanish:
+	writetext Aqua2FExhibit1Text_ESP
+	jump .Continue
+.Japanese:
+	writetext Aqua2FExhibit1Text_JPN
+	jump .Continue
+.Continue:
+	waitbutton
+	closetext
+	end
 
 Aqua2FExhibit2Script:
 	jumptext Aqua2FExhibit2Text
-	
+
 Aqua2FExhibit3Script:
-	jumptext Aqua2FExhibit3Text
-	
-Aqua2FExhibit1Text:
-	text "GUPGOLD are among"
-	line "the smallest of"
-	para "all aquatic"
-	line "#MON."
+	callasm GetLanguage_TeknosAquarium2F
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .English
+.English:
+	jumptext Aqua2FExhibit3Text_ENG
+.Spanish:
+	jumptext Aqua2FExhibit3Text_ESP
+
+Aqua2FExhibit1Text_ENG:
+	text "Los GUPGOLD son"
+	line "de los #MON"
+	cont "acuáticos más"
+	cont "pequeños."
+	done
+Aqua2FExhibit1Text_ESP:
+	text "Las MINIRENAS son"
+	line "de los #MON"
+	cont "acuáticos más"
+	cont "pequeños."
+	done
+Aqua2FExhibit1Text_JPN:
+	text "Los GYOPIN son"
+	line "de los #MON"
+	cont "acuáticos más"
+	cont "pequeños."
 	done
 
 WhitneyWayToGoText:
-	text "Way to go"
-	line "<PLAY_G>!"
-	
-	para "You really showed"
-	line "them who's boss!"
-	
-	para "TEAM ROCKET won't"
-	line "hurt any of these"
-	cont "aquatic #MON"
-	cont "anymore."
-	
-	para "Hey…"
-	
-	para "You're actually"
-	line "pretty strong!"
-
-	para "Why don't you come"
-	line "to my GYM later?"
-	
-	para "I would love to"
-	line "battle you!"
-	
-	para "Speaking of which,"
-	line "I better get back"
-	cont "to the GYM."
-	
-	para "See ya!"
+	text "¡Estupendo,"
+	line "<PLAYER>!"
+	para "¡Les has enseñado"
+	line "quién manda!"
+	para "El TEAM ROCKET no"
+	line "volverá a hacer"
+	cont "daño a estos"
+	cont "#MON acuáticos."
+	para "Oye…"
+	para "¡Eres muy fuerte!"
+	para "¿Por qué no te"
+	line "pasas más tarde"
+	cont "por mi GIMNASIO?"
+	para "¡Me encantaría"
+	line "combatir contigo!"
+	para "Hablando de eso,"
+	line "¡será mejor que"
+	cont "vuelva!"
+	para "¡Nos vemos!"
 	done
 	
 
 Aqua2FExhibit2Text:
-	text "NEW EXHIBIT COMING"
-	line "SOON"
+	text "NUEVA EXHIBICIÓN"
+	line "PRÓXIMAMENTE"
 	done
 	
-Aqua2FExhibit3Text:
-	text "TURBAN can survive"
-	line "on both land and"
-	cont "fully underwater."
-	para "It has a unique"
-	line "relationship with"
-	cont "the SLOWPOKE line."
+Aqua2FExhibit3Text_ENG:
+	text "Los TURBAN"
+	line "pueden sobrevivir"
+	para "en tierra firme y"
+	line "bajo el agua."
+	para "Tienen una simbio-"
+	line "sis única con la"
+	cont "familia de los"
+	cont "SLOWPOKE."
 	done
 
-GruntM1SeenText:
-	text "What do you want?"
+Aqua2FExhibit3Text_ESP:
+	text "Los TURBÁN"
+	line "pueden sobrevivir"
+	para "en tierra firme y"
+	line "bajo el agua."
+	para "Tienen una simbio-"
+	line "sis única con la"
+	cont "familia de los"
+	cont "SLOWPOKE."
+	done
 
-	para "If you interrupt"
-	line "our work, don't"
-	cont "expect any mercy!"
+
+GruntM1SeenText:
+	text "¿Qué quieres?"
+	para "¡Si nos molestas,"
+	line "no esperes"
+	cont "misericordia!"
 	done
 
 GruntM1BeatenText:
-	text "You did OK today,"
-	line "but wait till next"
-	cont "time!"
+	text "Lo hiciste bien"
+	line "hoy, pero… ¡espera"
+	cont "a la próxima vez!"
 	done
 
 TrainerGruntM1WhenTalkText:
-	text "Drat!"
-	para "I can't believe"
-	line "our plan was"
-	cont "foiled by a kid!"
+	text "¡Rayos!"
 
-	para "This is"
-	line "embarrassing…"
+	para "¡No puedo creer"
+	line "que esta ameba"
+	cont "haya arruinado"
+	cont "nuestro plan!"
 
-	para "But no matter."
-	
-	para "There are plenty "
-	line "of other avenues"
-	cont "for us to fund"
-	cont "our operations."
+	para "Qué vergüenza…"
 
-	para "You haven't seen"
-	line "the last of us!"
+	para "Pero da igual."
+
+	para "Tenemos muchas"
+	line "otras formas de"
+	cont "financiar nuestras"
+	cont "operaciones."
+
+	para "¡Esto no ha"
+	line "terminado!"
 	done
 	
 
 GruntM3SeenText:
-	text "We'll show you"
-	line "how scary we are!"
+	text "¡Ya veréis qué"
+	line "horribles somos!"
 	done
 
 GruntM3BeatenText:
-	text "Too strong! We"
-	line "must watch you…"
+	text "¡Demasiado fuerte!"
+	line "Te vigilaremos…"
 	done
 
 GruntM3AfterBattleText:
-	text "You're too strong."
-
-	para "Our plan for here"
-	line "isn't the most"
-	para "important part of"
-	line "our plan."
-	para "You're merely a"
-	line "distraction."
+	text "Eres muy fuerte."
+	para "Lo que hagamos"
+	line "aquí no es la"
+	para "parte más"
+	line "importante de"
+	cont "nuestro plan."
+	para "Eres simplemente"
+	line "una distracción."
 	done
 	
 AquaPokefanMRocketsText:
-	text "I reckon these"
-	line "troublemakers do"
-	cont "not belong here."
+	text "Asumo que estos"
+	line "canallas no"
+	cont "trabajan aquí."
 	done
 	
 AquaPokefanMNoRocketsText:
-	text "Were those guys"
-	line "part of TEAM"
-	cont "ROCKET?"
-	para "I thought they'd"
-	line "been taken care"
-	cont "of last year."
+	text "¿Esos tipos eran"
+	line "del TEAM ROCKET?"
+	para "Creía que se"
+	line "habían disuelto el"
+	cont "año pasado."
 	done
 	
 AquaPokefanFRocketsText:
-	text "Oh dear, so much"
-	line "for a peaceful"
-	cont "day."
+	text "Demasiado para lo"
+	line "que iba a ser un"
+	cont "día tranquilo."
 	done
 	
 AquaPokefanFNoRocketsText:
-	text "I've never been"
-	line "a huge fan of"
-	cont "fish anyways."
+	text "Nunca me gustaron"
+	line "tanto los peces de"
+	cont "todas formas."
 	done
 
 TeknosAquarium2F_MapEvents:

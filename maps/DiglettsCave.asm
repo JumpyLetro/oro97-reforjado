@@ -6,18 +6,53 @@ DiglettsCave_MapScripts:
 
 	db 0 ; callbacks
 
+GetLanguage_DigglettsCave:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 DiglettsCavePokefanMScript:
-	jumptextfaceplayer DiglettsCavePokefanMText
+	callasm GetLanguage_DigglettsCave
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	jumptextfaceplayer DiglettsCavePokefanMText_ENG
+.Spanish:
+	jumptextfaceplayer DiglettsCavePokefanMText_ESP
+.Japanese:
+	jumptextfaceplayer DiglettsCavePokefanMText_JPN
 
 DiglettsCaveHiddenMaxRevive:
 	hiddenitem MAX_REVIVE, EVENT_DIGLETTS_CAVE_HIDDEN_MAX_REVIVE
 
 DiglettsCavePokefanMText:
-	text "A bunch of DIGLETT"
-	line "popped out of the"
+	text "Salieron del suelo"
+	line "un montón de"
 
-	para "ground! That was"
-	line "shocking."
+	para "DIGLETT."
+	line "¡Qué susto!"
+	done
+
+DiglettsCavePokefanMText_ENG:
+	text "Salieron del suelo"
+	line "un montón de"
+	para "DIGLETT."
+	line "¡Qué susto!"
+	done
+DiglettsCavePokefanMText_ESP:
+	text "Salieron del suelo"
+	line "un montón de"
+	para "TOPICOS."
+	line "¡Qué susto!"
+	done
+DiglettsCavePokefanMText_JPN:
+	text "Salieron del suelo"
+	line "un montón de"
+	para "DIGDA."
+	line "¡Qué susto!"
 	done
 
 DiglettsCave_MapEvents:

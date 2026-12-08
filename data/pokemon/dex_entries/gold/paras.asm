@@ -1,10 +1,10 @@
-	db "MUSHROOM@" ; species name
-	dw 100, 120 ; height, weight
+	db "HONGO@" ; species name
+	dw 3, 54 ; height, weight
 
-	db   "It is doused with"
-	next "spores from when"
-	next "it was a PARAMITE."
+	db   "La gran seta que"
+	next "lleva a cuestas"
+	next "le sirve para"
 
-	page "As its body grows,"
-	next "mushrooms sprout"
-	next "from its back.@"
+	page "obtener savia"
+	next "de los troncos"
+	next "de los árboles.@"

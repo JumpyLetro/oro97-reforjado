@@ -1,10 +1,10 @@
-	db "GOLDFISH@" ; species name
-	dw 403, 860 ; height, weight
+	db "PEZ COLOR@" ; species name
+	dw 13, 390 ; height, weight
 
-	db   "During spawning"
-	next "season, SEAKING"
-	next "gather from all"
+	db   "Con la llegada del"
+	next "otoño, los machos"
+	next "patrullan la zona"
 
-	page "over, coloring"
-	next "the rivers a"
-	next "brilliant red.@"
+	page "donde están sus"
+	next "nidos para evitar"
+	next "cualquier peligro.@"

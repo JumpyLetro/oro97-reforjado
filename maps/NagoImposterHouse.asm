@@ -2,6 +2,11 @@
 	const NAGOIMPOSTERHOUSE_FISHING_GURU
 	const NAGOIMPOSTERHOUSE_DIGLETT
 
+GetLanguage_NagoImposterHouse:
+    ld a, [wGBPrinter]
+    ld [wScriptVar], a
+    ret
+
 NagoImposterHouse_MapScripts:
 	db 0 ; scene scripts
 
@@ -12,50 +17,70 @@ NagoImposterHouseFishingGuruScript:
 
 CeruleanDiglett:
 	opentext
-	writetext CeruleanDiglettText
+	callasm GetLanguage_NagoImposterHouse
+	ifequal GBPRINTER_LIGHTEST, .English
+	ifequal GBPRINTER_LIGHTER, .English
+	ifequal GBPRINTER_NORMAL, .Spanish
+	ifequal GBPRINTER_DARKER, .Spanish
+	ifequal GBPRINTER_DARKEST, .Japanese
+.English:
+	writetext CeruleanDiglettText_ENG
+	jump .Continue
+.Spanish:
+	writetext CeruleanDiglettText_ESP
+	jump .Continue
+.Japanese:
+	writetext CeruleanDiglettText_JPN
+	jump .Continue
+.Continue:
 	cry DIGLETT
 	waitbutton
 	closetext
 	end
 
 NagoImposterHouseFishingGuruText:
-	text "IMPOSTER OAK: Oh."
-	para "It's you."
+	text "OAK IMPOSTOR: Oh."
+	para "Eres tú."
 	para "…"
-	para "I'm not here to"
-	line "fight or to take"
-	para "part in some evil"
-	line "scheme."
-	para "I was wrong to"
-	line "work with TEAM"
-	cont "ROCKET."
-	para "Maybe I was"
-	line "blinded by the"
-	cont "promise of power."
-	para "But TEAM ROCKET is"
-	line "no team."
-	para "I meant nothing to"
-	line "any of them, and"
-	para "as soon as they"
-	line "no longer needed"
-	para "to try to fool the"
-	line "public, they"
-	para "forced me out"
-	line "immediately."
-	para "I see them for"
-	line "what they are,"
-	para "and I'm trying to"
-	line "leave that life"
-	cont "behind."
-	para "You don't have to"
-	line "forgive me, but"
-	para "this is where I'm"
-	line "at."
+	para "No estoy aquí para"
+	line "combatir o hacer"
+	cont "alguna maldad."
+	para "Me equivoqué al"
+	line "trabajar con el"
+	cont "TEAM ROCKET."
+	para "Creo que me"
+	line "cegaron las ansias"
+	cont "de poder."
+	para "Pero el TEAM"
+	line "ROCKET, de equipo,"
+	cont "tenía poco."
+	para "Yo no significaba"
+	line "nada para ellos."
+	para "En el momento que"
+	line "dejé de servirles"
+	para "para engañar a la"
+	line "gente, se"
+	cont "deshicieron de mí"
+	cont "enseguida."
+	para "Sé lo que son, y"
+	line "estoy intentando"
+	cont "dejar esa vida"
+	cont "atrás."
+	para "No tienes que"
+	line "perdonarme, pero"
+	cont "esto es lo que soy"
+	cont "ahora."
 	done
 
 
-CeruleanDiglettText:
-	text "DIGLETT: Dug dug."
+CeruleanDiglettText_ENG:
+	text "DIGLETT: Dig, dig."
+	done
+CeruleanDiglettText_ESP:
+	text "TOPICO: Top, top."
+	done
+CeruleanDiglettText_JPN:
+	text "DIGDA: Dig, dig."
 	done
 
 NagoImposterHouse_MapEvents:

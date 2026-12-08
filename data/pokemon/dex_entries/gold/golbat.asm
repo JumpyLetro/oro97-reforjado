@@ -1,10 +1,10 @@
-	db "BAT@" ; species name
-	dw 503, 1210 ; height, weight
+	db "MURCIÉLAGO@" ; species name
+	dw 16, 550 ; height, weight
 
-	db   "However hard its"
-	next "victim's hide may"
-	next "be, it punctures"
+	db   "Al precipitarse"
+	next "sobre su víctima,"
+	next "le clava los col-"
 
-	page "with sharp fangs"
-	next "and gorges itself"
-	next "with blood.@"
+	page "millos al instante"
+	next "y le chupa más de"
+	next "300 ml de sangre.@"

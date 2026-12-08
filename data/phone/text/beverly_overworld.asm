@@ -1,60 +1,52 @@
 BeverlyAskNumber1Text:
-	text "Your MARILL is so"
-	line "cute and adorable!"
-
-	para "You love #MON"
-	line "just like I do!"
-
-	para "Want to trade"
-	line "phone numbers?"
-
-	para "Let's chat! It'll"
-	line "be so much fun!"
+	text "¡Tu MARILL es tan"
+	line "adorable!"
+	para "¡Quieres a los"
+	line "#MON como yo!"
+	para "¿Quieres mi número"
+	line "de teléfono?"
+	para "¡Qué bien! ¡Será"
+	line "muy divertido!"
 	done
 
 BeverlyAskNumber2Text:
-	text "Your MARILL is so"
-	line "cute and adorable!"
-
-	para "We should chat, it"
-	line "will be fun."
-
-	para "Can I have your"
-	line "phone number?"
+	text "¡Tu MARILL es tan"
+	line "adorable!"
+	para "Debemos hablar."
+	line "Será divertido."
+	para "¿Me das tu número"
+	line "de teléfono?"
 	done
 
 BeverlyNumberAcceptedText:
-	text "To be honest, I"
-	line "want a MARILL."
-
-	para "But I make do with"
-	line "my cute SNUBBULL."
+	text "Para ser sinceros,"
+	line "quiero un MARILL."
+	para "Pero me conformo"
+	line "con mi SNUBBULL."
 	done
 
 BeverlyNumberDeclinedText:
-	text "Oh… That's"
-	line "disappointing…"
-
-	para "Goodbye, MARILL…"
+	text "Oh…"
+	line "Qué pena…"
+	para "Adiós, MARILL…"
 	done
 
 BeverlyPhoneFullText:
-	text "Oh? Your phone's"
-	line "memory is full."
+	text "¿Eh? La memoria de"
+	line "tu teléfono está"
+	cont "llena."
 	done
 
 BeverlyGiftText:
-	text "Oh? <PLAYER>? "
-	line "I waited here for"
-
-	para "you. I brought you"
-	line "a little gift."
+	text "¿Eh? ¿<PLAYER>?"
+	line "Te esperaba."
+	para "Te he traído un"
+	line "pequeño regalo."
 	done
 
 BeverlyPackFullText:
-	text "Oh?"
-	line "You have no room."
-
-	para "Please come back"
-	line "for it later."
+	text "¿Eh? No tienes más"
+	line "espacio."
+	para "Por favor, vuelve"
+	line "más tarde."
 	done

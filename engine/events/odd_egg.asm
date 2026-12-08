@@ -90,6 +90,6 @@ _GiveOddEgg:
 	ret
 
 .Odd:
-	db "ODD@@@@@@@@@"
+	db "RARO@@@@@@@@"
 
 INCLUDE "data/events/odd_eggs.asm"

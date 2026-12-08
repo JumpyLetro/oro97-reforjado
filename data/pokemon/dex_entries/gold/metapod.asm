@@ -1,10 +1,10 @@
-	db "COCOON@" ; species name
-	dw 204, 220 ; height, weight
+	db "CAPULLO@" ; species name
+	dw 7, 99 ; height, weight
 
-	db   "Inside the shell,"
-	next "it is soft and"
-	next "weak as it pre-"
+	db   "Ésta es la forma"
+	next "pre-evolucionada."
+	next "En este estado,"
 
-	page "pares to evolve."
-	next "It stays motion-"
-	next "less in the shell.@"
+	page "sólo puede usar"
+	next "FORTALEZA, así que"
+	next "se queda inmóvil.@"

@@ -1,623 +1,624 @@
 BattleTowerText_0x1ec000:
-	text "Hello, glad to"
-	line "meet you!"
+	text "¡Hola, encantado"
+	line "de conocerte!"
 
-	para "I do hope we have"
-	line "a good battle."
+	para "Espero que sea un"
+	line "buen combate."
 	done
 
 BattleTowerText_0x1ec03b:
-	text "Thank you! A most"
-	line "enjoyable battle!"
+	text "¡Gracias! ¡Ha sido"
+	line "increíble!"
 	done
 
 UnknownText_0x1ec060:
-	text "Thank you. You are"
+	text "Gracias. Eres"
 	line "formidable."
 	done
 
 BattleTowerText_0x1ec080:
-	text "Work, work, work…"
-	line "I'm always busy!"
+	text "Trabajo, trabajo…"
+	line "¡Siempre ocupado!"
 	done
 
 UnknownText_0x1ec0a3:
-	text "But, I work hard"
-	line "in battle too!"
+	text "¡También debo"
+	line "trabajar duro en"
+	cont "las batallas!"
 	done
 
 UnknownText_0x1ec0c4:
-	text "I'm too busy to be"
-	line "battling!"
+	text "¡Estoy demasiado"
+	line "ocupado!"
 	done
 
 UnknownText_0x1ec0e1:
-	text "Brace yourself for"
-	line "my all-out attack!"
+	text "¡Prepárate para mi"
+	line "ataque definitivo!"
 	done
 
 UnknownText_0x1ec108:
-	text "What a cakewalk!"
-	line "You're too easy!"
+	text "¡Ha sido un paseo!"
+	line "¡Qué fácil!"
 	done
 
 UnknownText_0x1ec12a:
-	text "I won't lose next"
-	line "time, all right?"
+	text "No perderé la"
+	line "próxima vez…"
 	done
 
 UnknownText_0x1ec14d:
-	text "Heh, your #MON"
-	line "look pretty cool."
+	text "Eh, tus #MON"
+	line "parecen molones."
 	done
 
 UnknownText_0x1ec16f:
-	text "Hey, hey, no way!"
-	line "You won't win!"
+	text "¡Ni hablar! ¡Nunca"
+	line "me ganarás!"
 	done
 
 UnknownText_0x1ec190:
-	text "You serious?"
-	line "This is brutal!"
+	text "¿Ibas en serio?"
+	line "¡Ha sido brutal!"
 	done
 
 UnknownText_0x1ec1ae:
-	text "#MON every day!"
-	line "I love battling!"
+	text "¡Adoro luchar con"
+	line "mis #MON!"
 	done
 
 UnknownText_0x1ec1d0:
-	text "I'm on top of my"
-	line "game, but not you!"
+	text "¡Soy el mejor"
+	line "del juego!"
 	done
 
 UnknownText_0x1ec1f4:
-	text "I don't care that"
-	line "I lost, really!"
+	text "¡No me importa"
+	line "haber perdido!"
 	done
 
 UnknownText_0x1ec216:
-	text "Hi, there! Let's"
-	line "keep this clean!"
+	text "¡Mantengamos esto"
+	line "limpio!"
 	done
 
 UnknownText_0x1ec238:
-	text "Whoops, sorry for"
-	line "that wipeout!"
+	text "Ups. ¡Siento"
+	line "haberte barrido!"
 	done
 
 UnknownText_0x1ec259:
-	text "Whoops! Come on,"
-	line "let me win one!"
+	text "¡Déjame ganar"
+	line "alguna vez!"
 	done
 
 UnknownText_0x1ec27b:
-	text "Do you want to see"
-	line "my battle level?"
+	text "¿Quieres ver mi"
+	line "nivel de lucha?"
 	done
 
 UnknownText_0x1ec2a0:
-	text "Hehehe, I know"
-	line "your level now!"
+	text "Je, je. ¡Ahora sé"
+	line "tu nivel!"
 	done
 
 UnknownText_0x1ec2c0:
-	text "Ouch… I'm just too"
-	line "weak…"
+	text "Ay… Soy"
+	line "muy débil…"
 	done
 
 UnknownText_0x1ec2d9:
-	text "Hey, let's battle."
-	line "I'm your opponent."
+	text "Eh, luchemos."
+	line "Soy tu rival."
 	done
 
 UnknownText_0x1ec2fe:
-	text "Wow, you're not"
-	line "serious about it!"
+	text "¡No te tomas esto"
+	line "en serio!"
 	done
 
 UnknownText_0x1ec320:
-	text "…Urgh… Nothing"
-	line "positive here…"
+	text "Bah… No sacaré"
+	line "nada positivo…"
 	done
 
 UnknownText_0x1ec33f:
-	text "I'm your"
-	line "opponent."
-
-	para "Get ready to be"
-	line "hammered."
+	text "Soy tu rival."
+	line "Prepárate para"
+	cont "lo peor."
 	done
 
 UnknownText_0x1ec36c:
-	text "Hahah! That was a"
-	line "pushover!"
+	text "¡Jaja! ¡Ha sido"
+	line "pan comido!"
 	done
 
 UnknownText_0x1ec389:
-	text "No way! There has"
-	line "to be a mistake!"
+	text "¡Ni hablar! ¡Ha"
+	line "sido un error!"
 	done
 
 UnknownText_0x1ec3ad:
-	text "Hah!"
-	line "Let's get rolling!"
+	text "¡Ajá! ¡Vamos a"
+	line "luchar!"
 	done
 
 UnknownText_0x1ec3c5:
-	text "Wahahaha! Didn't"
-	line "break a sweat!"
+	text "¡Jajajaja! ¡Ha"
+	line "sido muy fácil!"
 	done
 
 UnknownText_0x1ec3e5:
-	text "Tough! I'm no"
-	line "match for you!"
+	text "¡No soy rival para"
+	line "ti!"
 	done
 
 UnknownText_0x1ec402:
-	text "<……><……><……>"
-	line "<……><……>Battle?"
+	text "<……> <……> <……> <……>"
+	line "<……> <……> ¿Luchamos?"
 	done
 
 UnknownText_0x1ec411:
-	text "<……><……><……>"
-	line "<……><……>I won?"
+	text "<……> <……> <……> <……>"
+	line "<……> <……> ¿Gané?"
 	done
 
 UnknownText_0x1ec41f:
 	text "<……><……><……>"
-	line "<……><……>I lost?"
+	line "¿Perdí?<……><……>"
 	done
 
 UnknownText_0x1ec42e:
-	text "You want to be a"
-	line "leader?"
+	text "¿Quieres ser LÍDER"
+	line "de GIMNASIO?"
 
-	para "Let me battle you,"
-	line "then!"
+	para "¡Entonces,"
+	line "luchemos!"
 	done
 
 UnknownText_0x1ec461:
-	text "You need another"
-	line "ten years of"
+	text "Necesitas otros"
+	line "diez años de"
 
-	para "training to get"
-	line "better, I'd say."
+	para "entrenamiento"
+	line "para ganarme."
 	done
 
 UnknownText_0x1ec4a0:
-	text "You're incredibly"
-	line "talented."
+	text "Tienes un talento"
+	line "increíble."
 
-	para "No one can touch"
-	line "you now!"
+	para "¡Ahora nadie podrá"
+	line "contigo!"
 	done
 
 UnknownText_0x1ec4d6:
-	text "Today, I'm going"
-	line "to whomp you."
+	text "Hoy voy a"
+	line "machacarte."
 	done
 
 UnknownText_0x1ec4f5:
-	text "I knew I'd win."
-	line "I'm so great!"
+	text "Sabía que ganaría."
+	line "¡Soy genial…!"
 	done
 
 UnknownText_0x1ec512:
-	text "Uh? My plans are"
-	line "out of whack…"
+	text "¿Eh? Has acabado"
+	line "con mis planes…"
 	done
 
 UnknownText_0x1ec532:
-	text "I bet you can't"
-	line "beat me!"
+	text "¡Apuesto a que no"
+	line "puedes derrotarme!"
 	done
 
 UnknownText_0x1ec54b:
-	text "Those #MON"
-	line "aren't enough!"
+	text "¡Esos #MON no"
+	line "podían ganarme!"
 	done
 
 UnknownText_0x1ec565:
-	text "I want your"
-	line "#MON. Please?"
+	text "Quiero tus"
+	line "#MON."
+	cont "¿Me los das?"
 	done
 
 UnknownText_0x1ec580:
-	text "I'll show you a"
-	line "real battle!"
+	text "¡Te mostraré lo"
+	line "que es luchar!"
 	done
 
 UnknownText_0x1ec59d:
-	text "This battle…"
-	line "I'm bored!"
+	text "Vaya combate…"
+	line "¡Qué aburrido!"
 	done
 
 UnknownText_0x1ec5b5:
-	text "…I won't turn tail"
-	line "in battle!"
+	text "… ¡No quiero"
+	line "seguir luchando!"
 	done
 
 UnknownText_0x1ec5d3:
-	text "Let's go!"
-	line "No holds barred!"
+	text "¡Adelante! ¡Pro-"
+	line "hibido pararse!"
 	done
 
 UnknownText_0x1ec5ee:
-	text "Sorry! I wanted"
-	line "the win more!"
+	text "¡Lo siento!"
+	line "¡Quería ganar!"
 	done
 
 UnknownText_0x1ec60d:
-	text "Wahah! Congrats!"
-	line "I can't do better!"
+	text "¡Buah! ¡Estoy que"
+	line "me salgo!"
 	done
 
 UnknownText_0x1ec631:
-	text "My #MON skills"
-	line "are phenomenal!"
+	text "¡Mis #MON son"
+	line "fenomenales!"
 	done
 
 UnknownText_0x1ec651:
-	text "You've got a long"
-	line "way to go."
+	text "Te queda un largo"
+	line "camino por seguir."
 
-	para "Well, keep trying!"
-	line "Best of luck!"
+	para "¡Sigue así!"
+	line "¡Buena suerte!"
 	done
 
 UnknownText_0x1ec68f:
-	text "Aww… Don't lose"
-	line "after beating me."
+	text "Ay… ¿Por"
+	line "qué he perdido?"
 	done
 
 UnknownText_0x1ec6b1:
-	text "Who are you?"
-	line "I don't know you…"
+	text "¿Quién eres tú?"
+	line "No te conozco…"
 	done
 
 UnknownText_0x1ec6d0:
-	text "I must've imagined"
-	line "that."
+	text "Es justo lo que"
+	line "había imaginado."
 
-	para "There seems to be"
-	line "no one here…"
+	para "Parece que no hay"
+	line "nadie aquí…"
 	done
 
 UnknownText_0x1ec708:
-	text "Who am I?"
-	line "I don't know…"
+	text "¿Quién soy?"
+	line "No lo sé…"
 	done
 
 UnknownText_0x1ec720:
-	text "Um… Are you that…"
-	line "um…person?"
+	text "Umm… ¿Eres…"
+	line "umm… tú…?"
 	done
 
 UnknownText_0x1ec73e:
-	text "It doesn't appear"
-	line "to be you…"
+	text "No parece que"
+	line "seas tú…"
 	done
 
 UnknownText_0x1ec75b:
-	text "Then you really"
-	line "are the legendary…"
+	text "Eres el"
+	line "legendario…"
 	done
 
 UnknownText_0x1ec77f:
-	text "I heard that"
-	line "you're hot!"
+	text "¡He oído que estás"
+	line "en racha!"
 	done
 
 UnknownText_0x1ec798:
-	text "Not bad. I was"
-	line "just a bit better."
+	text "No está mal, pero"
+	line "yo he sido mejor."
 	done
 
 UnknownText_0x1ec7bb:
-	text "Eh, you're not"
-	line "that special."
+	text "Buah… no eres"
+	line "tan especial…"
 	done
 
 UnknownText_0x1ec7d8:
-	text "I'm scared about"
-	line "what might happen."
+	text "Me asusta lo que"
+	line "va a ocurrir."
 
-	para "My #MON are way"
-	line "too strong."
+	para "Mis #MON son"
+	line "muy fuertes."
 	done
 
 UnknownText_0x1ec818:
-	text "See? My #MON"
-	line "were too strong."
+	text "¿Lo ves? Mis"
+	line "#MON son muy"
+	cont "fuertes."
 	done
 
 UnknownText_0x1ec837:
-	text "Graa! My #MON"
-	line "were total wimps!"
+	text "¡Bah! ¡Mis #MON"
+	line "son unos blandos!"
 	done
 
 UnknownText_0x1ec858:
-	text "Hey, there!"
-	line "I'll take you on!"
+	text "¡Hola!"
+	line "¡Pienso ganarte!"
 	done
 
 UnknownText_0x1ec876:
-	text "Don't you have a"
-	line "better strategy?"
+	text "¿No tienes una"
+	line "estrategia mejor?"
 	done
 
 UnknownText_0x1ec898:
-	text "You've got decent"
-	line "style!"
+	text "¡Tienes un estilo"
+	line "aceptable!"
 	done
 
 UnknownText_0x1ec8b1:
-	text "I wonder if I can"
-	line "battle properly…"
+	text "Me pregunto si"
+	line "lucharé bien…"
 	done
 
 UnknownText_0x1ec8d5:
-	text "Um… Sorry…"
-	line "I think I won."
+	text "Umm… Lo siento…"
+	line "Sabía que ganaría."
 	done
 
 UnknownText_0x1ec8f0:
-	text "I guess I'm not"
-	line "good enough yet…"
+	text "Creo que todavía"
+	line "no soy muy bueno…"
 	done
 
 UnknownText_0x1ec911:
-	text "Wrrooar!"
-	line "I won't lose!"
+	text "¡Grrrrrrrrrr!"
+	line "¡No puedo perder!"
 	done
 
 UnknownText_0x1ec928:
-	text "Wrrooar! I knew"
-	line "I was a genius!"
+	text "¡Grrrr! ¡Sabía que"
+	line "era un genio!"
 	done
 
 UnknownText_0x1ec949:
-	text "Arrooh! I hate it"
-	line "when I lose!"
+	text "¡Buaaaaa! ¡Odio"
+	line "perder!"
 	done
 
 UnknownText_0x1ec969:
-	text "Sorry, but I'm"
-	line "going to win."
+	text "Lo siento, pero"
+	line "voy a ganar."
 	done
 
 UnknownText_0x1ec986:
-	text "Yeah! My #MON"
-	line "rule!"
+	text "¡Bien! ¡Mis"
+	line "#MON molan!"
 	done
 
 UnknownText_0x1ec99b:
-	text "Oh, close! I lost"
-	line "by just a bit!"
+	text "¡Oh, casi! ¡He"
+	line "perdido por poco!"
 	done
 
 UnknownText_0x1ec9bd:
-	text "OK, I'm not"
-	line "fooling around!"
+	text "¡Vale, no me"
+	line "andaré con rodeos!"
 	done
 
 UnknownText_0x1ec9d9:
-	text "Yay! Too easy!"
-	line "Like, no way!"
+	text "¡Buah! ¡Qué fácil!"
+	line "¡No podías ganar!"
 	done
 
 UnknownText_0x1ec9f7:
-	text "No!"
-	line "Like, no way!"
+	text "¡No!"
+	line "¡No puede ser!"
 	done
 
 UnknownText_0x1eca0a:
-	text "Look! My #MON"
-	line "are really cute!"
+	text "¡Mis #MON"
+	line "son muy bonitos!"
 	done
 
 UnknownText_0x1eca2a:
-	text "Aren't they really"
-	line "adorable?"
+	text "¿No son"
+	line "adorables?"
 	done
 
 UnknownText_0x1eca47:
-	text "I'm sorry, it's"
-	line "all my fault!"
+	text "Lo siento. Ha sido"
+	line "fallo mío…"
 	done
 
 UnknownText_0x1eca64:
-	text "Let's get our"
-	line "battle started!"
+	text "¡Qué comience"
+	line "la lucha!"
 	done
 
 UnknownText_0x1eca82:
-	text "Was I too strong"
-	line "for you?"
+	text "¿Era demasiado"
+	line "fuerte para ti?"
 	done
 
 UnknownText_0x1eca9d:
-	text "Ooh, you're in a"
-	line "different class."
+	text "Oooh… Eres de"
+	line "otra clase."
 	done
 
 UnknownText_0x1ecabf:
-	text "Are we going to"
-	line "battle? Let's!"
+	text "¿Vamos a luchar?"
+	line "¡Adelante!"
 	done
 
 UnknownText_0x1ecade:
-	text "Oh, you're too"
-	line "weak. Shame."
+	text "Oh, eres muy"
+	line "débil. Lástima."
 	done
 
 UnknownText_0x1ecafa:
-	text "Wow! Are you quite"
-	line "satisfied?"
+	text "¡Buah! ¿Esto te"
+	line "satisface?"
 	done
 
 UnknownText_0x1ecb19:
-	text "Oh, you have some"
-	line "rare #MON."
+	text "Tienes algunos"
+	line "#MON muy raros."
 	done
 
 UnknownText_0x1ecb37:
-	text "May I have one of"
-	line "your #MON?"
+	text "¿Me das uno de tus"
+	line "#MON?"
 	done
 
 UnknownText_0x1ecb55:
-	text "…I want one of"
-	line "your #MON."
+	text "¡Quiero uno de tus"
+	line "#MON!"
 	done
 
 UnknownText_0x1ecb70:
-	text "Want to hear about"
-	line "my cute #MON?"
+	text "¿Quieres conocer a"
+	line "mis #MON?"
 	done
 
 UnknownText_0x1ecb92:
-	text "What do you think"
-	line "about my cuties?"
+	text "¿Qué opinas de"
+	line "estas bellezas?"
 	done
 
 UnknownText_0x1ecbb6:
-	text "Oh! My! You're a"
-	line "dreadful trainer!"
+	text "¡En combate dejas"
+	line "mucho que desear!"
 	done
 
 UnknownText_0x1ecbd9:
-	text "Battle? Sure!"
-	line "Right now!"
+	text "¿Luchar? ¡Vale!"
+	line "¡Ahora mismo!"
 	done
 
 UnknownText_0x1ecbf3:
-	text "Oh, I love it!"
-	line "Battling is wild!"
+	text "¡Me encanta!"
+	line "¡Luchar es genial!"
 	done
 
 UnknownText_0x1ecc15:
-	text "Oh, how rude! Wait"
-	line "till next time!"
+	text "¡Vaya modales!"
+	line "¡Ya verás!"
 	done
 
 UnknownText_0x1ecc39:
-	text "Please let me win!"
-	line "Please?"
+	text "¡Déjame ganar!"
+	line "Por favor…"
 	done
 
 UnknownText_0x1ecc55:
-	text "Wow, thank you!"
-	line "You're so nice!"
+	text "¡Guau, gracias!"
+	line "¡Eres un encanto!"
 	done
 
 UnknownText_0x1ecc75:
-	text "You're mean!"
-	line "I hate meanies!"
+	text "¡Qué mezquindad!"
+	line "¡No puedo contigo!"
 	done
 
 UnknownText_0x1ecc92:
-	text "Well, can we"
-	line "begin?"
+	text "Bueno…"
+	line "¿Podemos empezar?"
 	done
 
 UnknownText_0x1ecca7:
-	text "Well, I beg your"
-	line "pardon…"
+	text "Bueno…"
+	line "Perdóname…"
 	done
 
 UnknownText_0x1eccc1:
-	text "Sob… That's not"
-	line "fair!"
+	text "Buuuuaaa… ¡Esto"
+	line "no está bien!"
 	done
 
 UnknownText_0x1eccd7:
-	text "I'm good!"
-	line "You can't win."
+	text "¡Soy genial!"
+	line "No puedes ganar."
 	done
 
 UnknownText_0x1eccef:
-	text "Giving up? You're"
-	line "pretty weak!"
+	text "¿Abandonas? ¡Eres"
+	line "muy débil!"
 	done
 
 UnknownText_0x1ecd0e:
-	text "I won't accept"
-	line "this… No way!"
+	text "No lo puedo"
+	line "aceptar…"
 	done
 
 UnknownText_0x1ecd2b:
-	text "Are you treating"
-	line "this seriously?"
+	text "¿Te lo vas a tomar"
+	line "en serio?"
 	done
 
 UnknownText_0x1ecd4d:
-	text "Oh, sorry! Looks"
-	line "like I won!"
+	text "¡Oh, lo siento! "
+	line "¡Parece que gané!"
 	done
 
 UnknownText_0x1ecd6b:
-	text "Oh, how nasty!"
-	line "You were serious!"
+	text "¡Oh, qué mal!"
+	line "¡Ibas en serio!"
 	done
 
 UnknownText_0x1ecd8d:
-	text "Ahahah! I'll take"
-	line "it easy on you!"
+	text "¡Ajá! ¡No seré muy"
+	line "dura contigo!"
 	done
 
 UnknownText_0x1ecdaf:
-	text "Oops, sorry! But"
-	line "I'm happy too!"
+	text "¡Ups, lo siento!"
+	line "¡Estoy muy feliz!"
 	done
 
 UnknownText_0x1ecdcf:
-	text "Oh, oh, I lost!"
-	line "Thanks. Bye!"
+	text "Oh, oh… ¡Perdí!"
+	line "Gracias. ¡Adiós!"
 	done
 
 UnknownText_0x1ecded:
-	text "BATTLE TOWER is a"
-	line "tough place!"
+	text "¡La TORRE BATALLA"
+	line "es un duro lugar!"
 	done
 
 UnknownText_0x1ece0d:
-	text "You might have a"
-	line "hard time."
+	text "No lo pases muy"
+	line "mal por perder."
 	done
 
 UnknownText_0x1ece2a:
-	text "Ooh, you might"
-	line "make a run here!"
+	text "Oooooh… "
+	line "¡Deberías irte!"
 	done
 
 UnknownText_0x1ece4b:
-	text "I want to see your"
-	line "style in action!"
+	text "¡Quiero ver tu"
+	line "estilo en acción!"
 	done
 
 UnknownText_0x1ece70:
-	text "Every battle is a"
-	line "drama!"
+	text "¡Toda batalla es"
+	line "un drama!"
 	done
 
 UnknownText_0x1ece8a:
-	text "Oh… Want to trade"
-	line "something?"
+	text "Oh… ¿Quieres"
+	line "intercambiar algo?"
 	done
 
 UnknownText_0x1ecea8:
-	text "OK, here goes!"
-	line "I have momentum!"
+	text "¡Vale, allá vamos!"
+	line "¡Estoy en racha!"
 	done
 
 UnknownText_0x1ecec9:
-	text "See, I rolled"
-	line "right over you!"
+	text "¿Lo ves? ¡Te he"
+	line "superado!"
 	done
 
 UnknownText_0x1ecee8:
-	text "No! This did not"
-	line "happen!"
+	text "¡No! ¡No me lo"
+	line "puedo creer!"
 	done

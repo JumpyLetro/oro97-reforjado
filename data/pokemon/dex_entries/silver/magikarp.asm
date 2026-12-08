@@ -1,10 +1,10 @@
-	db "FISH@" ; species name
-	dw 211, 220 ; height, weight
+	db "PEZ@" ; species name
+	dw 9, 100 ; height, weight
 
-	db   "For no reason, it"
-	next "jumps and splashes"
-	next "about, making it"
+	db   "Es un #MON"
+	next "débil y normal."
+	next "Si la corriente"
 
-	page "easy for predators"
-	next "like PIDGEOTTO to"
-	next "catch it mid-jump.@"
+	page "del río es fuerte,"
+	next "se lo llevará por"
+	next "delante.@"

@@ -1,10 +1,10 @@
-	db "FLAME@" ; species name
-	dw 607, 1320 ; height, weight
+	db "LLAMA@" ; species name
+	dw 20, 600 ; height, weight
 
-	db   "This legendary"
-	next "#MON scatters"
-	next "embers with every"
+	db   "Parece ser que"
+	next "este legendario"
+	next "#MON emigraba"
 
-	page "flap of its wings."
-	next "It is a thrilling"
-	next "sight to behold.@"
+	page "desde el sur"
+	next "mientras duraba"
+	next "la primavera.@"

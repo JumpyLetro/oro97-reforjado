@@ -1,10 +1,10 @@
-	db "AQUAMOUSE@" ; species name
-	dw 104, 190 ; height, weight
+	db "RATÓN-AGUA@" ; species name
+	dw 4, 85 ; height, weight
 
-	db   "The end of its"
-	next "tail serves as a"
-	next "buoy that keeps"
+	db   "Tiene una piel que"
+	next "repele el agua."
+	next "De hecho, puede"
 
-	page "it from drowning,"
-	next "even in a vicious"
-	next "current.@"
+	page "pasarse horas"
+	next "jugando en el agua"
+	next "sin mojarse.@"

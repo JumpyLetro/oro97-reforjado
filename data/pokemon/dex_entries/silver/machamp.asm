@@ -1,10 +1,10 @@
-	db "SUPERPOWER@" ; species name
-	dw 503, 2870 ; height, weight
+	db "SUPERPODER@" ; species name
+	dw 16, 1300 ; height, weight
 
-	db   "It uses its four"
-	next "powerful arms to"
-	next "pin the limbs of"
+	db   "Puede dar varios"
+	next "puñetazos de una"
+	next "sola vez, gracias"
 
-	page "its foe, then"
-	next "throws the victim"
-	next "over the horizon.@"
+	page "a sus cuatro bra-"
+	next "zos. Golpea más"
+	next "rápido que piensa.@"

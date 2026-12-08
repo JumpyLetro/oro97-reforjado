@@ -1,10 +1,10 @@
-	db "VINE@" ; species name
-	dw 205, 440 ; height, weight
-
-	db   "It plants itself"
-	next "in the ground to"
-	next "avoid notice."
-
-	page "Clipped vines can"
-	next "be planted to grow"
-	next "more TANGTRIP.@"
+	db "ENREDADERA@" ; species name
+	dw 7, 200 ; height, weight
+	
+	db   "No ve bien a causa"
+	next "de las enredaderas"
+	next "revueltas que"
+	
+	page "cuelgan sobre su"
+	next "cabeza. Se camufla"
+	next "entre arbustos.@"

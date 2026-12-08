@@ -40,7 +40,7 @@ ELIF DEF(_SILVER)
 ENDC
 
 LugiaText:
-	text "Gyaaas!"
+	text "¡Gyaaas!"
 	done
 
 WhirlIslandLugiaChamber_MapEvents:

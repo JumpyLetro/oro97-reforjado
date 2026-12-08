@@ -1,10 +1,10 @@
-	db "DARKNESS@" ; species name
-	dw 108, 50 ; height, weight
+	db "OSCURIDAD@" ; species name
+	dw 5, 21 ; height, weight
 
-	db   "Feared and loathed"
-	next "by many, it is"
-	next "believed to bring"
+	db   "Esconde objetos"
+	next "brillantes en un"
+	next "lugar secreto."
 
-	page "misfortune to all"
-	next "those who see it"
-	next "at night.@"
+	page "MEOWTH y MURKROW"
+	next "suelen saquear su"
+	next "escondite.@"

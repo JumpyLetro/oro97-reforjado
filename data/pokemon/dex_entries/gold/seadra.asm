@@ -1,10 +1,10 @@
-	db "DRAGON@" ; species name
-	dw 311, 550 ; height, weight
+	db "DRAGÓN@" ; species name
+	dw 12, 250 ; height, weight
 
-	db   "An examination of"
-	next "its cells revealed"
-	next "the presence of a"
+	db   "En esta especie,"
+	next "es el macho quien"
+	next "cría a la prole."
 
-	page "gene not found in"
-	next "HORSEA. It became"
-	next "a hot topic.@"
+	page "Si se acerca algún"
+	next "intruso, usará sus"
+	next "venenosos pinchos.@"
