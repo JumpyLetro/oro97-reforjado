@@ -88,7 +88,7 @@
 ### Nombres de los Pokémon
 
 | Original | Reemplazo | Significado |
-| ------ | ------ | ------ |------|
+| ------ | ------ | ------ |
 | BULBASAUR | BULBIZARRO | BULBO + BIZARRO |
 | IVYSAUR | YERBIZARRO | YERBA (HIERBA) + BIZARRO |
 | VENUSAUR | FLORIZARRO | FLOR + BIZARRO |
@@ -289,7 +289,7 @@
 | MURKROW | OSCUERVO | OSCURO + CUERVO |
 | SLOWKING | FLEMONARCA | FLEGMÁTICO + MONARCA |
 | TRITALES | VULTERNA | VULPEJA + TERNA |
-| UNOWN | ICÓNITA | ICONO + INCÓGNITA |
+| UNOWN | INOTO | ICONO + IGNOTO |
 | TWINZ | GEMINI | GÉMINIS + MINI |
 | GIRAFARIG | JIRAFARIJ | JIRAFA + PALÍNDROMO |
 | TURBAN | TURBÁN | TURBANTE |
